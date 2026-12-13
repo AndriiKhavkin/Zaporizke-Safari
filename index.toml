@@ -109,5 +109,275 @@ file = "kubejs/startup_scripts/safari_registry.js"
 hash = "77f9a01831d06422a72b97c993ec12628e35b175769e202f0753d5fb14b35b52"
 
 [[files]]
+file = "mods/accessories.pw.toml"
+hash = "ca6ee85641d9b303c607fddfdda77536a10d52fb96dde89a47a36c450a152407"
+metafile = true
+
+[[files]]
+file = "mods/appleskin.pw.toml"
+hash = "b55c57d76e1a59658b18aa8b1cbdce6b721fcf950766e0c83b0e88c9221852bb"
+metafile = true
+
+[[files]]
+file = "mods/architectury-api.pw.toml"
+hash = "1e48da3610786474b388597ebd7dfdd4fd66e1b1a9249e65292083685319e980"
+metafile = true
+
+[[files]]
+file = "mods/balm.pw.toml"
+hash = "bc305884e0f45407afe554f8ebcd77bc36b9dfc87462fd9fcabba6ce17135863"
+metafile = true
+
+[[files]]
+file = "mods/better-advanced-tooltips.pw.toml"
+hash = "5ebb0c680dc1c342b7ab62de8ac6ac674a8b793997643561e31eec17e76dfd7f"
+metafile = true
+
+[[files]]
+file = "mods/better-advancements.pw.toml"
+hash = "3ebc3bbb9afa6e36133bcf267bebee195f308917a25835c321c0ace4b99021f9"
+metafile = true
+
+[[files]]
+file = "mods/cloth-config.pw.toml"
+hash = "d2763e165640658b1da180782a5c31904a73f7dc1078fab6bb0fee9e3f45e56a"
+metafile = true
+
+[[files]]
+file = "mods/cobblemon-integrations.pw.toml"
+hash = "5ea86a49c41c0eabdb3aec248b41e04a3a2b57ffe0e9ce8e63f8d6ff08435c01"
+metafile = true
+
+[[files]]
+file = "mods/cobblemon-mega-showdown.pw.toml"
+hash = "268fa1aec9bb0acf66b371c7876c01985a608bd857c869c2f2bda08145628582"
+metafile = true
+
+[[files]]
+file = "mods/cobblemon-myths-and-legends-sidemod.pw.toml"
+hash = "9040e8812470ecb117d13c4bc24597961b46f0acc837f54ec98f386ee8f66991"
+metafile = true
+
+[[files]]
+file = "mods/cobblemon.pw.toml"
+hash = "ae119bdb0f9b7ce1a6fc00696a971ee73f46c5ca52abc26b4b0169d14b26bab3"
+metafile = true
+
+[[files]]
+file = "mods/comforts.pw.toml"
+hash = "d8baa05f191bb0f978d58df43a8488ff1718173c19ab669b4e5c1bf678a35269"
+metafile = true
+
+[[files]]
+file = "mods/copycats.pw.toml"
+hash = "9980c9942dac0313e82346e8a4c7c67b48f4ba4f047757894691aa8deff1cb1b"
+metafile = true
+
+[[files]]
+file = "mods/create-cobblemon-integrations.pw.toml"
+hash = "b947e27c845894664cc755d2c5ea6e2aefde98baddebf82d05c39218934f3c26"
+metafile = true
+
+[[files]]
+file = "mods/create-steam-n-rails-1.21.1.pw.toml"
+hash = "8e85664efbf743e17d85d34bbcd0329864cf9544a39cd1cc07c44bdbf8c1bf8e"
+metafile = true
+
+[[files]]
+file = "mods/create.pw.toml"
+hash = "a08832a4f46f68281dd121f800780bf84f6832306ce3d93cb015cbfb9160ca95"
+metafile = true
+
+[[files]]
+file = "mods/cristel-lib.pw.toml"
+hash = "f9b81bcdf0d141d3ed6f56d26954ded872e20108a003c40ef9b4e06b182ed62d"
+metafile = true
+
+[[files]]
+file = "mods/emotecraft.pw.toml"
+hash = "884b0b54e1f7f28ac23030ad8d49219f6b32fa93c7c4aaa29b462b5964a5a6b6"
+metafile = true
+
+[[files]]
+file = "mods/farmers-delight.pw.toml"
+hash = "ba8067ffb620ab4e3c1ceff29faf3e01e4fc706e3a2fc405cbab128273ebb72d"
+metafile = true
+
+[[files]]
+file = "mods/ferrite-core.pw.toml"
+hash = "412c3c59ccacfc328ac181073063fd9f0c269a0a77c38fe17cc54c31d586db2b"
+metafile = true
+
+[[files]]
+file = "mods/gravestone-mod.pw.toml"
+hash = "0f64f57bd949f0b9d12ef27c6f0e7b1de8ce7692fbed1970a9b3bc903b23703d"
+metafile = true
+
+[[files]]
+file = "mods/handcrafted.pw.toml"
+hash = "e5b8a80c64a68c250d004dd7455eedc24ea00f09370d318411b9eeee4f40bcfc"
+metafile = true
+
+[[files]]
+file = "mods/inventory-profiles-next.pw.toml"
+hash = "eca6a2f4a90e5bc98fd8360971d9af3403545c9533e0b783ecb8f2ede84d0e42"
+metafile = true
+
+[[files]]
+file = "mods/iris.pw.toml"
+hash = "d44fa2b6862a6f055a31a71e3a90fc1c294c57e1f06212785541aa358b409dc6"
+metafile = true
+
+[[files]]
+file = "mods/jade.pw.toml"
+hash = "954dcea1bcf10cf621d245c904da1e20681f97ed98696b572a04527e501d4b8b"
+metafile = true
+
+[[files]]
+file = "mods/jei.pw.toml"
+hash = "481b4ce8c4368d41209d4ba7ee35c9bcc9e0a2cc0a49875d79e4c6d722bb3f81"
+metafile = true
+
+[[files]]
+file = "mods/journeymap-shared-maps.pw.toml"
+hash = "36d335b9338cd08c44c1a0f54cc6d661149be24983867cd095a317b2ebcb18ec"
+metafile = true
+
+[[files]]
+file = "mods/journeymap.pw.toml"
+hash = "2d0593bda299fe88f7dbbb7ababaa4e354751c16e5c39b6cbcf5ed387c26526c"
+metafile = true
+
+[[files]]
+file = "mods/kotlin-for-forge.pw.toml"
+hash = "d832061bd92c7f6a7bdf3c2ec49fea92af0126a9d3ce258056e6cea1f9fbc576"
+metafile = true
+
+[[files]]
+file = "mods/kubejs.pw.toml"
+hash = "c2df9a059aa3a23e1da8ce6b25ae561c50449768e268e8f7012510112e14481a"
+metafile = true
+
+[[files]]
+file = "mods/libipn.pw.toml"
+hash = "6e270c8991e0c681a90b5a900103f057899065b89b4f6947b150d6f382f08060"
+metafile = true
+
+[[files]]
+file = "mods/mezzconfig.pw.toml"
+hash = "a8054c4883e652d8ce2d31df8b8985501b9321a5552b90f20740ac3ae24312a3"
+metafile = true
+
+[[files]]
+file = "mods/modernfix.pw.toml"
+hash = "130db8f727cdb85f35c735f923a65ef42e12593f6d98df035be3d4e6bdc83369"
+metafile = true
+
+[[files]]
+file = "mods/mouse-tweaks.pw.toml"
+hash = "ecbbaf3cfd18f92a750fc6a4de4a0dfc125a95363a1e668a1b30bce02b36d8e8"
+metafile = true
+
+[[files]]
+file = "mods/natures-compass.pw.toml"
+hash = "3a4c1c93cdd74cbc781fe36d03bf32095c3914141bd804b50f264f13ae8dbd17"
+metafile = true
+
+[[files]]
+file = "mods/owo-lib.pw.toml"
+hash = "77d09ac164dd1f1a1e96564398a9e4c83cfb8d23a4360c997480bb8eb8dda96e"
+metafile = true
+
+[[files]]
+file = "mods/patpat.pw.toml"
+hash = "4bf13b1b7d6ad9da1e9df72548d55df55372ace2b47d33f5df6cd1575b45031c"
+metafile = true
+
+[[files]]
+file = "mods/ping-wheel.pw.toml"
+hash = "c704764394d30318c8fe947a8a5b8cfe1a15a65a7f1b818db186f19c17eba9a6"
+metafile = true
+
+[[files]]
+file = "mods/rctapi.pw.toml"
+hash = "646db799f00a256d0c20bfc6d9bae63cfcd597276d08b78fd2aedd0d9f151af7"
+metafile = true
+
+[[files]]
+file = "mods/rctmod.pw.toml"
+hash = "fc3e9d4d803d14a580370d9c70964c566226726197fac3993794061e73c90448"
+metafile = true
+
+[[files]]
+file = "mods/resourceful-lib.pw.toml"
+hash = "39e5abdfd4d27ccd95b956c6c6db4a766fa8825457fdbef006af160585c206e0"
+metafile = true
+
+[[files]]
+file = "mods/rhino.pw.toml"
+hash = "f9fcf83850c42ac03de5495bea6770304f7345f15c8c69731fd09008362d6077"
+metafile = true
+
+[[files]]
+file = "mods/simpletms-tms-and-trs-for-cobblemon.pw.toml"
+hash = "3bade4a20f1d694ff04dc7b288139be3ae25032b88764d5ef9b22b4f692be828"
+metafile = true
+
+[[files]]
 file = "mods/skinrestorer-2.11.0-1.21-neoforge.jar"
 hash = "a56b18a7f51f66cdb0010c2a1d4d3b056bb65573351f90eb406974bfacfc4bc8"
+
+[[files]]
+file = "mods/slice-and-dice.pw.toml"
+hash = "3c952cb406b8d2a8a0601d74e9728f396d451930ef3f11cde4cc1291f15db6ae"
+metafile = true
+
+[[files]]
+file = "mods/sodium.pw.toml"
+hash = "510d355f8ecf8de6b35be5419208c620a919d16e59e0b68d1a63a8dae766e082"
+metafile = true
+
+[[files]]
+file = "mods/sophisticated-backpacks.pw.toml"
+hash = "6a9789e2770588a206ecac8d74b7922e51c409e389e952fe3c5a5ecade5b86ca"
+metafile = true
+
+[[files]]
+file = "mods/sophisticated-core.pw.toml"
+hash = "e7d02c9ef7d268f20e9cee276fcb247c1de9d08e0717e53adfee4e133f734c0a"
+metafile = true
+
+[[files]]
+file = "mods/towns-and-towers.pw.toml"
+hash = "8fb7b133c856af1cb736af100f101677b8a22e1771ac890eac0d3687a760140e"
+metafile = true
+
+[[files]]
+file = "mods/waystones.pw.toml"
+hash = "77377bd6219671d0f342e91c0d759ce3ec7675d3c73c5ace9d14181da7a05966"
+metafile = true
+
+[[files]]
+file = "mods/yungs-api.pw.toml"
+hash = "30cef896930e47f35cc3b92c0a09b4149b312cc0b8b46b7705422930909b5ae9"
+metafile = true
+
+[[files]]
+file = "mods/yungs-better-dungeons.pw.toml"
+hash = "2bdf03738f22ab153b8cc7223d2e0f53e19019f78996e793a54ddd69bb098dbc"
+metafile = true
+
+[[files]]
+file = "mods/yungs-better-mineshafts.pw.toml"
+hash = "5401b08198af866d3b265341346e2f7bb1406dbca7426c3df309e92cfb869aaa"
+metafile = true
+
+[[files]]
+file = "mods/yungs-better-strongholds.pw.toml"
+hash = "aacdd5eb0678a13dd125aaf6d55e2f2dc39c080d47f7fa5c4af0bba3ed39daac"
+metafile = true
+
+[[files]]
+file = "shaderpacks/complementary-reimagined.pw.toml"
+hash = "d80fc45852bf99658045fbc37f76def9679b1b937377afc005adf10630607964"
+metafile = true
