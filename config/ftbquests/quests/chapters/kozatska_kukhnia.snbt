@@ -1,0 +1,202 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "kozatska_kukhnia"
+	group: ""
+	hide_quest_until_deps_complete: true
+	icon: {
+		count: 1
+		id: "safari:kulish"
+	}
+	id: "662FA80316180006"
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"F36696AE5821655D"
+			]
+			id: "BBC9E601E23C96A8"
+			rewards: [
+				{
+					id: "EED5E6BEA1EAA584"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "EA9C0394EDE37279"
+					item: {
+						count: 1
+						id: "farmersdelight:cooking_pot"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"BBC9E601E23C96A8"
+			]
+			id: "14B3D604E7B1EB14"
+			rewards: [
+				{
+					id: "D80AFD9F805077D8"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "DAC61D8502BC150F"
+					item: {
+						count: 1
+						id: "safari:taranka"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"BBC9E601E23C96A8"
+			]
+			id: "CDC63BBC6CD6A1B7"
+			rewards: [
+				{
+					id: "7817635EF0EB1068"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "CC6FA09B8A3FCB54"
+					item: {
+						count: 1
+						id: "safari:kulish"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"BBC9E601E23C96A8"
+			]
+			id: "F1F136EBCA124491"
+			rewards: [
+				{
+					id: "19D7795530AF2F7D"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "1774B08876011C21"
+					item: {
+						count: 1
+						id: "safari:salamakha"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"14B3D604E7B1EB14"
+				"CDC63BBC6CD6A1B7"
+				"F1F136EBCA124491"
+			]
+			id: "22EC335932760C78"
+			rewards: [
+				{
+					id: "CC449DAC4651BB7D"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "5BAE99136836E795"
+					item: {
+						count: 1
+						id: "safari:chereshnia"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"22EC335932760C78"
+			]
+			id: "E886925589C4D37D"
+			rewards: [
+				{
+					id: "7AFD03E5372F667B"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "80664B91B93E51D9"
+					item: {
+						count: 1
+						id: "safari:kozatskyi_pyrih"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"E886925589C4D37D"
+			]
+			id: "FDD538EFCD7015C3"
+			rewards: [
+				{
+					id: "7C8F55E1277D44E0"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "6575D8D73EB0E588"
+					item: {
+						count: 4
+						id: "safari:kozatskyi_pyrih"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "713133ED0246A654"
+					type: "checkmark"
+				}
+			]
+			x: 8.0d
+			y: 0.0d
+		}
+	]
+}

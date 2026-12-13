@@ -1,0 +1,71 @@
+# Список модів «Запорізького сафарі».
+# Сюди дописуєш мод, пушиш, а GitHub Action сам створить mods/*.pw.toml
+# зі справжніми хешами з Modrinth (під NeoForge 1.21.1) і перерахує index.toml.
+#
+# Формат рядка:   мод   [сторона]   # коментар
+#   мод       — slug з адреси на Modrinth (modrinth.com/mod/<slug>),
+#               або ?Назва з пробілами — тоді Action шукає її пошуком Modrinth.
+#   сторона   — both / client / server. Не вказав: береться з Modrinth.
+# Залежності (Kotlin for Forge, Architectury, бібліотеки) докачуються самі, писати їх не треба.
+# Щоб прибрати мод, видали рядок: його .pw.toml зникне при наступному запуску.
+# Версії зафіксовані: оновлення лише вручну (Actions → «Оновити моди» → update = true).
+
+# ── Cobblemon ──────────────────────────────────────────────
+cobblemon
+cobblemon-mega-showdown                 # мега-еволюції, Z-приймами, динамакс
+?Radical Cobblemon Trainers             # 1500+ тренерів по світу
+?SimpleTMs                              # TM/TR як предмети
+?Cobblemon Integrations                 # покемони в JEI і Jade
+?Myths and Legends                      # події для легендарних
+cobblemon-create-industries             # фабрика покеболів на Create
+create-cobblemon-integrations           # Слагма в топці Create, ліки як рідини
+
+# ── Create ─────────────────────────────────────────────────
+create
+copycats
+?Create: Steam 'n' Rails
+?Create Slice & Dice                    # Create автоматизує кухню Farmer's Delight
+
+# ── Їжа і побут ─────────────────────────────────────────────
+farmers-delight
+handcrafted
+comforts
+appleskin
+
+# ── Світ і мандри ───────────────────────────────────────────
+waystones
+?Nature's Compass                       # шукати біоми під конкретних покемонів
+towns-and-towers
+yungs-better-dungeons
+yungs-better-mineshafts
+yungs-better-strongholds
+
+# ── Кооп ────────────────────────────────────────────────────
+ftb-quests-forge
+ftb-teams-forge
+ftb-chunks-forge
+journeymap
+journeymap-shared-maps
+ping-wheel
+emotecraft
+patpat
+gravestone-mod
+sophisticated-backpacks
+# SkinRestorer лежить у mods/ готовим jar (як у Далі), сюди не дописувати
+
+# ── Наш контент ─────────────────────────────────────────────
+kubejs
+
+# ── Інтерфейс і продуктивність ─────────────────────────────
+jei
+jade
+better-advancements
+mouse-tweaks
+inventory-profiles-next
+sodium                                  client
+iris                                    client
+modernfix
+ferrite-core
+
+# ── Шейдери (вмикаються в налаштуваннях відео) ─────────────
+complementary-reimagined                client

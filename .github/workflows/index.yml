@@ -1,0 +1,61 @@
+name: Оновити моди та index.toml
+on:
+  push:
+    branches: [main]
+    paths-ignore: ['index.toml', 'pack.toml', 'README.md', 'SERVER.md']
+  workflow_dispatch:
+    inputs:
+      update:
+        description: 'Оновити всі моди і NeoForge до найсвіжіших версій'
+        type: boolean
+        default: false
+      rebuild_zip:
+        description: 'Перезібрати архів для Prism (ZaporizkeSafari.zip)'
+        type: boolean
+        default: false
+permissions:
+  contents: write
+concurrency:
+  group: index
+  cancel-in-progress: false
+jobs:
+  index:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Моди з mods.list → mods/*.pw.toml
+        id: resolve
+        continue-on-error: true
+        run: |
+          before=$(grep -o 'neoforge = "[^"]*"' pack.toml)
+          python3 tools/resolve_mods.py ${{ inputs.update && '--update' || '' }}
+          after=$(grep -o 'neoforge = "[^"]*"' pack.toml)
+          [ "$before" != "$after" ] && echo "neoforge_changed=1" >> "$GITHUB_OUTPUT" || true
+
+      - name: Перерахувати index.toml
+        run: python3 tools/build_index.py
+
+      - name: Закомітити
+        run: |
+          git config user.name "safari-bot"
+          git config user.email "safari-bot@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || (git commit -m "Оновлено моди та index.toml" && git push)
+
+      - name: Архів для Prism у релізі «launcher»
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if gh release view launcher >/dev/null 2>&1 && [ "${{ steps.resolve.outputs.neoforge_changed }}" != "1" ] && [ "${{ inputs.rebuild_zip }}" != "true" ]; then
+            echo "Архів актуальний"; exit 0
+          fi
+          python3 tools/build_prism.py
+          gh release view launcher >/dev/null 2>&1 || gh release create launcher --title "Архів для Prism Launcher" --notes "Імпортуй у Prism: «Додати екземпляр» → «Імпорт». Далі збірка оновлюється сама."
+          gh release upload launcher dist/ZaporizkeSafari.zip --clobber
+
+      - name: Були помилки в mods.list?
+        if: steps.resolve.outcome == 'failure'
+        run: |
+          echo "::error::Частину модів не вдалося знайти — дивись лог кроку «Моди з mods.list»"
+          exit 1

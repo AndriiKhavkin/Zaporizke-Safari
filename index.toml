@@ -1,0 +1,113 @@
+hash-format = "sha256"
+
+[[files]]
+file = "config/ftbquests/quests/chapter_groups.snbt"
+hash = "e57d8311aec9f524911ed1313cabf138bb7fa5a2d3ba985a00a2a267ff35ef78"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/dniprohes.snbt"
+hash = "c6fb37057512298ebe301413c46e224b312a90ab9a8287bb4c6f0ca41887699d"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/kozatska_kukhnia.snbt"
+hash = "455137d3c54ed5cf4f529cd9c9003c174cead614a1a4fe7629e0e764ea300916"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/pershyi_den.snbt"
+hash = "d24fbce2fd153631f888ec51954b7f4fe450f34a2e6904bb762ad13fc99b3558"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/sich_treneriv.snbt"
+hash = "972825ccb89157c946491cd2bb6ecd985fcb50722c387887f6e290a2d388eb68"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/step_i_plavni.snbt"
+hash = "ee20b22644dab2155a08697b06c675e4b1d1a259158339f98f050342951dab22"
+
+[[files]]
+file = "config/ftbquests/quests/data.snbt"
+hash = "4ac21da2e9fd63e7fda83461e1b36eb2b8817e6051688a6f6b76c3533398d694"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us.snbt"
+hash = "577f17ce00fa800ee0b0771a60608d0f2de269e55ee00c70f7664ef09d3197f5"
+
+[[files]]
+file = "config/ftbquests/quests/lang/uk_ua.snbt"
+hash = "577f17ce00fa800ee0b0771a60608d0f2de269e55ee00c70f7664ef09d3197f5"
+
+[[files]]
+file = "kubejs/assets/safari/textures/item/chereshnia.png"
+hash = "0b83076a801dfa1e4e92d752558470aedb5eac69b271096af199fdd4b7ed97a8"
+
+[[files]]
+file = "kubejs/assets/safari/textures/item/hramota_kosha.png"
+hash = "ff51059d263718fa191cbd3c1a1044df99008f4bea07f3bb2b0620281ef77e5a"
+
+[[files]]
+file = "kubejs/assets/safari/textures/item/kavun.png"
+hash = "11b737cf2292cf4056493224103ce3fe111b3308bd6b056e7da469b4b6c4f1b1"
+
+[[files]]
+file = "kubejs/assets/safari/textures/item/kleinod_bunchuk.png"
+hash = "4f31af0cfd50a150742e6af5515fcd1f1942ef98eef1b8b90b6896d159c816f3"
+
+[[files]]
+file = "kubejs/assets/safari/textures/item/kleinod_pechatka.png"
+hash = "9a01c5404a27b8e8942f58fc334902af10567c7c1a9893801fb979a0bc49393f"
+
+[[files]]
+file = "kubejs/assets/safari/textures/item/kozatskyi_pyrih.png"
+hash = "1120e826e3f1e204e898f51dc2a68c7155fa3f2ac45de6280099cf0b0db2238e"
+
+[[files]]
+file = "kubejs/assets/safari/textures/item/kulish.png"
+hash = "d10295e9289ddab138791c8dd7bfbdf031a3b9e12993565016c3baf2eacaf05f"
+
+[[files]]
+file = "kubejs/assets/safari/textures/item/pasport_trenera.png"
+hash = "575e6305ba165ffdda2aac30606bf838e25116d9018e1a0ff99bde78745f299d"
+
+[[files]]
+file = "kubejs/assets/safari/textures/item/pernach.png"
+hash = "0c6e917967eb5aa5934be6ea74d2e5ae561edcbfa97427eb5928d25e17cce070"
+
+[[files]]
+file = "kubejs/assets/safari/textures/item/salamakha.png"
+hash = "de05b5e3563fe3259af26ecb2fe046466cb17d8ea5c3a157c3e2462840307673"
+
+[[files]]
+file = "kubejs/assets/safari/textures/item/taranka.png"
+hash = "03a6ce4618bad26eefd0e5512d86b3e5ab708faefe03216ed2c8729a89cb4871"
+
+[[files]]
+file = "kubejs/server_scripts/chutky.js"
+hash = "e3862a6e81d2155063dc3efb06fcae541d674a18631750e132c90a860ad8151f"
+
+[[files]]
+file = "kubejs/server_scripts/novachok.js"
+hash = "57f4e5d9b7473b01ae338e80fa893e59cff0d1b59921d00d8e3178134665e147"
+
+[[files]]
+file = "kubejs/server_scripts/pasport.js"
+hash = "4b60d756e9c7a2ec99483b387f4e1220ebb2b7ddd58b96c07a266333f8e0888d"
+
+[[files]]
+file = "kubejs/server_scripts/recepty.js"
+hash = "8b8294a65db07d00f81a5ae57f2e05565fbe902a59dc56de71dce6559a8cfb00"
+
+[[files]]
+file = "kubejs/server_scripts/vechornytsi.js"
+hash = "2da401bfb95dfec773774672a82760cd6456be6ca76f6c5732cb23b01daa42ac"
+
+[[files]]
+file = "kubejs/server_scripts/versiia.js"
+hash = "4b29608a365cb240058201c6c8f27c221d50002467c409d6adfaed9cf71c5d1f"
+
+[[files]]
+file = "kubejs/startup_scripts/safari_registry.js"
+hash = "77f9a01831d06422a72b97c993ec12628e35b175769e202f0753d5fb14b35b52"
+
+[[files]]
+file = "mods/skinrestorer-2.11.0-1.21-neoforge.jar"
+hash = "a56b18a7f51f66cdb0010c2a1d4d3b056bb65573351f90eb406974bfacfc4bc8"

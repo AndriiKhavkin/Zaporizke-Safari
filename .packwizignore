@@ -1,0 +1,11 @@
+README.md
+SERVER.md
+mods.list
+tools/
+.github/
+.gitattributes
+files/
+prism/
+dist/
+.gitignore
+server/

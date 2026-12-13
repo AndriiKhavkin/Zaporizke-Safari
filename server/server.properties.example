@@ -1,0 +1,14 @@
+# Лише рядки, що відрізняються від стандартних. Решту лиши як згенерує сервер.
+server-port=25566
+query.port=25566
+motd=\u00a76\u00a7l\u0417\u0430\u043f\u043e\u0440\u0456\u0437\u044c\u043a\u0435 \u0441\u0430\u0444\u0430\u0440\u0456\u00a7r \u00a77\u2014 Cobblemon + Create
+online-mode=false
+enforce-secure-profile=false
+difficulty=normal
+spawn-protection=0
+view-distance=8
+simulation-distance=6
+max-players=10
+allow-flight=true
+white-list=true
+enforce-whitelist=true

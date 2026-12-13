@@ -1,0 +1,27 @@
+// «Запорізьке сафарі»: козацька кухня, документи тренера і клейноди за квести
+StartupEvents.registry('item', event => {
+  const dish = (id, name, nutrition, saturation, bowl, extra) => {
+    const b = event.create('safari:' + id).displayName(name).food(f => {
+      f.nutrition(nutrition).saturation(saturation)
+      if (bowl) f.usingConvertsTo(bowl)
+      if (extra) extra(f)
+    })
+    if (bowl) b.maxStackSize(16)
+    return b
+  }
+  // --- кухня
+  dish('kulish', 'Козацький куліш', 12, 0.9, 'minecraft:bowl', f => f.effect('minecraft:regeneration', 300, 0, 1.0))
+  dish('taranka', 'Тараня з Дніпра', 4, 0.5)
+  dish('chereshnia', 'Мелітопольська черешня', 2, 0.3, null, f => f.eatSeconds(0.8))
+  dish('kavun', 'Скибка кавуна', 3, 0.4, null, f => f.eatSeconds(0.8).effect('minecraft:fire_resistance', 200, 0, 1.0))
+  dish('salamakha', 'Саламаха', 8, 0.7, 'minecraft:bowl', f => f.effect('minecraft:saturation', 20, 0, 1.0))
+  dish('kozatskyi_pyrih', 'Пиріг «Січовий»', 9, 0.8)
+
+  // --- документи і нагороди
+  event.create('safari:pasport_trenera').displayName('Паспорт тренера Січі').maxStackSize(1).rarity('uncommon')
+  const award = (id, name, rarity) => event.create('safari:' + id).displayName(name).maxStackSize(1).rarity(rarity)
+  award('hramota_kosha', 'Грамота від кошового', 'common')
+  award('kleinod_bunchuk', 'Клейнод «Бунчук»', 'uncommon')
+  award('kleinod_pechatka', 'Клейнод «Печатка Коша»', 'rare')
+  award('pernach', 'Пернач кошового отамана', 'epic')
+})

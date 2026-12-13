@@ -1,0 +1,260 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "pershyi_den"
+	group: ""
+	hide_quest_until_deps_complete: false
+	icon: {
+		count: 1
+		id: "safari:pasport_trenera"
+	}
+	id: "5AC3EFE348A2BD73"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			id: "E0E5F6954939C2D2"
+			rewards: [
+				{
+					id: "691ECFFF75DC1A88"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "D8E81071AC3319A5"
+					item: {
+						count: 3
+						id: "cobblemon:poke_ball"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "96885CB2D11E7D6F"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"E0E5F6954939C2D2"
+			]
+			id: "E1C96209866039C9"
+			rewards: [
+				{
+					id: "697218293D1E01BF"
+					type: "xp"
+					xp: 15
+				}
+			]
+			tasks: [
+				{
+					id: "62D56E2DB371EE2F"
+					item: {
+						count: 1
+						id: "cobblemon:red_apricorn"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"E1C96209866039C9"
+			]
+			id: "97A28BC3784FC64F"
+			rewards: [
+				{
+					id: "9098917785A343E0"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "AA2CAF8B9F306398"
+					item: {
+						count: 2
+						id: "cobblemon:potion"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 5L
+					id: "5D289578E015D107"
+					item: {
+						count: 1
+						id: "cobblemon:poke_ball"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"E0E5F6954939C2D2"
+			]
+			id: "76895E9AC7E1C534"
+			rewards: [
+				{
+					id: "C9E194C099A319E6"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "9E82407E43A2B60C"
+					item: {
+						count: 1
+						id: "cobblemon:healing_machine"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"76895E9AC7E1C534"
+			]
+			id: "E1215ABADF4D8CE9"
+			rewards: [
+				{
+					id: "BD0235A279AE8D26"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "5E3A4D42EF6112EA"
+					item: {
+						count: 1
+						id: "cobblemon:pc"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"97A28BC3784FC64F"
+				"E1215ABADF4D8CE9"
+			]
+			id: "DBFCF84C97EC3466"
+			rewards: [
+				{
+					id: "C3B19DAE7E94B977"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "132D17E05A8F876C"
+					item: {
+						count: 1
+						id: "waystones:waystone"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"DBFCF84C97EC3466"
+			]
+			id: "F36696AE5821655D"
+			rewards: [
+				{
+					id: "16B6FC59E4420B84"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "F50156A11B5BC548"
+					item: {
+						count: 1
+						id: "safari:hramota_kosha"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @a [{\"text\":\"✦ Січ: \",\"color\":\"gold\",\"bold\":true},{\"text\":\"ще один джура став козаком. Розділи «Степ і плавні», «Січ тренерів», «Дніпрогес» і «Козацька кухня» відкрито.\",\"color\":\"white\",\"bold\":false}]"
+					elevate_perms: true
+					id: "F7C16F42896466FB"
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "D53A69ED7407D270"
+					type: "checkmark"
+				}
+			]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"9E4D9C18C6190BC5"
+				"A86EE00E1D661906"
+				"515539AC10E57FED"
+				"FDD538EFCD7015C3"
+			]
+			id: "D156576A6F509353"
+			rewards: [
+				{
+					id: "BA2C01432F6BEFF1"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "7602FB19F9228867"
+					item: {
+						count: 1
+						id: "safari:pernach"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @a [{\"text\":\"✦ Січ: \",\"color\":\"gold\",\"bold\":true},{\"text\":\"обрано нового кошового отамана! Слава і Пернач!\",\"color\":\"white\",\"bold\":false}]"
+					elevate_perms: true
+					id: "AB449ED73B30A770"
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 2.0d
+			tasks: [
+				{
+					id: "144CC84917A7C2E7"
+					type: "checkmark"
+				}
+			]
+			x: 10.0d
+			y: 0.0d
+		}
+	]
+}
