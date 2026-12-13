@@ -209,6 +209,26 @@ hash = "412c3c59ccacfc328ac181073063fd9f0c269a0a77c38fe17cc54c31d586db2b"
 metafile = true
 
 [[files]]
+file = "mods/ftb-chunks-forge.pw.toml"
+hash = "afffd3501ef07d3dcfbb198d515e2bfce716912f7afb2f2e2e982b9a1d8c6082"
+metafile = true
+
+[[files]]
+file = "mods/ftb-library-forge.pw.toml"
+hash = "7e721b2773d81c36ff54e5af4b089cdd487244ebd26fdca42d8bc87264239f82"
+metafile = true
+
+[[files]]
+file = "mods/ftb-quests-forge.pw.toml"
+hash = "990a3de49ac0e9e44175899ce38a27526b36be4a13630a99a06a694e20d7127a"
+metafile = true
+
+[[files]]
+file = "mods/ftb-teams-forge.pw.toml"
+hash = "2bec2e81553fb308b82b3ef4edb8bafab428fbd8048361a1977f99724253a233"
+metafile = true
+
+[[files]]
 file = "mods/gravestone-mod.pw.toml"
 hash = "0f64f57bd949f0b9d12ef27c6f0e7b1de8ce7692fbed1970a9b3bc903b23703d"
 metafile = true
@@ -364,17 +384,17 @@ metafile = true
 
 [[files]]
 file = "mods/yungs-better-dungeons.pw.toml"
-hash = "2bdf03738f22ab153b8cc7223d2e0f53e19019f78996e793a54ddd69bb098dbc"
+hash = "ae6f5eee1ecdc69c0f24a95cde8bbbbe72d7174aa3d3cb72b8188788ada5ff75"
 metafile = true
 
 [[files]]
 file = "mods/yungs-better-mineshafts.pw.toml"
-hash = "5401b08198af866d3b265341346e2f7bb1406dbca7426c3df309e92cfb869aaa"
+hash = "fdbc673e336e3443c88b9a42af9bd743387fbdef5f2ca8d1a98f2ac147f23d20"
 metafile = true
 
 [[files]]
 file = "mods/yungs-better-strongholds.pw.toml"
-hash = "aacdd5eb0678a13dd125aaf6d55e2f2dc39c080d47f7fa5c4af0bba3ed39daac"
+hash = "18d6fa610f39f818c2c983d4c29e00b71136b3f8756bb018d9449b6394f2dfc5"
 metafile = true
 
 [[files]]

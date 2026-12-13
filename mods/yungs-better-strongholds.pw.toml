@@ -1,6 +1,6 @@
 name = "YUNG's Better Strongholds"
 filename = "YungsBetterStrongholds-1.21.1-NeoForge-5.1.3.jar"
-side = "server"
+side = "both"
 x-safari-auto = true
 x-safari-version-number = "1.21.1-NeoForge-5.1.3"
 

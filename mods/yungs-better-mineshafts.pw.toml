@@ -1,6 +1,6 @@
 name = "YUNG's Better Mineshafts"
 filename = "YungsBetterMineshafts-1.21.1-NeoForge-5.1.1.jar"
-side = "server"
+side = "both"
 x-safari-auto = true
 x-safari-version-number = "1.21.1-NeoForge-5.1.1"
 
