@@ -5,7 +5,7 @@
 
 v0.1 — «Перший день на Хортиці»
   + Cobblemon 1.8 з аддонами: Mega Showdown, Radical Cobblemon Trainers, SimpleTMs, Myths and Legends.
-  + Create з інтеграціями: фабрика покеболів (Create Industries), Слагма в топці (Cobblemon Integrations).
+  + Create з інтеграцією Create: Cobblemon Integrations — фабрика покеболів, Слагма в топці, ліки як рідини.
   + Farmer's Delight + Slice & Dice, Waystones, Nature's Compass, YUNG's, Towns and Towers.
   + Кооп: FTB Quests/Teams/Chunks, JourneyMap зі спільними мапами, Ping Wheel, Emotecraft, SkinRestorer.
   + Козацька кухня: куліш, тараня, саламаха, мелітопольська черешня, кавун, пиріг «Січовий».
