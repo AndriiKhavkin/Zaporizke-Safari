@@ -17,7 +17,7 @@ cobblemon-mega-showdown                 # мега-еволюції, Z-прий�
 ?SimpleTMs                              # TM/TR як предмети
 ?Cobblemon Integrations                 # покемони в JEI і Jade
 ?Myths and Legends                      # події для легендарних
-cobblemon-create-industries             # фабрика покеболів на Create
+7BX9lbH9                                # Cobblemon: Create Industries — фабрика покеболів на Create
 create-cobblemon-integrations           # Слагма в топці Create, ліки як рідини
 
 # ── Create ─────────────────────────────────────────────────
@@ -36,14 +36,13 @@ appleskin
 waystones
 ?Nature's Compass                       # шукати біоми під конкретних покемонів
 towns-and-towers
-yungs-better-dungeons
-yungs-better-mineshafts
-yungs-better-strongholds
+yungs-better-dungeons                   both
+yungs-better-mineshafts                 both
+yungs-better-strongholds                both
 
 # ── Кооп ────────────────────────────────────────────────────
-ftb-quests-forge
-ftb-teams-forge
-ftb-chunks-forge
+# FTB Quests / Teams / Chunks / Library є лише на CurseForge: їхні .pw.toml лежать у mods/ готові (з Дали).
+# Оновлювати їх вручну через Prism або packwiz, сюди не дописувати.
 journeymap
 journeymap-shared-maps
 ping-wheel
