@@ -421,7 +421,7 @@ metafile = true
 
 [[files]]
 file = "mods/lithostitched.pw.toml"
-hash = "fe8f3ecd32757e282db5043c38c382c7a306adc9156fefd6698e5d4a5879b855"
+hash = "723ad658bca6bf54c9d640cf8bfa90b12b0fb4fbbd6e37207df408cc2d81fff4"
 metafile = true
 
 [[files]]
