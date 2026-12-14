@@ -72,7 +72,10 @@ def main():
             if m:
                 try:
                     j = json.loads(z.read(f))
-                    species.append(f"{m.group(1)}\t{j.get('implemented', False)}\t{','.join(j.get('labels', []))}\t{j.get('name','')}")
+                    species.append('\t'.join([m.group(1), str(j.get('implemented', False)), ','.join(j.get('labels', [])), j.get('name', ''),
+                                               str(j.get('primaryType', '')), str(j.get('secondaryType', '')),
+                                               json.dumps(j.get('drops', {}), ensure_ascii=False, separators=(',', ':')),
+                                               ','.join(e.get('result', '').split(' ')[0] for e in j.get('evolutions', []))]))
                 except Exception: pass
             if 'quest' in name and f.endswith('.class') and 'task' in f.lower(): langkeys.append('class\t' + f + '\t[' + name + ']')
             m = re.match(r'data/([^/]+)/recipes?/(.+)\.json$', f)
