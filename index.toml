@@ -202,7 +202,7 @@ hash = "825972d66baccdfe73d9d82ce002479169239d3685ac7e61481827a22c2242a0"
 
 [[files]]
 file = "kubejs/startup_scripts/safari_registry.js"
-hash = "4d454f5381607b9e0e4557a3edb136722616c1e7ae31ab1ba8e798e43ca2f57c"
+hash = "8a59fc43dfd5bebb7544bfaa5e97beeef914289d5bf75cde9a8fa8facc46195e"
 
 [[files]]
 file = "mods/accessories.pw.toml"
