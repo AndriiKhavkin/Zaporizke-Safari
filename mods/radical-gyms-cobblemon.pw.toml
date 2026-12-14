@@ -1,0 +1,14 @@
+name = "Radical Gyms & Structures [Cobblemon]"
+filename = "Radical Gyms  Structures - RGS.jar"
+side = "both"
+x-safari-auto = true
+x-safari-version-number = "0.8"
+
+[download]
+url = "https://cdn.modrinth.com/data/3sLJoaQH/versions/m0wKdhx4/Radical%20Gyms%20%20Structures%20-%20RGS.jar"
+hash-format = "sha512"
+hash = "088645c08a85c92c046e7dceee9ff0ca2f8beecc4f5d5bcb5214b66c0cfd10eb614b0b6c883a6b4f4ef2beb90c086343a736464b7e33a0054802091536986f0d"
+
+[update.modrinth]
+mod-id = "3sLJoaQH"
+version = "m0wKdhx4"

@@ -124,6 +124,11 @@ hash = "1e48da3610786474b388597ebd7dfdd4fd66e1b1a9249e65292083685319e980"
 metafile = true
 
 [[files]]
+file = "mods/athena-ctm.pw.toml"
+hash = "1714d2b96646437c8dce9216ec906a7d48cccacc215f06c1df1686454be4d0c3"
+metafile = true
+
+[[files]]
 file = "mods/balm.pw.toml"
 hash = "bc305884e0f45407afe554f8ebcd77bc36b9dfc87462fd9fcabba6ce17135863"
 metafile = true
@@ -144,6 +149,16 @@ hash = "d2763e165640658b1da180782a5c31904a73f7dc1078fab6bb0fee9e3f45e56a"
 metafile = true
 
 [[files]]
+file = "mods/cobblebadges2.pw.toml"
+hash = "7719b4da4c219c7f328f1c814e604dfca4f11dfa3705e5399ac96267491ebb00"
+metafile = true
+
+[[files]]
+file = "mods/cobblefurnies.pw.toml"
+hash = "bdbe107522fb0ffefa464e4940fb5bf47380dcfb2c58e57f95e0b68c5399102c"
+metafile = true
+
+[[files]]
 file = "mods/cobblemon-integrations.pw.toml"
 hash = "5ea86a49c41c0eabdb3aec248b41e04a3a2b57ffe0e9ce8e63f8d6ff08435c01"
 metafile = true
@@ -156,6 +171,11 @@ metafile = true
 [[files]]
 file = "mods/cobblemon-myths-and-legends-sidemod.pw.toml"
 hash = "9040e8812470ecb117d13c4bc24597961b46f0acc837f54ec98f386ee8f66991"
+metafile = true
+
+[[files]]
+file = "mods/cobblemon-quests.pw.toml"
+hash = "b9e0e47422b5b4ae35ec1657b8cf2978733aa9ff973ee580726a9cdb29d90f40"
 metafile = true
 
 [[files]]
@@ -199,6 +219,16 @@ hash = "884b0b54e1f7f28ac23030ad8d49219f6b32fa93c7c4aaa29b462b5964a5a6b6"
 metafile = true
 
 [[files]]
+file = "mods/entityculling.pw.toml"
+hash = "700609ca1a1f07b1c09429c172df72e30fecf254f99d2e7dfb4c5face06cae5b"
+metafile = true
+
+[[files]]
+file = "mods/explorers-compass.pw.toml"
+hash = "62766f981e3d27bb455d9f6b2a98c68022a50a3af11a0bb052ab97b15cacd394"
+metafile = true
+
+[[files]]
 file = "mods/farmers-delight.pw.toml"
 hash = "ba8067ffb620ab4e3c1ceff29faf3e01e4fc706e3a2fc405cbab128273ebb72d"
 metafile = true
@@ -236,6 +266,11 @@ metafile = true
 [[files]]
 file = "mods/handcrafted.pw.toml"
 hash = "e5b8a80c64a68c250d004dd7455eedc24ea00f09370d318411b9eeee4f40bcfc"
+metafile = true
+
+[[files]]
+file = "mods/immediatelyfast.pw.toml"
+hash = "af5fd058cc9ab14c23a0b55db6376c6e571aad5705979cadc807e23857e6295c"
 metafile = true
 
 [[files]]
@@ -316,6 +351,11 @@ metafile = true
 [[files]]
 file = "mods/ping-wheel.pw.toml"
 hash = "c704764394d30318c8fe947a8a5b8cfe1a15a65a7f1b818db186f19c17eba9a6"
+metafile = true
+
+[[files]]
+file = "mods/radical-gyms-cobblemon.pw.toml"
+hash = "6e2fadd7ad9acf15d4cf37b419428cfc3436d1c9119a8d16fc01cd4fdcf47d70"
 metafile = true
 
 [[files]]

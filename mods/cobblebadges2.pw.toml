@@ -1,0 +1,14 @@
+name = "CobbleBadges [Cobblemon Addon]"
+filename = "CobbleBadges-neoforge-4.0.0+Beta-1+1.21.1.jar"
+side = "both"
+x-safari-auto = true
+x-safari-version-number = "4.0.0+Beta-1"
+
+[download]
+url = "https://cdn.modrinth.com/data/SyteL9Kr/versions/jr8DFtBK/CobbleBadges-neoforge-4.0.0%2BBeta-1%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "60244aa71717e6d8493b5a00164cc8ddb89064da7b605bf39ad9b72df2063a9ad0b0e6441ee09f71e3bd14f5f1eb36c947a956357ec78e7f7995c35f7428f613"
+
+[update.modrinth]
+mod-id = "SyteL9Kr"
+version = "jr8DFtBK"
