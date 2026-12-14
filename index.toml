@@ -149,11 +149,6 @@ hash = "d2763e165640658b1da180782a5c31904a73f7dc1078fab6bb0fee9e3f45e56a"
 metafile = true
 
 [[files]]
-file = "mods/cobblebadges2.pw.toml"
-hash = "7719b4da4c219c7f328f1c814e604dfca4f11dfa3705e5399ac96267491ebb00"
-metafile = true
-
-[[files]]
 file = "mods/cobblefurnies.pw.toml"
 hash = "bdbe107522fb0ffefa464e4940fb5bf47380dcfb2c58e57f95e0b68c5399102c"
 metafile = true
