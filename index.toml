@@ -1881,6 +1881,11 @@ hash = "9040e8812470ecb117d13c4bc24597961b46f0acc837f54ec98f386ee8f66991"
 metafile = true
 
 [[files]]
+file = "mods/cobblemon-pokenav.pw.toml"
+hash = "bdb97ba0372b76f541c44f413db758e1f399e7fa5612910ecb10416f0385f187"
+metafile = true
+
+[[files]]
 file = "mods/cobblemon-quest-reloaded.pw.toml"
 hash = "4cc67371cd17ca2daefe70651580625d7290e1d30436e24875e6e290b8c36bc8"
 metafile = true
