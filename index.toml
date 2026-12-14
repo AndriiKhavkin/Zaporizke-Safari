@@ -265,8 +265,8 @@ hash = "9040e8812470ecb117d13c4bc24597961b46f0acc837f54ec98f386ee8f66991"
 metafile = true
 
 [[files]]
-file = "mods/cobblemon-quests.pw.toml"
-hash = "b9e0e47422b5b4ae35ec1657b8cf2978733aa9ff973ee580726a9cdb29d90f40"
+file = "mods/cobblemon-quest-reloaded.pw.toml"
+hash = "4cc67371cd17ca2daefe70651580625d7290e1d30436e24875e6e290b8c36bc8"
 metafile = true
 
 [[files]]
