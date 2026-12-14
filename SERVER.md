@@ -12,7 +12,7 @@
 ## 1. Папка й NeoForge
 
 1. Створи порожню папку сервера, наприклад `D:\servers\safari`.
-2. Версія NeoForge — у `pack.toml` (зараз `21.1.264`).
+2. Версія NeoForge — у `pack.toml` (зараз `21.1.268`).
 3. Скачай інсталятор цієї версії з https://neoforged.net і встанови сервер у цю папку:
    ```
    java -jar neoforge-21.1.xxx-installer.jar --installServer
