@@ -1,14 +1,20 @@
 name: Довідник ID (предмети, ачівки, рецепти)
+# Кладе довідник у гілку «ids» (до збірки вона не потрапляє).
 on:
   workflow_dispatch:
+permissions:
+  contents: write
 jobs:
   ids:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - run: python3 tools/dump_ids.py
-      - uses: actions/upload-artifact@v4
-        with:
-          name: ids
-          path: dist/ids
-          retention-days: 30
+      - name: Запушити в гілку ids
+        run: |
+          cd dist/ids
+          git init -q -b ids
+          git config user.name "safari-bot"
+          git config user.email "safari-bot@users.noreply.github.com"
+          git add -A && git commit -qm "Довідник ID"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" ids
