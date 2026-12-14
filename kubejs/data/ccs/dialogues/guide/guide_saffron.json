@@ -52,7 +52,7 @@
             ]
           },
           {
-            "text": "Запоріжжя",
+            "text": "Кривий Ріг",
             "value": "map",
             "action": [
               "t.player = q.player.username();",
@@ -74,7 +74,7 @@
       "id": "map_1",
       "speaker": "npc",
       "lines": [
-        "Прямуєш до Запоріжжя? Ось, тримай МАПУ!"
+        "Прямуєш до Кривого Рогу? Ось, тримай МАПУ!"
       ],
       "input": [
         "q.run_command('loot give ' + q.player.username() + ' loot ccs:maps/cinnabar');",
@@ -88,7 +88,7 @@
       "id": "map_gave",
       "speaker": "npc",
       "lines": [
-        "З цією МАПОЮ знайдеш дорогу до Запоріжжя! Щасливої дороги!"
+        "З цією МАПОЮ знайдеш дорогу до Кривого Рогу! Щасливої дороги!"
       ],
       "input": "q.dialogue.close();"
     },

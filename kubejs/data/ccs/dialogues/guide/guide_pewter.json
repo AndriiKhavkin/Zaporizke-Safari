@@ -56,7 +56,7 @@
             ]
           },
           {
-            "text": "Синевир",
+            "text": "Вилкове",
             "value": "map",
             "action": [
               "t.player = q.player.username();",
@@ -78,7 +78,7 @@
       "id": "map_1",
       "speaker": "npc",
       "lines": [
-        "Прямуєш до Синевиру? Ось, тримай МАПУ!"
+        "Прямуєш до Вилкового? Ось, тримай МАПУ!"
       ],
       "input": [
         "q.run_command('loot give ' + q.player.username() + ' loot ccs:maps/cerulean');",
@@ -92,7 +92,7 @@
       "id": "map_gave",
       "speaker": "npc",
       "lines": [
-        "З цією МАПОЮ знайдеш дорогу до Синевиру! Щасливої дороги!"
+        "З цією МАПОЮ знайдеш дорогу до Вилкового! Щасливої дороги!"
       ],
       "input": "q.dialogue.close();"
     },

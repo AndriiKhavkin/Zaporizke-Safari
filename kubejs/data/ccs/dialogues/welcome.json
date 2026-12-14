@@ -48,11 +48,11 @@
         "vertical": true,
         "options": [
           {
-            "text": "Почати на Хортиці",
+            "text": "Почати в Диканьці",
             "value": "tp_pallet",
             "action": [
               "v.spawn_location = 'pallet';",
-              "v.city_name = 'Хортиця';",
+              "v.city_name = 'Диканька';",
               "v.tp_function = 'ccs:tp_pallet';",
               "q.dialogue.set_page('tp_location');"
             ]

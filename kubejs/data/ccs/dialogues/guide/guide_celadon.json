@@ -52,7 +52,7 @@
             ]
           },
           {
-            "text": "Асканія-Нова",
+            "text": "Батурин",
             "value": "map",
             "action": [
               "t.player = q.player.username();",
@@ -74,7 +74,7 @@
       "id": "map_1",
       "speaker": "npc",
       "lines": [
-        "Прямуєш до Асканії-Нової? Ось, тримай МАПУ!"
+        "Прямуєш до Батурина? Ось, тримай МАПУ!"
       ],
       "input": [
         "q.run_command('loot give ' + q.player.username() + ' loot ccs:maps/fuchsia');",
@@ -88,7 +88,7 @@
       "id": "map_gave",
       "speaker": "npc",
       "lines": [
-        "З цією МАПОЮ знайдеш дорогу до Асканії-Нової! Щасливої дороги!"
+        "З цією МАПОЮ знайдеш дорогу до Батурина! Щасливої дороги!"
       ],
       "input": "q.dialogue.close();"
     },
