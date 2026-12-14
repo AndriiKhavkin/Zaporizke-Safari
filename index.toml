@@ -5,36 +5,64 @@ file = "config/ftbquests/quests/chapter_groups.snbt"
 hash = "e57d8311aec9f524911ed1313cabf138bb7fa5a2d3ba985a00a2a267ff35ef78"
 
 [[files]]
-file = "config/ftbquests/quests/chapters/dniprohes.snbt"
-hash = "c6fb37057512298ebe301413c46e224b312a90ab9a8287bb4c6f0ca41887699d"
+file = "config/ftbquests/quests/chapters/andezytova_doba.snbt"
+hash = "0556a744c7fdd2754cd124586bbacc872d563e9dafdfbcbf33b8825aec6ab37c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/kozatska_kukhnia.snbt"
-hash = "455137d3c54ed5cf4f529cd9c9003c174cead614a1a4fe7629e0e764ea300916"
+hash = "370ecd2c701d4651e490299f81b97d4fa0439c493677e7a86e9971c678d87d8f"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/kreslennia.snbt"
+hash = "8c377e445df5644198bffbc83a08d444c0130039d3084f34e0eca87fa13c0ba3"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/lehendy.snbt"
+hash = "d79f25a096af5f272e820f6b859d7dee1c1ad8595c7e5b02a6df22d75546bf93"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/mandry.snbt"
+hash = "7cc85210c04a398d8101d557d15a26379bf941f86a14cb69b08cf84366d3594e"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/pekelne_vidriadzhennia.snbt"
+hash = "89b84dabf581deb83e2d3c89a67a973e2e1b7c48368237c773264dbc4685d0e2"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/pershyi_den.snbt"
-hash = "d24fbce2fd153631f888ec51954b7f4fe450f34a2e6904bb762ad13fc99b3558"
+hash = "175da447ef85b4170648600d9927557450f182e915df51e3ff1130fbff820e8a"
 
 [[files]]
-file = "config/ftbquests/quests/chapters/sich_treneriv.snbt"
-hash = "972825ccb89157c946491cd2bb6ecd985fcb50722c387887f6e290a2d388eb68"
+file = "config/ftbquests/quests/chapters/pokebolna_fabryka.snbt"
+hash = "d7add95bdfdf88ffb9f33fa6b6625e3176bf2b7f69176cb9da20cbc4ce244ff1"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/shliakh_do_lihy.snbt"
+hash = "4f192ffa19f3f8bca839d540d48b21aeed5b8be0899edb35d3517b85ae506510"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/step_i_plavni.snbt"
-hash = "ee20b22644dab2155a08697b06c675e4b1d1a259158339f98f050342951dab22"
+hash = "7e0d4129156ed9de84a3ee0570fdf409e983b2d25cbc29c4db9384b8995bf7f3"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/ukrzaliznytsia.snbt"
+hash = "4c048a31b5cb40d5d4b7d5fcd16ddbfa4e7d0a0e365e2e6e111ccc78ad52cb90"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
-hash = "4ac21da2e9fd63e7fda83461e1b36eb2b8817e6051688a6f6b76c3533398d694"
+hash = "e3ada90f79fba174e6e72045374cd27a2b62583cd6d1ef6ec00e4c2945285a5d"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "577f17ce00fa800ee0b0771a60608d0f2de269e55ee00c70f7664ef09d3197f5"
+hash = "9b617b9480de6c06d1c2d9b5463f57c35700f3e7542d83d924136e58fb6c847f"
 
 [[files]]
 file = "config/ftbquests/quests/lang/uk_ua.snbt"
-hash = "577f17ce00fa800ee0b0771a60608d0f2de269e55ee00c70f7664ef09d3197f5"
+hash = "9b617b9480de6c06d1c2d9b5463f57c35700f3e7542d83d924136e58fb6c847f"
+
+[[files]]
+file = "kubejs/assets/safari/textures/block/kamiana_baba.png"
+hash = "d835eea226801ca20abe6463baa75ca23aa0b4ab9e6f80aa82ef159208590d72"
 
 [[files]]
 file = "kubejs/assets/safari/textures/item/chereshnia.png"
@@ -81,12 +109,72 @@ file = "kubejs/assets/safari/textures/item/taranka.png"
 hash = "03a6ce4618bad26eefd0e5512d86b3e5ab708faefe03216ed2c8729a89cb4871"
 
 [[files]]
+file = "kubejs/data/minecraft/tags/function/load.json"
+hash = "9a0f8517f3d7a19bad701615daf1deba9ff0ec1894e7f76a170ed82e83a9f11b"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/function/tick.json"
+hash = "5812667265e19a4d9bc9d2fa368e8dd6184528f49478d1c0112e0659ed94bbaa"
+
+[[files]]
+file = "kubejs/data/safari/advancement/root.json"
+hash = "cee73b0e1b4836186fe206bf10f6a9f0bdb60d36e8dd83a2e3c9da7c20d9e6ac"
+
+[[files]]
+file = "kubejs/data/safari/advancement/tck.json"
+hash = "da463b97cf2e951666688de322875285ddadc47ac64b1df9b66b87111ed55d3f"
+
+[[files]]
+file = "kubejs/data/safari/advancement/tck_pass.json"
+hash = "338caee41b83fd6340b56d9c067ea00ed7c2ab4dc0e4382e7ac310f3e0b50eaa"
+
+[[files]]
+file = "kubejs/data/safari/function/load.mcfunction"
+hash = "3a552233bec172d1b242eaaa36ed8600b12f2b3a24c2506482d75cbcd9d74df2"
+
+[[files]]
+file = "kubejs/data/safari/function/tck/check.mcfunction"
+hash = "1fae6cc472f1eb90704339c8d8742675401c5e25b4f0477e767c86e8fc0460af"
+
+[[files]]
+file = "kubejs/data/safari/function/tck/fail.mcfunction"
+hash = "4bcaa616983b2c2cac54a35d72f9098989cf9b615a0fff9f629dd1c28499456f"
+
+[[files]]
+file = "kubejs/data/safari/function/tck/glitch.mcfunction"
+hash = "b1517e1f0c64e404988156e3ad00fa325df970d9d5d8df60827bec369c7709a1"
+
+[[files]]
+file = "kubejs/data/safari/function/tck/pass.mcfunction"
+hash = "698e450b3ce2d24ae75404b08de7d7b47e5b1d26603498e5ff3bf15eedd9b685"
+
+[[files]]
+file = "kubejs/data/safari/function/tck/release.mcfunction"
+hash = "05185497fbcc599b56dbce5335e36ece3d0ea91014b1534ac7a0e305239937a6"
+
+[[files]]
+file = "kubejs/data/safari/function/tick.mcfunction"
+hash = "8872709f8fc1b96dbc7a6dd390628c085271631c3cb2946f530c43cec3dd39fd"
+
+[[files]]
+file = "kubejs/data/safari/predicate/chance_glitch.json"
+hash = "505150d8adbd5f7f71d4c6a2ac00e638e4656c8516f54d30d464fc557d5c2607"
+
+[[files]]
 file = "kubejs/server_scripts/chutky.js"
 hash = "e3862a6e81d2155063dc3efb06fcae541d674a18631750e132c90a860ad8151f"
 
 [[files]]
+file = "kubejs/server_scripts/diia.js"
+hash = "db13696d7238033d5c3879a693cf3c5e238ba60f2b25478e2e080fe5ccf63600"
+
+[[files]]
+file = "kubejs/server_scripts/fabryka.js"
+hash = "fe631b02c0725caf2c7715966ea83de7225e7cd92a74a6d2ee394b3ebbf768e1"
+
+[[files]]
 file = "kubejs/server_scripts/novachok.js"
-hash = "57f4e5d9b7473b01ae338e80fa893e59cff0d1b59921d00d8e3178134665e147"
+hash = "f102fc5030e9e707414e4132b77312033d9a3e58639837f4093e212b2f56a211"
 
 [[files]]
 file = "kubejs/server_scripts/pasport.js"
@@ -97,16 +185,24 @@ file = "kubejs/server_scripts/recepty.js"
 hash = "8b8294a65db07d00f81a5ae57f2e05565fbe902a59dc56de71dce6559a8cfb00"
 
 [[files]]
+file = "kubejs/server_scripts/shaini.js"
+hash = "9cfab2a5333332f444cbe86c0ed464a063b470991b327f5f999667aed3fcaaea"
+
+[[files]]
+file = "kubejs/server_scripts/svyatylyshcha.js"
+hash = "7bd8260147928662e379df4a6c8afc2422d42e72b35a7f07780450afbedb5f70"
+
+[[files]]
 file = "kubejs/server_scripts/vechornytsi.js"
 hash = "2da401bfb95dfec773774672a82760cd6456be6ca76f6c5732cb23b01daa42ac"
 
 [[files]]
 file = "kubejs/server_scripts/versiia.js"
-hash = "4b29608a365cb240058201c6c8f27c221d50002467c409d6adfaed9cf71c5d1f"
+hash = "825972d66baccdfe73d9d82ce002479169239d3685ac7e61481827a22c2242a0"
 
 [[files]]
 file = "kubejs/startup_scripts/safari_registry.js"
-hash = "77f9a01831d06422a72b97c993ec12628e35b175769e202f0753d5fb14b35b52"
+hash = "4d454f5381607b9e0e4557a3edb136722616c1e7ae31ab1ba8e798e43ca2f57c"
 
 [[files]]
 file = "mods/accessories.pw.toml"
