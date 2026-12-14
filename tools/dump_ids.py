@@ -37,7 +37,7 @@ def load(url):
 
 def main():
     os.makedirs(OUT, exist_ok=True)
-    items, advs, structs, recipes = [], [], [], {}
+    items, advs, structs, recipes, species = [], [], [], {}, []
     for name, url in jars():
         try:
             z = zipfile.ZipFile(io.BytesIO(load(url)))
@@ -67,12 +67,18 @@ def main():
                 advs.append(f'{m.group(1)}:{m.group(2)}\t{title}\t[{name}]')
             m = re.match(r'data/([^/]+)/worldgen/structure/(.+)\.json$', f)
             if m: structs.append(f'{m.group(1)}:{m.group(2)}\t[{name}]')
+            m = re.match(r'data/cobblemon/species/[^/]+/([a-z0-9_]+)\.json$', f)
+            if m:
+                try:
+                    j = json.loads(z.read(f))
+                    species.append(f"{m.group(1)}\t{j.get('implemented', False)}\t{','.join(j.get('labels', []))}\t{j.get('name','')}")
+                except Exception: pass
             m = re.match(r'data/([^/]+)/recipes?/(.+)\.json$', f)
             if m and m.group(1) in RECIPE_NS:
                 try: recipes[f'{m.group(1)}:{m.group(2)}'] = json.loads(z.read(f))
                 except Exception: pass
         print('ok', name)
-    for fn, rows in (('items.tsv', items), ('advancements.tsv', advs), ('structures.tsv', structs)):
+    for fn, rows in (('items.tsv', items), ('advancements.tsv', advs), ('structures.tsv', structs), ('species.tsv', species)):
         open(os.path.join(OUT, fn), 'w', encoding='utf-8').write('\n'.join(sorted(set(rows))) + '\n')
     json.dump(recipes, open(os.path.join(OUT, 'recipes.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1, sort_keys=True)
     print(f'предметів {len(items)}, ачівок {len(advs)}, споруд {len(structs)}, рецептів {len(recipes)}')
