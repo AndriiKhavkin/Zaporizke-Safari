@@ -37,7 +37,7 @@ comforts
 appleskin
 
 # ── Світ і мандри ───────────────────────────────────────────
-lithostitched                           # бібліотека worldgen: наші медпункти в селах
+lithostitched                           both  # бібліотека worldgen: наші медпункти в селах
 waystones
 ?Nature's Compass                       # шукати біоми під конкретних покемонів
 ?Explorer's Compass                     # шукати споруди: стадіони, данжі, села
