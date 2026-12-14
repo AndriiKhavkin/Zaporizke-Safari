@@ -1,0 +1,14 @@
+name = "Cobblemon Incubator"
+filename = "cobblemon_incubator-neoforge-1.1.1.jar"
+side = "both"
+x-safari-auto = true
+x-safari-version-number = "1.1.1"
+
+[download]
+url = "https://cdn.modrinth.com/data/iCjYB9NB/versions/NvYs4wKV/cobblemon_incubator-neoforge-1.1.1.jar"
+hash-format = "sha512"
+hash = "af5bf6c10eb988cd1e7bf0168fcba79456bdb11602303c594635bf7102162eec99d5293d3f2b1c61bc93a4c02273a3263eb95de0ca1a7edcb19a5aac5bbdd2ac"
+
+[update.modrinth]
+mod-id = "iCjYB9NB"
+version = "NvYs4wKV"

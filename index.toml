@@ -250,6 +250,16 @@ hash = "bdbe107522fb0ffefa464e4940fb5bf47380dcfb2c58e57f95e0b68c5399102c"
 metafile = true
 
 [[files]]
+file = "mods/cobblemon-environment-interactions.pw.toml"
+hash = "8b59b138221c069820eae8d9b0cf8743b7fbc2d694daa50542d7c2c849686367"
+metafile = true
+
+[[files]]
+file = "mods/cobblemon-incubator.pw.toml"
+hash = "f9c007a73cdd29de159da1648641032d16e1597d0b919a0c7ef6e5820094198e"
+metafile = true
+
+[[files]]
 file = "mods/cobblemon-integrations.pw.toml"
 hash = "5ea86a49c41c0eabdb3aec248b41e04a3a2b57ffe0e9ce8e63f8d6ff08435c01"
 metafile = true
@@ -272,6 +282,11 @@ metafile = true
 [[files]]
 file = "mods/cobblemon.pw.toml"
 hash = "ae119bdb0f9b7ce1a6fc00696a971ee73f46c5ca52abc26b4b0169d14b26bab3"
+metafile = true
+
+[[files]]
+file = "mods/cobbreeding.pw.toml"
+hash = "d3b425f49e3fa78bf54152b42930930917dbe14e71ea223646cff75a59da7d4a"
 metafile = true
 
 [[files]]
@@ -327,11 +342,6 @@ metafile = true
 [[files]]
 file = "mods/ferrite-core.pw.toml"
 hash = "412c3c59ccacfc328ac181073063fd9f0c269a0a77c38fe17cc54c31d586db2b"
-metafile = true
-
-[[files]]
-file = "mods/ftb-chunks-forge.pw.toml"
-hash = "afffd3501ef07d3dcfbb198d515e2bfce716912f7afb2f2e2e982b9a1d8c6082"
 metafile = true
 
 [[files]]
@@ -407,6 +417,11 @@ metafile = true
 [[files]]
 file = "mods/libipn.pw.toml"
 hash = "6e270c8991e0c681a90b5a900103f057899065b89b4f6947b150d6f382f08060"
+metafile = true
+
+[[files]]
+file = "mods/lithostitched.pw.toml"
+hash = "fe8f3ecd32757e282db5043c38c382c7a306adc9156fefd6698e5d4a5879b855"
 metafile = true
 
 [[files]]
