@@ -1,0 +1,14 @@
+name: Довідник ID (предмети, ачівки, рецепти)
+on:
+  workflow_dispatch:
+jobs:
+  ids:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/dump_ids.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ids
+          path: dist/ids
+          retention-days: 30

@@ -17,6 +17,9 @@ cobblemon-mega-showdown                 # мега-еволюції, Z-прий�
 ?SimpleTMs                              # TM/TR як предмети
 ?Cobblemon Integrations                 # покемони в JEI і Jade
 ?Myths and Legends                      # події для легендарних
+cobblemon-quests                        # завдання FTB Quests: впіймай/переможи/еволюціонуй/шайні
+radical-gyms-cobblemon                  # стадіони й споруди для ключових тренерів RCT
+cobblebadges2                           # значки, що падають з лідерів RCT
 create-cobblemon-integrations           # Слагма в топці Create, ліки як рідини
 
 # ── Create ─────────────────────────────────────────────────
@@ -34,6 +37,7 @@ appleskin
 # ── Світ і мандри ───────────────────────────────────────────
 waystones
 ?Nature's Compass                       # шукати біоми під конкретних покемонів
+?Explorer's Compass                     # шукати споруди: стадіони, данжі, села
 towns-and-towers
 yungs-better-dungeons                   both
 yungs-better-mineshafts                 both
@@ -63,6 +67,8 @@ inventory-profiles-next
 sodium                                  client
 iris                                    client
 modernfix
+entityculling                           # не малювати покемонів за стінами — головне для слабких ПК
+immediatelyfast                         client
 ferrite-core
 
 # ── Шейдери (вмикаються в налаштуваннях відео) ─────────────
