@@ -17,7 +17,7 @@ cobblemon-mega-showdown                 # мега-еволюції, Z-прий�
 ?SimpleTMs                              # TM/TR як предмети
 ?Cobblemon Integrations                 # покемони в JEI і Jade
 ?Myths and Legends                      # події для легендарних
-cobblemon-quests                        # завдання FTB Quests: впіймай/переможи/еволюціонуй/шайні
+cobblemon-quest-reloaded                # форк під Cobblemon 1.8 (оригінал крашить вибір стартера); завдання FTB Quests: впіймай/переможи/еволюціонуй/шайні
 radical-gyms-cobblemon                  # стадіони й споруди для ключових тренерів RCT
 create-cobblemon-integrations           # Слагма в топці Create, ліки як рідини
 

@@ -37,7 +37,7 @@ def load(url):
 
 def main():
     os.makedirs(OUT, exist_ok=True)
-    items, advs, structs, recipes, species = [], [], [], {}, []
+    items, advs, structs, recipes, species, langkeys = [], [], [], {}, [], []
     for name, url in jars():
         try:
             z = zipfile.ZipFile(io.BytesIO(load(url)))
@@ -51,6 +51,7 @@ def main():
                 except Exception: pass
         en, uk = langs.get('en_us', {}), langs.get('uk_ua', {})
         for k, v in en.items():
+            if 'quest' in name and ('task' in k or 'cobblemon_task' in k): langkeys.append(f'{k}\t{v}\t[{name}]')
             m = re.match(r'^(item|block)\.([a-z0-9_.-]+)\.([a-z0-9_/.-]+)$', k)
             if m and '.' not in m.group(3):
                 items.append(f'{m.group(2)}:{m.group(3)}\t{m.group(1)}\t{v}\t{uk.get(k, "")}\t[{name}]')
@@ -73,12 +74,13 @@ def main():
                     j = json.loads(z.read(f))
                     species.append(f"{m.group(1)}\t{j.get('implemented', False)}\t{','.join(j.get('labels', []))}\t{j.get('name','')}")
                 except Exception: pass
+            if 'quest' in name and f.endswith('.class') and 'task' in f.lower(): langkeys.append('class\t' + f + '\t[' + name + ']')
             m = re.match(r'data/([^/]+)/recipes?/(.+)\.json$', f)
             if m and m.group(1) in RECIPE_NS:
                 try: recipes[f'{m.group(1)}:{m.group(2)}'] = json.loads(z.read(f))
                 except Exception: pass
         print('ok', name)
-    for fn, rows in (('items.tsv', items), ('advancements.tsv', advs), ('structures.tsv', structs), ('species.tsv', species)):
+    for fn, rows in (('items.tsv', items), ('advancements.tsv', advs), ('structures.tsv', structs), ('species.tsv', species), ('questkeys.tsv', langkeys)):
         open(os.path.join(OUT, fn), 'w', encoding='utf-8').write('\n'.join(sorted(set(rows))) + '\n')
     json.dump(recipes, open(os.path.join(OUT, 'recipes.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1, sort_keys=True)
     print(f'предметів {len(items)}, ачівок {len(advs)}, споруд {len(structs)}, рецептів {len(recipes)}')
