@@ -68,6 +68,10 @@
 					dimension: ""
 					form: ""
 					gender: ""
+					icon: {
+						count: 1
+						id: "cobblemon:poke_ball"
+					}
 					id: "1A92F2F8C1142C53"
 					max_level: 0
 					min_level: 0
@@ -114,6 +118,10 @@
 					dimension: ""
 					form: ""
 					gender: ""
+					icon: {
+						count: 1
+						id: "cobblemon:poke_ball"
+					}
 					id: "7AC1BFFFC1109D1B"
 					max_level: 0
 					min_level: 0
@@ -160,6 +168,10 @@
 					dimension: ""
 					form: ""
 					gender: ""
+					icon: {
+						count: 1
+						id: "cobblemon:poke_ball"
+					}
 					id: "0D3A74B6CAE310CC"
 					max_level: 0
 					min_level: 0
@@ -206,6 +218,10 @@
 					dimension: ""
 					form: ""
 					gender: ""
+					icon: {
+						count: 1
+						id: "cobblemon:poke_ball"
+					}
 					id: "2B3F9C66E2D22EF1"
 					max_level: 0
 					min_level: 0
@@ -252,6 +268,10 @@
 					dimension: ""
 					form: ""
 					gender: ""
+					icon: {
+						count: 1
+						id: "cobblemon:poke_ball"
+					}
 					id: "30C51CC57FD0FB05"
 					max_level: 0
 					min_level: 0
@@ -295,6 +315,10 @@
 					dimension: ""
 					form: ""
 					gender: ""
+					icon: {
+						count: 1
+						id: "cobblemon:poke_ball"
+					}
 					id: "7D38FA6B5721896C"
 					max_level: 0
 					min_level: 0
@@ -343,6 +367,10 @@
 					dimension: ""
 					form: ""
 					gender: ""
+					icon: {
+						count: 1
+						id: "cobblemon:poke_ball"
+					}
 					id: "509C5FD8F10CDD50"
 					max_level: 0
 					min_level: 0
@@ -389,6 +417,10 @@
 					dimension: ""
 					form: ""
 					gender: ""
+					icon: {
+						count: 1
+						id: "cobblemon:poke_ball"
+					}
 					id: "641D0B944205A031"
 					max_level: 0
 					min_level: 0
@@ -437,6 +469,10 @@
 					dimension: ""
 					form: ""
 					gender: ""
+					icon: {
+						count: 1
+						id: "cobblemon:poke_ball"
+					}
 					id: "7E957BAC83FB9A12"
 					max_level: 0
 					min_level: 0
@@ -483,6 +519,10 @@
 					dimension: ""
 					form: ""
 					gender: ""
+					icon: {
+						count: 1
+						id: "cobblemon:poke_ball"
+					}
 					id: "160D8F2F199B3A91"
 					max_level: 0
 					min_level: 0

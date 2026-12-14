@@ -1,0 +1,62 @@
+{
+  "initializationAction": [
+    "v.bank = 'farmer';",
+    "q.dialogue.set_page('shop_1');"
+  ],
+  "speakers": {
+    "npc": {
+      "name": {
+        "type": "expression",
+        "expression": "q.npc.name"
+      },
+      "face": "q.npc.face();"
+    }
+  },
+  "pages": [
+    {
+      "id": "shop_1",
+      "speaker": "npc",
+      "lines": [
+        "Вітаю! Що потрібно?"
+      ],
+      "input": {
+        "type": "option",
+        "vertical": true,
+        "options": [
+          {
+            "text": "Купити",
+            "value": "buy",
+            "action": [
+              "q.run_command('/execute as ' + q.player.username() + ' run cobblemerchant open shop ccs:viridian/farmer_1');"
+            ]
+          },
+          {
+            "text": "Продати",
+            "value": "sell",
+            "isVisible": "!q.is_blank(v.bank)",
+            "action": [
+              "q.run_command('/execute as ' + q.player.username() + ' run cobblemerchant open bank ccs:farmer');"
+            ]
+          },
+          {
+            "text": "Бувай!",
+            "value": "bye",
+            "action": [
+              "q.dialogue.set_page('bye');"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "bye",
+      "speaker": "npc",
+      "lines": [
+        "Заходьте ще!"
+      ],
+      "input": [
+        "q.dialogue.close();"
+      ]
+    }
+  ]
+}

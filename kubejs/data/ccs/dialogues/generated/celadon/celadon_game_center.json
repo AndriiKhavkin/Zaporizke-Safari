@@ -1,0 +1,72 @@
+{
+  "initializationAction": [
+    "v.bank = '';",
+    "q.dialogue.set_page('shop_1');"
+  ],
+  "speakers": {
+    "npc": {
+      "name": {
+        "type": "expression",
+        "expression": "q.npc.name"
+      },
+      "face": "q.npc.face();"
+    }
+  },
+  "pages": [
+    {
+      "id": "line_1",
+      "speaker": "npc",
+      "lines": [
+        "Ласкаво просимо до гральної зали «Ракети»!"
+      ],
+      "input": [
+        "q.dialogue.set_page('shop');"
+      ]
+    },
+    {
+      "id": "shop_1",
+      "speaker": "npc",
+      "lines": [
+        "Потрібні жетони для гри?"
+      ],
+      "input": {
+        "type": "option",
+        "vertical": true,
+        "options": [
+          {
+            "text": "Купити",
+            "value": "buy",
+            "action": [
+              "q.run_command('/execute as ' + q.player.username() + ' run cobblemerchant open shop ccs:celadon/game_center');"
+            ]
+          },
+          {
+            "text": "Продати",
+            "value": "sell",
+            "isVisible": "!q.is_blank(v.bank)",
+            "action": [
+              "q.run_command('/execute as ' + q.player.username() + ' run cobblemerchant open bank ccs:');"
+            ]
+          },
+          {
+            "text": "Бувай!",
+            "value": "bye",
+            "action": [
+              "q.dialogue.set_page('bye');"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "bye",
+      "speaker": "npc",
+      "lines": [
+        "Ні? Заходь пограти якось!"
+      ],
+      "input": [
+        "q.dialogue.close();"
+      ]
+    }
+  ]
+}

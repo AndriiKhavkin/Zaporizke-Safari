@@ -1,0 +1,17 @@
+{
+ "condition": "minecraft:any_of",
+ "terms": [
+  {
+   "condition": "minecraft:location_check",
+   "predicate": {
+    "structures": "minecraft:desert_pyramid"
+   }
+  },
+  {
+   "condition": "minecraft:location_check",
+   "predicate": {
+    "structures": "cobblemon:ruins/sunscorched_shaded_ruins"
+   }
+  }
+ ]
+}

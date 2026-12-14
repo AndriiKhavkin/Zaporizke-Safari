@@ -1,0 +1,31 @@
+{
+  "criteria": {
+    "manual_trigger": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "show_toast": true,
+    "hidden": false,
+    "icon": {
+      "id": "cobblemon:poison_barb"
+    },
+    "title": {
+      "text": "Отруйний майстер-ніндзя"
+    },
+    "description": {
+      "text": "Переможи лідера Когу (Асканія-Нова)"
+    },
+    "frame": "goal"
+  },
+  "requirements": [
+    [
+      "manual_trigger"
+    ]
+  ],
+  "rewards": {
+    "function": "ccs:badges/fuchsia"
+  },
+  "parent": "ccs:kanto/fuchsia/root"
+}

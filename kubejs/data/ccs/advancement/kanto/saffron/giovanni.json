@@ -1,0 +1,28 @@
+{
+  "criteria": {
+    "manual_trigger": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "show_toast": true,
+    "hidden": false,
+    "icon": {
+      "id": "cobblemon:master_ball"
+    },
+    "title": {
+      "text": "Дуже важлива ділова пропозиція"
+    },
+    "description": {
+      "text": "Переможи Джованні й врятуй «Сільф»"
+    },
+    "frame": "goal"
+  },
+  "requirements": [
+    [
+      "manual_trigger"
+    ]
+  ],
+  "parent": "ccs:kanto/saffron/ariana_archer"
+}

@@ -1,0 +1,112 @@
+{
+  "speakers": {
+    "npc": {
+      "name": {
+        "type": "expression",
+        "expression": "q.npc.name"
+      },
+      "face": "q.npc.face();"
+    }
+  },
+  "pages": [
+    {
+      "id": "1",
+      "speaker": "npc",
+      "lines": [
+        "Радий тебе бачити!"
+      ],
+      "input": [
+        "q.dialogue.set_page('2');"
+      ]
+    },
+    {
+      "id": "2",
+      "speaker": "npc",
+      "lines": [
+        "Як там твій Покедекс?"
+      ],
+      "input": [
+        "q.dialogue.set_page('3');"
+      ]
+    },
+    {
+      "id": "3",
+      "speaker": "npc",
+      "lines": [
+        "Дай-но гляну."
+      ],
+      "input": [
+        "v.pokedex = q.player.pokedex();",
+        "q.dialogue.set_page('4');"
+      ]
+    },
+    {
+      "id": "4",
+      "speaker": "npc",
+      "lines": [
+        "Твій прогрес у Покедексі:",
+        {
+          "type": "expression",
+          "expression": "v.pokedex.seen_count() + ' покемонів побачено, '+ v.pokedex.caught_count() +' спіймано.'"
+        }
+      ],
+      "input": [
+        "q.dialogue.set_page('5');"
+      ]
+    },
+    {
+      "id": "5",
+      "speaker": "npc",
+      "lines": [
+        {
+          "type": "expression",
+          "expression": "q.run_script('ccs:oak_rating');"
+        }
+      ],
+      "input": [
+        "t.page = v.reward != 0 ? 'reward' : 'bye';",
+        "q.dialogue.set_page(t.page);"
+      ]
+    },
+    {
+      "id": "reward",
+      "speaker": "npc",
+      "lines": [
+        "Вітаю! Ось, тримай!"
+      ],
+      "input": [
+        "v.var_name = 'rating_last_reward';",
+        "v.var_value = v.last_reward;",
+        "q.run_script('ccs:set_npc_variable');",
+        "q.run_script('ccs:give_reward');",
+        "q.dialogue.set_page('reward_gave');"
+      ]
+    },
+    {
+      "id": "reward_gave",
+      "speaker": "npc",
+      "lines": [
+        {
+          "type": "expression",
+          "expression": "v.reward_text;"
+        }
+      ],
+      "input": [
+        "q.dialogue.close();"
+      ]
+    },
+    {
+      "id": "bye",
+      "speaker": "npc",
+      "lines": [],
+      "input": {
+        "type": "auto-continue",
+        "delay": 0.01,
+        "allowSkip": false,
+        "action": [
+          "q.dialogue.close();"
+        ]
+      }
+    }
+  ]
+}

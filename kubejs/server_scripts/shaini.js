@@ -21,7 +21,7 @@ EntityEvents.spawned('cobblemon:pokemon', event => {
   if (!wild) return
   try { name = String(p.getSpecies().getTranslatedName().getString()) } catch (x) { try { name = String(p.getSpecies().getName()) } catch (y) { } }
   e.persistentData.putBoolean('safari_shiny_seen', true)
-  let server = event.server
+  let server = e.level.server
   let x = Math.floor(e.x), y = Math.floor(e.y), z = Math.floor(e.z)
   let dim = safariDim(e.level)
   // чекаємо секунду, щоб сутність повністю з'явилась у світі

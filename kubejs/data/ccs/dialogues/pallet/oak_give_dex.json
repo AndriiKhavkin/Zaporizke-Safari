@@ -1,0 +1,191 @@
+{
+  "speakers": {
+    "npc": {
+      "name": {
+        "type": "expression",
+        "expression": "q.npc.name"
+      },
+      "face": "q.npc.face();"
+    }
+  },
+  "pages": [
+    {
+      "id": "1",
+      "speaker": "npc",
+      "lines": [
+        "Привіт! Мене звуть Дуб. Люди звуть мене Професором покемонів!"
+      ],
+      "input": [
+        "q.dialogue.set_page('2');"
+      ]
+    },
+    {
+      "id": "2",
+      "speaker": "npc",
+      "lines": [
+        "Останнім часом бачать багато рідкісних видів покемонів."
+      ],
+      "input": [
+        "q.dialogue.set_page('3');"
+      ]
+    },
+    {
+      "id": "3",
+      "speaker": "npc",
+      "lines": [
+        "Я про покемонів, яких у наших степах ніколи не бачили."
+      ],
+      "input": [
+        "q.dialogue.set_page('4');"
+      ]
+    },
+    {
+      "id": "4",
+      "speaker": "npc",
+      "lines": [
+        "Маю до тебе прохання. Ось, візьми."
+      ],
+      "input": [
+        "v.reward_type='item';",
+        "v.reward='cobblemon:pokedex_red';",
+        "q.run_script('ccs:give_reward');",
+        "v.var_name = 'dex_gave';",
+        "q.run_script('ccs:set_npc_variable');",
+        "q.dialogue.set_page('5');"
+      ]
+    },
+    {
+      "id": "5",
+      "speaker": "npc",
+      "lines": [
+        "Це мій винахід — Покедекс!"
+      ],
+      "input": [
+        "q.dialogue.set_page('6');"
+      ]
+    },
+    {
+      "id": "6",
+      "speaker": "npc",
+      "lines": [
+        "Він сам записує дані про покемонів, яких ти бачив чи спіймав. Це високотехнологічна енциклопедія!"
+      ],
+      "input": [
+        "q.dialogue.set_page('7');"
+      ]
+    },
+    {
+      "id": "7",
+      "speaker": "npc",
+      "lines": [
+        "Просто побачивши покемона, детальних даних не отримаєш."
+      ],
+      "input": [
+        "q.dialogue.set_page('8');"
+      ]
+    },
+    {
+      "id": "8",
+      "speaker": "npc",
+      "lines": [
+        "Щоб отримати повні дані, його треба спіймати."
+      ],
+      "input": [
+        "q.dialogue.set_page('9');"
+      ]
+    },
+    {
+      "id": "9",
+      "speaker": "npc",
+      "lines": [
+        "Тож ось тобі покеболи для ловлі диких покемонів."
+      ],
+      "input": [
+        "v.reward_qty=10;",
+        "v.reward='cobblemon:poke_ball';",
+        "q.run_script('ccs:give_reward');",
+        "q.dialogue.set_page('100');"
+      ]
+    },
+    {
+      "id": "100",
+      "speaker": "npc",
+      "lines": [
+        "Коли з'явиться дикий покемон, кинь у нього покебол і спробуй спіймати!"
+      ],
+      "input": [
+        "q.dialogue.set_page('101');"
+      ]
+    },
+    {
+      "id": "101",
+      "speaker": "npc",
+      "lines": [
+        "Але так виходить не завжди. Здоровий покемон може втекти. Тут потрібне везіння!"
+      ],
+      "input": [
+        "q.dialogue.set_page('102');"
+      ]
+    },
+    {
+      "id": "102",
+      "speaker": "npc",
+      "lines": [
+        "Скласти повний довідник усіх покемонів світу..."
+      ],
+      "input": [
+        "q.dialogue.set_page('11');"
+      ]
+    },
+    {
+      "id": "11",
+      "speaker": "npc",
+      "lines": [
+        "Ось про що я мріяв!"
+      ],
+      "input": [
+        "q.dialogue.set_page('12');"
+      ]
+    },
+    {
+      "id": "12",
+      "speaker": "npc",
+      "lines": [
+        "Але я застарий. Мені цього не подужати."
+      ],
+      "input": [
+        "q.dialogue.set_page('13');"
+      ]
+    },
+    {
+      "id": "13",
+      "speaker": "npc",
+      "lines": [
+        "Тож я хочу, щоб ти здійснив мою мрію."
+      ],
+      "input": [
+        "q.dialogue.set_page('14');"
+      ]
+    },
+    {
+      "id": "14",
+      "speaker": "npc",
+      "lines": [
+        "Рушай! І заходь до мене якось."
+      ],
+      "input": [
+        "q.dialogue.set_page('15');"
+      ]
+    },
+    {
+      "id": "15",
+      "speaker": "npc",
+      "lines": [
+        "Зрештою, мені цікаво, як просувається твій Покедекс."
+      ],
+      "input": [
+        "q.dialogue.close();"
+      ]
+    }
+  ]
+}

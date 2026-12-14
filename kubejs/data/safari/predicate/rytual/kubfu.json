@@ -1,0 +1,17 @@
+{
+ "condition": "minecraft:any_of",
+ "terms": [
+  {
+   "condition": "minecraft:location_check",
+   "predicate": {
+    "structures": "cobblemon:ruins/deserted_town_center_ruins"
+   }
+  },
+  {
+   "condition": "minecraft:location_check",
+   "predicate": {
+    "structures": "cobblemon:ruins/deserted_house_ruins"
+   }
+  }
+ ]
+}

@@ -1,0 +1,140 @@
+{
+  "speakers": {
+    "npc": {
+      "name": {
+        "type": "expression",
+        "expression": "q.npc.name"
+      },
+      "face": "q.npc.face();"
+    },
+    "player": {
+      "face": "q.player.face();",
+      "name": {
+        "type": "expression",
+        "expression": "q.player.username"
+      }
+    }
+  },
+  "pages": [
+    {
+      "id": "welcome_1",
+      "speaker": "npc",
+      "lines": [
+        "Ласкаво просимо до Києва! Чудового міста цвітучих каштанів!"
+      ],
+      "clientActions": [
+        "q.face.play_animation('win');"
+      ],
+      "input": "q.dialogue.set_page('welcome_2');"
+    },
+    {
+      "id": "welcome_2",
+      "speaker": "npc",
+      "lines": [
+        "Про що хочеш дізнатися?"
+      ],
+      "input": {
+        "type": "option",
+        "vertical": true,
+        "options": [
+          {
+            "text": "Курінь",
+            "value": "gym",
+            "action": [
+              "q.dialogue.set_page('gym_1');"
+            ]
+          },
+          {
+            "text": "Гральна зала",
+            "value": "game_corner",
+            "action": [
+              "q.dialogue.set_page('game_corner_1');"
+            ]
+          },
+          {
+            "text": "Асканія-Нова",
+            "value": "map",
+            "action": [
+              "t.player = q.player.username();",
+              "t.next_page = q.get_variable(q.npc.data, t.player + '_map_gave') == 1 ? 'map_gave' : 'map_1';",
+              "q.dialogue.set_page(t.next_page);"
+            ]
+          },
+          {
+            "text": "Нічого",
+            "value": "nothing",
+            "action": [
+              "q.dialogue.set_page('quitter');"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "map_1",
+      "speaker": "npc",
+      "lines": [
+        "Прямуєш до Асканії-Нової? Ось, тримай МАПУ!"
+      ],
+      "input": [
+        "q.run_command('loot give ' + q.player.username() + ' loot ccs:maps/fuchsia');",
+        "q.player.play_sound_on_server('ccs:item_get','blocks');",
+        "t.player = q.player.username();",
+        "q.set_variable(q.npc.data, t.player + '_map_gave', 1);",
+        "q.dialogue.close();"
+      ]
+    },
+    {
+      "id": "map_gave",
+      "speaker": "npc",
+      "lines": [
+        "З цією МАПОЮ знайдеш дорогу до Асканії-Нової! Щасливої дороги!"
+      ],
+      "input": "q.dialogue.close();"
+    },
+    {
+      "id": "gym_1",
+      "speaker": "npc",
+      "lines": [
+        "Лідерка київського куреня — Еріка. Вона б'ється трав'яними покемонами і живе в єдності з природою."
+      ],
+      "input": "q.dialogue.set_page('gym_2');"
+    },
+    {
+      "id": "gym_2",
+      "speaker": "npc",
+      "lines": [
+        "Через квіткові букети вона може здаватися лагідною. Але недооцінювати її не варто!"
+      ],
+      "input": "q.dialogue.close();"
+    },
+    {
+      "id": "game_corner_1",
+      "speaker": "npc",
+      "lines": [
+        "Київ пишається тим, як дбає про красу міста."
+      ],
+      "input": "q.dialogue.set_page('game_corner_2');"
+    },
+    {
+      "id": "game_corner_2",
+      "speaker": "npc",
+      "lines": [
+        "Тому гральна зала псує імідж нашого міста."
+      ],
+      "clientActions": [
+        "q.face.play_animation('lose');"
+      ],
+      "input": "q.dialogue.close();"
+    },
+    {
+      "id": "quitter",
+      "speaker": "npc",
+      "lines": [
+        "Бувай!"
+      ],
+      "input": "q.dialogue.close();",
+      "escapeAction": "q.dialogue.close();"
+    }
+  ]
+}

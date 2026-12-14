@@ -1,0 +1,142 @@
+{
+  "speakers": {
+    "npc": {
+      "name": {
+        "type": "expression",
+        "expression": "q.npc.name"
+      },
+      "face": "q.npc.face();"
+    },
+    "player": {
+      "face": "q.player.face();",
+      "name": {
+        "type": "expression",
+        "expression": "q.player.username"
+      }
+    }
+  },
+  "pages": [
+    {
+      "id": "welcome_1",
+      "speaker": "npc",
+      "lines": [
+        "Ласкаво просимо до Асканії-Нової! Старовинного села, що стало новим."
+      ],
+      "input": "q.dialogue.set_page('welcome_2');"
+    },
+    {
+      "id": "welcome_2",
+      "speaker": "npc",
+      "lines": [
+        "Про що хочеш дізнатися?"
+      ],
+      "input": {
+        "type": "option",
+        "vertical": true,
+        "options": [
+          {
+            "text": "Курінь",
+            "value": "gym",
+            "action": [
+              "q.dialogue.set_page('gym_1');"
+            ]
+          },
+          {
+            "text": "Їжа",
+            "value": "food",
+            "action": [
+              "q.dialogue.set_page('food_1');"
+            ]
+          },
+          {
+            "text": "Харків",
+            "value": "map",
+            "action": [
+              "t.player = q.player.username();",
+              "t.next_page = q.get_variable(q.npc.data, t.player + '_map_gave') == 1 ? 'map_gave' : 'map_1';",
+              "q.dialogue.set_page(t.next_page);"
+            ]
+          },
+          {
+            "text": "Нічого",
+            "value": "nothing",
+            "action": [
+              "q.dialogue.set_page('quitter');"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "map_1",
+      "speaker": "npc",
+      "lines": [
+        "Прямуєш до Харкова? Ось, тримай МАПУ!"
+      ],
+      "input": [
+        "q.run_command('loot give ' + q.player.username() + ' loot ccs:maps/saffron');",
+        "q.player.play_sound_on_server('ccs:item_get','blocks');",
+        "t.player = q.player.username();",
+        "q.set_variable(q.npc.data, t.player + '_map_gave', 1);",
+        "q.dialogue.close();"
+      ]
+    },
+    {
+      "id": "map_gave",
+      "speaker": "npc",
+      "lines": [
+        "З цією МАПОЮ знайдеш дорогу до Харкова! Щасливої дороги!"
+      ],
+      "input": "q.dialogue.close();"
+    },
+    {
+      "id": "gym_1",
+      "speaker": "npc",
+      "lines": [
+        "КОГА, отруйний майстер-ніндзя, — наш лідер куреня!"
+      ],
+      "input": "q.dialogue.set_page('gym_2');"
+    },
+    {
+      "id": "gym_2",
+      "speaker": "npc",
+      "lines": [
+        "Стережися ТОКСИНУ! Під ТОКСИНОМ ПОКЕМОНИ страждають дедалі більше з кожним ходом!"
+      ],
+      "input": "q.dialogue.close();"
+    },
+    {
+      "id": "food_1",
+      "speaker": "npc",
+      "lines": [
+        "Обов'язково скуштуй наші пиріжки й ситну юшку з пореєм та картоплею!"
+      ],
+      "input": "q.dialogue.set_page('food_2');"
+    },
+    {
+      "id": "food_2",
+      "speaker": "npc",
+      "lines": [
+        "У кожному шматочку — традиційний смак, відточений поколіннями!"
+      ],
+      "input": "q.dialogue.set_page('food_3');"
+    },
+    {
+      "id": "food_3",
+      "speaker": "npc",
+      "lines": [
+        "Продаються просто у фудтраку!"
+      ],
+      "input": "q.dialogue.close();"
+    },
+    {
+      "id": "quitter",
+      "speaker": "npc",
+      "lines": [
+        "Насолоджуйся старовиною!"
+      ],
+      "input": "q.dialogue.close();",
+      "escapeAction": "q.dialogue.close();"
+    }
+  ]
+}

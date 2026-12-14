@@ -1,0 +1,84 @@
+{
+  "initializationAction": [
+    "v.reward_type='function';",
+    "v.reward='starter_kit_daisy';",
+    "t.reward_landing = q.run_script('ccs:reward__landing');",
+    "t.next_page = t.reward_landing == 'reward_give' ? 'line_1' : t.reward_landing;",
+    "q.dialogue.set_page(t.next_page)"
+  ],
+  "speakers": {
+    "npc": {
+      "name": {
+        "type": "expression",
+        "expression": "q.npc.name"
+      },
+      "face": "q.npc.face();"
+    }
+  },
+  "pages": [
+    {
+      "id": "line_1",
+      "speaker": "npc",
+      "lines": [
+        "Покемони, як і люди, — живі істоти."
+      ],
+      "input": [
+        "q.dialogue.set_page('line_2');"
+      ]
+    },
+    {
+      "id": "line_2",
+      "speaker": "npc",
+      "lines": [
+        "Коли вони втомлюються, дай їм відпочити."
+      ],
+      "input": [
+        "q.dialogue.set_page('line_3');"
+      ]
+    },
+    {
+      "id": "line_3",
+      "speaker": "npc",
+      "lines": [
+        "Дідусь попросив тебе збігати у справах? Ну й лінюх же він."
+      ],
+      "input": [
+        "q.dialogue.set_page('reward_give');"
+      ]
+    },
+    {
+      "id": "reward_give",
+      "speaker": "npc",
+      "lines": [
+        "Ось, це тобі допоможе."
+      ],
+      "input": [
+        "q.run_script('ccs:give_reward');",
+        "q.dialogue.set_page('reward_gave');"
+      ]
+    },
+    {
+      "id": "reward_gave",
+      "speaker": "npc",
+      "lines": [
+        "Щасти, і бережи себе!"
+      ],
+      "input": [
+        "q.dialogue.close();"
+      ]
+    },
+    {
+      "id": "bye",
+      "speaker": "npc",
+      "lines": [],
+      "input": {
+        "type": "auto-continue",
+        "delay": 0.01,
+        "allowSkip": false,
+        "action": [
+          "q.dialogue.close();"
+        ]
+      }
+    }
+  ]
+}

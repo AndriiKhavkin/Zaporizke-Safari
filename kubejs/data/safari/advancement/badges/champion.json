@@ -1,0 +1,40 @@
+{
+ "criteria": {
+  "has": {
+   "trigger": "minecraft:tick",
+   "conditions": {
+    "player": [
+     {
+      "condition": "minecraft:any_of",
+      "terms": [
+       {
+        "condition": "minecraft:entity_properties",
+        "entity": "this",
+        "predicate": {
+         "type_specific": {
+          "type": "minecraft:player",
+          "advancements": {
+           "rctmod:trainers/defeat_champion_terry": true
+          }
+         }
+        }
+       },
+       {
+        "condition": "minecraft:entity_properties",
+        "entity": "this",
+        "predicate": {
+         "type_specific": {
+          "type": "minecraft:player",
+          "advancements": {
+           "ccs:kanto/indigo_plateau/champion": true
+          }
+         }
+        }
+       }
+      ]
+     }
+    ]
+   }
+  }
+ }
+}

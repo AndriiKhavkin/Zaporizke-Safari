@@ -3,7 +3,7 @@
 import hashlib, os, re, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SKIP_TOP = {'files', 'pack.toml', 'index.toml', 'README.md', 'SERVER.md', 'mods.list', '.packwizignore', 'tools', '.github', '.git', 'LICENSE', '.gitattributes', '.gitignore', 'prism', 'dist', 'server', 'CHANGELOG.txt'}
-PRESERVE = set()   # файли, які ставляться один раз і далі не перезаписуються
+PRESERVE = {'options.txt'}   # файли, які ставляться один раз і далі не перезаписуються
 
 def sha256(p):
     h = hashlib.sha256()

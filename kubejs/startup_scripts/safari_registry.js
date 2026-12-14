@@ -24,6 +24,8 @@ StartupEvents.registry('item', event => {
   award('kleinod_bunchuk', 'Клейнод «Бунчук»', 'uncommon')
   award('kleinod_pechatka', 'Клейнод «Печатка Коша»', 'rare')
   award('pernach', 'Пернач кошового отамана', 'epic')
+  // Археологія: зразок ДНК для лабораторного ритуалу Мьюту
+  event.create('safari:zrazok_dnk_mew').displayName('Зразок ДНК Мю').maxStackSize(16).rarity('rare')
 })
 
 // Святилище «Кам'яна баба»: біля неї гравці, що стоять AFK, можуть приманити легендарного покемона
@@ -33,7 +35,8 @@ StartupEvents.registry('block', event => {
     .soundType('stone')
     .hardness(4.0).resistance(12.0)
     .requiresTool(true).tagBlock('minecraft:mineable/pickaxe')
-    // текстура береться сама: kubejs/assets/safari/textures/block/kamiana_baba.png
+    .notSolid().defaultCutout()
+    // модель-статуя береться сама: kubejs/assets/safari/textures/block/kamiana_baba.png
 })
 
 // Плитка медпункту: підлога сільських медпунктів. Незламна — по ній скрипт впізнає захищену хату.

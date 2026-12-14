@@ -1,0 +1,165 @@
+{
+  "speakers": {
+    "npc": {
+      "name": {
+        "type": "expression",
+        "expression": "q.npc.name"
+      },
+      "face": "q.npc.face();"
+    },
+    "player": {
+      "face": "q.player.face();",
+      "name": {
+        "type": "expression",
+        "expression": "q.player.username"
+      }
+    }
+  },
+  "pages": [
+    {
+      "id": "welcome_1",
+      "speaker": "npc",
+      "lines": [
+        "Ласкаво просимо до Кам'янця! Сірого кам'яного міста!"
+      ],
+      "input": "q.dialogue.set_page('welcome_2');"
+    },
+    {
+      "id": "welcome_2",
+      "speaker": "npc",
+      "lines": [
+        "Про що хочеш дізнатися?"
+      ],
+      "input": {
+        "type": "option",
+        "vertical": true,
+        "options": [
+          {
+            "text": "Курінь",
+            "value": "gym",
+            "action": [
+              "q.dialogue.set_page('gym_1');"
+            ]
+          },
+          {
+            "text": "Музей",
+            "value": "museum",
+            "action": [
+              "q.dialogue.set_page('museum_1');"
+            ]
+          },
+          {
+            "text": "Кам'янецькі сухарики",
+            "value": "crunchies",
+            "action": [
+              "q.dialogue.set_page('crunchies_1');"
+            ]
+          },
+          {
+            "text": "Синевир",
+            "value": "map",
+            "action": [
+              "t.player = q.player.username();",
+              "t.next_page = q.get_variable(q.npc.data, t.player + '_map_gave') == 1 ? 'map_gave' : 'map_1';",
+              "q.dialogue.set_page(t.next_page);"
+            ]
+          },
+          {
+            "text": "Нічого",
+            "value": "nothing",
+            "action": [
+              "q.dialogue.set_page('quitter');"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "map_1",
+      "speaker": "npc",
+      "lines": [
+        "Прямуєш до Синевиру? Ось, тримай МАПУ!"
+      ],
+      "input": [
+        "q.run_command('loot give ' + q.player.username() + ' loot ccs:maps/cerulean');",
+        "q.player.play_sound_on_server('ccs:item_get','blocks');",
+        "t.player = q.player.username();",
+        "q.set_variable(q.npc.data, t.player + '_map_gave', 1);",
+        "q.dialogue.close();"
+      ]
+    },
+    {
+      "id": "map_gave",
+      "speaker": "npc",
+      "lines": [
+        "З цією МАПОЮ знайдеш дорогу до Синевиру! Щасливої дороги!"
+      ],
+      "input": "q.dialogue.close();"
+    },
+    {
+      "id": "gym_1",
+      "speaker": "npc",
+      "lines": [
+        "Привіт! Ти ж прийшов викликати курінь, так? БРОК шукає нових суперників!"
+      ],
+      "input": "q.dialogue.set_page('gym_2');"
+    },
+    {
+      "id": "gym_2",
+      "speaker": "npc",
+      "lines": [
+        "Його покемони тверді як камінь і вперті як віл! Так-так! Усі його покемони — кам'яного типу!"
+      ],
+      "input": "q.dialogue.close();"
+    },
+    {
+      "id": "museum_1",
+      "speaker": "npc",
+      "lines": [
+        "Тут є музей. Кажуть, усередині вештається хтось підозрілий."
+      ],
+      "input": "q.dialogue.set_page('museum_2');"
+    },
+    {
+      "id": "museum_2",
+      "speaker": "npc",
+      "lines": [
+        "А ще там виставлено рідкісний шматок бурштину з копалень!"
+      ],
+      "input": "q.dialogue.close();"
+    },
+    {
+      "id": "crunchies_1",
+      "speaker": "npc",
+      "lines": [
+        "Мусиш скуштувати місцеву гордість — кам'янецькі сухарики! Грубі, горбаті й коричневі. Одним не обмежишся."
+      ],
+      "input": "q.dialogue.set_page('crunchies_2');"
+    },
+    {
+      "id": "crunchies_2",
+      "speaker": "npc",
+      "lines": [
+        "Ах так, після них, мабуть, захочеш чаю. Від кам'янецьких сухариків хочеться пити."
+      ],
+      "input": "q.dialogue.set_page('crunchies_3');"
+    },
+    {
+      "id": "crunchies_3",
+      "speaker": "npc",
+      "lines": [
+        "Немає нічого кращого за гарячий чай до кам'янецьких сухариків!"
+      ],
+      "input": "q.dialogue.close();"
+    },
+    {
+      "id": "quitter",
+      "speaker": "npc",
+      "lines": [
+        "Якщо маєш хист — іди на БРОКА!"
+      ],
+      "input": "q.dialogue.close();",
+      "escapeAction": "q.dialogue.close();"
+    }
+  ]
+}

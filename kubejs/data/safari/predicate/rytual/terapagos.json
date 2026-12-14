@@ -1,0 +1,13 @@
+{
+ "condition": "minecraft:location_check",
+ "predicate": {
+  "dimension": "minecraft:overworld",
+  "position": {
+   "y": {
+    "min": -64,
+    "max": 50
+   }
+  },
+  "can_see_sky": false
+ }
+}

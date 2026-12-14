@@ -1,0 +1,217 @@
+{
+  "initializationAction": [
+    "t.server = q.player.world.server();",
+    "t.data = t.server.data();",
+    "t.data.disable_oak_welcome == 1 ? q.dialogue.close();"
+  ],
+  "speakers": {
+    "npc": {
+      "name": "Професор Дуб",
+      "face": {
+        "type": "artificial",
+        "modelType": "npc",
+        "identifier": "ccs:prof_oak",
+        "aspects": []
+      }
+    }
+  },
+  "pages": [
+    {
+      "id": "welcome",
+      "speaker": "npc",
+      "lines": [
+        "Привіт! Ласкаво просимо на Запорізьке сафарі! Мене звуть Дуб. Люди звуть мене Професором покемонів!"
+      ],
+      "input": {
+        "type": "option",
+        "vertical": true,
+        "options": [
+          {
+            "text": "Далі",
+            "value": "next",
+            "action": [
+              "v.data = q.player.data();",
+              "q.dialogue.set_page('main_menu');"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "main_menu",
+      "speaker": "npc",
+      "lines": [
+        "Перш ніж вирушиш у мандри, налаштуймо кілька речей!"
+      ],
+      "input": {
+        "type": "option",
+        "vertical": true,
+        "options": [
+          {
+            "text": "Почати на Хортиці",
+            "value": "tp_pallet",
+            "action": [
+              "v.spawn_location = 'pallet';",
+              "v.city_name = 'Хортиця';",
+              "v.tp_function = 'ccs:tp_pallet';",
+              "q.dialogue.set_page('tp_location');"
+            ]
+          },
+          {
+            "text": "Почати в Кам'янці",
+            "value": "tp_pewter",
+            "action": [
+              "v.spawn_location = 'pewter';",
+              "v.city_name = 'Кам\'янець';",
+              "v.tp_function = 'ccs:tp_pewter';",
+              "q.dialogue.set_page('tp_location');"
+            ]
+          },
+          {
+            "text": "Закрити меню",
+            "value": "close",
+            "action": [
+              "q.dialogue.set_page('starter_kit_prompt');"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "tp_location",
+      "speaker": "npc",
+      "lines": [
+        {
+          "type": "expression",
+          "expression": "'Хочеш почати мандри одразу в місті ' + v.city_name + '?'"
+        }
+      ],
+      "input": {
+        "type": "option",
+        "vertical": true,
+        "options": [
+          {
+            "text": "Так, веди мене туди!",
+            "value": "confirm_tp",
+            "action": [
+              "q.dialogue.set_page('tp_process');"
+            ]
+          },
+          {
+            "text": "Назад",
+            "value": "back",
+            "action": [
+              "q.dialogue.set_page('main_menu');"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "tp_process",
+      "speaker": "npc",
+      "lines": [
+        {
+          "type": "expression",
+          "expression": "'Хвилинку! Шукаю ' + v.city_name + '...'"
+        }
+      ],
+      "input": {
+        "type": "auto-continue",
+        "delay": 0.01,
+        "allowSkip": false,
+        "action": [
+          "q.run_command('execute as ' + q.player.username() + ' run function ' + v.tp_function);",
+          "v.spawn_location == 'pewter' ? q.dialogue.set_page('starter_kit_prompt') : q.dialogue.set_page('tp_pallet_done');"
+        ]
+      }
+    },
+    {
+      "id": "starter_kit_prompt",
+      "speaker": "npc",
+      "lines": [
+        "Хочеш отримати набір новачка?"
+      ],
+      "input": {
+        "type": "option",
+        "vertical": true,
+        "options": [
+          {
+            "text": "Так",
+            "value": "yes",
+            "isSelectable": "v.data.kit_received!=1",
+            "action": [
+              "q.run_command('execute as ' + q.player.username() + ' run function #ccs:starter_kit');",
+              "q.player.play_sound_on_server('ccs:item_get','blocks');",
+              "v.data.kit_received = 1; q.player.save_data();",
+              "q.dialogue.set_page('kit_received');"
+            ]
+          },
+          {
+            "text": "Ні",
+            "value": "no",
+            "action": [
+              "q.dialogue.set_page('tp_done');"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "kit_received",
+      "speaker": "npc",
+      "lines": [
+        "Набір новачка отримано!"
+      ],
+      "input": {
+        "type": "auto-continue",
+        "delay": 1.0,
+        "action": [
+          "q.dialogue.set_page('tp_done');"
+        ]
+      }
+    },
+    {
+      "id": "tp_pallet_done",
+      "speaker": "npc",
+      "lines": [
+        "Готово! Заходь до мене в лабораторію, маю що тобі дати!"
+      ],
+      "input": {
+        "type": "option",
+        "vertical": true,
+        "options": [
+          {
+            "text": "Готово",
+            "value": "done",
+            "action": [
+              "q.dialogue.close();",
+              "q.run_script('ccs:welcome__end');"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "tp_done",
+      "speaker": "npc",
+      "lines": [
+        "Готово! На тебе чекає світ мрій і пригод із покемонами! Рушаймо!"
+      ],
+      "input": {
+        "type": "option",
+        "vertical": true,
+        "options": [
+          {
+            "text": "Готово",
+            "value": "done",
+            "action": [
+              "q.dialogue.close();",
+              "q.run_script('ccs:welcome__end');"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

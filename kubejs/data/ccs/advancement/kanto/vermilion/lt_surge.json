@@ -1,0 +1,31 @@
+{
+  "criteria": {
+    "manual_trigger": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "show_toast": true,
+    "hidden": false,
+    "icon": {
+      "id": "cobblemon:magnet"
+    },
+    "title": {
+      "text": "Американська Блискавка"
+    },
+    "description": {
+      "text": "Переможи лідера лейтенанта Сержа (Одеса)"
+    },
+    "frame": "goal"
+  },
+  "requirements": [
+    [
+      "manual_trigger"
+    ]
+  ],
+  "rewards": {
+    "function": "ccs:badges/vermilion"
+  },
+  "parent": "ccs:kanto/vermilion/root"
+}

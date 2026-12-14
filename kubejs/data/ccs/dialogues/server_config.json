@@ -1,0 +1,297 @@
+{
+  "initializationAction": [
+    "q.set_query('server', q.player.world.server);",
+    "q.set_query('config', q.server.data);"
+  ],
+  "speakers": {
+    "npc": {
+      "name": "Налаштування сервера",
+      "face": {
+        "type": "artificial",
+        "modelType": "npc",
+        "identifier": "ccs:scientist",
+        "aspects": []
+      }
+    }
+  },
+  "pages": [
+    {
+      "id": "main_menu",
+      "speaker": "npc",
+      "lines": [
+        "Обери налаштування:"
+      ],
+      "input": {
+        "type": "option",
+        "vertical": true,
+        "options": [
+          {
+            "text": {
+              "type": "expression",
+              "expression": "'Нагороди «Сільф»: ' + q.run_script('ccs:config_silph_reward')"
+            },
+            "value": "silph_reward",
+            "action": [
+              "q.dialogue.set_page('silph_rewards_menu')"
+            ]
+          },
+          {
+            "text": {
+              "type": "expression",
+              "expression": "'Поява NPC: ' + q.run_script('ccs:config_npc_spawning')"
+            },
+            "value": "npc_spawning",
+            "action": [
+              "q.dialogue.set_page('npc_spawning')"
+            ]
+          },
+          {
+            "text": {
+              "type": "expression",
+              "expression": "'Привітання Дуба: ' + q.run_script('ccs:config_oak_welcome')"
+            },
+            "value": "oak_welcome",
+            "action": [
+              "q.dialogue.set_page('oak_welcome')"
+            ]
+          },
+          {
+            "text": {
+              "type": "expression",
+              "expression": "'Команди лідерів: ' + q.run_script('ccs:config_leaders_team')"
+            },
+            "value": "leaders_team",
+            "action": [
+              "q.dialogue.set_page('leaders_team')"
+            ]
+          },
+          {
+            "text": "Закрити",
+            "value": "close",
+            "action": "q.dialogue.close();"
+          }
+        ]
+      }
+    },
+    {
+      "id": "silph_rewards_menu",
+      "speaker": "npc",
+      "lines": [
+        "§nНагороди «Сільф»",
+        {
+          "type": "expression",
+          "expression": "'Зараз: ' + q.run_script('ccs:config_silph_reward')"
+        }
+      ],
+      "input": {
+        "type": "option",
+        "vertical": true,
+        "options": [
+          {
+            "text": "Фіксовані",
+            "value": "fixed",
+            "isSelectable": "q.config.silph_random_rewards == 1",
+            "action": [
+              "q.config.silph_random_rewards = 0;",
+              "q.server.save_data();",
+              "q.dialogue.set_page('silph_rewards_menu')"
+            ]
+          },
+          {
+            "text": "Випадкові",
+            "value": "random",
+            "isSelectable": "q.config.silph_random_rewards == 0",
+            "action": [
+              "q.config.silph_random_rewards = 1;",
+              "q.server.save_data();",
+              "q.dialogue.set_page('silph_rewards_menu')"
+            ]
+          },
+          {
+            "text": "Назад",
+            "value": "back",
+            "action": [
+              "q.dialogue.set_page('main_menu')"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "npc_spawning",
+      "speaker": "npc",
+      "lines": [
+        "§nПоява NPC",
+        {
+          "type": "expression",
+          "expression": "'Зараз: ' + q.run_script('ccs:config_npc_spawning')"
+        }
+      ],
+      "input": {
+        "type": "option",
+        "vertical": true,
+        "options": [
+          {
+            "text": "Усі",
+            "value": "all",
+            "isSelectable": "q.config.npcs_enabled != 'all'",
+            "action": [
+              "q.run_command('/data modify storage ccs:config config.npcs_enabled set value \"all\"');",
+              "q.config.npcs_enabled = 'all';",
+              "q.server.save_data();",
+              "q.dialogue.set_page('npc_spawning')"
+            ]
+          },
+          {
+            "text": "Лише медсестри й крамарі",
+            "value": "essential_only",
+            "isSelectable": "q.config.npcs_enabled != 'essential_only'",
+            "action": [
+              "v.pending_mode = 'essential_only';",
+              "q.dialogue.set_page('confirm_npc_wipe')"
+            ]
+          },
+          {
+            "text": "Вимкнути всіх NPC",
+            "value": "none",
+            "isSelectable": "q.config.npcs_enabled != 'none'",
+            "action": [
+              "v.pending_mode = 'none';",
+              "q.dialogue.set_page('confirm_npc_wipe')"
+            ]
+          },
+          {
+            "text": "Назад",
+            "value": "back",
+            "action": [
+              "q.dialogue.set_page('main_menu')"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "confirm_npc_wipe",
+      "speaker": "npc",
+      "lines": [
+        {
+          "type": "expression",
+          "expression": "v.pending_mode == 'none' ? 'Це миттєво прибере ВСІХ NPC поруч.' : 'Це миттєво прибере неважливих NPC поруч.'"
+        },
+        " ",
+        "Підтвердь, будь ласка."
+      ],
+      "input": {
+        "type": "option",
+        "vertical": true,
+        "options": [
+          {
+            "text": "Підтвердити",
+            "value": "confirm",
+            "action": [
+              "q.run_command('/data modify storage ccs:config config.npcs_enabled set value \"' + v.pending_mode + '\"');",
+              "q.config.npcs_enabled = v.pending_mode;",
+              "q.server.save_data();",
+              "q.dialogue.set_page('npc_spawning')"
+            ]
+          },
+          {
+            "text": "Скасувати",
+            "value": "cancel",
+            "action": [
+              "q.dialogue.set_page('npc_spawning')"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "oak_welcome",
+      "speaker": "npc",
+      "lines": [
+        "§nПривітання професора Дуба для новачків",
+        {
+          "type": "expression",
+          "expression": "'Зараз: ' + q.run_script('ccs:config_oak_welcome')"
+        }
+      ],
+      "input": {
+        "type": "option",
+        "vertical": true,
+        "options": [
+          {
+            "text": "Так",
+            "value": "yes",
+            "isSelectable": "q.config.disable_oak_welcome != 0",
+            "action": [
+              "q.config.disable_oak_welcome = 0;",
+              "q.server.save_data();",
+              "q.dialogue.set_page('oak_welcome')"
+            ]
+          },
+          {
+            "text": "Ні",
+            "value": "no",
+            "isSelectable": "q.config.disable_oak_welcome != 1",
+            "action": [
+              "q.config.disable_oak_welcome = 1;",
+              "q.server.save_data();",
+              "q.dialogue.set_page('oak_welcome')"
+            ]
+          },
+          {
+            "text": "Назад",
+            "value": "back",
+            "action": [
+              "q.dialogue.set_page('main_menu')"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "leaders_team",
+      "speaker": "npc",
+      "lines": [
+        "§nКоманди лідерів",
+        {
+          "type": "expression",
+          "expression": "'Зараз: ' + q.run_script('ccs:config_leaders_team')"
+        }
+      ],
+      "input": {
+        "type": "option",
+        "vertical": true,
+        "options": [
+          {
+            "text": "Класичні (з основних ігор)",
+            "value": "classic",
+            "isSelectable": "q.config.leaders_team != 'classic'",
+            "action": [
+              "q.config.leaders_team = 'classic';",
+              "q.server.save_data();",
+              "q.dialogue.set_page('leaders_team')"
+            ]
+          },
+          {
+            "text": "Власні (з модифікованих ігор)",
+            "value": "custom",
+            "isSelectable": "q.config.leaders_team != 'custom'",
+            "action": [
+              "q.config.leaders_team = 'custom';",
+              "q.server.save_data();",
+              "q.dialogue.set_page('leaders_team')"
+            ]
+          },
+          {
+            "text": "Назад",
+            "value": "back",
+            "action": [
+              "q.dialogue.set_page('main_menu')"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

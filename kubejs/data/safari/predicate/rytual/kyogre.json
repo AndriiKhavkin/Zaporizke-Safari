@@ -1,0 +1,16 @@
+{
+ "condition": "minecraft:location_check",
+ "predicate": {
+  "dimension": "minecraft:overworld",
+  "position": {
+   "y": {
+    "min": -64,
+    "max": 40
+   }
+  },
+  "fluid": {
+   "fluids": "minecraft:water"
+  },
+  "can_see_sky": false
+ }
+}

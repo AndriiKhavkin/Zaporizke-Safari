@@ -1,0 +1,74 @@
+{
+  "initializationAction": [
+    "v.reward_type='tm';",
+    "v.reward='thunderwave';",
+    "t.reward_landing = q.run_script('ccs:reward__landing');",
+    "t.next_page = t.reward_landing == 'reward_give' ? 'line_1' : t.reward_landing;",
+    "q.dialogue.set_page(t.next_page)"
+  ],
+  "speakers": {
+    "npc": {
+      "name": {
+        "type": "expression",
+        "expression": "q.npc.name"
+      },
+      "face": "q.npc.face();"
+    }
+  },
+  "pages": [
+    {
+      "id": "line_1",
+      "speaker": "npc",
+      "lines": [
+        "Ай! Ні! Стій! Рятуйте!"
+      ],
+      "input": [
+        "q.dialogue.set_page('line_2');"
+      ]
+    },
+    {
+      "id": "line_2",
+      "speaker": "npc",
+      "lines": [
+        "Ой, ти не з «Ракети». Вибач, я думала..."
+      ],
+      "input": [
+        "q.dialogue.set_page('reward_give');"
+      ]
+    },
+    {
+      "id": "reward_give",
+      "speaker": "npc",
+      "lines": [
+        "Вибач. Ось, візьми, будь ласка!"
+      ],
+      "input": [
+        "q.run_script('ccs:give_reward');",
+        "q.dialogue.set_page('reward_gave');"
+      ]
+    },
+    {
+      "id": "reward_gave",
+      "speaker": "npc",
+      "lines": [
+        "«Хвиля грому» паралізує покемона-ціль. Він може не зрушити з місця в бою."
+      ],
+      "input": [
+        "q.dialogue.close();"
+      ]
+    },
+    {
+      "id": "bye",
+      "speaker": "npc",
+      "lines": [],
+      "input": {
+        "type": "auto-continue",
+        "delay": 0.01,
+        "allowSkip": false,
+        "action": [
+          "q.dialogue.close();"
+        ]
+      }
+    }
+  ]
+}

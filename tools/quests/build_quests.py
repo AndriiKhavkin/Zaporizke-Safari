@@ -12,9 +12,9 @@ DQ = os.path.join(DALI, 'config/ftbquests/quests')
 random.seed(20261214)
 
 ITEMS = {l.split('\t')[0] for l in open(f'{IDS}/items.tsv', encoding='utf-8') if l.strip()}
-ITEMS |= {'safari:' + x for x in ['kulish', 'taranka', 'chereshnia', 'kavun', 'salamakha', 'kozatskyi_pyrih', 'pasport_trenera',
+ITEMS |= {'safari:' + x for x in ['zrazok_dnk_mew', 'kulish', 'taranka', 'chereshnia', 'kavun', 'salamakha', 'kozatskyi_pyrih', 'pasport_trenera',
                                    'hramota_kosha', 'kleinod_bunchuk', 'kleinod_pechatka', 'pernach', 'kamiana_baba']}
-ADVS = {l.split('\t')[0] for l in open(f'{IDS}/advancements.tsv', encoding='utf-8') if l.strip()} | {'safari:tck', 'safari:tck_pass', 'safari:root'}
+ADVS = {l.split('\t')[0] for l in open(f'{IDS}/advancements.tsv', encoding='utf-8') if l.strip()} | {'safari:tck', 'safari:tck_pass', 'safari:root'} | {'safari:badges/' + b for b in ['brock', 'misty', 'lt_surge', 'erika', 'koga', 'sabrina', 'blaine', 'vosmyi', 'champion']}
 STRUCTS = {l.split('\t')[0] for l in open(f'{IDS}/structures.tsv', encoding='utf-8') if l.strip()} | {'safari:ruina_baby'}
 problems = []
 
@@ -123,9 +123,9 @@ K = {'dzhura_done': DZHURA}
 CH = []
 
 
-def Q(k, title, desc, tasks, rewards=(), deps=(), x=0, y=0, shape=None, size=None, optional=False, invisible=False, subtitle=None, any_dep=False):
+def Q(k, title, desc, tasks, rewards=(), deps=(), x=0, y=0, shape=None, size=None, optional=False, invisible=False, subtitle=None, any_dep=False, icon=None):
     return dict(k=k, title=title, desc=desc, tasks=tasks, rewards=rewards, deps=deps, x=x, y=y, shape=shape, size=size,
-                optional=optional, invisible=invisible, subtitle=subtitle, any_dep=any_dep)
+                optional=optional, invisible=invisible, subtitle=subtitle, any_dep=any_dep, icon=icon)
 
 
 def chapter(fn, title, subtitle, icon, quests):
@@ -236,42 +236,39 @@ step.append(Q('hint_step', 'Камінь, що світиться зсереди
 chapter('step_i_plavni', 'Степ і плавні', 'Від дніпровських плавнів до гірських полонин: кожен біом — свої покемони.', 'naturescompass:naturescompass', step)
 
 # 3. Шлях до Ліги
-GYMS = [('pewter', 'brock', 'Кам\'яний курінь', 'кам\'яні й земляні', 'Курган скіфів посеред степу. Лідер — Брок, кам\'яні покемони. Бери водяних і трав\'яних.'),
-        ('cerulean', 'misty', 'Дніпровський курінь', 'водяні', 'Біля води, як і годиться. Місті б\'ється водяними — тягни трав\'яних та електричних.'),
-        ('vermilion', 'lt_surge', 'Громовий курінь', 'електричні', 'Лейтенант Серж і його блискавки. Земляні покемони не бояться струму.'),
-        ('celadon', 'erika', 'Садовий курінь', 'трав\'яні', 'Еріка доглядає сад, як баба Ганна город. Вогонь, лід, політ — і город загине.'),
-        ('fuchsia', 'koga', 'Курінь отруйників', 'отруйні', 'Кога — ніндзя-отруйник. Психічні й земляні покемони йому не до смаку.'),
-        ('saffron', 'sabrina', 'Курінь характерників', 'психічні', 'Сабріна читає думки, як справжній характерник. Темні й привиди — її слабке місце.'),
-        ('cinnabar', 'blaine', 'Вогняний курінь', 'вогняні', 'Блейн на вулкані. Вода, каміння і земля гасять будь-яку пожежу.')]
-liga = [Q('explorer', 'Намагнічений компас', ['Курені (стадіони) стоять по всьому світу. Знайти їх допоможе компас дослідника.', '',
-          'ПКМ компасом → у списку обери споруду rgs:… (наприклад, rgs:pewter_gym — Кам\'яний курінь) → компас пошукає і вкаже напрям і відстань.', '',
-          'Картка тренера світиться, коли поруч ключовий тренер, і показує, кого бити наступним. Порядок важливий: лідер не прийме виклик, поки ліміт рівня не дозволяє.'],
+GYMS = [('pewter', 'brock', 'Кам\'яний курінь', 'Кам\'янець', 'кам\'яні й земляні', 'Курган скіфів посеред степу. Лідер — Брок. Бери водяних і трав\'яних.'),
+        ('cerulean', 'misty', 'Дніпровський курінь', 'Синевир', 'водяні', 'Біля води, як і годиться. Місті б\'ється водяними — тягни трав\'яних та електричних.'),
+        ('vermilion', 'lt_surge', 'Громовий курінь', 'Одеса', 'електричні', 'Лейтенант Серж і його блискавки. Земляні покемони не бояться струму.'),
+        ('celadon', 'erika', 'Садовий курінь', 'Київ', 'трав\'яні', 'Еріка доглядає сад, як баба Ганна город. Вогонь, лід і політ — і город загине.'),
+        ('fuchsia', 'koga', 'Курінь отруйників', 'Асканія-Нова', 'отруйні', 'Кога — ніндзя-отруйник. Психічні й земляні йому не до смаку.'),
+        ('saffron', 'sabrina', 'Курінь характерників', 'Харків', 'психічні', 'Сабріна читає думки, як справжній характерник. Темні й привиди — її слабке місце.'),
+        ('cinnabar', 'blaine', 'Вогняний курінь', 'Запоріжжя', 'вогняні', 'Блейн серед вогню й диму. Вода, каміння і земля гасять будь-яку пожежу.')]
+liga = [Q('explorer', 'Намагнічений компас', ['Курені стоять по всьому світу — і в містах (Cities & Structures), і окремими стадіонами (RGS). Годиться будь-який.', '',
+          'Компас дослідника: ПКМ → обери місто ccs:… (наприклад ccs:pewter — Кам\'янець) або стадіон rgs:… → компас вкаже напрям і відстань.', '',
+          'Картка тренера світиться біля ключового тренера й підказує, кого бити наступним.'],
           [I('explorerscompass:explorerscompass')], [XP(30), R('cobblemon:potion', 4)], deps=['dzhura_done', 'card'], x=0, y=0, shape='gear', size=1.5),
         Q('first_duel', 'Перший двобій', ['Тренери ходять по світу самі. Підійди, ПКМ — і бій. Переможи будь-кого.'],
           [A('rctmod:trainers/defeat_any')], [XP(30)], deps=['explorer'], x=0, y=2)]
 prev = 'first_duel'
-for n, (gym, leader, name, types, desc) in enumerate(GYMS):
+for n, (gym, leader, name, city, types, desc) in enumerate(GYMS):
     k = 'gym_' + leader
-    liga.append(Q(k, name, [desc, '', f'1. Знайди курінь компасом дослідника: rgs:{gym}_gym.', f'2. Переможи лідера (покемони: {types}) — отримаєш значок і вищий ліміт рівня.'],
-                  [S(f'rgs:{gym}_gym'), A(f'rctmod:trainers/defeat_leader_{leader}')],
+    liga.append(Q(k, name, [desc, '', f'1. Знайди курінь: місто {city} (ccs:{gym}) або стадіон rgs:{gym}_gym.', f'2. Переможи лідера (покемони: {types}) — значок зараховується за будь-якого з двох.'],
+                  [S(f'#safari:kurin_{gym}'), A(f'safari:badges/{leader}')],
                   [XP(80 + n * 20), R('cobblemon:exp_candy_m' if n < 4 else 'cobblemon:exp_candy_l', 2 + n // 2),
                    SAY(f'значок «{name}» здобуто!')], deps=[prev], x=2 + n * 2, y=(n % 2) * 2 - 1))
     prev = k
 liga += [
-    Q('gym_giovanni', 'Земляний курінь', ['Восьмий лідер — Джованні. Свого куреня не має: з\'являється сам, коли ти готовий (картка тренера підкаже).', '',
-      'Земляні покемони: вода й трава — твої друзі.'],
-      [A('rctmod:trainers/defeat_leader_giovanni')], [XP(250), R('cobblemon:ultra_ball', 8)], deps=[prev], x=16, y=0),
-    Q('liga', 'Ліга Канто', ['Вісім значків є. Ліга — окрема споруда: знайди rgs:kanto_league і переможи Елітну четвірку.'],
-      [S('rgs:kanto_league'), A('rctmod:trainers/defeat_elite_four_kanto')], [XP(400)], deps=['gym_giovanni'], x=18, y=0),
-    Q('champion', 'Гетьман Ліги', ['Останній бій — з чемпіоном. Переможеш — і Січ обере тебе гетьманом покемонів.'],
-      [A('rctmod:trainers/defeat_champion_terry')], [XP(600), R('safari:kleinod_pechatka'), SAY('на Січі новий гетьман Ліги! Покемони салютують.')],
+    Q('gym_giovanni', 'Восьмий курінь', ['Восьмий значок дає або Джованні (RCT, приходить сам, коли ти готовий — картка підкаже), або Клер, драконова лідерка міста Яремче (ccs:viridian) чи стадіону rgs:blackthorn_gym.'],
+      [A('safari:badges/vosmyi')], [XP(250), R('cobblemon:ultra_ball', 8)], deps=[prev], x=16, y=0),
+    Q('liga', 'Говерла', ['Вершина для тренерів: місто Говерла (ccs:indigo_plateau) або стадіон Ліги rgs:kanto_league.'],
+      [S('#safari:liga')], [XP(200)], deps=['gym_giovanni'], x=18, y=0),
+    Q('champion', 'Гетьман Ліги', ['Переможи Елітну четвірку й чемпіона — на Говерлі чи в Лізі RGS. Січ обере тебе гетьманом покемонів.'],
+      [A('safari:badges/champion')], [XP(600), R('safari:kleinod_pechatka'), SAY('на Січі новий гетьман Ліги! Покемони салютують.')],
       deps=['liga'], x=20, y=0, shape='gear', size=2.0),
-    Q('gym_clair', 'Курінь драконів', ['Таємний курінь з драконами: rgs:blackthorn_gym. Лідерка Клер. Лід і драконячі атаки — твоя зброя.'],
-      [S('rgs:blackthorn_gym'), A('rctmod:trainers/defeat_leader_clair')], [XP(300)], deps=['gym_blaine'], x=14, y=3, optional=True),
     Q('rocket', 'Банда «Ракета»', ['Ракетники крадуть покемонів по всьому степу. Розжени їх усіх.'],
       [A('rctmod:trainers/defeat_all_team_rocket')], [XP(200)], deps=['gym_erika'], x=8, y=3, optional=True),
 ]
-liga.append(Q('hint_liga', 'Сильніший за чемпіона?', ['Гетьман Ліги — це ще не межа. Кажуть, є покемони, що перетворюються посеред бою: від каменя на браслеті, кристала чи дивної енергії.', '',
+liga.append(Q('hint_liga', 'Сильніший за чемпіона?', ['Гетьман Ліги — ще не межа. Кажуть, є покемони, що перетворюються посеред бою: від каменя на браслеті, кристала чи дивної енергії.', '',
     'Знайди метеорит мега-сили або ключ-камінь — і відкриється таємна глава.'],
     [A('mega_showdown:mega_showdown/mega/find_raw_megastone')], [XP(200)], deps=['champion'], x=22, y=0, optional=True))
 chapter('shliakh_do_lihy', 'Шлях до Ліги', 'Від куреня до куреня зі значками в кишені. Як в аніме, тільки по-козацьки.', 'rctmod:trainer_card', liga)
@@ -353,25 +350,104 @@ chapter('kozatska_kukhnia', 'Козацька кухня', 'Голодний к�
 ])
 
 # 6. Легенди Хортиці
-LEG = [  # (вид, укр. назва, умова) — ті самі пули, що в svyatylyshcha.js
-    ('rayquaza', 'Рейкваза', 'Небо: баба на висоті Y ≥ 150 (верхівки гір, вежа). Будь-яка погода. Небесний змій не спускається на землю.'),
-    ('eternatus', 'Етернатус', 'Край: баба у вимірі Краю.'), ('necrozma', 'Некрозма', 'Край: баба у вимірі Краю.'),
-    ('moltres', 'Молтрес', 'Незер: баба в Незері.'), ('chiyu', 'Чі-Ю', 'Незер.'), ('hoopa', 'Хупа', 'Незер.'),
-    ('zapdos', 'Запдос', 'Гроза (будь-де, крім Незеру й Краю).'), ('thundurus', 'Тандурус', 'Гроза.'), ('tornadus', 'Торнадус', 'Гроза.'), ('regieleki', 'Реджиелекі', 'Гроза.'),
-    ('kyogre', 'Кайогр', 'Злива: дощ і баба в океані, на пляжі, у річці чи болоті.'),
-    ('lugia', 'Лугія', 'Вода: баба біля океану, пляжу, річки чи болота в суху погоду.'), ('latias', 'Латіас', 'Вода в суху погоду.'),
-    ('articuno', 'Артікуно', 'Сніги: засніжені біоми, гаї, льодовики.'), ('regice', 'Реджайс', 'Сніги.'), ('kyurem', 'Кюрем', 'Сніги.'), ('calyrex', 'Калірекс', 'Сніги.'),
-    ('regirock', 'Реджирок', 'Гори: кам\'яні вершини, пагорби, бедленд.'), ('registeel', 'Реджистіл', 'Гори.'), ('landorus', 'Ландорус', 'Гори.'),
-    ('regidrago', 'Реджидраго', 'Гори.'), ('zamazenta', 'Замазента', 'Гори.'),
-    ('xerneas', 'Ксернеас', 'Ліс: будь-який ліс, джунглі, тайга, вишневий гай.'), ('zarude', 'Заруд', 'Ліс.'), ('zacian', 'Зашіан', 'Ліс.'),
-    ('hooh', 'Хо-Ох', 'Світанок: з 23000 до 1000 тіків (схід сонця), у степу чи на луках.'),
-    ('latios', 'Латіос', 'Ніч у степу, на луках чи в пустелі.'), ('enamorus', 'Енаморус', 'Ніч.'),
-    ('mew', 'Мю', 'Степ: решта місць удень.'), ('mewtwo', 'Мьюту', 'Степ удень.'), ('kubfu', 'Кубфу', 'Степ удень.'),
-    ('zygarde', 'Зайгард', 'Степ удень.'), ('regigigas', 'Реджигігас', 'Степ удень. Кажуть, приходить до тих, хто вже має трьох Реджі.')]
-lq = []
-for n, (sp, ua, cond) in enumerate(LEG):
-    lq.append(Q('leg_' + sp, ua, [cond, '', 'Святилище: кам\'яна баба, AFK поруч. Хто прийде — вирішує місце, погода й час.'],
-                [CT('catch', 1, pokemon=[sp])], [XP(250)], deps=['baba'], x=10 + (n % 6) * 1.5, y=-4 + (n // 6) * 1.5))
+ML = 'mythsandlegends:'
+KEYS = 'Ключі легенд (Myths and Legends) лежать у скринях споруд, руїн і данжів. /mal items — що вже маєш. /rytual з ключем у руці — чого бракує.'
+GROUPS = [
+ ('nebo', 'Небо і грози', 'minecraft:lightning_rod', ['Ті, хто живе в хмарах і гримить над степом.'], [
+   ('rayquaza', 'Рейкваза', ML + 'jade_orb', 'Нефритова сфера', ['Небесний змій ніколи не спускається на землю. Значить, тобі доведеться піднятися до нього.'],
+    'Збудуй вежу чи знайди вершину до самих хмар (висота 192+). Стань на землю в хмарах із Нефритовою сферою в руці й простій 5 секунд.'),
+   ('zapdos', 'Запдос', 'minecraft:trident', 'тризуб', ['Козаки казали: блискавка не б\'є двічі в одне місце. Запдос з ними не згоден.'],
+    'Постав мідний громовідвід. У грозу дочекайся, поки блискавка влучить у нього, — тримай тризуб при собі (в інвентарі) не далі 32 блоків. Тризуб із «Каналізуванням» допоможе покликати блискавку самому.'),
+   ('thundurus', 'Тандурус', ML + 'reveal_glass', 'Дзеркало правди', ['Один із Сил природи. Ганяє грози над горами.'],
+    'Гроза, висота 120+ і відкрите небо. Тримай Дзеркало правди 10 секунд.'),
+   ('tornadus', 'Торнадус', ML + 'reveal_glass', 'Дзеркало правди', ['Брат Тандуруса, господар вітрів.'],
+    'У дощ злети на елітрах і тримай Дзеркало правди в руці 5 секунд польоту.'),
+   ('regieleki', 'Реджиелекі', ML + 'plasma_tablet', 'Плазмова табличка', ['Титан струму, що спить під метеоритним полем бою.'],
+    'Знайди руїни метеоритного поля бою (cobblemon:ruins/meteor_battleground_ruins). У грозу тримай Плазмову табличку 10 секунд.'),
+ ]),
+ ('voda', 'Вода і лід', 'minecraft:blue_ice', ['Ті, хто ховається в глибинах і льодах.'], [
+   ('lugia', 'Лугія', ML + 'silver_wing', 'Срібне крило', ['Охоронниця морів, що зимує серед крижаних вершин.'],
+    'Крижані чи зубчасті вершини, засніжені схили або крижані шпилі. Уночі тримай Срібне крило 10 секунд.'),
+   ('kyogre', 'Кайогр', ML + 'blue_orb', 'Синя сфера', ['Володар морів спить у затоплених печерах під землею.'],
+    'Знайди підземне озеро (нижче висоти 40, без неба над головою). Стань у воду й тримай Синю сферу 10 секунд.'),
+   ('articuno', 'Артікуно', 'minecraft:blue_ice', 'блакитний лід (витрачається)', ['Крижаний птах прилітає до старих вівтарів, коли падає сніг.'],
+    'Руїни крижаного вівтаря (cobblemon:ruins/frozen_altar_ruins), снігопад. Тримай блакитний лід 10 секунд — він розсиплеться.'),
+   ('regice', 'Реджайс', ML + 'ice_tablet', 'Крижана табличка', ['Титан льоду. Кажуть, іглу будували на його честь.'],
+    'Зайди в іглу й тримай Крижану табличку 10 секунд.'),
+   ('kyurem', 'Кюрем', ML + 'dna_splicer', 'ДНК-з\'єднувач', ['Порожня оболонка дракона, що чекає на свою другу половину.'],
+    'Крижані шпилі вночі. Тримай ДНК-з\'єднувач 10 секунд.'),
+   ('latias', 'Латіас', ML + 'eon_ticket', 'Квиток «Еон»', ['Червоний дракон-невидимка любить захід сонця над морем.'],
+    'Пляж на заході сонця. Тримай Квиток «Еон» 10 секунд.'),
+   ('latios', 'Латіос', ML + 'eon_ticket', 'Квиток «Еон»', ['Синій брат Латіас виходить лише під повним місяцем.'],
+    'Пляж уночі повного місяця. Тримай Квиток «Еон» 10 секунд.'),
+ ]),
+ ('zemlia', 'Земля і руїни', ML + 'ancient_tablet', ['Титани, мечі й ті, хто тренується серед руїн. Старі зруйновані села — це руїни Cobblemon.'], [
+   ('regirock', 'Реджирок', ML + 'stone_tablet', 'Кам\'яна табличка', ['Кам\'яний титан пустель.'],
+    'Пустельна піраміда або руїни під пекучим сонцем (sunscorched_shaded_ruins). Кам\'яна табличка, 10 секунд.'),
+   ('registeel', 'Реджистіл', ML + 'steel_tablet', 'Сталева табличка', ['Сталевий титан, викуваний у старій кузні.'],
+    'Руїни затопленої кузні (submerged_forge_ruins). Сталева табличка, 10 секунд.'),
+   ('regidrago', 'Реджидраго', ML + 'scaly_tablet', 'Луската табличка', ['Титан у формі драконячої голови.'],
+    'Руїни повалених колон (toppled_pillars_ruins). Луската табличка, 10 секунд.'),
+   ('regigigas', 'Реджигігас', ML + 'ancient_tablet', 'Стародавня табличка', ['Велетень, що тягнув континенти. Прокинеться лише для того, хто розбудив трьох малих титанів.'],
+    'Спершу впіймай Реджирока, Реджайса й Реджистіла. Потім — стародавній поміст (ancient_dais_ruins) і Стародавня табличка 15 секунд.'),
+   ('zacian', 'Зашіан', ML + 'rusted_sword', 'Іржавий меч', ['Герой-вовк, що колись врятував край від біди.'],
+    'Випробувальні камери (trial chambers). Іржавий меч, 10 секунд.'),
+   ('zamazenta', 'Замазента', ML + 'rusted_shield', 'Іржавий щит', ['Сестра Зашіана, що тримала щит.'],
+    'Випробувальні камери. Іржавий щит, 10 секунд.'),
+   ('kubfu', 'Кубфу', ML + 'kubfus_band', 'Пов\'язка Кубфу', ['У закинутих селах хтось досі тренується на світанку.'],
+    'Закинуте село — руїни центру містечка чи хат (deserted_town_center_ruins, deserted_house_ruins). Пов\'язка Кубфу, 10 секунд.'),
+   ('landorus', 'Ландорус', ML + 'reveal_glass', 'Дзеркало правди', ['Третій із Сил природи, господар родючої землі.'],
+    'Бедленд на світанку. Дзеркало правди, 10 секунд.'),
+ ]),
+ ('lis', 'Ліси й сади', ML + 'sapling_of_life', ['Ті, хто живе серед квітів, лоз і снігів.'], [
+   ('xerneas', 'Ксернеас', ML + 'sapling_of_life', 'Саджанець життя', ['Дерево життя, що прокидається серед квітів.'],
+    'Руїни старого саду (old_garden_ruins) будь-коли або квітковий ліс на світанку. Саджанець життя, 10 секунд.'),
+   ('zarude', 'Заруд', ML + 'zarudes_cape', 'Плащ Заруда', ['Мавпа-розбійник із нічних джунглів.'],
+    'Джунглі вночі. Плащ Заруда, 10 секунд.'),
+   ('calyrex', 'Калірекс', ML + 'reins_of_unity', 'Віжки єднання', ['Король урожаю, що мандрує засніженими лісами.'],
+    'Засніжена тайга, гай чи сніжна рівнина. Віжки єднання, 10 секунд.'),
+   ('enamorus', 'Енаморус', ML + 'reveal_glass', 'Дзеркало правди', ['Четверта з Сил природи, весна і кохання.'],
+    'Вишневий гай уночі повного місяця. Дзеркало правди, 10 секунд.'),
+   ('hooh', 'Хо-Ох', ML + 'rainbow_wing', 'Райдужне крило', ['Птах, що з\'являється разом із веселкою після дощу.'],
+    'Дочекайся кінця дощу. На світанку (до 3 хвилин після дощу), під відкритим небом тримай Райдужне крило 5 секунд.'),
+ ]),
+ ('hlybyny', 'Таємниці глибин', ML + 'dr_fujis_diary', ['Лабораторії, кристали й ті, кого створила наука.'], [
+   ('mew', 'Мю', ML + 'dr_fujis_diary', 'Щоденник доктора Фудзі', ['Найдавніший покемон. Ховається там, де люди давно забули дорогу.'],
+    'Підземна фортеця (стронгхолд). Тримай Щоденник доктора Фудзі 15 секунд.'),
+   ('mewtwo', 'Мьюту', 'safari:zrazok_dnk_mew', 'Зразок ДНК Мю', ['Створений людьми з ДНК Мю. Лабораторія — твоя фабрика.'],
+    'Зразок ДНК Мю трапляється у скринях стародавніх міст, бібліотек фортець, пірамід і данжів. Постав машину злиття генів (інкубатор Cobbreeding) з обертанням Create і ПКМ по ній зі зразком у руці.'),
+   ('terapagos', 'Терапагос', ML + 'prismatic_shell', 'Тера-мушля', ['Кристалічна черепаха, що співає в аметистових жеодах.'],
+    'Глибоко під землею, поруч (до 4 блоків) аметистові кристали. Тера-мушля, 10 секунд.'),
+   ('zygarde', 'Зайгард', ML + 'zygarde_cube', 'Куб Зайгарда', ['Охоронець екосистем, розсипаний на клітини по всьому світу.'],
+    'Збирай клітини й ядра Зайгарда (скрині) у Куб. Коли куб заряджений — у ньому є кнопка «Призвати».'),
+ ]),
+ ('krai', 'Край', 'minecraft:end_crystal', ['Ті, хто прийшов з порожнечі.'], [
+   ('eternatus', 'Етернатус', ML + 'eternatus_core', 'Ядро Етернатуса', ['Космічна сила, від якої покемони ростуть до небес.'],
+    'Вимір Краю. Ядро Етернатуса, 10 секунд.'),
+   ('necrozma', 'Некрозма', ML + 'necro_prism', 'Некропризма', ['Той, хто пожирає світло.'],
+    'Край, низько над безоднею (нижче висоти 45). Некропризма, 10 секунд.'),
+ ]),
+ ('nezer', 'Незер (згодом)', 'minecraft:netherrack', ['Пекельні легенди. Окремі ритуали — у майбутньому оновленні, поки кличе Кам\'яна баба в Незері.'], [
+   ('hoopa', 'Хупа', ML + 'hoopa_ring', 'Кільце Хупи', ['Пустун, що грається порталами.'],
+    'Кожен прохід крізь портал у Незер чи з нього — 1% шансу, а з Кільцем Хупи в інвентарі — 10%.'),
+   ('moltres', 'Молтрес', 'minecraft:blaze_rod', 'нічого', ['Вогняний птах Незеру.'], 'Поки що: Кам\'яна баба в Незері.'),
+   ('chiyu', 'Чі-Ю', 'minecraft:blaze_rod', 'нічого', ['Рибка-руйнівниця з лави.'], 'Поки що: Кам\'яна баба в Незері.'),
+ ]),
+]
+pan = []
+for gi, (gk, gname, gicon, gdesc, legends) in enumerate(GROUPS):
+    hub = 'pan_' + gk
+    pan.append(Q(hub, gname, gdesc + ['', KEYS], [C], [XP(20)], deps=['shiny_info'], x=0, y=gi * 2.5, shape='gear', size=1.5, icon=gicon))
+    for li, (sp, ua, key, keyua, lore, how) in enumerate(legends):
+        tasks = []
+        if key.startswith(ML) or key.startswith('safari:') or sp in ('zapdos', 'articuno'):
+            tasks.append(I(key))
+        tasks.append(CT('catch', 1, pokemon=[sp]))
+        deps = [hub] + (['leg_regirock', 'leg_regice', 'leg_registeel'] if sp == 'regigigas' else []) + (['leg_mew'] if sp == 'mewtwo' else [])
+        pan.append(Q('leg_' + sp, ua, lore + ['', 'Ритуал: ' + how, '', 'Ключ: ' + keyua + '.'],
+                     tasks, [XP(300 if sp != 'regigigas' else 800), R('cobblemon:rare_candy', 2)], deps=deps,
+                     x=2 + li * 1.6, y=gi * 2.5, shape='hexagon', size=1.2, icon=key if key != 'minecraft:blaze_rod' else 'minecraft:magma_cream'))
+chapter('panteon', 'Пантеон легенд', 'Ритуали: кожна легенда приходить по-своєму.', 'mythsandlegends:jade_orb', pan)
 chapter('lehendy', 'Легенди Хортиці', 'Блискучі покемони, кам\'яні баби і ті, про кого співають кобзарі.', 'safari:kamiana_baba', [
     Q('shiny_info', 'Блискучі', ['Приблизно один покемон на 8 тисяч народжується блискучим — іншого кольору, з іскрами.', '',
       'Коли блискучий з\'являється біля когось із вас:', '• у чаті — оголошення і точка для JourneyMap (натисни — і вона на мапі);',
@@ -387,7 +463,7 @@ chapter('lehendy', 'Легенди Хортиці', 'Блискучі покем
       'Як працює:', '• Стань у радіусі 6 блоків від баби і не рухайся (AFK) хоча б хвилину.',
       '• Кожні 20 секунд — шанс 2% приманити легендарного покемона (рівень 70); +1% за кожного друга поруч.',
       '• Після появи легенди баба відпочиває 30 хвилин.', '', 'Хто прийде — залежить від місця:',
-      'Кожна легенда — свій квест у цьому розділі з умовою, де і коли ставити бабу.', '', 'Перевірка: /baba біля баби.'],
+      'Це запасний шлях. Справжні ритуали кожної легенди — у главі «Пантеон легенд».', '', 'Перевірка: /baba біля баби.'],
       [I('safari:kamiana_baba')], [XP(100)], deps=['shiny_info', 'gym_koga'], x=2, y=1),
     Q('ruina', 'Курган у степу', ['Дуже рідко в степах, на луках і в саванах трапляються руїни з кам\'яною бабою. Вона працює так само, як скрафтована.', '',
       'Перевірити бабу: стань поруч і введи /baba — побачиш пул, відпочинок і свій AFK.'],
@@ -402,7 +478,7 @@ chapter('lehendy', 'Легенди Хортиці', 'Блискучі покем
     Q('pernach', 'Кошовий отаман', ['Ліга підкорена, фабрика гуде, легенди в ПК, степ обійдено.', '', 'Рада одноголосно обирає тебе кошовим отаманом. Тримай пернач.'],
       [C], [XP(1000), R('safari:pernach'), SAY('обрано нового кошового отамана! Слава і Пернач!')],
       deps=['champion', 'f_done', 'legend1', 'mandrivnyk'], x=8, y=0, shape='diamond', size=2.0),
-] + lq)
+])
 
 
 # 7. Мега-таємниця (прихована, відкривається натяками)
@@ -488,7 +564,7 @@ def task_obj(t, key=None):
     elif t[0] == 'biome': d.update(type='biome', biome=t[1])
     elif t[0] == 'structure':
         d.update(type='structure', structure=t[1])
-        if not (t[1].startswith(('minecraft:', '#minecraft:')) or t[1] in STRUCTS): problems.append('споруда ' + t[1])
+        if not (t[1].startswith(('minecraft:', '#minecraft:', '#safari:')) or t[1] in STRUCTS): problems.append('споруда ' + t[1])
     elif t[0] == 'advancement':
         d.update(type='advancement', advancement=t[1], criterion='')
         if t[1] not in ADVS: problems.append('ачівка ' + t[1])
@@ -499,6 +575,7 @@ def task_obj(t, key=None):
                  form='', gender='', poke_ball_used='', pokemon=c['pokemon'], pokemon_type=c['pokemon_type'], region='', natures='',
                  dex_progress=c['dex'], min_level=Raw('0'), max_level=Raw('0'),
                  shiny=Raw('true' if c['shiny'] else 'false'), time_min=Raw(f"{c['tmin']}L"), time_max=Raw(f"{c['tmax']}L"))
+        if ',' in c['pokemon'] or not c['pokemon']: d['icon'] = {'count': Raw('1'), 'id': 'cobblemon:master_ball' if ',' in c['pokemon'] else 'cobblemon:poke_ball'}
     return d
 
 
@@ -512,7 +589,7 @@ def reward_obj(r, key=None):
 
 
 ORDER = ['pershyi_den', 'step_i_plavni', 'shliakh_do_lihy', 'ivi', 'yaitsia_i_kistky', 'andezytova_doba', 'kreslennia', 'ukrzaliznytsia',
-         'pokebolna_fabryka', 'pekelne_vidriadzhennia', 'mandry', 'kozatska_kukhnia', 'lehendy', 'mega']
+         'pokebolna_fabryka', 'pekelne_vidriadzhennia', 'mandry', 'kozatska_kukhnia', 'lehendy', 'panteon', 'mega']
 chapters = {}
 for ch in CH:
     qs = []
@@ -528,6 +605,10 @@ for ch in CH:
         if q['optional']: d['optional'] = Raw('true')
         if q['invisible']: d['invisible'] = Raw('true')
         if q['any_dep']: d['dependency_requirement'] = 'one_completed'
+        if q['icon']:
+            d['icon'] = {'count': Raw('1'), 'id': q['icon']}
+            for t in d['tasks']:
+                if t.get('type') == 'cobblemon_tasks:cobblemon_task': t['icon'] = {'count': Raw('1'), 'id': q['icon']}
         qs.append(d)
         lang[f'quest.{d["id"]}.title'] = q['title']
         lang[f'quest.{d["id"]}.quest_desc'] = q['desc']
@@ -545,11 +626,12 @@ for i, fn in enumerate(ORDER):
     ch = chapters[fn]
     ch['order_index'] = Raw(str(i))
     ch['hide_quest_until_deps_complete'] = Raw('true' if fn == 'mega' else 'false')
+    if fn == 'panteon': ch['default_hide_dependency_lines'] = Raw('true')
     open(f'{OUT}/chapters/{fn}.snbt', 'w', encoding='utf-8', newline='\n').write(snbt.dump(ch) + '\n')
 
 data = snbt.parse(open(f'{DQ}/data.snbt', encoding='utf-8').read())
 data['id'] = nid() if not re.fullmatch(r'[0-7][0-9A-F]{15}', str(data.get('id', ''))) else data['id']
-lang[f'file.{data["id"]}.title'] = 'Запорізьке сафарі v0.3'
+lang[f'file.{data["id"]}.title'] = 'Запорізьке сафарі v0.4'
 open(f'{OUT}/data.snbt', 'w', encoding='utf-8', newline='\n').write(snbt.dump(data) + '\n')
 open(f'{OUT}/chapter_groups.snbt', 'w', encoding='utf-8', newline='\n').write('{\n\tchapter_groups: [ ]\n}\n')
 txt = snbt.dump(lang) + '\n'

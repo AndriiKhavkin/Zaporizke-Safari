@@ -1,0 +1,15 @@
+{
+ "values": [
+  "#ccs:cities",
+  "ccs:pokecenter",
+  "rgs:kanto_league",
+  "rgs:pewter_gym",
+  "rgs:cerulean_gym",
+  "rgs:vermilion_gym",
+  "rgs:celadon_gym",
+  "rgs:fuchsia_gym",
+  "rgs:saffron_gym",
+  "rgs:cinnabar_gym",
+  "rgs:blackthorn_gym"
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "condition": "minecraft:all_of",
+ "terms": [
+  {
+   "condition": "minecraft:location_check",
+   "predicate": {
+    "biomes": "minecraft:ice_spikes"
+   }
+  },
+  {
+   "condition": "minecraft:time_check",
+   "value": {
+    "min": 13000,
+    "max": 23000
+   },
+   "period": 24000
+  }
+ ]
+}

@@ -102,11 +102,11 @@
 			tasks: [
 				{
 					id: "109D200A8B7D844A"
-					structure: "rgs:pewter_gym"
+					structure: "#safari:kurin_pewter"
 					type: "structure"
 				}
 				{
-					advancement: "rctmod:trainers/defeat_leader_brock"
+					advancement: "safari:badges/brock"
 					criterion: ""
 					id: "20DD3867295DFD42"
 					type: "advancement"
@@ -146,11 +146,11 @@
 			tasks: [
 				{
 					id: "363830406AD18804"
-					structure: "rgs:cerulean_gym"
+					structure: "#safari:kurin_cerulean"
 					type: "structure"
 				}
 				{
-					advancement: "rctmod:trainers/defeat_leader_misty"
+					advancement: "safari:badges/misty"
 					criterion: ""
 					id: "0A39FB33F0FA14A5"
 					type: "advancement"
@@ -190,11 +190,11 @@
 			tasks: [
 				{
 					id: "16F8368298616171"
-					structure: "rgs:vermilion_gym"
+					structure: "#safari:kurin_vermilion"
 					type: "structure"
 				}
 				{
-					advancement: "rctmod:trainers/defeat_leader_lt_surge"
+					advancement: "safari:badges/lt_surge"
 					criterion: ""
 					id: "1F359A30F446630C"
 					type: "advancement"
@@ -234,11 +234,11 @@
 			tasks: [
 				{
 					id: "28AA8828BF88DE05"
-					structure: "rgs:celadon_gym"
+					structure: "#safari:kurin_celadon"
 					type: "structure"
 				}
 				{
-					advancement: "rctmod:trainers/defeat_leader_erika"
+					advancement: "safari:badges/erika"
 					criterion: ""
 					id: "302105180B80EFFC"
 					type: "advancement"
@@ -278,11 +278,11 @@
 			tasks: [
 				{
 					id: "01576046722172C2"
-					structure: "rgs:fuchsia_gym"
+					structure: "#safari:kurin_fuchsia"
 					type: "structure"
 				}
 				{
-					advancement: "rctmod:trainers/defeat_leader_koga"
+					advancement: "safari:badges/koga"
 					criterion: ""
 					id: "3EB535D0030E8B75"
 					type: "advancement"
@@ -322,11 +322,11 @@
 			tasks: [
 				{
 					id: "3AC4B7CD72DFEF48"
-					structure: "rgs:saffron_gym"
+					structure: "#safari:kurin_saffron"
 					type: "structure"
 				}
 				{
-					advancement: "rctmod:trainers/defeat_leader_sabrina"
+					advancement: "safari:badges/sabrina"
 					criterion: ""
 					id: "006D5E5385E10AA3"
 					type: "advancement"
@@ -366,11 +366,11 @@
 			tasks: [
 				{
 					id: "765BC15BC724F412"
-					structure: "rgs:cinnabar_gym"
+					structure: "#safari:kurin_cinnabar"
 					type: "structure"
 				}
 				{
-					advancement: "rctmod:trainers/defeat_leader_blaine"
+					advancement: "safari:badges/blaine"
 					criterion: ""
 					id: "24810BBFAFF62399"
 					type: "advancement"
@@ -401,7 +401,7 @@
 			]
 			tasks: [
 				{
-					advancement: "rctmod:trainers/defeat_leader_giovanni"
+					advancement: "safari:badges/vosmyi"
 					criterion: ""
 					id: "4424740A899769D7"
 					type: "advancement"
@@ -419,20 +419,14 @@
 				{
 					id: "3FCBAB081C0228F4"
 					type: "xp"
-					xp: 400
+					xp: 200
 				}
 			]
 			tasks: [
 				{
 					id: "75EEE426087A5646"
-					structure: "rgs:kanto_league"
+					structure: "#safari:liga"
 					type: "structure"
-				}
-				{
-					advancement: "rctmod:trainers/defeat_elite_four_kanto"
-					criterion: ""
-					id: "08E8003113DA4D3A"
-					type: "advancement"
 				}
 			]
 			x: 18.0d
@@ -470,7 +464,7 @@
 			size: 2.0d
 			tasks: [
 				{
-					advancement: "rctmod:trainers/defeat_champion_terry"
+					advancement: "safari:badges/champion"
 					criterion: ""
 					id: "0DB1BBD536D0DB45"
 					type: "advancement"
@@ -478,35 +472,6 @@
 			]
 			x: 20.0d
 			y: 0.0d
-		}
-		{
-			dependencies: [
-				"1BEF76B48096B565"
-			]
-			id: "622256BF15283A74"
-			optional: true
-			rewards: [
-				{
-					id: "184B6A3D008BA7F6"
-					type: "xp"
-					xp: 300
-				}
-			]
-			tasks: [
-				{
-					id: "2C5EE99B7714F849"
-					structure: "rgs:blackthorn_gym"
-					type: "structure"
-				}
-				{
-					advancement: "rctmod:trainers/defeat_leader_clair"
-					criterion: ""
-					id: "49C47733EAA82D34"
-					type: "advancement"
-				}
-			]
-			x: 14.0d
-			y: 3.0d
 		}
 		{
 			dependencies: [

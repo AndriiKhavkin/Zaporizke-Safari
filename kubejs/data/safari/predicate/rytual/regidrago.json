@@ -1,0 +1,6 @@
+{
+ "condition": "minecraft:location_check",
+ "predicate": {
+  "structures": "cobblemon:ruins/toppled_pillars_ruins"
+ }
+}

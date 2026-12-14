@@ -1,0 +1,9 @@
+version:3955
+lang:uk_ua
+key_key.cobblemon.throwpartypokemon:key.keyboard.r
+key_key.cobblemon.summary:key.keyboard.m
+key_key.cobblemon.hideparty:key.keyboard.h
+key_key.cobblemon.upshiftparty:key.keyboard.up
+key_key.cobblemon.downshiftparty:key.keyboard.down
+key_key.cobblemon.ridingfreelook:key.keyboard.g
+key_iris.keybind.reload:key.keyboard.unknown

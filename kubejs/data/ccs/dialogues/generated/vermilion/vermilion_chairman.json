@@ -1,0 +1,274 @@
+{
+  "initializationAction": [
+    "v.reward_type='item';",
+    "v.reward='cobblemon:rare_candy';",
+    "t.reward_landing = q.run_script('ccs:reward__landing');",
+    "t.next_page = t.reward_landing == 'reward_give' ? 'line_1' : t.reward_landing;",
+    "q.dialogue.set_page(t.next_page)"
+  ],
+  "speakers": {
+    "npc": {
+      "name": {
+        "type": "expression",
+        "expression": "q.npc.name"
+      },
+      "face": "q.npc.face();"
+    }
+  },
+  "pages": [
+    {
+      "id": "line_1",
+      "speaker": "npc",
+      "lines": [
+        "Я голова фан-клубу покемонів."
+      ],
+      "input": [
+        "q.dialogue.set_page('line_2');"
+      ]
+    },
+    {
+      "id": "line_2",
+      "speaker": "npc",
+      "lines": [
+        "Я виростив понад 150 покемонів."
+      ],
+      "input": [
+        "q.dialogue.set_page('line_3');"
+      ]
+    },
+    {
+      "id": "line_3",
+      "speaker": "npc",
+      "lines": [
+        "Я дуже перебірливий щодо покемонів."
+      ],
+      "input": [
+        "q.dialogue.set_page('line_4');"
+      ]
+    },
+    {
+      "id": "line_4",
+      "speaker": "npc",
+      "lines": [
+        "Ти прийшов послухати про моїх покемонів?"
+      ],
+      "input": [
+        "q.dialogue.set_page('line_5');"
+      ]
+    },
+    {
+      "id": "line_5",
+      "speaker": "npc",
+      "lines": [
+        "Чудово!"
+      ],
+      "input": [
+        "q.dialogue.set_page('line_6');"
+      ]
+    },
+    {
+      "id": "line_6",
+      "speaker": "npc",
+      "lines": [
+        "Тоді слухай!"
+      ],
+      "input": [
+        "q.dialogue.set_page('line_7');"
+      ]
+    },
+    {
+      "id": "line_7",
+      "speaker": "npc",
+      "lines": [
+        "Отже... мій улюблений Рапідаш..."
+      ],
+      "input": [
+        "q.dialogue.set_page('line_8');"
+      ]
+    },
+    {
+      "id": "line_8",
+      "speaker": "npc",
+      "lines": [
+        "Він... милий... чарівний..."
+      ],
+      "input": [
+        "q.dialogue.set_page('line_9');"
+      ]
+    },
+    {
+      "id": "line_9",
+      "speaker": "npc",
+      "lines": [
+        "Розумний... нестерпно..."
+      ],
+      "input": [
+        "q.dialogue.set_page('line_10');"
+      ]
+    },
+    {
+      "id": "line_10",
+      "speaker": "npc",
+      "lines": [
+        "А ще... дивовижний... ох..."
+      ],
+      "input": [
+        "q.dialogue.set_page('line_11');"
+      ]
+    },
+    {
+      "id": "line_11",
+      "speaker": "npc",
+      "lines": [
+        "Думаєш?..."
+      ],
+      "input": [
+        "q.dialogue.set_page('line_12');"
+      ]
+    },
+    {
+      "id": "line_12",
+      "speaker": "npc",
+      "lines": [
+        "Занадто... дикий..."
+      ],
+      "input": [
+        "q.dialogue.set_page('line_13');"
+      ]
+    },
+    {
+      "id": "line_13",
+      "speaker": "npc",
+      "lines": [
+        "Гарний... лагідний..."
+      ],
+      "input": [
+        "q.dialogue.set_page('line_14');"
+      ]
+    },
+    {
+      "id": "line_14",
+      "speaker": "npc",
+      "lines": [
+        "Обожнюю!"
+      ],
+      "input": [
+        "q.dialogue.set_page('line_15');"
+      ]
+    },
+    {
+      "id": "line_15",
+      "speaker": "npc",
+      "lines": [
+        "Обіймаю його... коли..."
+      ],
+      "input": [
+        "q.dialogue.set_page('line_16');"
+      ]
+    },
+    {
+      "id": "line_16",
+      "speaker": "npc",
+      "lines": [
+        "Спить... теплий і м'якенький..."
+      ],
+      "input": [
+        "q.dialogue.set_page('line_17');"
+      ]
+    },
+    {
+      "id": "line_17",
+      "speaker": "npc",
+      "lines": [
+        "Ох, і ще..."
+      ],
+      "input": [
+        "q.dialogue.set_page('line_18');"
+      ]
+    },
+    {
+      "id": "line_18",
+      "speaker": "npc",
+      "lines": [
+        "Неймовірний..."
+      ],
+      "input": [
+        "q.dialogue.set_page('line_19');"
+      ]
+    },
+    {
+      "id": "line_19",
+      "speaker": "npc",
+      "lines": [
+        "Чарівний... просто божественний..."
+      ],
+      "input": [
+        "q.dialogue.set_page('line_20');"
+      ]
+    },
+    {
+      "id": "line_20",
+      "speaker": "npc",
+      "lines": [
+        "Ой!"
+      ],
+      "input": [
+        "q.dialogue.set_page('line_21');"
+      ]
+    },
+    {
+      "id": "line_21",
+      "speaker": "npc",
+      "lines": [
+        "Глянь, котра година!"
+      ],
+      "input": [
+        "q.dialogue.set_page('line_22');"
+      ]
+    },
+    {
+      "id": "line_22",
+      "speaker": "npc",
+      "lines": [
+        "Я тебе задовго затримав!"
+      ],
+      "input": [
+        "q.dialogue.set_page('reward_give');"
+      ]
+    },
+    {
+      "id": "reward_give",
+      "speaker": "npc",
+      "lines": [
+        "Дякую, що вислухав. Хочу, щоб це було в тебе!"
+      ],
+      "input": [
+        "q.run_script('ccs:give_reward');",
+        "q.dialogue.set_page('reward_gave');"
+      ]
+    },
+    {
+      "id": "reward_gave",
+      "speaker": "npc",
+      "lines": [
+        "Це рідкісна цукерка, що робить покемонів сильнішими. Я волію гартувати своїх у боях, тож бери."
+      ],
+      "input": [
+        "q.dialogue.close();"
+      ]
+    },
+    {
+      "id": "bye",
+      "speaker": "npc",
+      "lines": [],
+      "input": {
+        "type": "auto-continue",
+        "delay": 0.01,
+        "allowSkip": false,
+        "action": [
+          "q.dialogue.close();"
+        ]
+      }
+    }
+  ]
+}

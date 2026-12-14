@@ -1,0 +1,257 @@
+{
+  "initializationAction": [
+    "q.npc.data.trainer_id='rocket_archer';",
+    "q.npc.data.min_level=70;",
+    "q.npc.data.advancement='ccs:kanto/cerulean/ariana_archer';",
+    "t.next_page = q.run_script('ccs:battle__landing');",
+    "q.dialogue.set_page(t.next_page);"
+  ],
+  "speakers": {
+    "npc": {
+      "name": "Аріана",
+      "face": {
+        "type": "artificial",
+        "modelType": "npc",
+        "identifier": "ccs:rocket/ariana",
+        "isLeftSide": false,
+        "aspects": []
+      }
+    },
+    "npc2": {
+      "name": "Арчер",
+      "face": {
+        "type": "artificial",
+        "modelType": "npc",
+        "identifier": "ccs:rocket/archer",
+        "aspects": []
+      }
+    }
+  },
+  "pages": [
+    {
+      "id": "line_0",
+      "speaker": "npc",
+      "lines": [],
+      "input": {
+        "type": "auto-continue",
+        "delay": 0.01,
+        "allowSkip": false,
+        "action": [
+          "t.next_page = q.run_script('ccs:battle__landing');",
+          "q.dialogue.set_page(t.next_page);"
+        ]
+      }
+    },
+    {
+      "id": "line_1",
+      "speaker": "npc",
+      "lines": [
+        "Знаєш що... Давай без брехні."
+      ],
+      "input": [
+        "q.dialogue.set_page('2');"
+      ]
+    },
+    {
+      "id": "2",
+      "speaker": "npc",
+      "lines": [
+        "Ми й самі не знаємо, що задумав бос."
+      ],
+      "input": [
+        "q.dialogue.set_page('3');"
+      ]
+    },
+    {
+      "id": "3",
+      "speaker": "npc2",
+      "lines": [
+        "Після останньої поразки від тебе..."
+      ],
+      "input": [
+        "q.dialogue.set_page('4');"
+      ]
+    },
+    {
+      "id": "4",
+      "speaker": "npc2",
+      "lines": [
+        "Він точно з глузду з'їхав."
+      ],
+      "input": [
+        "q.dialogue.set_page('5');"
+      ]
+    },
+    {
+      "id": "5",
+      "speaker": "npc",
+      "lines": [
+        "Хай там як..."
+      ],
+      "input": [
+        "q.dialogue.set_page('6');"
+      ]
+    },
+    {
+      "id": "6",
+      "speaker": "npc",
+      "lines": [
+        "Він ніколи нам багато не розповідав..."
+      ],
+      "input": [
+        "q.dialogue.set_page('7');"
+      ]
+    },
+    {
+      "id": "7",
+      "speaker": "npc",
+      "lines": [
+        "Тож ми самі не знаємо, що це за операція..."
+      ],
+      "input": [
+        "q.dialogue.set_page('8');"
+      ]
+    },
+    {
+      "id": "8",
+      "speaker": "npc2",
+      "lines": [
+        "Але наказ є наказ."
+      ],
+      "input": [
+        "q.dialogue.set_page('9');"
+      ]
+    },
+    {
+      "id": "9",
+      "speaker": "npc2",
+      "lines": [
+        "Ми віддані босу. Може, навіть занадто."
+      ],
+      "input": [
+        "q.dialogue.set_page('battle');"
+      ]
+    },
+    {
+      "id": "battle",
+      "speaker": "npc2",
+      "lines": [
+        "До нього ти не пройдеш."
+      ],
+      "input": [
+        "q.npc.data.battle_back_to_back=1;",
+        "q.dialogue.close();",
+        "q.run_command('/execute at @e[type=marker,tag=rocket_archer,limit=1,sort=nearest] run tp ' + q.player.username() + ' ~ ~ ~ facing entity ' + q.npc.uuid() );",
+        "q.run_script('ccs:battle__start');"
+      ]
+    },
+    {
+      "id": "battle_2",
+      "speaker": "npc",
+      "lines": [
+        "Ну, понеслася."
+      ],
+      "input": [
+        "q.npc.data.battle_back_to_back=0;",
+        "q.npc.data.advancement='ccs:kanto/cerulean/ariana_archer';",
+        "q.npc.data.trainer_id='rocket_ariana';",
+        "q.dialogue.close();",
+        "q.run_command('/execute at @e[type=marker,tag=rocket_archer,limit=1,sort=nearest] run tp ' + q.player.username() + ' ~ ~ ~ facing entity ' + q.npc.uuid() );",
+        "q.run_script('ccs:battle__start');"
+      ]
+    },
+    {
+      "id": "win",
+      "speaker": "npc",
+      "lines": [
+        "Здається, ти найсильніший тренер, з яким я бився."
+      ],
+      "escapeAction": "q.dialogue.input();",
+      "input": [
+        "q.dialogue.set_page('10');"
+      ]
+    },
+    {
+      "id": "10",
+      "speaker": "npc",
+      "lines": [
+        "Може, хоч ти втовкмачиш босу трохи розуму..."
+      ],
+      "input": [
+        "t.next_page = q.run_script('ccs:battle__landing_win');",
+        "q.dialogue.set_page('11');"
+      ]
+    },
+    {
+      "id": "11",
+      "speaker": "npc",
+      "lines": [
+        "Було б добре, якби він нам довіряв, але мене він не слухає."
+      ],
+      "input": [
+        "q.dialogue.set_page('12');"
+      ]
+    },
+    {
+      "id": "12",
+      "speaker": "npc2",
+      "lines": [
+        "Мене теж. Але ми все одно за нього переживаємо."
+      ],
+      "input": [
+        "q.dialogue.set_page('13');"
+      ]
+    },
+    {
+      "id": "13",
+      "speaker": "npc2",
+      "lines": [
+        "Вибач за всі ці клопоти."
+      ],
+      "input": [
+        "q.dialogue.set_page('14');"
+      ]
+    },
+    {
+      "id": "14",
+      "speaker": "npc",
+      "lines": [
+        "Я б теж вибачився, але ми для тебе завжди були легкою здобиччю..."
+      ],
+      "input": [
+        "q.dialogue.set_page('15');"
+      ]
+    },
+    {
+      "id": "15",
+      "speaker": "npc",
+      "lines": [
+        "Якщо він робить те, що я думаю, тобі може непереливки..."
+      ],
+      "input": [
+        "q.dialogue.set_page('won');"
+      ]
+    },
+    {
+      "id": "won",
+      "speaker": "npc",
+      "lines": [
+        "Але ми віримо в тебе. Будь ласка, зупини нашого боса..."
+      ],
+      "input": [
+        "q.dialogue.close();"
+      ]
+    },
+    {
+      "id": "bye",
+      "speaker": "npc",
+      "lines": [],
+      "input": {
+        "type": "auto-continue",
+        "delay": 0.01,
+        "allowSkip": false,
+        "action": "q.dialogue.close();"
+      }
+    }
+  ]
+}

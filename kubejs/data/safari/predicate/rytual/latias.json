@@ -1,0 +1,19 @@
+{
+ "condition": "minecraft:all_of",
+ "terms": [
+  {
+   "condition": "minecraft:location_check",
+   "predicate": {
+    "biomes": "#minecraft:is_beach"
+   }
+  },
+  {
+   "condition": "minecraft:time_check",
+   "value": {
+    "min": 11500,
+    "max": 13500
+   },
+   "period": 24000
+  }
+ ]
+}

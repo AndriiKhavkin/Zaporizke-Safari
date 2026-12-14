@@ -64,9 +64,14 @@ function safariSpinning(block) {
   }
   return false
 }
+// Обертання потрібне лише машинам, які поставив гравець. Згенеровані (покецентри, медпункти, курені) працюють самі.
+function safariMachineKey(block) { return 'safari_m_' + String(block.dimension) + '|' + block.x + ',' + block.y + ',' + block.z }
 Object.keys(SAFARI_POWERED).forEach(id => {
+  BlockEvents.placed(id, event => { event.block.level.server.persistentData.putBoolean(safariMachineKey(event.block), true) })
+  BlockEvents.broken(id, event => { event.block.level.server.persistentData.remove(safariMachineKey(event.block)) })
   BlockEvents.rightClicked(id, event => {
     if (String(event.hand) != 'MAIN_HAND') return
+    if (!event.block.level.server.persistentData.getBoolean(safariMachineKey(event.block))) return
     if (safariSpinning(event.block)) return
     event.player.setStatusMessage(Text.of('§c⚙ ' + SAFARI_POWERED[id] + ' без струму: §7постав впритул вал або шестерню Create, що крутиться'))
     event.cancel()

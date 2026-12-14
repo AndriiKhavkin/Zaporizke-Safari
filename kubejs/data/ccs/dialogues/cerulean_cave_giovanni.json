@@ -1,0 +1,486 @@
+{
+  "initializationAction": [
+    "q.npc.data.advancement='ccs:kanto/cerulean/giovanni';",
+    "q.npc.data.trainer_id='rocket_giovanni';",
+    "q.npc.data.min_level=70;",
+    "q.npc.data.battle_type = 'doubles';",
+    "t.next_page = q.run_script('ccs:battle__landing');",
+    "q.dialogue.set_page(t.next_page);"
+  ],
+  "speakers": {
+    "npc": {
+      "name": {
+        "type": "expression",
+        "expression": "q.npc.name"
+      },
+      "face": "q.npc.face();"
+    },
+    "npc2": {
+      "name": "Арчер",
+      "face": {
+        "type": "artificial",
+        "modelType": "npc",
+        "identifier": "ccs:rocket/archer",
+        "isLeftSide": false,
+        "aspects": []
+      }
+    },
+    "npc3": {
+      "name": "Аріана",
+      "face": {
+        "type": "artificial",
+        "modelType": "npc",
+        "identifier": "ccs:rocket/ariana",
+        "isLeftSide": true,
+        "aspects": []
+      }
+    },
+    "npc4": {
+      "name": "Мьюту",
+      "face": {
+        "type": "artificial",
+        "modelType": "npc",
+        "identifier": "cobblemon:mewtwo",
+        "isLeftSide": false,
+        "aspects": []
+      }
+    }
+  },
+  "pages": [
+    {
+      "id": "line_1",
+      "speaker": "npc",
+      "lines": [
+        "Бачу, ти знову прийшов мене зупинити."
+      ],
+      "input": [
+        "q.dialogue.set_page('2');"
+      ]
+    },
+    {
+      "id": "2",
+      "speaker": "npc",
+      "lines": [
+        "На жаль, цього разу героєм тобі не бути."
+      ],
+      "input": [
+        "q.dialogue.set_page('3');"
+      ]
+    },
+    {
+      "id": "3",
+      "speaker": "npc",
+      "lines": [
+        "Ти запізнився."
+      ],
+      "input": [
+        "q.dialogue.set_page('4');"
+      ]
+    },
+    {
+      "id": "4",
+      "speaker": "npc",
+      "lines": [
+        "Мьюту! Ти мій!"
+      ],
+      "input": [
+        "q.dialogue.set_page('5');"
+      ]
+    },
+    {
+      "id": "5",
+      "speaker": "npc",
+      "lines": [
+        "Майстер-бол, вперед!"
+      ],
+      "input": [
+        "q.dialogue.set_page('6');"
+      ]
+    },
+    {
+      "id": "6",
+      "speaker": "npc4",
+      "lines": [
+        "Мю!"
+      ],
+      "input": [
+        "q.dialogue.set_page('7');"
+      ]
+    },
+    {
+      "id": "7",
+      "speaker": "npc",
+      "lines": [
+        "Ага! Майстер-бол моїх науковців працює! Тепер я практично непереможний!"
+      ],
+      "input": [
+        "q.dialogue.set_page('8');"
+      ]
+    },
+    {
+      "id": "8",
+      "speaker": "npc",
+      "lines": [
+        "Ти ще смієш мене зупиняти, знаючи, що в мене Мьюту?"
+      ],
+      "input": [
+        "q.dialogue.set_page('battle');"
+      ]
+    },
+    {
+      "id": "battle",
+      "speaker": "npc",
+      "lines": [
+        "Що ж, честь буде моя, нахабне дитя!"
+      ],
+      "input": [
+        "q.dialogue.close();",
+        "q.run_command('/execute at @e[type=marker,tag=rocket_giovanni,limit=1,sort=nearest] run tp ' + q.player.username() + ' ~ ~ ~ facing entity ' + q.npc.uuid() );",
+        "q.run_script('ccs:battle__start');"
+      ]
+    },
+    {
+      "id": "win",
+      "speaker": "npc",
+      "lines": [
+        "Навіть із Мега-Мьюту я впав від твоєї руки..."
+      ],
+      "escapeAction": "q.dialogue.input();",
+      "input": [
+        "t.next_page = q.run_script('ccs:battle__landing_win');",
+        "q.dialogue.set_page('9');"
+      ]
+    },
+    {
+      "id": "9",
+      "speaker": "npc",
+      "lines": [
+        "Це справді впокорює."
+      ],
+      "input": [
+        "q.dialogue.set_page('10');"
+      ]
+    },
+    {
+      "id": "10",
+      "speaker": "npc",
+      "lines": [
+        "Мій план світового панування — лише мрія..."
+      ],
+      "input": [
+        "q.dialogue.set_page('11');"
+      ]
+    },
+    {
+      "id": "11",
+      "speaker": "npc",
+      "lines": [
+        "Я відкинув заради цього сім'ю..."
+      ],
+      "input": [
+        "q.dialogue.set_page('12');"
+      ]
+    },
+    {
+      "id": "12",
+      "speaker": "npc",
+      "lines": [
+        "Покинув дружину, навіть рідного сина..."
+      ],
+      "input": [
+        "q.dialogue.set_page('13');"
+      ]
+    },
+    {
+      "id": "13",
+      "speaker": "npc",
+      "lines": [
+        "Навіть після поразки в «Сільф» я не міг відмовитися від свого плану."
+      ],
+      "input": [
+        "q.dialogue.set_page('14');"
+      ]
+    },
+    {
+      "id": "14",
+      "speaker": "npc",
+      "lines": [
+        "Визнаю, я став жертвою ефекту невідшкодовних витрат..."
+      ],
+      "input": [
+        "q.dialogue.set_page('15');"
+      ]
+    },
+    {
+      "id": "15",
+      "speaker": "npc",
+      "lines": [
+        "Але ж я віддав заради цього геть усе..."
+      ],
+      "input": [
+        "q.dialogue.set_page('16');"
+      ]
+    },
+    {
+      "id": "16",
+      "speaker": "npc3",
+      "lines": [
+        "Босе!"
+      ],
+      "input": [
+        "q.dialogue.set_page('17');"
+      ]
+    },
+    {
+      "id": "17",
+      "speaker": "npc",
+      "lines": [
+        "Що... Арчер, Аріана?"
+      ],
+      "input": [
+        "q.dialogue.set_page('18');"
+      ]
+    },
+    {
+      "id": "18",
+      "speaker": "npc2",
+      "lines": [
+        "Не все, пане."
+      ],
+      "input": [
+        "q.dialogue.set_page('19');"
+      ]
+    },
+    {
+      "id": "19",
+      "speaker": "npc3",
+      "lines": [
+        "У вас є ми!"
+      ],
+      "input": [
+        "q.dialogue.set_page('20');"
+      ]
+    },
+    {
+      "id": "20",
+      "speaker": "npc2",
+      "lines": [
+        "Будь ласка, пане, повірте в нас!"
+      ],
+      "input": [
+        "q.dialogue.set_page('21');"
+      ]
+    },
+    {
+      "id": "21",
+      "speaker": "npc3",
+      "lines": [
+        "Ми були з вами і в радості, і в біді..."
+      ],
+      "input": [
+        "q.dialogue.set_page('22');"
+      ]
+    },
+    {
+      "id": "22",
+      "speaker": "npc2",
+      "lines": [
+        "Босе, ви могли б хоч трохи на нас покластися..."
+      ],
+      "input": [
+        "q.dialogue.set_page('23');"
+      ]
+    },
+    {
+      "id": "23",
+      "speaker": "npc3",
+      "lines": [
+        "Невже ви сумніваєтеся в нашій вірності?"
+      ],
+      "input": [
+        "q.dialogue.set_page('24');"
+      ]
+    },
+    {
+      "id": "24",
+      "speaker": "npc3",
+      "lines": [
+        "Відтоді, як ви підібрали нас, бездомних дітлахів..."
+      ],
+      "input": [
+        "q.dialogue.set_page('25');"
+      ]
+    },
+    {
+      "id": "25",
+      "speaker": "npc3",
+      "lines": [
+        "Ви для нас справді сім'я!"
+      ],
+      "input": [
+        "q.dialogue.set_page('26');"
+      ]
+    },
+    {
+      "id": "26",
+      "speaker": "npc2",
+      "lines": [
+        "Більше, ніж просто бос!"
+      ],
+      "input": [
+        "q.dialogue.set_page('27');"
+      ]
+    },
+    {
+      "id": "27",
+      "speaker": "npc2",
+      "lines": [
+        "Хоч ми й не з усім згодні, ми будемо з вами за будь-що."
+      ],
+      "input": [
+        "q.dialogue.set_page('28');"
+      ]
+    },
+    {
+      "id": "28",
+      "speaker": "npc",
+      "lines": [
+        "Ви двоє..."
+      ],
+      "input": [
+        "q.dialogue.set_page('29');"
+      ]
+    },
+    {
+      "id": "29",
+      "speaker": "npc",
+      "lines": [
+        "Пробачте..."
+      ],
+      "input": [
+        "q.dialogue.set_page('30');"
+      ]
+    },
+    {
+      "id": "30",
+      "speaker": "npc",
+      "lines": [
+        "Мої грубі амбіції засліпили мене..."
+      ],
+      "input": [
+        "q.dialogue.set_page('31');"
+      ]
+    },
+    {
+      "id": "31",
+      "speaker": "npc",
+      "lines": [
+        "Ви для мене більше, ніж сім'я. Ми мал-"
+      ],
+      "input": [
+        "q.dialogue.set_page('32');"
+      ]
+    },
+    {
+      "id": "32",
+      "speaker": "npc",
+      "lines": [
+        "Що?! Мьюту вирвався з мого майстер-болу!"
+      ],
+      "input": [
+        "q.dialogue.set_page('33');"
+      ]
+    },
+    {
+      "id": "33",
+      "speaker": "npc4",
+      "lines": [
+        "Мю!"
+      ],
+      "input": [
+        "q.dialogue.set_page('34');"
+      ]
+    },
+    {
+      "id": "34",
+      "speaker": "npc",
+      "lines": [
+        "Може, мій майстер-бол був бракований..."
+      ],
+      "input": [
+        "q.dialogue.set_page('35');"
+      ]
+    },
+    {
+      "id": "35",
+      "speaker": "npc",
+      "lines": [
+        "Але головне — Мьюту визнав мене негідним..."
+      ],
+      "input": [
+        "q.dialogue.set_page('36');"
+      ]
+    },
+    {
+      "id": "36",
+      "speaker": "npc",
+      "lines": [
+        "Час усе змінити."
+      ],
+      "input": [
+        "q.dialogue.set_page('37');"
+      ]
+    },
+    {
+      "id": "37",
+      "speaker": "npc",
+      "lines": [
+        "З силою моїх вірних адміністраторів ми точно зможемо чесно заробляти на життя."
+      ],
+      "input": [
+        "q.dialogue.set_page('38');"
+      ]
+    },
+    {
+      "id": "38",
+      "speaker": "npc",
+      "lines": [
+        "Не знаю, чи син мені колись пробачить..."
+      ],
+      "input": [
+        "q.dialogue.set_page('39');"
+      ]
+    },
+    {
+      "id": "39",
+      "speaker": "npc",
+      "lines": [
+        "Але почати чесне життя ніколи не пізно."
+      ],
+      "input": [
+        "q.dialogue.close();"
+      ]
+    },
+    {
+      "id": "won",
+      "speaker": "npc",
+      "lines": [
+        "Арчере, Аріано... Я вам обом завдячую. За новий початок!"
+      ],
+      "input": [
+        "q.dialogue.close();"
+      ]
+    },
+    {
+      "id": "bye",
+      "speaker": "npc",
+      "lines": [],
+      "input": {
+        "type": "auto-continue",
+        "delay": 0.01,
+        "allowSkip": false,
+        "action": "q.dialogue.close();"
+      }
+    }
+  ]
+}

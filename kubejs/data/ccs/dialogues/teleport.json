@@ -1,0 +1,26 @@
+{
+  "speakers": {
+    "npc": {
+      "name": {
+        "type": "expression",
+        "expression": "q.npc.name"
+      },
+      "face": "q.npc.face();"
+    }
+  },
+  "pages": [
+    {
+      "id": "page_1",
+      "speaker": "npc",
+      "lines": [
+        "Абра!"
+      ],
+      "input": {
+        "type": "auto-continue",
+        "delay": 1,
+        "allowSkip": true,
+        "action": "t.y = q.npc.y() + q.npc.config.offset_y; q.player.play_sound_on_server('minecraft:entity.player.teleport','blocks'); q.run_command('tp ' + q.player.username() + ' ' + q.npc.x() + ' ' + t.y + ' ' + q.npc.z()); q.dialogue.close();"
+      }
+    }
+  ]
+}

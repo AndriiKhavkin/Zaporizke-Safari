@@ -1,0 +1,10 @@
+{
+ "condition": "minecraft:location_check",
+ "predicate": {
+  "biomes": [
+   "minecraft:snowy_taiga",
+   "minecraft:grove",
+   "minecraft:snowy_plains"
+  ]
+ }
+}

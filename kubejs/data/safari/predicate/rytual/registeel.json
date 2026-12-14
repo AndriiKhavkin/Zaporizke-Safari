@@ -1,0 +1,6 @@
+{
+ "condition": "minecraft:location_check",
+ "predicate": {
+  "structures": "cobblemon:ruins/submerged_forge_ruins"
+ }
+}

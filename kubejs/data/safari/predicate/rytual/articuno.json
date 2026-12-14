@@ -1,0 +1,15 @@
+{
+ "condition": "minecraft:all_of",
+ "terms": [
+  {
+   "condition": "minecraft:location_check",
+   "predicate": {
+    "structures": "cobblemon:ruins/frozen_altar_ruins"
+   }
+  },
+  {
+   "condition": "minecraft:weather_check",
+   "raining": true
+  }
+ ]
+}

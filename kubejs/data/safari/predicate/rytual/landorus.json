@@ -1,0 +1,19 @@
+{
+ "condition": "minecraft:all_of",
+ "terms": [
+  {
+   "condition": "minecraft:location_check",
+   "predicate": {
+    "biomes": "#minecraft:is_badlands"
+   }
+  },
+  {
+   "condition": "minecraft:time_check",
+   "value": {
+    "min": 23000,
+    "max": 24000
+   },
+   "period": 24000
+  }
+ ]
+}

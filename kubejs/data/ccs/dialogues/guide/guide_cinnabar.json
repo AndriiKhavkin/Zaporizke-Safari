@@ -1,0 +1,103 @@
+{
+  "speakers": {
+    "npc": {
+      "name": {
+        "type": "expression",
+        "expression": "q.npc.name"
+      },
+      "face": "q.npc.face();"
+    },
+    "player": {
+      "face": "q.player.face();",
+      "name": {
+        "type": "expression",
+        "expression": "q.player.username"
+      }
+    }
+  },
+  "pages": [
+    {
+      "id": "welcome_1",
+      "speaker": "npc",
+      "lines": [
+        "Ласкаво просимо до Запоріжжя! Вогняного міста палких бажань!"
+      ],
+      "input": "q.dialogue.set_page('welcome_2');"
+    },
+    {
+      "id": "welcome_2",
+      "speaker": "npc",
+      "lines": [
+        "Про що хочеш дізнатися?"
+      ],
+      "input": {
+        "type": "option",
+        "vertical": true,
+        "options": [
+          {
+            "text": "Курінь",
+            "value": "gym",
+            "action": [
+              "q.dialogue.set_page('gym_1');"
+            ]
+          },
+          {
+            "text": "Лавове печиво",
+            "value": "lava_cookie",
+            "action": [
+              "q.dialogue.set_page('lava_cookie_1');"
+            ]
+          },
+          {
+            "text": "Нічого",
+            "value": "nothing",
+            "action": [
+              "q.dialogue.set_page('quitter');"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "gym_1",
+      "speaker": "npc",
+      "lines": [
+        "Йо! Майбутній чемпіоне! Гарячий Блейн — профі вогняних покемонів."
+      ],
+      "input": "q.dialogue.set_page('gym_2');"
+    },
+    {
+      "id": "gym_2",
+      "speaker": "npc",
+      "lines": [
+        "Остуди його запал водою! І мазі від опіків візьми."
+      ],
+      "input": "q.dialogue.close();"
+    },
+    {
+      "id": "lava_cookie_1",
+      "speaker": "npc",
+      "lines": [
+        "Скуштуй наше знамените лавове печиво — просто у фудтраку!"
+      ],
+      "input": "q.dialogue.set_page('lava_cookie_2');"
+    },
+    {
+      "id": "lava_cookie_2",
+      "speaker": "npc",
+      "lines": [
+        "Спечене на пекучому жарі червоних пустищ!"
+      ],
+      "input": "q.dialogue.close();"
+    },
+    {
+      "id": "quitter",
+      "speaker": "npc",
+      "lines": [
+        "Бувай!"
+      ],
+      "input": "q.dialogue.close();",
+      "escapeAction": "q.dialogue.close();"
+    }
+  ]
+}

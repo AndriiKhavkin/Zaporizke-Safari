@@ -40,6 +40,10 @@
 					dimension: ""
 					form: ""
 					gender: ""
+					icon: {
+						count: 1
+						id: "cobblemon:poke_ball"
+					}
 					id: "331C445F5E71CBEB"
 					max_level: 0
 					min_level: 0
@@ -146,6 +150,10 @@
 					dimension: ""
 					form: ""
 					gender: ""
+					icon: {
+						count: 1
+						id: "cobblemon:poke_ball"
+					}
 					id: "6487135DBBFEC5B6"
 					max_level: 0
 					min_level: 0
@@ -184,6 +192,10 @@
 					dimension: ""
 					form: ""
 					gender: ""
+					icon: {
+						count: 1
+						id: "cobblemon:poke_ball"
+					}
 					id: "40BD76D07694D774"
 					max_level: 0
 					min_level: 0

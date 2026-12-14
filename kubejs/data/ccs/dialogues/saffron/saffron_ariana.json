@@ -1,0 +1,136 @@
+{
+  "initializationAction": [
+    "q.npc.data.min_level=50;",
+    "q.npc.data.advancement='ccs:kanto/saffron/ariana_archer';",
+    "q.npc.data.trainer_id='rocket_ariana_archer';",
+    "q.npc.data.battle_type = 'doubles';",
+    "t.next_page = q.run_script('ccs:battle__landing');",
+    "q.dialogue.set_page(t.next_page);"
+  ],
+  "speakers": {
+    "npc": {
+      "name": {
+        "type": "expression",
+        "expression": "q.npc.name"
+      },
+      "face": "q.npc.face();"
+    },
+    "npc2": {
+      "name": "Арчер",
+      "face": {
+        "type": "artificial",
+        "modelType": "npc",
+        "identifier": "ccs:rocket/archer",
+        "isLeftSide": false,
+        "aspects": []
+      }
+    }
+  },
+  "pages": [
+    {
+      "id": "line_1",
+      "speaker": "npc",
+      "lines": [
+        "Схоже, ми знайшли нашого непроханого гостя."
+      ],
+      "input": [
+        "q.dialogue.set_page('line_2');"
+      ]
+    },
+    {
+      "id": "line_2",
+      "speaker": "npc2",
+      "lines": [
+        "Стривай... Та це ж той шибеник, на якого я натрапив у Кам'янці!"
+      ],
+      "input": [
+        "q.dialogue.set_page('line_3');"
+      ]
+    },
+    {
+      "id": "line_3",
+      "speaker": "npc",
+      "lines": [
+        "Ого, ти програв цьому лузеру?"
+      ],
+      "input": [
+        "q.dialogue.set_page('line_4');"
+      ]
+    },
+    {
+      "id": "line_4",
+      "speaker": "npc2",
+      "lines": [
+        "Тихо, я певен, що мій Майтієна налякав цього шибеника."
+      ],
+      "input": [
+        "q.dialogue.set_page('line_5');"
+      ]
+    },
+    {
+      "id": "line_5",
+      "speaker": "npc",
+      "lines": [
+        "У твого Майтієни навіть «Залякування» нема."
+      ],
+      "input": [
+        "q.dialogue.set_page('line_6');"
+      ]
+    },
+    {
+      "id": "line_6",
+      "speaker": "npc2",
+      "lines": [
+        "Може, ти ЗАМОВКНЕШ, Арі?! У нас тут справи."
+      ],
+      "input": [
+        "q.dialogue.set_page('battle');"
+      ]
+    },
+    {
+      "id": "battle",
+      "speaker": "npc",
+      "lines": [
+        "Гаразд. Вибач, малий, схоже, твоїм розвагам кінець."
+      ],
+      "input": [
+        "q.dialogue.close();",
+        "q.run_command('/execute at @e[type=marker,tag=ariana_archer,limit=1,sort=nearest] run tp ' + q.player.username() + ' ~ ~ ~ facing entity ' + q.npc.uuid() );",
+        "q.run_script('ccs:battle__start');"
+      ]
+    },
+    {
+      "id": "win",
+      "speaker": "npc",
+      "lines": [
+        "Трясця. Ненавиджу цих дітлахів. Я в шоці. Бос цьому не зрадіє."
+      ],
+      "escapeAction": "q.dialogue.input();",
+      "input": [
+        "t.next_page = q.run_script('ccs:battle__landing_win');",
+        "q.dialogue.set_page(t.next_page);"
+      ]
+    },
+    {
+      "id": "won",
+      "speaker": "npc",
+      "lines": [
+        "Молися, щоб ми більше не зустрілися."
+      ],
+      "input": [
+        "q.dialogue.close();"
+      ]
+    },
+    {
+      "id": "bye",
+      "speaker": "npc",
+      "lines": [],
+      "input": {
+        "type": "auto-continue",
+        "delay": 0.01,
+        "allowSkip": false,
+        "action": "q.dialogue.close();"
+      }
+    }
+  ]
+}

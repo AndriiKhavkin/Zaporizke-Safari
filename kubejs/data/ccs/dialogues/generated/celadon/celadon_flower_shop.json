@@ -1,0 +1,72 @@
+{
+  "initializationAction": [
+    "v.bank = '';",
+    "q.dialogue.set_page('shop_1');"
+  ],
+  "speakers": {
+    "npc": {
+      "name": {
+        "type": "expression",
+        "expression": "q.npc.name"
+      },
+      "face": "q.npc.face();"
+    }
+  },
+  "pages": [
+    {
+      "id": "line_1",
+      "speaker": "npc",
+      "lines": [
+        "Добридень! Це київська квіткова крамниця."
+      ],
+      "input": [
+        "q.dialogue.set_page('shop');"
+      ]
+    },
+    {
+      "id": "shop_1",
+      "speaker": "npc",
+      "lines": [
+        "Несемо квіти в усі куточки світу!"
+      ],
+      "input": {
+        "type": "option",
+        "vertical": true,
+        "options": [
+          {
+            "text": "Купити",
+            "value": "buy",
+            "action": [
+              "q.run_command('/execute as ' + q.player.username() + ' run cobblemerchant open shop ccs:celadon/flower');"
+            ]
+          },
+          {
+            "text": "Продати",
+            "value": "sell",
+            "isVisible": "!q.is_blank(v.bank)",
+            "action": [
+              "q.run_command('/execute as ' + q.player.username() + ' run cobblemerchant open bank ccs:');"
+            ]
+          },
+          {
+            "text": "Бувай!",
+            "value": "bye",
+            "action": [
+              "q.dialogue.set_page('bye');"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "bye",
+      "speaker": "npc",
+      "lines": [
+        "Заходьте ще!"
+      ],
+      "input": [
+        "q.dialogue.close();"
+      ]
+    }
+  ]
+}

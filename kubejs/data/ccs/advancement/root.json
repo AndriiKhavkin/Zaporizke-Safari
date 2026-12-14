@@ -1,0 +1,30 @@
+{
+  "criteria": {
+    "picked_starter": {
+      "trigger": "cobblemon:pick_starter"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "show_toast": true,
+    "hidden": false,
+    "icon": {
+      "id": "cobblemon:red_plaque"
+    },
+    "title": {
+      "text": "Міста й споруди"
+    },
+    "description": {
+      "text": "На тебе чекає світ мрій і пригод!"
+    },
+    "background": "minecraft:textures/gui/advancements/backgrounds/stone.png"
+  },
+  "requirements": [
+    [
+      "picked_starter"
+    ]
+  ],
+  "rewards": {
+    "function": "ccs:open_welcome"
+  }
+}

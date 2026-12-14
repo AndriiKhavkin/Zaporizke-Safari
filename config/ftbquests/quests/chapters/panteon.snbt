@@ -1,0 +1,2369 @@
+{
+	default_hide_dependency_lines: true
+	default_quest_shape: ""
+	filename: "panteon"
+	group: ""
+	hide_quest_until_deps_complete: false
+	icon: {
+		count: 1
+		id: "mythsandlegends:jade_orb"
+	}
+	id: "0F83C01175C8BCFA"
+	order_index: 13
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"66412578FBCEDEF2"
+			]
+			icon: {
+				count: 1
+				id: "minecraft:lightning_rod"
+			}
+			id: "0751B090246C3AB7"
+			rewards: [
+				{
+					id: "6DE5D5BA9B067147"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "7153C15618AF02E6"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"0751B090246C3AB7"
+			]
+			icon: {
+				count: 1
+				id: "mythsandlegends:jade_orb"
+			}
+			id: "5F7D5BCFCE1F2966"
+			rewards: [
+				{
+					id: "4FF0F5A109492ED9"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "71CF086FF6819413"
+					item: {
+						count: 2
+						id: "cobblemon:rare_candy"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					id: "306E5A6C3E1B7630"
+					item: {
+						count: 1
+						id: "mythsandlegends:jade_orb"
+					}
+					type: "item"
+				}
+				{
+					action: "catch"
+					amount: 1L
+					biome: ""
+					dex_progress: ""
+					dimension: ""
+					form: ""
+					gender: ""
+					icon: {
+						count: 1
+						id: "mythsandlegends:jade_orb"
+					}
+					id: "6C5CA1A02C2A8E2F"
+					max_level: 0
+					min_level: 0
+					natures: ""
+					poke_ball_used: ""
+					pokemon: "cobblemon:rayquaza"
+					pokemon_type: ""
+					region: ""
+					shiny: false
+					time_max: 24000L
+					time_min: 0L
+					type: "cobblemon_tasks:cobblemon_task"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"0751B090246C3AB7"
+			]
+			icon: {
+				count: 1
+				id: "minecraft:trident"
+			}
+			id: "7AE9CCEF970541D7"
+			rewards: [
+				{
+					id: "31D3610AD47E960D"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "53540AA087F8A124"
+					item: {
+						count: 2
+						id: "cobblemon:rare_candy"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					id: "19111C86C8222BC9"
+					item: {
+						count: 1
+						id: "minecraft:trident"
+					}
+					type: "item"
+				}
+				{
+					action: "catch"
+					amount: 1L
+					biome: ""
+					dex_progress: ""
+					dimension: ""
+					form: ""
+					gender: ""
+					icon: {
+						count: 1
+						id: "minecraft:trident"
+					}
+					id: "743BFDDBF4556017"
+					max_level: 0
+					min_level: 0
+					natures: ""
+					poke_ball_used: ""
+					pokemon: "cobblemon:zapdos"
+					pokemon_type: ""
+					region: ""
+					shiny: false
+					time_max: 24000L
+					time_min: 0L
+					type: "cobblemon_tasks:cobblemon_task"
+				}
+			]
+			x: 3.6d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"0751B090246C3AB7"
+			]
+			icon: {
+				count: 1
+				id: "mythsandlegends:reveal_glass"
+			}
+			id: "7FC34AD8DF8A4F41"
+			rewards: [
+				{
+					id: "41243795B8B56EF1"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "6F214F9A1EF729C1"
+					item: {
+						count: 2
+						id: "cobblemon:rare_candy"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					id: "3187F1C5B5142949"
+					item: {
+						count: 1
+						id: "mythsandlegends:reveal_glass"
+					}
+					type: "item"
+				}
+				{
+					action: "catch"
+					amount: 1L
+					biome: ""
+					dex_progress: ""
+					dimension: ""
+					form: ""
+					gender: ""
+					icon: {
+						count: 1
+						id: "mythsandlegends:reveal_glass"
+					}
+					id: "6ED07D45D94C60CD"
+					max_level: 0
+					min_level: 0
+					natures: ""
+					poke_ball_used: ""
+					pokemon: "cobblemon:thundurus"
+					pokemon_type: ""
+					region: ""
+					shiny: false
+					time_max: 24000L
+					time_min: 0L
+					type: "cobblemon_tasks:cobblemon_task"
+				}
+			]
+			x: 5.2d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"0751B090246C3AB7"
+			]
+			icon: {
+				count: 1
+				id: "mythsandlegends:reveal_glass"
+			}
+			id: "478224A07B97F492"
+			rewards: [
+				{
+					id: "1385E501D1F6DCCA"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "0EE265E5C1344A06"
+					item: {
+						count: 2
+						id: "cobblemon:rare_candy"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					id: "0F9EDE30FCC0617F"
+					item: {
+						count: 1
+						id: "mythsandlegends:reveal_glass"
+					}
+					type: "item"
+				}
+				{
+					action: "catch"
+					amount: 1L
+					biome: ""
+					dex_progress: ""
+					dimension: ""
+					form: ""
+					gender: ""
+					icon: {
+						count: 1
+						id: "mythsandlegends:reveal_glass"
+					}
+					id: "69C964A489A1A2ED"
+					max_level: 0
+					min_level: 0
+					natures: ""
+					poke_ball_used: ""
+					pokemon: "cobblemon:tornadus"
+					pokemon_type: ""
+					region: ""
+					shiny: false
+					time_max: 24000L
+					time_min: 0L
+					type: "cobblemon_tasks:cobblemon_task"
+				}
+			]
+			x: 6.800000000000001d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"0751B090246C3AB7"
+			]
+			icon: {
+				count: 1
+				id: "mythsandlegends:plasma_tablet"
+			}
+			id: "6CA2775053011AF3"
+			rewards: [
+				{
+					id: "2B0FA17FB8DD1EF9"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "0EEF6D5022EA58EB"
+					item: {
+						count: 2
+						id: "cobblemon:rare_candy"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					id: "76388DF3435E0344"
+					item: {
+						count: 1
+						id: "mythsandlegends:plasma_tablet"
+					}
+					type: "item"
+				}
+				{
+					action: "catch"
+					amount: 1L
+					biome: ""
+					dex_progress: ""
+					dimension: ""
+					form: ""
+					gender: ""
+					icon: {
+						count: 1
+						id: "mythsandlegends:plasma_tablet"
+					}
+					id: "653725B97A058288"
+					max_level: 0
+					min_level: 0
+					natures: ""
+					poke_ball_used: ""
+					pokemon: "cobblemon:regieleki"
+					pokemon_type: ""
+					region: ""
+					shiny: false
+					time_max: 24000L
+					time_min: 0L
+					type: "cobblemon_tasks:cobblemon_task"
+				}
+			]
+			x: 8.4d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"66412578FBCEDEF2"
+			]
+			icon: {
+				count: 1
+				id: "minecraft:blue_ice"
+			}
+			id: "7E2AB079633A61C0"
+			rewards: [
+				{
+					id: "4A1C8C85F46EB619"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "34092F7C452FF77C"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"7E2AB079633A61C0"
+			]
+			icon: {
+				count: 1
+				id: "mythsandlegends:silver_wing"
+			}
+			id: "7A81D83F92EC64F4"
+			rewards: [
+				{
+					id: "2805E48587739A45"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "0DF475E638849EFC"
+					item: {
+						count: 2
+						id: "cobblemon:rare_candy"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					id: "0EE70B2B073609E8"
+					item: {
+						count: 1
+						id: "mythsandlegends:silver_wing"
+					}
+					type: "item"
+				}
+				{
+					action: "catch"
+					amount: 1L
+					biome: ""
+					dex_progress: ""
+					dimension: ""
+					form: ""
+					gender: ""
+					icon: {
+						count: 1
+						id: "mythsandlegends:silver_wing"
+					}
+					id: "431E784A43B4471C"
+					max_level: 0
+					min_level: 0
+					natures: ""
+					poke_ball_used: ""
+					pokemon: "cobblemon:lugia"
+					pokemon_type: ""
+					region: ""
+					shiny: false
+					time_max: 24000L
+					time_min: 0L
+					type: "cobblemon_tasks:cobblemon_task"
+				}
+			]
+			x: 2.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"7E2AB079633A61C0"
+			]
+			icon: {
+				count: 1
+				id: "mythsandlegends:blue_orb"
+			}
+			id: "45B2480BE57F272F"
+			rewards: [
+				{
+					id: "338BE1051A77A755"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "0BABBE11782D8228"
+					item: {
+						count: 2
+						id: "cobblemon:rare_candy"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					id: "124AEBC4F7A5FF50"
+					item: {
+						count: 1
+						id: "mythsandlegends:blue_orb"
+					}
+					type: "item"
+				}
+				{
+					action: "catch"
+					amount: 1L
+					biome: ""
+					dex_progress: ""
+					dimension: ""
+					form: ""
+					gender: ""
+					icon: {
+						count: 1
+						id: "mythsandlegends:blue_orb"
+					}
+					id: "5C4F6032C05D2AD4"
+					max_level: 0
+					min_level: 0
+					natures: ""
+					poke_ball_used: ""
+					pokemon: "cobblemon:kyogre"
+					pokemon_type: ""
+					region: ""
+					shiny: false
+					time_max: 24000L
+					time_min: 0L
+					type: "cobblemon_tasks:cobblemon_task"
+				}
+			]
+			x: 3.6d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"7E2AB079633A61C0"
+			]
+			icon: {
+				count: 1
+				id: "minecraft:blue_ice"
+			}
+			id: "5DE7EC5C1CB9FC54"
+			rewards: [
+				{
+					id: "23449B497BF07B4D"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "4F7225202F440144"
+					item: {
+						count: 2
+						id: "cobblemon:rare_candy"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					id: "0AC059F261C5C2B9"
+					item: {
+						count: 1
+						id: "minecraft:blue_ice"
+					}
+					type: "item"
+				}
+				{
+					action: "catch"
+					amount: 1L
+					biome: ""
+					dex_progress: ""
+					dimension: ""
+					form: ""
+					gender: ""
+					icon: {
+						count: 1
+						id: "minecraft:blue_ice"
+					}
+					id: "34DDDD5959E4283A"
+					max_level: 0
+					min_level: 0
+					natures: ""
+					poke_ball_used: ""
+					pokemon: "cobblemon:articuno"
+					pokemon_type: ""
+					region: ""
+					shiny: false
+					time_max: 24000L
+					time_min: 0L
+					type: "cobblemon_tasks:cobblemon_task"
+				}
+			]
+			x: 5.2d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"7E2AB079633A61C0"
+			]
+			icon: {
+				count: 1
+				id: "mythsandlegends:ice_tablet"
+			}
+			id: "1576DD9FB5316FF5"
+			rewards: [
+				{
+					id: "632F8500692807BE"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "3146E6E49C75831B"
+					item: {
+						count: 2
+						id: "cobblemon:rare_candy"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					id: "20E0082F5258F723"
+					item: {
+						count: 1
+						id: "mythsandlegends:ice_tablet"
+					}
+					type: "item"
+				}
+				{
+					action: "catch"
+					amount: 1L
+					biome: ""
+					dex_progress: ""
+					dimension: ""
+					form: ""
+					gender: ""
+					icon: {
+						count: 1
+						id: "mythsandlegends:ice_tablet"
+					}
+					id: "45B364F1D00F59E7"
+					max_level: 0
+					min_level: 0
+					natures: ""
+					poke_ball_used: ""
+					pokemon: "cobblemon:regice"
+					pokemon_type: ""
+					region: ""
+					shiny: false
+					time_max: 24000L
+					time_min: 0L
+					type: "cobblemon_tasks:cobblemon_task"
+				}
+			]
+			x: 6.800000000000001d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"7E2AB079633A61C0"
+			]
+			icon: {
+				count: 1
+				id: "mythsandlegends:dna_splicer"
+			}
+			id: "27885EE044269EE3"
+			rewards: [
+				{
+					id: "3E278D9037D42798"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "1B00722453F8F5C4"
+					item: {
+						count: 2
+						id: "cobblemon:rare_candy"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					id: "571F18A2DC0B972B"
+					item: {
+						count: 1
+						id: "mythsandlegends:dna_splicer"
+					}
+					type: "item"
+				}
+				{
+					action: "catch"
+					amount: 1L
+					biome: ""
+					dex_progress: ""
+					dimension: ""
+					form: ""
+					gender: ""
+					icon: {
+						count: 1
+						id: "mythsandlegends:dna_splicer"
+					}
+					id: "0EC1EEBD648C6A75"
+					max_level: 0
+					min_level: 0
+					natures: ""
+					poke_ball_used: ""
+					pokemon: "cobblemon:kyurem"
+					pokemon_type: ""
+					region: ""
+					shiny: false
+					time_max: 24000L
+					time_min: 0L
+					type: "cobblemon_tasks:cobblemon_task"
+				}
+			]
+			x: 8.4d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"7E2AB079633A61C0"
+			]
+			icon: {
+				count: 1
+				id: "mythsandlegends:eon_ticket"
+			}
+			id: "7F374CFC4A9E0625"
+			rewards: [
+				{
+					id: "1FEA092DA29F77DD"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "16B67A64ECF46E11"
+					item: {
+						count: 2
+						id: "cobblemon:rare_candy"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					id: "0EAF71030CD7991C"
+					item: {
+						count: 1
+						id: "mythsandlegends:eon_ticket"
+					}
+					type: "item"
+				}
+				{
+					action: "catch"
+					amount: 1L
+					biome: ""
+					dex_progress: ""
+					dimension: ""
+					form: ""
+					gender: ""
+					icon: {
+						count: 1
+						id: "mythsandlegends:eon_ticket"
+					}
+					id: "2EED741D2837A2D8"
+					max_level: 0
+					min_level: 0
+					natures: ""
+					poke_ball_used: ""
+					pokemon: "cobblemon:latias"
+					pokemon_type: ""
+					region: ""
+					shiny: false
+					time_max: 24000L
+					time_min: 0L
+					type: "cobblemon_tasks:cobblemon_task"
+				}
+			]
+			x: 10.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"7E2AB079633A61C0"
+			]
+			icon: {
+				count: 1
+				id: "mythsandlegends:eon_ticket"
+			}
+			id: "0FCEBF5A49C705A4"
+			rewards: [
+				{
+					id: "03B88767FB66E1EC"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "5C6FD9A1951A94EA"
+					item: {
+						count: 2
+						id: "cobblemon:rare_candy"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					id: "701A34E4C294C4CD"
+					item: {
+						count: 1
+						id: "mythsandlegends:eon_ticket"
+					}
+					type: "item"
+				}
+				{
+					action: "catch"
+					amount: 1L
+					biome: ""
+					dex_progress: ""
+					dimension: ""
+					form: ""
+					gender: ""
+					icon: {
+						count: 1
+						id: "mythsandlegends:eon_ticket"
+					}
+					id: "548C8F747DD89DD0"
+					max_level: 0
+					min_level: 0
+					natures: ""
+					poke_ball_used: ""
+					pokemon: "cobblemon:latios"
+					pokemon_type: ""
+					region: ""
+					shiny: false
+					time_max: 24000L
+					time_min: 0L
+					type: "cobblemon_tasks:cobblemon_task"
+				}
+			]
+			x: 11.600000000000001d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"66412578FBCEDEF2"
+			]
+			icon: {
+				count: 1
+				id: "mythsandlegends:ancient_tablet"
+			}
+			id: "017F3A83D0BA1216"
+			rewards: [
+				{
+					id: "6D196E0DE2972883"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "0021173936C4DA0B"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"017F3A83D0BA1216"
+			]
+			icon: {
+				count: 1
+				id: "mythsandlegends:stone_tablet"
+			}
+			id: "53628ECDC6CFCC36"
+			rewards: [
+				{
+					id: "0C9AD3271CDC0913"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "2C88470FB65C4461"
+					item: {
+						count: 2
+						id: "cobblemon:rare_candy"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					id: "57CDF126A60B60AD"
+					item: {
+						count: 1
+						id: "mythsandlegends:stone_tablet"
+					}
+					type: "item"
+				}
+				{
+					action: "catch"
+					amount: 1L
+					biome: ""
+					dex_progress: ""
+					dimension: ""
+					form: ""
+					gender: ""
+					icon: {
+						count: 1
+						id: "mythsandlegends:stone_tablet"
+					}
+					id: "376D1513555485B2"
+					max_level: 0
+					min_level: 0
+					natures: ""
+					poke_ball_used: ""
+					pokemon: "cobblemon:regirock"
+					pokemon_type: ""
+					region: ""
+					shiny: false
+					time_max: 24000L
+					time_min: 0L
+					type: "cobblemon_tasks:cobblemon_task"
+				}
+			]
+			x: 2.0d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"017F3A83D0BA1216"
+			]
+			icon: {
+				count: 1
+				id: "mythsandlegends:steel_tablet"
+			}
+			id: "13874E8DA44BF9B5"
+			rewards: [
+				{
+					id: "1A807AE0D53F5116"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "0611AF6CC60C0CA6"
+					item: {
+						count: 2
+						id: "cobblemon:rare_candy"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					id: "561250C6EE415D1F"
+					item: {
+						count: 1
+						id: "mythsandlegends:steel_tablet"
+					}
+					type: "item"
+				}
+				{
+					action: "catch"
+					amount: 1L
+					biome: ""
+					dex_progress: ""
+					dimension: ""
+					form: ""
+					gender: ""
+					icon: {
+						count: 1
+						id: "mythsandlegends:steel_tablet"
+					}
+					id: "18D7567F880BA507"
+					max_level: 0
+					min_level: 0
+					natures: ""
+					poke_ball_used: ""
+					pokemon: "cobblemon:registeel"
+					pokemon_type: ""
+					region: ""
+					shiny: false
+					time_max: 24000L
+					time_min: 0L
+					type: "cobblemon_tasks:cobblemon_task"
+				}
+			]
+			x: 3.6d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"017F3A83D0BA1216"
+			]
+			icon: {
+				count: 1
+				id: "mythsandlegends:scaly_tablet"
+			}
+			id: "5D6746E69A033E95"
+			rewards: [
+				{
+					id: "32BCF130724A7234"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "0C0EB3EE959E9409"
+					item: {
+						count: 2
+						id: "cobblemon:rare_candy"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					id: "56697E679991E7C7"
+					item: {
+						count: 1
+						id: "mythsandlegends:scaly_tablet"
+					}
+					type: "item"
+				}
+				{
+					action: "catch"
+					amount: 1L
+					biome: ""
+					dex_progress: ""
+					dimension: ""
+					form: ""
+					gender: ""
+					icon: {
+						count: 1
+						id: "mythsandlegends:scaly_tablet"
+					}
+					id: "4ECE23A1803DCD18"
+					max_level: 0
+					min_level: 0
+					natures: ""
+					poke_ball_used: ""
+					pokemon: "cobblemon:regidrago"
+					pokemon_type: ""
+					region: ""
+					shiny: false
+					time_max: 24000L
+					time_min: 0L
+					type: "cobblemon_tasks:cobblemon_task"
+				}
+			]
+			x: 5.2d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"017F3A83D0BA1216"
+				"53628ECDC6CFCC36"
+				"1576DD9FB5316FF5"
+				"13874E8DA44BF9B5"
+			]
+			icon: {
+				count: 1
+				id: "mythsandlegends:ancient_tablet"
+			}
+			id: "3E88755E71F93263"
+			rewards: [
+				{
+					id: "18249B3C9F749485"
+					type: "xp"
+					xp: 800
+				}
+				{
+					id: "698D84AF1798AB8F"
+					item: {
+						count: 2
+						id: "cobblemon:rare_candy"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					id: "777AB51220830B31"
+					item: {
+						count: 1
+						id: "mythsandlegends:ancient_tablet"
+					}
+					type: "item"
+				}
+				{
+					action: "catch"
+					amount: 1L
+					biome: ""
+					dex_progress: ""
+					dimension: ""
+					form: ""
+					gender: ""
+					icon: {
+						count: 1
+						id: "mythsandlegends:ancient_tablet"
+					}
+					id: "5CE5D64841A395CE"
+					max_level: 0
+					min_level: 0
+					natures: ""
+					poke_ball_used: ""
+					pokemon: "cobblemon:regigigas"
+					pokemon_type: ""
+					region: ""
+					shiny: false
+					time_max: 24000L
+					time_min: 0L
+					type: "cobblemon_tasks:cobblemon_task"
+				}
+			]
+			x: 6.800000000000001d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"017F3A83D0BA1216"
+			]
+			icon: {
+				count: 1
+				id: "mythsandlegends:rusted_sword"
+			}
+			id: "3BD663750EF7DC15"
+			rewards: [
+				{
+					id: "5971E32B0AE74D47"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "34A182E3C132DCAE"
+					item: {
+						count: 2
+						id: "cobblemon:rare_candy"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					id: "0EC8BB32B7567E63"
+					item: {
+						count: 1
+						id: "mythsandlegends:rusted_sword"
+					}
+					type: "item"
+				}
+				{
+					action: "catch"
+					amount: 1L
+					biome: ""
+					dex_progress: ""
+					dimension: ""
+					form: ""
+					gender: ""
+					icon: {
+						count: 1
+						id: "mythsandlegends:rusted_sword"
+					}
+					id: "1FBED016CED84123"
+					max_level: 0
+					min_level: 0
+					natures: ""
+					poke_ball_used: ""
+					pokemon: "cobblemon:zacian"
+					pokemon_type: ""
+					region: ""
+					shiny: false
+					time_max: 24000L
+					time_min: 0L
+					type: "cobblemon_tasks:cobblemon_task"
+				}
+			]
+			x: 8.4d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"017F3A83D0BA1216"
+			]
+			icon: {
+				count: 1
+				id: "mythsandlegends:rusted_shield"
+			}
+			id: "1C7CDD36C6634003"
+			rewards: [
+				{
+					id: "12CD8D330462501A"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "27A939EAD6878F44"
+					item: {
+						count: 2
+						id: "cobblemon:rare_candy"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					id: "7FB735C90949F67E"
+					item: {
+						count: 1
+						id: "mythsandlegends:rusted_shield"
+					}
+					type: "item"
+				}
+				{
+					action: "catch"
+					amount: 1L
+					biome: ""
+					dex_progress: ""
+					dimension: ""
+					form: ""
+					gender: ""
+					icon: {
+						count: 1
+						id: "mythsandlegends:rusted_shield"
+					}
+					id: "0B33E4B4E846947F"
+					max_level: 0
+					min_level: 0
+					natures: ""
+					poke_ball_used: ""
+					pokemon: "cobblemon:zamazenta"
+					pokemon_type: ""
+					region: ""
+					shiny: false
+					time_max: 24000L
+					time_min: 0L
+					type: "cobblemon_tasks:cobblemon_task"
+				}
+			]
+			x: 10.0d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"017F3A83D0BA1216"
+			]
+			icon: {
+				count: 1
+				id: "mythsandlegends:kubfus_band"
+			}
+			id: "33B3EB0039D7D06D"
+			rewards: [
+				{
+					id: "53C5A926FC01F3DA"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "61CCC94D6E4813D9"
+					item: {
+						count: 2
+						id: "cobblemon:rare_candy"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					id: "74088AE1D18C86D5"
+					item: {
+						count: 1
+						id: "mythsandlegends:kubfus_band"
+					}
+					type: "item"
+				}
+				{
+					action: "catch"
+					amount: 1L
+					biome: ""
+					dex_progress: ""
+					dimension: ""
+					form: ""
+					gender: ""
+					icon: {
+						count: 1
+						id: "mythsandlegends:kubfus_band"
+					}
+					id: "49E33989CE494093"
+					max_level: 0
+					min_level: 0
+					natures: ""
+					poke_ball_used: ""
+					pokemon: "cobblemon:kubfu"
+					pokemon_type: ""
+					region: ""
+					shiny: false
+					time_max: 24000L
+					time_min: 0L
+					type: "cobblemon_tasks:cobblemon_task"
+				}
+			]
+			x: 11.600000000000001d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"017F3A83D0BA1216"
+			]
+			icon: {
+				count: 1
+				id: "mythsandlegends:reveal_glass"
+			}
+			id: "495B9F6ED14A2BA4"
+			rewards: [
+				{
+					id: "3EB861294D7D6AAD"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "31B9304C24C7D94F"
+					item: {
+						count: 2
+						id: "cobblemon:rare_candy"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					id: "2205CBC80EEF7334"
+					item: {
+						count: 1
+						id: "mythsandlegends:reveal_glass"
+					}
+					type: "item"
+				}
+				{
+					action: "catch"
+					amount: 1L
+					biome: ""
+					dex_progress: ""
+					dimension: ""
+					form: ""
+					gender: ""
+					icon: {
+						count: 1
+						id: "mythsandlegends:reveal_glass"
+					}
+					id: "3D18FA72B2449B9F"
+					max_level: 0
+					min_level: 0
+					natures: ""
+					poke_ball_used: ""
+					pokemon: "cobblemon:landorus"
+					pokemon_type: ""
+					region: ""
+					shiny: false
+					time_max: 24000L
+					time_min: 0L
+					type: "cobblemon_tasks:cobblemon_task"
+				}
+			]
+			x: 13.200000000000001d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"66412578FBCEDEF2"
+			]
+			icon: {
+				count: 1
+				id: "mythsandlegends:sapling_of_life"
+			}
+			id: "1BA44BC26E5F723F"
+			rewards: [
+				{
+					id: "36AC287FF772C946"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "5C8033A696840D89"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 7.5d
+		}
+		{
+			dependencies: [
+				"1BA44BC26E5F723F"
+			]
+			icon: {
+				count: 1
+				id: "mythsandlegends:sapling_of_life"
+			}
+			id: "2A5CC95DCF5F1075"
+			rewards: [
+				{
+					id: "309001D66CAE643D"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "0CC5F6562E41740B"
+					item: {
+						count: 2
+						id: "cobblemon:rare_candy"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					id: "01115D797CEAB163"
+					item: {
+						count: 1
+						id: "mythsandlegends:sapling_of_life"
+					}
+					type: "item"
+				}
+				{
+					action: "catch"
+					amount: 1L
+					biome: ""
+					dex_progress: ""
+					dimension: ""
+					form: ""
+					gender: ""
+					icon: {
+						count: 1
+						id: "mythsandlegends:sapling_of_life"
+					}
+					id: "15B6AE521C363F3A"
+					max_level: 0
+					min_level: 0
+					natures: ""
+					poke_ball_used: ""
+					pokemon: "cobblemon:xerneas"
+					pokemon_type: ""
+					region: ""
+					shiny: false
+					time_max: 24000L
+					time_min: 0L
+					type: "cobblemon_tasks:cobblemon_task"
+				}
+			]
+			x: 2.0d
+			y: 7.5d
+		}
+		{
+			dependencies: [
+				"1BA44BC26E5F723F"
+			]
+			icon: {
+				count: 1
+				id: "mythsandlegends:zarudes_cape"
+			}
+			id: "4E2F0602F504D693"
+			rewards: [
+				{
+					id: "7A01AAFBE393D8F6"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "4151951DC39FBFC0"
+					item: {
+						count: 2
+						id: "cobblemon:rare_candy"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					id: "237F3807450A9776"
+					item: {
+						count: 1
+						id: "mythsandlegends:zarudes_cape"
+					}
+					type: "item"
+				}
+				{
+					action: "catch"
+					amount: 1L
+					biome: ""
+					dex_progress: ""
+					dimension: ""
+					form: ""
+					gender: ""
+					icon: {
+						count: 1
+						id: "mythsandlegends:zarudes_cape"
+					}
+					id: "1F47CD55C78845C5"
+					max_level: 0
+					min_level: 0
+					natures: ""
+					poke_ball_used: ""
+					pokemon: "cobblemon:zarude"
+					pokemon_type: ""
+					region: ""
+					shiny: false
+					time_max: 24000L
+					time_min: 0L
+					type: "cobblemon_tasks:cobblemon_task"
+				}
+			]
+			x: 3.6d
+			y: 7.5d
+		}
+		{
+			dependencies: [
+				"1BA44BC26E5F723F"
+			]
+			icon: {
+				count: 1
+				id: "mythsandlegends:reins_of_unity"
+			}
+			id: "36D7D63DE5CE0E56"
+			rewards: [
+				{
+					id: "7B13B4DFE693E3D2"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "35EE711E1F3ADDB2"
+					item: {
+						count: 2
+						id: "cobblemon:rare_candy"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					id: "0909C8ADD78C22EE"
+					item: {
+						count: 1
+						id: "mythsandlegends:reins_of_unity"
+					}
+					type: "item"
+				}
+				{
+					action: "catch"
+					amount: 1L
+					biome: ""
+					dex_progress: ""
+					dimension: ""
+					form: ""
+					gender: ""
+					icon: {
+						count: 1
+						id: "mythsandlegends:reins_of_unity"
+					}
+					id: "44660DE0C4029D5A"
+					max_level: 0
+					min_level: 0
+					natures: ""
+					poke_ball_used: ""
+					pokemon: "cobblemon:calyrex"
+					pokemon_type: ""
+					region: ""
+					shiny: false
+					time_max: 24000L
+					time_min: 0L
+					type: "cobblemon_tasks:cobblemon_task"
+				}
+			]
+			x: 5.2d
+			y: 7.5d
+		}
+		{
+			dependencies: [
+				"1BA44BC26E5F723F"
+			]
+			icon: {
+				count: 1
+				id: "mythsandlegends:reveal_glass"
+			}
+			id: "2790E2A381DFAEE4"
+			rewards: [
+				{
+					id: "785A15B5306EDE22"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "2B9DDC305CD5468B"
+					item: {
+						count: 2
+						id: "cobblemon:rare_candy"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					id: "247E5650258D76DB"
+					item: {
+						count: 1
+						id: "mythsandlegends:reveal_glass"
+					}
+					type: "item"
+				}
+				{
+					action: "catch"
+					amount: 1L
+					biome: ""
+					dex_progress: ""
+					dimension: ""
+					form: ""
+					gender: ""
+					icon: {
+						count: 1
+						id: "mythsandlegends:reveal_glass"
+					}
+					id: "2EAE606E3D276080"
+					max_level: 0
+					min_level: 0
+					natures: ""
+					poke_ball_used: ""
+					pokemon: "cobblemon:enamorus"
+					pokemon_type: ""
+					region: ""
+					shiny: false
+					time_max: 24000L
+					time_min: 0L
+					type: "cobblemon_tasks:cobblemon_task"
+				}
+			]
+			x: 6.800000000000001d
+			y: 7.5d
+		}
+		{
+			dependencies: [
+				"1BA44BC26E5F723F"
+			]
+			icon: {
+				count: 1
+				id: "mythsandlegends:rainbow_wing"
+			}
+			id: "2D9D3271C803340E"
+			rewards: [
+				{
+					id: "1F12CDE625866BB4"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "3F330756403B16BF"
+					item: {
+						count: 2
+						id: "cobblemon:rare_candy"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					id: "0CC983B8C664AA7F"
+					item: {
+						count: 1
+						id: "mythsandlegends:rainbow_wing"
+					}
+					type: "item"
+				}
+				{
+					action: "catch"
+					amount: 1L
+					biome: ""
+					dex_progress: ""
+					dimension: ""
+					form: ""
+					gender: ""
+					icon: {
+						count: 1
+						id: "mythsandlegends:rainbow_wing"
+					}
+					id: "32A3C8BED9CD837C"
+					max_level: 0
+					min_level: 0
+					natures: ""
+					poke_ball_used: ""
+					pokemon: "cobblemon:hooh"
+					pokemon_type: ""
+					region: ""
+					shiny: false
+					time_max: 24000L
+					time_min: 0L
+					type: "cobblemon_tasks:cobblemon_task"
+				}
+			]
+			x: 8.4d
+			y: 7.5d
+		}
+		{
+			dependencies: [
+				"66412578FBCEDEF2"
+			]
+			icon: {
+				count: 1
+				id: "mythsandlegends:dr_fujis_diary"
+			}
+			id: "1D793B8A3D43819F"
+			rewards: [
+				{
+					id: "1DAF20C829C26C2C"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "71FF30A4EA2A5C0C"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 10.0d
+		}
+		{
+			dependencies: [
+				"1D793B8A3D43819F"
+			]
+			icon: {
+				count: 1
+				id: "mythsandlegends:dr_fujis_diary"
+			}
+			id: "6D17DDFEB0551D10"
+			rewards: [
+				{
+					id: "3C677353CFEAC116"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "680CC3681C418EEF"
+					item: {
+						count: 2
+						id: "cobblemon:rare_candy"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					id: "22D465EFF99AB500"
+					item: {
+						count: 1
+						id: "mythsandlegends:dr_fujis_diary"
+					}
+					type: "item"
+				}
+				{
+					action: "catch"
+					amount: 1L
+					biome: ""
+					dex_progress: ""
+					dimension: ""
+					form: ""
+					gender: ""
+					icon: {
+						count: 1
+						id: "mythsandlegends:dr_fujis_diary"
+					}
+					id: "5419C0B6D20B71DC"
+					max_level: 0
+					min_level: 0
+					natures: ""
+					poke_ball_used: ""
+					pokemon: "cobblemon:mew"
+					pokemon_type: ""
+					region: ""
+					shiny: false
+					time_max: 24000L
+					time_min: 0L
+					type: "cobblemon_tasks:cobblemon_task"
+				}
+			]
+			x: 2.0d
+			y: 10.0d
+		}
+		{
+			dependencies: [
+				"1D793B8A3D43819F"
+				"6D17DDFEB0551D10"
+			]
+			icon: {
+				count: 1
+				id: "safari:zrazok_dnk_mew"
+			}
+			id: "7B9C21EA4AC2C87E"
+			rewards: [
+				{
+					id: "48CEFF31AB58FB14"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "49E1E06CBFEF49ED"
+					item: {
+						count: 2
+						id: "cobblemon:rare_candy"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					id: "125CC662BE4C5819"
+					item: {
+						count: 1
+						id: "safari:zrazok_dnk_mew"
+					}
+					type: "item"
+				}
+				{
+					action: "catch"
+					amount: 1L
+					biome: ""
+					dex_progress: ""
+					dimension: ""
+					form: ""
+					gender: ""
+					icon: {
+						count: 1
+						id: "safari:zrazok_dnk_mew"
+					}
+					id: "3AF1C0A8C13C2904"
+					max_level: 0
+					min_level: 0
+					natures: ""
+					poke_ball_used: ""
+					pokemon: "cobblemon:mewtwo"
+					pokemon_type: ""
+					region: ""
+					shiny: false
+					time_max: 24000L
+					time_min: 0L
+					type: "cobblemon_tasks:cobblemon_task"
+				}
+			]
+			x: 3.6d
+			y: 10.0d
+		}
+		{
+			dependencies: [
+				"1D793B8A3D43819F"
+			]
+			icon: {
+				count: 1
+				id: "mythsandlegends:prismatic_shell"
+			}
+			id: "62097FC438B1901C"
+			rewards: [
+				{
+					id: "4FEC649166DD8F0A"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "3BE91A1B06475CBE"
+					item: {
+						count: 2
+						id: "cobblemon:rare_candy"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					id: "347F192AFA211730"
+					item: {
+						count: 1
+						id: "mythsandlegends:prismatic_shell"
+					}
+					type: "item"
+				}
+				{
+					action: "catch"
+					amount: 1L
+					biome: ""
+					dex_progress: ""
+					dimension: ""
+					form: ""
+					gender: ""
+					icon: {
+						count: 1
+						id: "mythsandlegends:prismatic_shell"
+					}
+					id: "40CE46C79A7A1548"
+					max_level: 0
+					min_level: 0
+					natures: ""
+					poke_ball_used: ""
+					pokemon: "cobblemon:terapagos"
+					pokemon_type: ""
+					region: ""
+					shiny: false
+					time_max: 24000L
+					time_min: 0L
+					type: "cobblemon_tasks:cobblemon_task"
+				}
+			]
+			x: 5.2d
+			y: 10.0d
+		}
+		{
+			dependencies: [
+				"1D793B8A3D43819F"
+			]
+			icon: {
+				count: 1
+				id: "mythsandlegends:zygarde_cube"
+			}
+			id: "64349C5C60608CC2"
+			rewards: [
+				{
+					id: "7DDBBACFB0E3E026"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "403A3E40AB9A8E62"
+					item: {
+						count: 2
+						id: "cobblemon:rare_candy"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					id: "614D178C3F167FC4"
+					item: {
+						count: 1
+						id: "mythsandlegends:zygarde_cube"
+					}
+					type: "item"
+				}
+				{
+					action: "catch"
+					amount: 1L
+					biome: ""
+					dex_progress: ""
+					dimension: ""
+					form: ""
+					gender: ""
+					icon: {
+						count: 1
+						id: "mythsandlegends:zygarde_cube"
+					}
+					id: "62AB200110C0C165"
+					max_level: 0
+					min_level: 0
+					natures: ""
+					poke_ball_used: ""
+					pokemon: "cobblemon:zygarde"
+					pokemon_type: ""
+					region: ""
+					shiny: false
+					time_max: 24000L
+					time_min: 0L
+					type: "cobblemon_tasks:cobblemon_task"
+				}
+			]
+			x: 6.800000000000001d
+			y: 10.0d
+		}
+		{
+			dependencies: [
+				"66412578FBCEDEF2"
+			]
+			icon: {
+				count: 1
+				id: "minecraft:end_crystal"
+			}
+			id: "1C9D51EA208D930B"
+			rewards: [
+				{
+					id: "5BE37B59EC78102E"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "52DF511FE0ED5D5F"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 12.5d
+		}
+		{
+			dependencies: [
+				"1C9D51EA208D930B"
+			]
+			icon: {
+				count: 1
+				id: "mythsandlegends:eternatus_core"
+			}
+			id: "201835D852E653E2"
+			rewards: [
+				{
+					id: "67F74A67ADDB3E99"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "1D822D47B90E60F6"
+					item: {
+						count: 2
+						id: "cobblemon:rare_candy"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					id: "7560CA1582DD1BAA"
+					item: {
+						count: 1
+						id: "mythsandlegends:eternatus_core"
+					}
+					type: "item"
+				}
+				{
+					action: "catch"
+					amount: 1L
+					biome: ""
+					dex_progress: ""
+					dimension: ""
+					form: ""
+					gender: ""
+					icon: {
+						count: 1
+						id: "mythsandlegends:eternatus_core"
+					}
+					id: "71BF76333B245A83"
+					max_level: 0
+					min_level: 0
+					natures: ""
+					poke_ball_used: ""
+					pokemon: "cobblemon:eternatus"
+					pokemon_type: ""
+					region: ""
+					shiny: false
+					time_max: 24000L
+					time_min: 0L
+					type: "cobblemon_tasks:cobblemon_task"
+				}
+			]
+			x: 2.0d
+			y: 12.5d
+		}
+		{
+			dependencies: [
+				"1C9D51EA208D930B"
+			]
+			icon: {
+				count: 1
+				id: "mythsandlegends:necro_prism"
+			}
+			id: "78BB39AAF3F8F7EF"
+			rewards: [
+				{
+					id: "666AEAC118C263C7"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "5F9C337E25044FFB"
+					item: {
+						count: 2
+						id: "cobblemon:rare_candy"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					id: "46308F6CFD6A24A9"
+					item: {
+						count: 1
+						id: "mythsandlegends:necro_prism"
+					}
+					type: "item"
+				}
+				{
+					action: "catch"
+					amount: 1L
+					biome: ""
+					dex_progress: ""
+					dimension: ""
+					form: ""
+					gender: ""
+					icon: {
+						count: 1
+						id: "mythsandlegends:necro_prism"
+					}
+					id: "0593F579370A0A53"
+					max_level: 0
+					min_level: 0
+					natures: ""
+					poke_ball_used: ""
+					pokemon: "cobblemon:necrozma"
+					pokemon_type: ""
+					region: ""
+					shiny: false
+					time_max: 24000L
+					time_min: 0L
+					type: "cobblemon_tasks:cobblemon_task"
+				}
+			]
+			x: 3.6d
+			y: 12.5d
+		}
+		{
+			dependencies: [
+				"66412578FBCEDEF2"
+			]
+			icon: {
+				count: 1
+				id: "minecraft:netherrack"
+			}
+			id: "3470DAEA1BCB194F"
+			rewards: [
+				{
+					id: "5ADB76C6DFCB67BF"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "38E4BD47BE48FAC3"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 15.0d
+		}
+		{
+			dependencies: [
+				"3470DAEA1BCB194F"
+			]
+			icon: {
+				count: 1
+				id: "mythsandlegends:hoopa_ring"
+			}
+			id: "11BB0F68650D4958"
+			rewards: [
+				{
+					id: "30A43FD15927C5DA"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "1AC3BD28865CCCF6"
+					item: {
+						count: 2
+						id: "cobblemon:rare_candy"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					id: "0AA1C7A66A5FC514"
+					item: {
+						count: 1
+						id: "mythsandlegends:hoopa_ring"
+					}
+					type: "item"
+				}
+				{
+					action: "catch"
+					amount: 1L
+					biome: ""
+					dex_progress: ""
+					dimension: ""
+					form: ""
+					gender: ""
+					icon: {
+						count: 1
+						id: "mythsandlegends:hoopa_ring"
+					}
+					id: "0429C68C79FDEBDA"
+					max_level: 0
+					min_level: 0
+					natures: ""
+					poke_ball_used: ""
+					pokemon: "cobblemon:hoopa"
+					pokemon_type: ""
+					region: ""
+					shiny: false
+					time_max: 24000L
+					time_min: 0L
+					type: "cobblemon_tasks:cobblemon_task"
+				}
+			]
+			x: 2.0d
+			y: 15.0d
+		}
+		{
+			dependencies: [
+				"3470DAEA1BCB194F"
+			]
+			icon: {
+				count: 1
+				id: "minecraft:magma_cream"
+			}
+			id: "38D18C752B771707"
+			rewards: [
+				{
+					id: "6E41F924BC5D04A8"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "0EC62B23846C0065"
+					item: {
+						count: 2
+						id: "cobblemon:rare_candy"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					action: "catch"
+					amount: 1L
+					biome: ""
+					dex_progress: ""
+					dimension: ""
+					form: ""
+					gender: ""
+					icon: {
+						count: 1
+						id: "minecraft:magma_cream"
+					}
+					id: "335D851FB8E780B5"
+					max_level: 0
+					min_level: 0
+					natures: ""
+					poke_ball_used: ""
+					pokemon: "cobblemon:moltres"
+					pokemon_type: ""
+					region: ""
+					shiny: false
+					time_max: 24000L
+					time_min: 0L
+					type: "cobblemon_tasks:cobblemon_task"
+				}
+			]
+			x: 3.6d
+			y: 15.0d
+		}
+		{
+			dependencies: [
+				"3470DAEA1BCB194F"
+			]
+			icon: {
+				count: 1
+				id: "minecraft:magma_cream"
+			}
+			id: "36A8AE598648584C"
+			rewards: [
+				{
+					id: "19629E37409BB787"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "3DA2DBC9A33D78DC"
+					item: {
+						count: 2
+						id: "cobblemon:rare_candy"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					action: "catch"
+					amount: 1L
+					biome: ""
+					dex_progress: ""
+					dimension: ""
+					form: ""
+					gender: ""
+					icon: {
+						count: 1
+						id: "minecraft:magma_cream"
+					}
+					id: "7F1C44E15DBAAAAD"
+					max_level: 0
+					min_level: 0
+					natures: ""
+					poke_ball_used: ""
+					pokemon: "cobblemon:chiyu"
+					pokemon_type: ""
+					region: ""
+					shiny: false
+					time_max: 24000L
+					time_min: 0L
+					type: "cobblemon_tasks:cobblemon_task"
+				}
+			]
+			x: 5.2d
+			y: 15.0d
+		}
+	]
+}
