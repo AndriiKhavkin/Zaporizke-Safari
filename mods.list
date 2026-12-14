@@ -18,6 +18,9 @@ cobblemon-mega-showdown                 # мега-еволюції, Z-прий�
 ?Cobblemon Integrations                 # покемони в JEI і Jade
 ?Myths and Legends                      # події для легендарних
 cobblemon-quest-reloaded                # форк під Cobblemon 1.8 (оригінал крашить вибір стартера); завдання FTB Quests: впіймай/переможи/еволюціонуй/шайні
+cobbreeding                             # яйця з пасовища, вилуплюються в інвентарі
+cobblemon-incubator                     # інкубатор для яєць (у нас — лише від обертання Create)
+cobblemon-environment-interactions      # ЕКСПЕРИМЕНТ: покемони заливають воду, копають, розпалюють (V — вкл/викл)
 radical-gyms-cobblemon                  # стадіони й споруди для ключових тренерів RCT
 create-cobblemon-integrations           # Слагма в топці Create, ліки як рідини
 
@@ -34,6 +37,7 @@ comforts
 appleskin
 
 # ── Світ і мандри ───────────────────────────────────────────
+lithostitched                           # бібліотека worldgen: наші медпункти в селах
 waystones
 ?Nature's Compass                       # шукати біоми під конкретних покемонів
 ?Explorer's Compass                     # шукати споруди: стадіони, данжі, села
@@ -43,7 +47,7 @@ yungs-better-mineshafts                 both
 yungs-better-strongholds                both
 
 # ── Кооп ────────────────────────────────────────────────────
-# FTB Quests / Teams / Chunks / Library є лише на CurseForge: їхні .pw.toml лежать у mods/ готові (з Дали).
+# FTB Quests / Teams / Library є лише на CurseForge: їхні .pw.toml лежать у mods/ готові (з Дали).
 # Оновлювати їх вручну через Prism або packwiz, сюди не дописувати.
 journeymap
 journeymap-shared-maps
