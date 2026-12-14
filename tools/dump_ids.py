@@ -7,7 +7,7 @@ import io, json, os, re, sys, urllib.request, zipfile
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, 'dist', 'ids')
-RECIPE_NS = {'create', 'cobblemon', 'create_cobblemon_integrations', 'cobblemon_create', 'createcobblemon', 'cobblebadges', 'rctmod'}
+RECIPE_NS = {'create', 'createcobblemonintegrations', 'cobblemon', 'create_cobblemon_integrations', 'cobblemon_create', 'createcobblemon', 'cobblebadges', 'rctmod'}
 
 
 def toml_get(txt, key):
