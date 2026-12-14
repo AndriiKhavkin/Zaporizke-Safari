@@ -1,0 +1,627 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "pokebolna_fabryka"
+	group: ""
+	hide_quest_until_deps_complete: false
+	icon: {
+		count: 1
+		id: "cobblemon:great_ball"
+	}
+	id: "2D59F867173280BA"
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"270072B9178F3196"
+			]
+			id: "65437CC3C28DCEE3"
+			rewards: [
+				{
+					id: "6005CE011E7AA20E"
+					type: "xp"
+					xp: 40
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "598EEDE50FD28B53"
+					item: {
+						count: 1
+						id: "create:mechanical_press"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"65437CC3C28DCEE3"
+			]
+			id: "455E1F051FD53C47"
+			rewards: [
+				{
+					id: "2C4E8987A28B3158"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					count: 6L
+					id: "2925CD973E159827"
+					item: {
+						count: 1
+						id: "createcobblemonintegrations:red_apricorn_sheet"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"455E1F051FD53C47"
+			]
+			id: "5E11A87C4319D2BB"
+			rewards: [
+				{
+					id: "4617F1A5DDE13844"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					count: 6L
+					id: "085006F5ED00C4BE"
+					item: {
+						count: 1
+						id: "createcobblemonintegrations:pokeball_top"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"65437CC3C28DCEE3"
+			]
+			id: "78E9E05C240B1334"
+			rewards: [
+				{
+					id: "685D2732B6A60501"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					count: 6L
+					id: "6890E1BC0284C0E9"
+					item: {
+						count: 1
+						id: "createcobblemonintegrations:basic_bottom_blank"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"78E9E05C240B1334"
+			]
+			id: "2CCAF21A5C183D8C"
+			rewards: [
+				{
+					id: "495007027B1E6459"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					count: 6L
+					id: "516849F964B7535C"
+					item: {
+						count: 1
+						id: "createcobblemonintegrations:pokeball_bottom"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"5E11A87C4319D2BB"
+				"2CCAF21A5C183D8C"
+			]
+			id: "5E7FD9959CA2AF3C"
+			rewards: [
+				{
+					id: "20F74B78CF6B4736"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "6465C1A4959FF864"
+					item: {
+						count: 1
+						id: "cobblemon:poke_ball"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"5E7FD9959CA2AF3C"
+			]
+			id: "0768AF36A0DC68C9"
+			rewards: [
+				{
+					id: "3B232B6D23AF7F62"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "2EE5E8C63DA724CC"
+					item: {
+						count: 4
+						id: "createcobblemonintegrations:great_ball_top"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					count: 128L
+					id: "529F47B8393A15EA"
+					item: {
+						count: 1
+						id: "cobblemon:poke_ball"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"0768AF36A0DC68C9"
+			]
+			id: "1A691E4FA31941E0"
+			rewards: [
+				{
+					id: "4EA525009FECD309"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					count: 6L
+					id: "54BBA75300C6DA77"
+					item: {
+						count: 1
+						id: "createcobblemonintegrations:great_ball_sheet"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"0768AF36A0DC68C9"
+			]
+			id: "58895754B8997C13"
+			rewards: [
+				{
+					id: "69EE24F6106948F1"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					count: 6L
+					id: "071C4D662D36527E"
+					item: {
+						count: 1
+						id: "createcobblemonintegrations:reinforced_ball_bottom"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"1A691E4FA31941E0"
+				"58895754B8997C13"
+			]
+			id: "7E5D60E2897CB9EC"
+			rewards: [
+				{
+					id: "07067FC29334FBF8"
+					type: "xp"
+					xp: 60
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "01B46C2AAF8DD3E3"
+					item: {
+						count: 1
+						id: "cobblemon:great_ball"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"7E5D60E2897CB9EC"
+			]
+			id: "164EE2DF56E0254E"
+			rewards: [
+				{
+					id: "2366A92FEAAA5D78"
+					type: "xp"
+					xp: 60
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "5ACC972FEFFE3855"
+					item: {
+						count: 1
+						id: "createcobblemonintegrations:advanced_ball_bottom"
+					}
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"164EE2DF56E0254E"
+			]
+			id: "53678AB35CC93D38"
+			rewards: [
+				{
+					id: "0242608E32491E73"
+					type: "xp"
+					xp: 80
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "4D1F2481DCF68318"
+					item: {
+						count: 1
+						id: "cobblemon:ultra_ball"
+					}
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"53678AB35CC93D38"
+			]
+			id: "177D8204173171FB"
+			optional: true
+			rewards: [
+				{
+					id: "19B02139D4ADA93F"
+					type: "xp"
+					xp: 500
+				}
+			]
+			tasks: [
+				{
+					id: "022D659649672E9C"
+					item: {
+						count: 1
+						id: "cobblemon:master_ball"
+					}
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"65437CC3C28DCEE3"
+			]
+			id: "41410C6F01EF287D"
+			rewards: [
+				{
+					id: "2D5AA9643D77C7FF"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "0290A7CF494DCBFA"
+					item: {
+						count: 1
+						id: "cobblemon:medicinal_leek"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"41410C6F01EF287D"
+			]
+			id: "2EA40DCE53090C42"
+			rewards: [
+				{
+					id: "008DD4244B1ED253"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "41F2B7D175FF0F1F"
+					item: {
+						count: 1
+						id: "createcobblemonintegrations:medicinal_brew_bucket"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"2EA40DCE53090C42"
+			]
+			id: "21C3E633A7B95E9F"
+			rewards: [
+				{
+					id: "7C517E071D9722C0"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "5F17EFC0C423E5B3"
+					item: {
+						count: 1
+						id: "createcobblemonintegrations:cobblemon_potion_bucket"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"21C3E633A7B95E9F"
+			]
+			id: "5169AD5D97221E9E"
+			rewards: [
+				{
+					id: "3DBB8A70CD4864D0"
+					type: "xp"
+					xp: 60
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "6764B8D920FCEB06"
+					item: {
+						count: 1
+						id: "cobblemon:potion"
+					}
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "2DD31B6F751FE8EC"
+					item: {
+						count: 1
+						id: "cobblemon:super_potion"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"21C3E633A7B95E9F"
+			]
+			id: "332334E14301C2CB"
+			rewards: [
+				{
+					id: "48AAFA0C12396439"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "0E099C1E17ED939E"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_xs"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"332334E14301C2CB"
+			]
+			id: "26A1F9D43AAB5BA4"
+			optional: true
+			rewards: [
+				{
+					id: "1FB078DF2451E0E7"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "30B6B99979867C4D"
+					item: {
+						count: 1
+						id: "cobblemon:rare_candy"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"5169AD5D97221E9E"
+			]
+			id: "5F7BBEA1BEB99C00"
+			optional: true
+			rewards: [
+				{
+					id: "481FA8397707A2EC"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					action: "revive_fossil"
+					amount: 1L
+					biome: ""
+					dex_progress: ""
+					dimension: ""
+					form: ""
+					gender: ""
+					id: "18DBBD69BF1734B4"
+					max_level: 0
+					min_level: 0
+					natures: ""
+					poke_ball_used: ""
+					pokemon: ""
+					pokemon_type: ""
+					region: ""
+					shiny: false
+					time_max: 24000L
+					time_min: 0L
+					type: "cobblemon_tasks:cobblemon_task"
+				}
+			]
+			x: 14.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"0768AF36A0DC68C9"
+			]
+			id: "1E963442961E08DB"
+			rewards: [
+				{
+					id: "173A672E7FCF874A"
+					type: "xp"
+					xp: 60
+				}
+			]
+			tasks: [
+				{
+					id: "304664F20FEC6A6D"
+					item: {
+						count: 1
+						id: "create:steam_engine"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"53678AB35CC93D38"
+				"5169AD5D97221E9E"
+				"1E963442961E08DB"
+			]
+			id: "5137B2BACA16C5EF"
+			rewards: [
+				{
+					id: "149CC0B75697C255"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "3E9BD52C1D78E3C2"
+					item: {
+						count: 1
+						id: "safari:kleinod_bunchuk"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "1896EB3BD87DCC42"
+					type: "checkmark"
+				}
+			]
+			x: 16.0d
+			y: 1.5d
+		}
+	]
+}

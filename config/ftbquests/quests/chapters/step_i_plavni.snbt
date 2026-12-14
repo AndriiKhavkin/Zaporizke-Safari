@@ -3,23 +3,23 @@
 	default_quest_shape: ""
 	filename: "step_i_plavni"
 	group: ""
-	hide_quest_until_deps_complete: true
+	hide_quest_until_deps_complete: false
 	icon: {
 		count: 1
 		id: "naturescompass:naturescompass"
 	}
-	id: "512355C935999482"
+	id: "39FD30875066C956"
 	order_index: 1
 	quest_links: [ ]
 	quests: [
 		{
 			dependencies: [
-				"F36696AE5821655D"
+				"270072B9178F3196"
 			]
-			id: "97B3A154C85BB097"
+			id: "63A415292F29DC69"
 			rewards: [
 				{
-					id: "14160270499EF8D7"
+					id: "5319AE36081E2D18"
 					type: "xp"
 					xp: 30
 				}
@@ -28,7 +28,7 @@
 			size: 1.5d
 			tasks: [
 				{
-					id: "2FA429B225753979"
+					id: "4488DE9475307AEA"
 					item: {
 						count: 1
 						id: "naturescompass:naturescompass"
@@ -41,209 +41,17 @@
 		}
 		{
 			dependencies: [
-				"97B3A154C85BB097"
+				"63A415292F29DC69"
 			]
-			id: "FEFBD1430246326D"
+			id: "15CABB9C10E54E8F"
 			rewards: [
 				{
-					id: "56813C0232228EF9"
-					type: "xp"
-					xp: 15
-				}
-			]
-			tasks: [
-				{
-					id: "9C7393721998BF17"
-					biome: "minecraft:plains"
-					type: "biome"
-				}
-			]
-			x: 2.0d
-			y: -2.0d
-		}
-		{
-			dependencies: [
-				"97B3A154C85BB097"
-			]
-			id: "E0CF772D0E859D95"
-			rewards: [
-				{
-					id: "B35BD727FE1064BA"
-					type: "xp"
-					xp: 15
-				}
-				{
-					id: "A1F5786C1249AD55"
-					item: {
-						count: 3
-						id: "safari:taranka"
-					}
-					type: "item"
-				}
-			]
-			tasks: [
-				{
-					id: "1AC96E0EB3B0752F"
-					biome: "minecraft:river"
-					type: "biome"
-				}
-			]
-			x: 2.0d
-			y: -1.0d
-		}
-		{
-			dependencies: [
-				"97B3A154C85BB097"
-			]
-			id: "BE90F13F1A499A48"
-			rewards: [
-				{
-					id: "736E1730B195DEDF"
-					type: "xp"
-					xp: 20
-				}
-			]
-			tasks: [
-				{
-					id: "9493D7CD6E0920E3"
-					biome: "minecraft:swamp"
-					type: "biome"
-				}
-			]
-			x: 2.0d
-			y: 0.0d
-		}
-		{
-			dependencies: [
-				"97B3A154C85BB097"
-			]
-			id: "E7A147C8B1C7336F"
-			rewards: [
-				{
-					id: "D3CEB32BE92E78F9"
-					type: "xp"
-					xp: 20
-				}
-				{
-					id: "818B5B5C177D3F95"
-					item: {
-						count: 4
-						id: "safari:kavun"
-					}
-					type: "item"
-				}
-			]
-			tasks: [
-				{
-					id: "B1D327AC008EAC08"
-					biome: "minecraft:savanna"
-					type: "biome"
-				}
-			]
-			x: 2.0d
-			y: 1.0d
-		}
-		{
-			dependencies: [
-				"97B3A154C85BB097"
-			]
-			id: "C5DD41FFE0134D56"
-			rewards: [
-				{
-					id: "F17A52489D916044"
-					type: "xp"
-					xp: 25
-				}
-				{
-					id: "A26E741A6036C695"
-					item: {
-						count: 8
-						id: "safari:chereshnia"
-					}
-					type: "item"
-				}
-			]
-			tasks: [
-				{
-					id: "CF3674DBCA5150DE"
-					biome: "minecraft:cherry_grove"
-					type: "biome"
-				}
-			]
-			x: 2.0d
-			y: 2.0d
-		}
-		{
-			dependencies: [
-				"FEFBD1430246326D"
-				"E0CF772D0E859D95"
-				"BE90F13F1A499A48"
-				"E7A147C8B1C7336F"
-				"C5DD41FFE0134D56"
-			]
-			id: "59E59ABA35C8648A"
-			rewards: [
-				{
-					id: "DF9B891A1FC7A49A"
+					id: "49B686DDA9D3157F"
 					type: "xp"
 					xp: 30
 				}
-			]
-			tasks: [
 				{
-					id: "8C23D0A2C381F38F"
-					biome: "#minecraft:is_mountain"
-					type: "biome"
-				}
-			]
-			x: 4.0d
-			y: 0.0d
-		}
-		{
-			dependencies: [
-				"59E59ABA35C8648A"
-			]
-			id: "83FDE904E9921064"
-			rewards: [
-				{
-					id: "6B7C3A8EAD38C4C1"
-					type: "xp"
-					xp: 25
-				}
-			]
-			tasks: [
-				{
-					id: "81708E013C2C397C"
-					structure: "#minecraft:village"
-					type: "structure"
-				}
-			]
-			x: 6.0d
-			y: -1.0d
-		}
-		{
-			dependencies: [
-				"59E59ABA35C8648A"
-			]
-			id: "459EB5850938F225"
-			rewards: [
-				{
-					id: "CFCD546416631B54"
-					type: "xp"
-					xp: 50
-				}
-			]
-			tasks: [
-				{
-					id: "B8DE019A2DA542E4"
-					item: {
-						count: 1
-						id: "cobblemon:fire_stone"
-					}
-					type: "item"
-				}
-				{
-					id: "22631E5DB8CE1320"
+					id: "02E0DA7BA5BB4AF6"
 					item: {
 						count: 1
 						id: "cobblemon:water_stone"
@@ -251,23 +59,461 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: 1.0d
+			tasks: [
+				{
+					action: "catch"
+					amount: 3L
+					biome: ""
+					dex_progress: ""
+					dimension: ""
+					form: ""
+					gender: ""
+					id: "3E3AF3139BC686F7"
+					max_level: 0
+					min_level: 0
+					natures: ""
+					poke_ball_used: ""
+					pokemon: ""
+					pokemon_type: "water"
+					region: ""
+					shiny: false
+					time_max: 24000L
+					time_min: 0L
+					type: "cobblemon_tasks:cobblemon_task"
+				}
+			]
+			x: 2.0d
+			y: -3.0d
 		}
 		{
 			dependencies: [
-				"83FDE904E9921064"
-				"459EB5850938F225"
+				"63A415292F29DC69"
 			]
-			id: "9E4D9C18C6190BC5"
+			id: "17EEE4851B0F5D2D"
 			rewards: [
 				{
-					id: "A29DAE583A9A043C"
+					id: "4A8C14D3FC4C1C7D"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "0EB70287C00A26BB"
+					item: {
+						count: 1
+						id: "cobblemon:leaf_stone"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					action: "catch"
+					amount: 3L
+					biome: ""
+					dex_progress: ""
+					dimension: ""
+					form: ""
+					gender: ""
+					id: "0DFEA37B6B0A23B4"
+					max_level: 0
+					min_level: 0
+					natures: ""
+					poke_ball_used: ""
+					pokemon: ""
+					pokemon_type: "grass"
+					region: ""
+					shiny: false
+					time_max: 24000L
+					time_min: 0L
+					type: "cobblemon_tasks:cobblemon_task"
+				}
+			]
+			x: 2.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"63A415292F29DC69"
+			]
+			id: "561EBAB507D48781"
+			rewards: [
+				{
+					id: "6918B8538E2C3B40"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "641F53D4B2650A3B"
+					item: {
+						count: 1
+						id: "cobblemon:fire_stone"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					action: "catch"
+					amount: 3L
+					biome: ""
+					dex_progress: ""
+					dimension: ""
+					form: ""
+					gender: ""
+					id: "3EA0C32803990D87"
+					max_level: 0
+					min_level: 0
+					natures: ""
+					poke_ball_used: ""
+					pokemon: ""
+					pokemon_type: "fire"
+					region: ""
+					shiny: false
+					time_max: 24000L
+					time_min: 0L
+					type: "cobblemon_tasks:cobblemon_task"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"63A415292F29DC69"
+			]
+			id: "706ABFE3C8E89BD9"
+			rewards: [
+				{
+					id: "11515C73D57556D7"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "508FFF14583BFF93"
+					item: {
+						count: 1
+						id: "cobblemon:thunder_stone"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					action: "catch"
+					amount: 3L
+					biome: ""
+					dex_progress: ""
+					dimension: ""
+					form: ""
+					gender: ""
+					id: "7A99AA5D1198221E"
+					max_level: 0
+					min_level: 0
+					natures: ""
+					poke_ball_used: ""
+					pokemon: ""
+					pokemon_type: "electric"
+					region: ""
+					shiny: false
+					time_max: 24000L
+					time_min: 0L
+					type: "cobblemon_tasks:cobblemon_task"
+				}
+			]
+			x: 2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"63A415292F29DC69"
+			]
+			id: "42E0C046FC14D10B"
+			rewards: [
+				{
+					id: "2D6A483DA5519378"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "2D0EAB50877FF533"
+					item: {
+						count: 1
+						id: "cobblemon:moon_stone"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					action: "catch"
+					amount: 2L
+					biome: ""
+					dex_progress: ""
+					dimension: ""
+					form: ""
+					gender: ""
+					id: "5F562BBCF72B55D3"
+					max_level: 0
+					min_level: 0
+					natures: ""
+					poke_ball_used: ""
+					pokemon: ""
+					pokemon_type: "ghost"
+					region: ""
+					shiny: false
+					time_max: 23000L
+					time_min: 13000L
+					type: "cobblemon_tasks:cobblemon_task"
+				}
+			]
+			x: 2.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"63A415292F29DC69"
+			]
+			id: "50775819CD7428E8"
+			rewards: [
+				{
+					id: "52B1CFABA4B147F8"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					biome: "minecraft:swamp"
+					id: "133813A0D6E569B2"
+					type: "biome"
+				}
+				{
+					action: "catch"
+					amount: 3L
+					biome: ""
+					dex_progress: ""
+					dimension: ""
+					form: ""
+					gender: ""
+					id: "4AC3E52910E6F106"
+					max_level: 0
+					min_level: 0
+					natures: ""
+					poke_ball_used: ""
+					pokemon: ""
+					pokemon_type: "bug"
+					region: ""
+					shiny: false
+					time_max: 24000L
+					time_min: 0L
+					type: "cobblemon_tasks:cobblemon_task"
+				}
+			]
+			x: 2.0d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"15CABB9C10E54E8F"
+				"17EEE4851B0F5D2D"
+				"561EBAB507D48781"
+			]
+			id: "60F24F9A0FD09A3D"
+			rewards: [
+				{
+					id: "39875D86F85CBFE9"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "2825DEC5501CA19C"
+					item: {
+						count: 2
+						id: "cobblemon:exp_candy_s"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					action: "evolve"
+					amount: 1L
+					biome: ""
+					dex_progress: ""
+					dimension: ""
+					form: ""
+					gender: ""
+					id: "6523C74085CB0DDF"
+					max_level: 0
+					min_level: 0
+					natures: ""
+					poke_ball_used: ""
+					pokemon: ""
+					pokemon_type: ""
+					region: ""
+					shiny: false
+					time_max: 24000L
+					time_min: 0L
+					type: "cobblemon_tasks:cobblemon_task"
+				}
+			]
+			x: 4.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"60F24F9A0FD09A3D"
+			]
+			id: "794A7488F989C1B1"
+			rewards: [
+				{
+					id: "30CBAFED7D8499AC"
 					type: "xp"
 					xp: 80
 				}
 				{
-					id: "EB10B3CC190EF6CA"
+					id: "7327B6AC0C515C27"
+					item: {
+						count: 3
+						id: "cobblemon:exp_candy_m"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					action: "evolve"
+					amount: 10L
+					biome: ""
+					dex_progress: ""
+					dimension: ""
+					form: ""
+					gender: ""
+					id: "5566BFAFFCC62BEE"
+					max_level: 0
+					min_level: 0
+					natures: ""
+					poke_ball_used: ""
+					pokemon: ""
+					pokemon_type: ""
+					region: ""
+					shiny: false
+					time_max: 24000L
+					time_min: 0L
+					type: "cobblemon_tasks:cobblemon_task"
+				}
+			]
+			x: 6.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"706ABFE3C8E89BD9"
+				"42E0C046FC14D10B"
+				"50775819CD7428E8"
+			]
+			id: "54DE7C99374B28AC"
+			rewards: [
+				{
+					id: "5D0957616E349C90"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "32A7474695A15427"
+					item: {
+						count: 4
+						id: "cobblemon:great_ball"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					action: "have_registered"
+					amount: 30L
+					biome: ""
+					dex_progress: "caught"
+					dimension: ""
+					form: ""
+					gender: ""
+					id: "49C81FA62FC15B0E"
+					max_level: 0
+					min_level: 0
+					natures: ""
+					poke_ball_used: ""
+					pokemon: ""
+					pokemon_type: ""
+					region: ""
+					shiny: false
+					time_max: 24000L
+					time_min: 0L
+					type: "cobblemon_tasks:cobblemon_task"
+				}
+			]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"54DE7C99374B28AC"
+			]
+			id: "48B6BC613301545B"
+			rewards: [
+				{
+					id: "1C399D148B94811F"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "0D3C97288CE6E799"
+					item: {
+						count: 4
+						id: "cobblemon:ultra_ball"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					action: "have_registered"
+					amount: 100L
+					biome: ""
+					dex_progress: "caught"
+					dimension: ""
+					form: ""
+					gender: ""
+					id: "639E50F62A01E075"
+					max_level: 0
+					min_level: 0
+					natures: ""
+					poke_ball_used: ""
+					pokemon: ""
+					pokemon_type: ""
+					region: ""
+					shiny: false
+					time_max: 24000L
+					time_min: 0L
+					type: "cobblemon_tasks:cobblemon_task"
+				}
+			]
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"794A7488F989C1B1"
+				"48B6BC613301545B"
+			]
+			id: "0E1FFE24A2C2C265"
+			rewards: [
+				{
+					id: "604104C75E63D5CA"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "3681D900D00E14CA"
 					item: {
 						count: 1
 						id: "safari:kleinod_bunchuk"
@@ -279,7 +525,7 @@
 			size: 1.5d
 			tasks: [
 				{
-					id: "9A707B11D95AAF60"
+					id: "111BD4D23D3DEA79"
 					type: "checkmark"
 				}
 			]

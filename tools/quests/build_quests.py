@@ -1,0 +1,453 @@
+#!/usr/bin/env python3
+"""Збирає книгу квестів «Запорізького сафарі»: власні розділи + перенесені з «Світла Дали».
+Запуск: python3 build_quests.py <repo_safari> <repo_dali> <ids_dir>"""
+import os, random, re, sys, json
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import snbt
+from snbt import Raw
+
+SAFARI, DALI, IDS = sys.argv[1:4]
+OUT = os.path.join(SAFARI, 'config/ftbquests/quests')
+DQ = os.path.join(DALI, 'config/ftbquests/quests')
+random.seed(20261214)
+
+ITEMS = {l.split('\t')[0] for l in open(f'{IDS}/items.tsv', encoding='utf-8') if l.strip()}
+ITEMS |= {'safari:' + x for x in ['kulish', 'taranka', 'chereshnia', 'kavun', 'salamakha', 'kozatskyi_pyrih', 'pasport_trenera',
+                                   'hramota_kosha', 'kleinod_bunchuk', 'kleinod_pechatka', 'pernach', 'kamiana_baba']}
+ADVS = {l.split('\t')[0] for l in open(f'{IDS}/advancements.tsv', encoding='utf-8') if l.strip()} | {'safari:tck', 'safari:tck_pass', 'safari:root'}
+STRUCTS = {l.split('\t')[0] for l in open(f'{IDS}/structures.tsv', encoding='utf-8') if l.strip()}
+problems = []
+
+
+def item_ok(i):
+    return i.startswith('minecraft:') or i in ITEMS
+
+
+USED = set()
+def nid():
+    while True:
+        s = '%016X' % random.getrandbits(63)
+        if s not in USED: USED.add(s); return s
+
+
+# ── перенесення з Дали ───────────────────────────────────
+dali_lang = snbt.parse(open(f'{DQ}/lang/uk_ua.snbt', encoding='utf-8').read())
+for f in os.listdir(f'{DQ}/chapters'):
+    for m in re.finditer(r'id: "([0-9A-F]{16})"', open(f'{DQ}/chapters/{f}', encoding='utf-8').read()):
+        USED.add(m.group(1))
+
+DZHURA = nid()                     # квест «Джура більше не джура» — відкриває решту
+PORT = ['andezytova_doba', 'kreslennia', 'ukrzaliznytsia', 'pekelne_vidriadzhennia', 'mandry']
+DROP_TITLES = {'Будувати руками: Litematica', 'Інтерсіті Київ — Пекло', 'Посилка в пекло'}
+ITEM_SWAP = {'svitlo:palianytsia': 'minecraft:bread'}
+TEXT_SWAP = [('А потім — під\'єднай до них генератор з розділу «Свій ДТЕК».', 'Цього вистачить, щоб тягнути цілу покебольну фабрику.'), ('перший крок до Інтерсіті', 'перший крок до своєї фабрики'), ('Хлібозавод «Світло Дали»', 'Хлібозавод «Хортиця»'), ('«Світло Дали»', '«Запорізьке сафарі»'), ('Світло Дали', 'Запорізьке сафарі')]
+DESC_OVERRIDE = {
+    'Відрядження закрите': ['Фортецю пройдено, бастіон пограбовано, незерит здобуто, пальник палає синім.', '',
+                            'Бухгалтерія Січі задоволена. Добові нараховано.'],
+    'Збери повну лінію': None,
+}
+lang = {}
+ported = []
+
+
+def tr(s):
+    for a, b in TEXT_SWAP: s = s.replace(a, b)
+    return s
+
+
+for fn in PORT:
+    ch = snbt.parse(open(f'{DQ}/chapters/{fn}.snbt', encoding='utf-8').read())
+    keep = []
+    for qd in ch['quests']:
+        qid = qd['id']
+        title = dali_lang.get(f'quest.{qid}.title', '')
+        if title in DROP_TITLES: continue
+        tasks = []
+        for t in qd.get('tasks', []):
+            ty = t.get('type')
+            if ty == 'item':
+                iid = ITEM_SWAP.get(t['item']['id'], t['item']['id'])
+                if not item_ok(iid): problems.append(f'перенос {fn}: прибрано завдання {iid}'); continue
+                t['item']['id'] = iid
+            elif ty == 'structure' and not (t['structure'].startswith(('minecraft:', '#minecraft:')) or t['structure'] in STRUCTS):
+                problems.append(f'перенос {fn}: прибрано споруду {t["structure"]}'); continue
+            elif ty == 'advancement' and t.get('advancement') not in ADVS and not str(t.get('advancement', '')).startswith('minecraft:'):
+                problems.append(f'перенос {fn}: прибрано ачівку {t.get("advancement")}'); continue
+            tasks.append(t)
+        if not tasks: problems.append(f'перенос {fn}: прибрано квест «{title}» (нема завдань)'); continue
+        qd['tasks'] = tasks
+        rw = []
+        for r in qd.get('rewards', []):
+            if r.get('type') == 'item' and not item_ok(ITEM_SWAP.get(r['item']['id'], r['item']['id'])): continue
+            if r.get('type') == 'item': r['item']['id'] = ITEM_SWAP.get(r['item']['id'], r['item']['id'])
+            if r.get('type') == 'command' and re.search(r'svitlo|sd\.|bank', r.get('command', '')): continue
+            rw.append(r)
+        if rw: qd['rewards'] = rw
+        else: qd.pop('rewards', None)
+        keep.append(qd)
+    ids = {q['id'] for q in keep}
+    ch['quests'] = keep
+    ported.append((fn, ch, ids))
+
+all_ported = set().union(*[x[2] for x in ported])
+for fn, ch, ids in ported:
+    for qd in ch['quests']:
+        deps = qd.get('dependencies', [])
+        if deps:
+            nd = [d for d in deps if d in all_ported]
+            qd['dependencies'] = nd or [DZHURA]
+    cid = ch['id']
+    for k in (f'chapter.{cid}.title', f'chapter.{cid}.chapter_subtitle'):
+        if k in dali_lang: lang[k] = dali_lang[k]
+    for qd in ch['quests']:
+        for k, v in dali_lang.items():
+            if k.startswith(f'quest.{qd["id"]}.'): lang[k] = v
+        for part in qd.get('tasks', []) + qd.get('rewards', []):
+            for k, v in dali_lang.items():
+                if k.startswith((f'task.{part["id"]}.', f'reward.{part["id"]}.')): lang[k] = v
+        t = dali_lang.get(f'quest.{qd["id"]}.title', '')
+        if t in DESC_OVERRIDE and DESC_OVERRIDE[t]: lang[f'quest.{qd["id"]}.quest_desc'] = DESC_OVERRIDE[t]
+for k, v in list(lang.items()):
+    lang[k] = [tr(x) for x in v] if isinstance(v, list) else tr(v)
+
+# ── конструктор власних розділів ─────────────────────────
+K = {'dzhura_done': DZHURA}
+CH = []
+
+
+def Q(k, title, desc, tasks, rewards=(), deps=(), x=0, y=0, shape=None, size=None, optional=False, invisible=False, subtitle=None):
+    return dict(k=k, title=title, desc=desc, tasks=tasks, rewards=rewards, deps=deps, x=x, y=y, shape=shape, size=size,
+                optional=optional, invisible=invisible, subtitle=subtitle)
+
+
+def chapter(fn, title, subtitle, icon, quests):
+    for q in quests:
+        K.setdefault(q['k'], nid())
+    CH.append(dict(fn=fn, title=title, subtitle=subtitle, icon=icon, quests=quests, id=nid()))
+
+
+I = lambda i, n=1: ('item', i, n)
+B = lambda b: ('biome', b)
+S = lambda s: ('structure', s)
+A = lambda a: ('advancement', a)
+C = ('check',)
+def CT(action, amount=1, pokemon=(), types=(), shiny=False, biome=(), tmin=0, tmax=24000, dex=''):
+    return ('cobblemon', dict(action=action, amount=amount, pokemon=', '.join('cobblemon:' + p for p in pokemon),
+                              pokemon_type=', '.join(types), shiny=shiny, biome=', '.join(biome), tmin=tmin, tmax=tmax, dex=dex))
+XP = lambda n: ('xp', n)
+R = lambda i, n=1: ('ritem', i, n)
+def SAY(text): return ('cmd', 'tellraw @a [{"text":"✦ Січ: ","color":"gold","bold":true},{"text":' + json.dumps(text, ensure_ascii=False) + ',"color":"white","bold":false}]')
+
+
+LEGENDS = ['articuno', 'zapdos', 'moltres', 'mew', 'mewtwo', 'lugia', 'hooh', 'regirock', 'regice', 'registeel', 'latias', 'latios',
+           'kyogre', 'rayquaza', 'regigigas', 'tornadus', 'thundurus', 'landorus', 'kyurem', 'xerneas', 'zygarde', 'hoopa', 'necrozma',
+           'zarude', 'zacian', 'zamazenta', 'kubfu', 'regieleki', 'regidrago', 'calyrex', 'enamorus', 'chiyu', 'eternatus', 'terapagos']
+
+# 1. Перший день на Хортиці
+chapter('pershyi_den', 'Перший день на Хортиці', 'Острів, степ, Дніпро і жодного покемона в паспорті. Поки що.', 'safari:pasport_trenera', [
+    Q('start', 'Ласкаво просимо на Січ', ['Кошовий видав тобі паспорт тренера. Тепер ти офіційно джура.', '',
+      'Обери стартового покемона: Cobblemon сам запропонує це при першому вході. Якщо вікно закрилось — натисни клавішу меню команди покемонів (типово M) або спитай у чаті.',
+      '', 'Паспорт тримай при собі: ТЦК перевіряє документи.'],
+      [CT('select_starter')], [XP(20), R('cobblemon:poke_ball', 5)], x=0, y=0, shape='gear', size=1.5),
+    Q('apricorn', 'Абрикоси, але не ті', ['Абрикорни ростуть на деревах по всьому степу, кожен колір — свої покеболи.', '',
+      '• Червоні — звичайні покеболи', '• Сині — великі покеболи', '• Жовті й чорні — ультраболи', '',
+      'Зірвеш — посади насінину (ПКМ по абрикорну на верстаті дає насіння): своя плантація біля хати — найкраща інвестиція.'],
+      [I('cobblemon:red_apricorn', 4)], [XP(15)], deps=['start'], x=2, y=-1),
+    Q('pokeball', 'Своя майстерня', ['Магазинні покеболи — для туристів. Справжній козак робить свої.', '',
+      'Верстак: 4 червоні абрикорни хрестом (зверху, знизу, з боків) + у центр залізний чи мідний злиток → 4 покеболи.', '',
+      'Пізніше той самий пучок абрикорнів на фабриці дасть 6 куль — див. розділ «Покебольна фабрика».'],
+      [I('cobblemon:poke_ball', 8)], [XP(25), R('cobblemon:potion', 2)], deps=['apricorn'], x=4, y=-1),
+    Q('catch3', 'Перша зграя', ['Ослаб покемона в бою своїм (клавіша R — вислати покемона), потім кидай покебол.', '',
+      'Що менше здоров\'я в дикого — то легше впіймати. Сон і параліч теж допомагають.'],
+      [CT('catch', 3)], [XP(30), R('cobblemon:poke_ball', 4)], deps=['pokeball'], x=6, y=-1),
+    Q('scan', 'Перепис населення', ['Покедекс — це твій реєстр козацьких коней. Скрафти будь-який (будь-якого кольору) і проскануй ним трьох покемонів: затисни ПКМ, наведи.'],
+      [CT('scan', 3)], [XP(20)], deps=['catch3'], x=8, y=-2),
+    Q('pc', 'Січовий реєстр', ['Усіх козаків записують у реєстр. Усіх покемонів — у ПК.', '',
+      'Рецепт: залізо по краях, скло зверху по центру, два мідні злитки посередині й унизу, гладкий камінь у нижніх кутах.'],
+      [I('cobblemon:pc')], [XP(30)], deps=['start'], x=2, y=1),
+    Q('healing', 'Медпункт на валу', ['Лікувальна машина на Січі — не ікона на стіні, а механізм. Їй потрібне обертання Create.', '',
+      'Рецепт (змінений!): 3 мідні листи зверху, андезитовий корпус — шестерня — андезитовий корпус, андезитовий корпус — редстоун — андезитовий корпус.',
+      '• Мідний лист: мідний злиток під механічним пресом (або на верстаті з молотом Create).', '• Андезитовий корпус: андезитовий сплав ПКМ по обтесаній колоді.', '',
+      'Щоб машина працювала, впритул до неї має стояти вал чи шестерня, що крутиться (водяне колесо, вітряк, паровий двигун). Без обертання — «машина без струму».',
+      '', 'Як запустити перше обертання — розділ «Андезитова доба».'],
+      [I('cobblemon:healing_machine')], [XP(50), R('create:water_wheel'), R('create:shaft', 4)], deps=['pc'], x=4, y=1),
+    Q('card', 'Картка тренера', ['Картка тренера з Radical Cobblemon Trainers показує твій ліміт рівня і підказує, де шукати ключового тренера.', '',
+      'Поки не переможеш ключових тренерів, покемони не ростуть вище ліміту. Курені й значки — розділ «Шлях до Ліги».'],
+      [I('rctmod:trainer_card')], [XP(20)], deps=['start'], x=2, y=3),
+    Q('waystone', 'Камінь на роздоріжжі', ['Від Хортиці до плавнів далеко. Камінь шляху береже ноги й нерви.', '',
+      'Активуй камінь ПКМ — і зможеш повертатися до нього з будь-якого іншого каменю. Друзі теж.'],
+      [I('waystones:waystone')], [XP(30)], deps=['catch3', 'healing'], x=8, y=0),
+    Q('dzhura_done', 'Джура більше не джура', ['Покеболи є, медпункт крутиться, реєстр є. Кошовий задоволений і навіть не бурчить.', '', 'Відкриваються всі інші розділи книги.'],
+      [C], [XP(60), R('safari:hramota_kosha'), SAY('ще один джура став козаком. Перед ним — увесь степ.')],
+      deps=['waystone', 'card'], x=10, y=0, shape='gear', size=1.5),
+    Q('diia', 'Дія', ['Загинув? Після воскресіння в чат прийде витяг з Дії з координатами місця смерті — і готова точка для JourneyMap (натисни на неї в чаті).',
+      '', 'Речі чекають біля надгробку (мод GraveStone): відкрий його ПКМ.'],
+      [C], [XP(5)], deps=['start'], x=0, y=3, optional=True),
+    Q('tck_pass', 'Документики покажемо?', ['На Січі з\'явились ТЦК (зелені, шиплять, виглядають як кріпери). Підходять і перевіряють документи.', '',
+      '• Паспорт тренера в інвентарі — «все в порядку», і ТЦК зникає.', '• Без паспорта — 3 секунди, щоб тікати.',
+      '• Іноді Резерв+ не завантажується. Тоді теж тікай.', '', 'Загубив паспорт? Рецепт: 2 папери + синій і жовтий барвники + покебол.'],
+      [A('safari:tck_pass')], [XP(30)], deps=['start'], x=0, y=-2, optional=True),
+    Q('tck', 'Ухилянт', ['Знешкодь ТЦК, поки він не вручив повістку. Обережно: вибухає.'],
+      [A('safari:tck')], [XP(20), R('minecraft:gunpowder', 4)], deps=['tck_pass'], x=0, y=-4, optional=True),
+])
+
+# 2. Степ і плавні
+TYPES_UA = [('water', 'Дніпровські', 'Водяні — у річках, озерах і на узбережжі. Вудка Cobblemon (Poké Rod) ловить їх прямо з води.', 'water_stone'),
+            ('grass', 'Зелені', 'Трав\'яні — у лісах, джунглях і на луках.', 'leaf_stone'),
+            ('fire', 'Вогняні', 'Вогняні — у пустелях, саванах, біля лави. Херсонський степ у серпні — саме те.', 'fire_stone'),
+            ('electric', 'Громові', 'Електричні люблять грозу й рівнини. Під час грози їх помітно більше.', 'thunder_stone'),
+            ('ghost', 'Нічні', 'Привиди виходять уночі — між заходом і світанком.', 'moon_stone')]
+step = [Q('compass', 'Компас природи', ['Діди знаходили дорогу по зорях. Ти знаходитимеш по компасу.', '',
+          'Компас природи: ПКМ — обираєш біом зі списку — стрілка веде до найближчого. Кожен біом — свої покемони, тож це головний інструмент мисливця.'],
+          [I('naturescompass:naturescompass')], [XP(30)], deps=['dzhura_done'], x=0, y=0, shape='gear', size=1.5)]
+for n, (ty, ua, d, stone) in enumerate(TYPES_UA):
+    tasks = [CT('catch', 3, types=[ty])] if ty != 'ghost' else [CT('catch', 2, types=[ty], tmin=13000, tmax=23000)]
+    step.append(Q('type_' + ty, ua + ' покемони', [d, '', 'Впіймай кількох — і отримаєш камінь еволюції їхнього типу.'],
+                  tasks, [XP(30), R('cobblemon:' + stone)], deps=['compass'], x=2, y=n * 1.5 - 3))
+step += [
+    Q('plavni', 'Плавні', ['Великий Луг затопили, але плавні лишились. Комарі тут розміром з Венонатів. Або це і є Венонати.'],
+      [B('minecraft:swamp'), CT('catch', 3, types=['bug'])], [XP(25)], deps=['compass'], x=2, y=4.5),
+    Q('evolve1', 'Перша еволюція', ['Покемони еволюціонують від рівня, каменю, дружби чи обміну. Камінь — ПКМ каменем по покемону в команді.'],
+      [CT('evolve', 1)], [XP(40), R('cobblemon:exp_candy_s', 2)], deps=['type_water', 'type_grass', 'type_fire'], x=4, y=-1.5),
+    Q('evolve10', 'Козацький гарт', ['Десять еволюцій. Твої покемони вже не джури.'],
+      [CT('evolve', 10)], [XP(80), R('cobblemon:exp_candy_m', 3)], deps=['evolve1'], x=6, y=-1.5),
+    Q('dex30', 'Перепис Січі', ['Занеси до Покедекса 30 різних впійманих видів.'],
+      [CT('have_registered', 30, dex='caught')], [XP(60), R('cobblemon:great_ball', 4)], deps=['type_electric', 'type_ghost', 'plavni'], x=4, y=2),
+    Q('dex100', 'Великий перепис', ['Сто видів у Покедексі. Писарі Січі втомились записувати.'],
+      [CT('have_registered', 100, dex='caught')], [XP(150), R('cobblemon:ultra_ball', 4)], deps=['dex30'], x=6, y=2),
+    Q('mandrivnyk', 'Чумак', ['Чумаки ходили по сіль до Криму. Ти обійшов пів світу за покемонами. Порівнянно.', '',
+      'Далі — розділ «Мандри» з усіма куточками світу.'],
+      [C], [XP(80), R('safari:kleinod_bunchuk')], deps=['evolve10', 'dex100'], x=8, y=0, shape='gear', size=1.5),
+]
+chapter('step_i_plavni', 'Степ і плавні', 'Від дніпровських плавнів до гірських полонин: кожен біом — свої покемони.', 'naturescompass:naturescompass', step)
+
+# 3. Шлях до Ліги
+GYMS = [('pewter', 'brock', 'Кам\'яний курінь', 'кам\'яні й земляні', 'Курган скіфів посеред степу. Лідер — Брок, кам\'яні покемони. Бери водяних і трав\'яних.'),
+        ('cerulean', 'misty', 'Дніпровський курінь', 'водяні', 'Біля води, як і годиться. Місті б\'ється водяними — тягни трав\'яних та електричних.'),
+        ('vermilion', 'lt_surge', 'Громовий курінь', 'електричні', 'Лейтенант Серж і його блискавки. Земляні покемони не бояться струму.'),
+        ('celadon', 'erika', 'Садовий курінь', 'трав\'яні', 'Еріка доглядає сад, як баба Ганна город. Вогонь, лід, політ — і город загине.'),
+        ('fuchsia', 'koga', 'Курінь отруйників', 'отруйні', 'Кога — ніндзя-отруйник. Психічні й земляні покемони йому не до смаку.'),
+        ('saffron', 'sabrina', 'Курінь характерників', 'психічні', 'Сабріна читає думки, як справжній характерник. Темні й привиди — її слабке місце.'),
+        ('cinnabar', 'blaine', 'Вогняний курінь', 'вогняні', 'Блейн на вулкані. Вода, каміння і земля гасять будь-яку пожежу.')]
+liga = [Q('explorer', 'Намагнічений компас', ['Курені (стадіони) стоять по всьому світу. Знайти їх допоможе компас дослідника.', '',
+          'ПКМ компасом → у списку обери споруду rgs:… (наприклад, rgs:pewter_gym — Кам\'яний курінь) → компас пошукає і вкаже напрям і відстань.', '',
+          'Картка тренера світиться, коли поруч ключовий тренер, і показує, кого бити наступним. Порядок важливий: лідер не прийме виклик, поки ліміт рівня не дозволяє.'],
+          [I('explorerscompass:explorerscompass')], [XP(30), R('cobblemon:potion', 4)], deps=['dzhura_done', 'card'], x=0, y=0, shape='gear', size=1.5),
+        Q('first_duel', 'Перший двобій', ['Тренери ходять по світу самі. Підійди, ПКМ — і бій. Переможи будь-кого.'],
+          [A('rctmod:trainers/defeat_any')], [XP(30)], deps=['explorer'], x=0, y=2)]
+prev = 'first_duel'
+for n, (gym, leader, name, types, desc) in enumerate(GYMS):
+    k = 'gym_' + leader
+    liga.append(Q(k, name, [desc, '', f'1. Знайди курінь компасом дослідника: rgs:{gym}_gym.', f'2. Переможи лідера (покемони: {types}) — отримаєш значок і вищий ліміт рівня.'],
+                  [S(f'rgs:{gym}_gym'), A(f'rctmod:trainers/defeat_leader_{leader}')],
+                  [XP(80 + n * 20), R('cobblemon:exp_candy_m' if n < 4 else 'cobblemon:exp_candy_l', 2 + n // 2),
+                   SAY(f'значок «{name}» здобуто!')], deps=[prev], x=2 + n * 2, y=(n % 2) * 2 - 1))
+    prev = k
+liga += [
+    Q('gym_giovanni', 'Земляний курінь', ['Восьмий лідер — Джованні. Свого куреня не має: з\'являється сам, коли ти готовий (картка тренера підкаже).', '',
+      'Земляні покемони: вода й трава — твої друзі.'],
+      [A('rctmod:trainers/defeat_leader_giovanni')], [XP(250), R('cobblemon:ultra_ball', 8)], deps=[prev], x=16, y=0),
+    Q('liga', 'Ліга Канто', ['Вісім значків є. Ліга — окрема споруда: знайди rgs:kanto_league і переможи Елітну четвірку.'],
+      [S('rgs:kanto_league'), A('rctmod:trainers/defeat_elite_four_kanto')], [XP(400)], deps=['gym_giovanni'], x=18, y=0),
+    Q('champion', 'Гетьман Ліги', ['Останній бій — з чемпіоном. Переможеш — і Січ обере тебе гетьманом покемонів.'],
+      [A('rctmod:trainers/defeat_champion_terry')], [XP(600), R('safari:kleinod_pechatka'), SAY('на Січі новий гетьман Ліги! Покемони салютують.')],
+      deps=['liga'], x=20, y=0, shape='gear', size=2.0),
+    Q('gym_clair', 'Курінь драконів', ['Таємний курінь з драконами: rgs:blackthorn_gym. Лідерка Клер. Лід і драконячі атаки — твоя зброя.'],
+      [S('rgs:blackthorn_gym'), A('rctmod:trainers/defeat_leader_clair')], [XP(300)], deps=['gym_blaine'], x=14, y=3, optional=True),
+    Q('rocket', 'Банда «Ракета»', ['Ракетники крадуть покемонів по всьому степу. Розжени їх усіх.'],
+      [A('rctmod:trainers/defeat_all_team_rocket')], [XP(200)], deps=['gym_erika'], x=8, y=3, optional=True),
+]
+chapter('shliakh_do_lihy', 'Шлях до Ліги', 'Від куреня до куреня зі значками в кишені. Як в аніме, тільки по-козацьки.', 'rctmod:trainer_card', liga)
+
+# 4. Покебольна фабрика
+fab = [
+    Q('f_start', 'Покебольна фабрика', ['Верстак — для джур. Фабрика робить кулі швидше, дешевше і кращі.', '',
+      'Що треба вміти з Create (розділ «Андезитова доба»): механічний прес, басейн, пилка, розгортач (deployer), конвеєр.', '',
+      'Звичайна схема кулі: ВЕРХ (з абрикорнового листа) + НИЗ (з металевого листа) → розгортач з\'єднує їх у готовий покебол.'],
+      [I('create:mechanical_press')], [XP(40)], deps=['dzhura_done'], x=0, y=0, shape='gear', size=1.5),
+    Q('f_sheet', 'Абрикосовий лист', ['Механічний прес над басейном пресує все, що в басейні (це «ущільнення»).', '', '4 червоні абрикорни в басейні → 6 листів червоного абрикорна.'],
+      [I('createcobblemonintegrations:red_apricorn_sheet', 6)], [XP(20)], deps=['f_start'], x=2, y=-1),
+    Q('f_top', 'Верх кулі', ['Прес над депо чи конвеєром (не над басейном!): лист червоного абрикорна → верх покебола.'],
+      [I('createcobblemonintegrations:pokeball_top', 6)], [XP(20)], deps=['f_sheet'], x=4, y=-1),
+    Q('f_blank', 'Заготовка низу', ['Мідний злиток під пресом → мідний лист.', 'Механічна пилка (на конвеєрі чи депо): мідний лист → 6 заготовок низу.'],
+      [I('createcobblemonintegrations:basic_bottom_blank', 6)], [XP(20)], deps=['f_start'], x=2, y=1),
+    Q('f_bottom', 'Низ кулі', ['Прес: заготовка низу → низ покебола.'],
+      [I('createcobblemonintegrations:pokeball_bottom', 6)], [XP(20)], deps=['f_blank'], x=4, y=1),
+    Q('f_ball', 'Складання', ['Розгортач (deployer) тримає верх кулі й «ставить» його на низ, що лежить на депо чи їде конвеєром → покебол.', '',
+      'Підказка: заповнюй руку розгортача лійкою з скрині з верхами — і він працює без зупинки.'],
+      [I('cobblemon:poke_ball', 16)], [XP(40)], deps=['f_top', 'f_bottom'], x=6, y=0),
+    Q('f_line', 'Конвеєр Січі', ['Збери повну лінію: абрикорни → басейн з пресом → прес → розгортач; мідь → прес → пилка → прес. Нехай кулі сиплються в скриню.',
+      '', 'З 4 абрикорнів верстак дає 4 кулі, фабрика — 6.'],
+      [I('cobblemon:poke_ball', 128)], [XP(100), R('createcobblemonintegrations:great_ball_top', 4)], deps=['f_ball'], x=8, y=0, shape='gear', size=1.25),
+    Q('f_great_sheet', 'Гаряче пресування', ['Великі покеболи на верстаті більше не крафтяться — лише з фабрики.', '',
+      'Басейн з пресом, але під басейном — пальник з блейзом (blaze burner), що горить: 2 червоні + 2 сині абрикорни → 6 листів великого покебола.',
+      'Пальник: порожній пальник ПКМ по блейзу в Незері (або по спавнеру). Годуй його вугіллям чи дровами.'],
+      [I('createcobblemonintegrations:great_ball_sheet', 6)], [XP(40)], deps=['f_line'], x=10, y=-1),
+    Q('f_reinforced', 'Армований низ', ['Залізний лист (прес по залізному злитку) → пилка → 6 армованих заготовок → прес → армований низ.'],
+      [I('createcobblemonintegrations:reinforced_ball_bottom', 6)], [XP(40)], deps=['f_line'], x=10, y=1),
+    Q('f_great', 'Великий покебол', ['Прес: лист великого покебола → верх великого покебола.', 'Розгортач: верх великого + армований низ → великий покебол.'],
+      [I('cobblemon:great_ball', 16)], [XP(60)], deps=['f_great_sheet', 'f_reinforced'], x=12, y=0),
+    Q('f_advanced', 'Золоте серце', ['Золотий лист (прес по золотому злитку) → пилка → 6 вдосконалених заготовок → прес → вдосконалений низ.'],
+      [I('createcobblemonintegrations:advanced_ball_bottom', 4)], [XP(60)], deps=['f_great'], x=14, y=-1),
+    Q('f_ultra', 'Ультрабол', ['Рецепт змінено: верстак, як звичайний ультрабол (чорні абрикорни зверху й знизу, жовті з боків), але в центр — вдосконалений низ з фабрики. → 4 ультраболи.'],
+      [I('cobblemon:ultra_ball', 8)], [XP(80)], deps=['f_advanced'], x=16, y=-1),
+    Q('f_master', 'Майстербол', ['Мрія кожного тренера. Ловить будь-кого.', '', 'Надгаряче ущільнення (пальник, нагодований блейзовим тортом): 2 незеритові злитки + 2 панцирі шалкера → лист майстербола → прес → верх.',
+      'Низ — майстерний: шукай рецепт у JEI. Розгортач з\'єднує.'],
+      [I('cobblemon:master_ball')], [XP(500)], deps=['f_ultra'], x=18, y=-1, optional=True),
+    Q('f_leek', 'Лікувальний порей', ['Порей (medicinal leek) росте біля води. Це основа всіх ліків.'],
+      [I('cobblemon:medicinal_leek', 8)], [XP(20)], deps=['f_start'], x=2, y=3),
+    Q('f_brew', 'Лікувальне варево', ['Змішувач над басейном: 250 мБ води (насосом чи відром) + порей → 250 мБ лікувального варева. Без нагріву.'],
+      [I('createcobblemonintegrations:medicinal_brew_bucket')], [XP(30)], deps=['f_leek'], x=4, y=3),
+    Q('f_potion_fluid', 'Зілля в трубах', ['Гарячий змішувач (пальник під басейном): варево + орандова ягода → рідке зілля.', 'Ситрусова ягода замість орандової — гіперзілля.'],
+      [I('createcobblemonintegrations:cobblemon_potion_bucket')], [XP(40)], deps=['f_brew'], x=6, y=3),
+    Q('f_potion', 'Аптека Січі', ['Дозатор (spout) над депо чи конвеєром наливає 250 мБ у порожню пляшку → зілля.'],
+      [I('cobblemon:potion', 16), I('cobblemon:super_potion', 8)], [XP(60)], deps=['f_potion_fluid'], x=8, y=3),
+    Q('f_candy', 'Цукерки досвіду', ['Гарячий змішувач: 2 самородки досвіду Create + цукор → мала цукерка досвіду.', 'Самородки досвіду: розгортач чи дробарка з деяких руд, або подрібнення.'],
+      [I('cobblemon:exp_candy_xs', 8)], [XP(40)], deps=['f_potion_fluid'], x=10, y=3),
+    Q('f_rare', 'Рідкісна цукерка', ['Надгаряче змішування: 2 великі цукерки досвіду + золоте яблуко → рідкісна цукерка (+1 рівень).'],
+      [I('cobblemon:rare_candy')], [XP(100)], deps=['f_candy'], x=12, y=3, optional=True),
+    Q('f_fossil', 'Юрський період', ['Аналізатор скам\'янілостей і резервуар відновлення теж працюють лише від обертання Create поруч.', '',
+      'Скам\'янілості — в археологічних місцях і під землею. Оживи хоч одну.'],
+      [CT('revive_fossil', 1)], [XP(120)], deps=['f_potion'], x=14, y=3, optional=True),
+    Q('f_steam', 'Фабрика на парі', ['Повна фабрика їсть багато навантаження. Водяні колеса не тягнуть — став паровий двигун (розділ «Андезитова доба», котел).'],
+      [I('create:steam_engine')], [XP(60)], deps=['f_line'], x=8, y=-2),
+    Q('f_done', 'Завод «Мотор Січ»', ['Кулі, ліки й цукерки сходять з конвеєра. Січ забезпечена на роки вперед.'],
+      [C], [XP(200), R('safari:kleinod_bunchuk')], deps=['f_ultra', 'f_potion', 'f_steam'], x=16, y=1.5, shape='gear', size=1.5),
+]
+chapter('pokebolna_fabryka', 'Покебольна фабрика', 'Create × Cobblemon: кулі, ліки й цукерки з конвеєра.', 'cobblemon:great_ball', fab)
+
+# 5. Козацька кухня
+chapter('kozatska_kukhnia', 'Козацька кухня', 'Голодний козак — не козак. Голодний покемон — теж.', 'safari:kulish', [
+    Q('pot', 'Казан', ['Без казана нема куліша. Казан Farmer\'s Delight: залізо, дерев\'яна лопатка, відро води.'],
+      [I('farmersdelight:cooking_pot')], [XP(25)], deps=['dzhura_done'], x=0, y=0, shape='gear', size=1.5),
+    Q('taranka', 'Тараня', ['Закопти тріску чи лосося в коптильні (або вентилятором Create крізь багаття) — вийде тараня.'],
+      [I('safari:taranka', 4)], [XP(20)], deps=['pot'], x=2, y=-1),
+    Q('kulish', 'Куліш', ['Верстак: миска + пшениця + свинина + морква + печена картопля.', 'Або на Create: гарячий змішувач з тими ж інгредієнтами (миску тоді не треба).'],
+      [I('safari:kulish')], [XP(30)], deps=['pot'], x=2, y=0),
+    Q('salamakha', 'Саламаха', ['Найпростіша козацька їжа: миска + хліб + пшениця + бурий гриб.'],
+      [I('safari:salamakha')], [XP(25)], deps=['pot'], x=2, y=1),
+    Q('chereshnia', 'Черешня з Мелітополя', ['Листя вишні + солодкі ягоди → 4 черешні. Найкраща черешня у світі. Без суперечок.'],
+      [I('safari:chereshnia', 8)], [XP(20)], deps=['taranka', 'kulish', 'salamakha'], x=4, y=0),
+    Q('pyrih', 'Пиріг «Січовий»', ['Три черешні зверху, пшениця — яйце — пшениця знизу → 2 пироги.'],
+      [I('safari:kozatskyi_pyrih', 2)], [XP(40)], deps=['chereshnia'], x=6, y=0),
+    Q('vechornytsi', 'Вечорниці', ['Після заходу сонця збирайтеся біля палаючого багаття (до 6 блоків). Хто прийде — регенерація й удача на ніч, а якщо біля одного багаття двоє і більше — ще й сила.', '',
+      'Тисни галочку, коли відгуляєш перші вечорниці.'],
+      [C], [XP(60), R('safari:kozatskyi_pyrih', 4)], deps=['pyrih'], x=8, y=0),
+])
+
+# 6. Легенди Хортиці
+chapter('lehendy', 'Легенди Хортиці', 'Блискучі покемони, кам\'яні баби і ті, про кого співають кобзарі.', 'safari:kamiana_baba', [
+    Q('shiny_info', 'Блискучі', ['Приблизно один покемон на 8 тисяч народжується блискучим — іншого кольору, з іскрами.', '',
+      'Коли блискучий з\'являється біля когось із вас:', '• у чаті — оголошення і точка для JourneyMap (натисни — і вона на мапі);',
+      '• дзвін кришталю;', '• покемон світиться крізь стіни 2 хвилини.', '', 'Біжи всі разом. Він не чекатиме.'],
+      [C], [XP(10)], deps=['dzhura_done'], x=0, y=0, shape='gear', size=1.5),
+    Q('shiny1', 'Блиск у траві', ['Таємний квест: впіймай блискучого покемона.'],
+      [CT('catch', 1, shiny=True)], [XP(300), R('cobblemon:ultra_ball', 8), SAY('хтось упіймав блискучого покемона! Січ у захваті.')],
+      deps=['shiny_info'], x=2, y=-1, invisible=True),
+    Q('shiny5', 'Колекціонер блиску', ['Таємний квест: п\'ять блискучих.'],
+      [CT('catch', 5, shiny=True)], [XP(800), R('cobblemon:master_ball')], deps=['shiny1'], x=4, y=-1, invisible=True),
+    Q('baba', 'Кам\'яна баба', ['Степові баби стояли на курганах тисячу років. Кажуть, вони кличуть легенди.', '',
+      'Рецепт: різьблена кам\'яна цегла по боках, золотий блок зверху, місячний камінь у центрі, прецизійний механізм унизу.', '',
+      'Як працює:', '• Стань у радіусі 6 блоків від баби і не рухайся (AFK) хоча б хвилину.',
+      '• Кожні 20 секунд — шанс 2% приманити легендарного покемона (рівень 70); +1% за кожного друга поруч.',
+      '• Після появи легенди баба відпочиває 30 хвилин.', '', 'Хто прийде — залежить від місця:',
+      '• Незер — Молтрес, Хо-Ох…  • Гроза — Запдос, Торнадус…', '• Вода, пляж, болото — Лугія, Кайогр, Латіас',
+      '• Сніги — Артікуно, Реджайс, Кюрем  • Гори — Реджирок, Ландорус…', '• Ліси — Ксернеас, Заруд, Зашіан', '• Ніч — Латіос, Некрозма  • Інакше — Мю, Мьюту, Зайгард…'],
+      [I('safari:kamiana_baba')], [XP(100)], deps=['shiny_info', 'gym_koga'], x=2, y=1),
+    Q('legend1', 'Легенда в покеболі', ['Впіймай будь-якого легендарного покемона. Майстербол — не сором.'],
+      [CT('catch', 1, pokemon=LEGENDS)], [XP(400), R('cobblemon:ultra_ball', 16)], deps=['baba'], x=4, y=1),
+    Q('legend5', 'Пантеон', ['П\'ять легенд у ПК. Кобзарі вже складають думу.'],
+      [CT('catch', 5, pokemon=LEGENDS)], [XP(1000)], deps=['legend1'], x=6, y=1),
+    Q('shiny_legend', 'Золота легенда', ['Таємний квест: блискучий легендарний.'],
+      [CT('catch', 1, pokemon=LEGENDS, shiny=True)], [XP(2000), SAY('БЛИСКУЧА ЛЕГЕНДА! Про це співатимуть століттями.')],
+      deps=['legend1'], x=6, y=-1, invisible=True),
+    Q('pernach', 'Кошовий отаман', ['Ліга підкорена, фабрика гуде, легенди в ПК, степ обійдено.', '', 'Рада одноголосно обирає тебе кошовим отаманом. Тримай пернач.'],
+      [C], [XP(1000), R('safari:pernach'), SAY('обрано нового кошового отамана! Слава і Пернач!')],
+      deps=['champion', 'f_done', 'legend1', 'mandrivnyk'], x=8, y=0, shape='diamond', size=2.0),
+])
+
+# ── запис ───────────────────────────────────────────────
+def task_obj(t):
+    d = {'id': nid()}
+    if t[0] == 'item':
+        d.update(type='item', item={'count': Raw('1'), 'id': t[1]})
+        if t[2] > 1: d['count'] = Raw(f'{t[2]}L')
+        if not item_ok(t[1]): problems.append('предмет ' + t[1])
+    elif t[0] == 'biome': d.update(type='biome', biome=t[1])
+    elif t[0] == 'structure':
+        d.update(type='structure', structure=t[1])
+        if not (t[1].startswith(('minecraft:', '#minecraft:')) or t[1] in STRUCTS): problems.append('споруда ' + t[1])
+    elif t[0] == 'advancement':
+        d.update(type='advancement', advancement=t[1], criterion='')
+        if t[1] not in ADVS: problems.append('ачівка ' + t[1])
+    elif t[0] == 'check': d.update(type='checkmark')
+    elif t[0] == 'cobblemon':
+        c = t[1]
+        d.update(type='cobblemon_tasks:cobblemon_task', action=c['action'], amount=Raw(f"{c['amount']}L"), biome=c['biome'], dimension='',
+                 form='', gender='', poke_ball_used='', pokemon=c['pokemon'], pokemon_type=c['pokemon_type'], region='', natures='',
+                 dex_progress=c['dex'], min_level=Raw('0'), max_level=Raw('0'),
+                 shiny=Raw('true' if c['shiny'] else 'false'), time_min=Raw(f"{c['tmin']}L"), time_max=Raw(f"{c['tmax']}L"))
+    return d
+
+
+def reward_obj(r):
+    if r[0] == 'xp': return {'id': nid(), 'type': 'xp', 'xp': Raw(str(r[1]))}
+    if r[0] == 'ritem':
+        if not item_ok(r[1]): problems.append('нагорода ' + r[1])
+        return {'id': nid(), 'type': 'item', 'item': {'count': Raw(str(r[2])), 'id': r[1]}}
+    if r[0] == 'cmd': return {'id': nid(), 'type': 'command', 'command': r[1], 'elevate_perms': Raw('true'), 'silent': Raw('true'), 'auto': 'invisible'}
+
+
+ORDER = ['pershyi_den', 'step_i_plavni', 'shliakh_do_lihy', 'andezytova_doba', 'kreslennia', 'ukrzaliznytsia', 'pokebolna_fabryka',
+         'pekelne_vidriadzhennia', 'mandry', 'kozatska_kukhnia', 'lehendy']
+chapters = {}
+for ch in CH:
+    qs = []
+    for q in ch['quests']:
+        d = {'id': K[q['k']], 'x': Raw(f"{float(q['x'])}d"), 'y': Raw(f"{float(q['y'])}d"), 'tasks': [task_obj(t) for t in q['tasks']]}
+        if q['deps']:
+            for dk in q['deps']:
+                if dk not in K: problems.append(f'залежність {dk} у {q["k"]}')
+            d['dependencies'] = [K[dk] for dk in q['deps'] if dk in K]
+        if q['rewards']: d['rewards'] = [reward_obj(r) for r in q['rewards']]
+        if q['shape']: d['shape'] = q['shape']
+        if q['size']: d['size'] = Raw(f"{q['size']}d")
+        if q['optional']: d['optional'] = Raw('true')
+        if q['invisible']: d['invisible'] = Raw('true')
+        qs.append(d)
+        lang[f'quest.{d["id"]}.title'] = q['title']
+        lang[f'quest.{d["id"]}.quest_desc'] = q['desc']
+    chapters[ch['fn']] = {'default_hide_dependency_lines': Raw('false'), 'default_quest_shape': '', 'filename': ch['fn'], 'group': '',
+                          'icon': {'count': Raw('1'), 'id': ch['icon']}, 'id': ch['id'], 'quest_links': [], 'quests': qs}
+    lang[f'chapter.{ch["id"]}.title'] = ch['title']
+    lang[f'chapter.{ch["id"]}.chapter_subtitle'] = [ch['subtitle']]
+for fn, ch, ids in ported:
+    ch['group'] = ''
+    chapters[fn] = ch
+
+os.makedirs(f'{OUT}/chapters', exist_ok=True); os.makedirs(f'{OUT}/lang', exist_ok=True)
+for f in os.listdir(f'{OUT}/chapters'): os.remove(f'{OUT}/chapters/{f}')
+for i, fn in enumerate(ORDER):
+    ch = chapters[fn]
+    ch['order_index'] = Raw(str(i))
+    ch.setdefault('hide_quest_until_deps_complete', Raw('false'))
+    open(f'{OUT}/chapters/{fn}.snbt', 'w', encoding='utf-8', newline='\n').write(snbt.dump(ch) + '\n')
+
+data = snbt.parse(open(f'{DQ}/data.snbt', encoding='utf-8').read())
+data['id'] = nid() if not re.fullmatch(r'[0-7][0-9A-F]{15}', str(data.get('id', ''))) else data['id']
+lang[f'file.{data["id"]}.title'] = 'Запорізьке сафарі v0.2'
+open(f'{OUT}/data.snbt', 'w', encoding='utf-8', newline='\n').write(snbt.dump(data) + '\n')
+open(f'{OUT}/chapter_groups.snbt', 'w', encoding='utf-8', newline='\n').write('{\n\tchapter_groups: [ ]\n}\n')
+txt = snbt.dump(lang) + '\n'
+for l in ('uk_ua', 'en_us'):
+    open(f'{OUT}/lang/{l}.snbt', 'w', encoding='utf-8', newline='\n').write(txt)
+
+# перевірки: усі ID валідні й унікальні, залежності існують
+alltxt = ''.join(open(f'{OUT}/chapters/{f}', encoding='utf-8').read() for f in os.listdir(f'{OUT}/chapters'))
+ids = re.findall(r'\bid: "([0-9A-F]{16})"', alltxt)
+bad = [i for i in ids if i[0] not in '01234567']
+dup = {i for i in ids if ids.count(i) > 1}
+qids = set(re.findall(r'\n\t\t\{\n(?:\t\t\t.*\n)*?\t\t\tid: "([0-9A-F]{16})"', alltxt))
+deps = set(re.findall(r'^\t\t\t\t"([0-9A-F]{16})"$', alltxt, re.M))
+print('розділів', len(ORDER), 'ID', len(ids), 'погані', bad[:5], 'дублікати', list(dup)[:5], 'висячі залежності', list(deps - set(ids))[:5])
+print('\n'.join(problems) or 'проблем нема')

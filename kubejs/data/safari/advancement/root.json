@@ -1,0 +1,2 @@
+{"display":{"icon":{"id":"safari:pasport_trenera"},"title":"Запорізьке сафарі","description":"Козацькі пригоди на Хортиці","background":"minecraft:textures/block/sandstone_top.png","show_toast":false,"announce_to_chat":false},
+ "criteria":{"tick":{"trigger":"minecraft:tick"}}}

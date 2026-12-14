@@ -8,6 +8,7 @@ PlayerEvents.loggedIn(event => {
   p.persistentData.putInt('safari_pasport_day', day)
   p.give('safari:pasport_trenera')
   p.give('ftbquests:book')
+  p.give('rctmod:trainer_card')
   p.give('5x cobblemon:poke_ball')
   p.give('2x cobblemon:potion')
   p.give('4x safari:taranka')

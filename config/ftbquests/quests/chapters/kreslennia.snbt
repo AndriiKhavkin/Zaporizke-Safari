@@ -1,0 +1,164 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "kreslennia"
+	group: ""
+	hide_quest_until_deps_complete: false
+	icon: {
+		count: 1
+		id: "create:schematic"
+	}
+	id: "6C4341D5C5DD3711"
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"71A05B05CCB713BD"
+			]
+			icon: {
+				count: 1
+				id: "minecraft:paper"
+			}
+			id: "22C35CBB287E6875"
+			rewards: [
+				{
+					id: "2F1119811B0409D3"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "39654416B2A56A13"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"22C35CBB287E6875"
+			]
+			id: "73D371ADAD503E0C"
+			rewards: [
+				{
+					id: "020A7C268A18B701"
+					item: {
+						count: 2
+						id: "create:empty_schematic"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "7C5151CC9A47CFE5"
+					item: {
+						count: 1
+						id: "create:schematic_table"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"73D371ADAD503E0C"
+			]
+			id: "59D7F15D4709CBF7"
+			rewards: [
+				{
+					id: "682AECC247C42113"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "0BB6A71E1E2D14FD"
+					item: {
+						count: 1
+						id: "create:schematic"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"59D7F15D4709CBF7"
+			]
+			icon: {
+				count: 1
+				id: "create:schematicannon"
+			}
+			id: "1FFCE6F7995B8DE5"
+			rewards: [
+				{
+					id: "54422B064F24D43B"
+					item: {
+						count: 16
+						id: "minecraft:gunpowder"
+					}
+					type: "item"
+				}
+				{
+					id: "39B9BCC206509B1E"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					count: 1L
+					id: "094891514BDD311D"
+					item: {
+						count: 1
+						id: "create:schematicannon"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"59D7F15D4709CBF7"
+			]
+			id: "1E81BC51C1ECECCF"
+			rewards: [
+				{
+					id: "0011F6427B30BB01"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "14A6F182F08B770E"
+					item: {
+						count: 1
+						id: "create:schematic_and_quill"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 1.0d
+		}
+	]
+}

@@ -25,3 +25,13 @@ StartupEvents.registry('item', event => {
   award('kleinod_pechatka', 'Клейнод «Печатка Коша»', 'rare')
   award('pernach', 'Пернач кошового отамана', 'epic')
 })
+
+// Святилище «Кам'яна баба»: біля неї гравці, що стоять AFK, можуть приманити легендарного покемона
+StartupEvents.registry('block', event => {
+  event.create('safari:kamiana_baba')
+    .displayName('Кам\'яна баба')
+    .soundType('stone')
+    .hardness(4.0).resistance(12.0)
+    .requiresTool(true).tagBlock('minecraft:mineable/pickaxe')
+    .textureAll('safari:block/kamiana_baba')
+})

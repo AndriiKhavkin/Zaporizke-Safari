@@ -1,0 +1,340 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "lehendy"
+	group: ""
+	hide_quest_until_deps_complete: false
+	icon: {
+		count: 1
+		id: "safari:kamiana_baba"
+	}
+	id: "6630D40E46C7D7C3"
+	order_index: 10
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"270072B9178F3196"
+			]
+			id: "1640CEBBB5542594"
+			rewards: [
+				{
+					id: "02A16D2C2D3AACCF"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "04B3AB698667461D"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1640CEBBB5542594"
+			]
+			id: "0E1C4EDE79670117"
+			invisible: true
+			rewards: [
+				{
+					id: "72C54401AA498834"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "7B12AC51F3FA5212"
+					item: {
+						count: 8
+						id: "cobblemon:ultra_ball"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @a [{\"text\":\"✦ Січ: \",\"color\":\"gold\",\"bold\":true},{\"text\":\"хтось упіймав блискучого покемона! Січ у захваті.\",\"color\":\"white\",\"bold\":false}]"
+					elevate_perms: true
+					id: "579CC8E9CC61B02D"
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					action: "catch"
+					amount: 1L
+					biome: ""
+					dex_progress: ""
+					dimension: ""
+					form: ""
+					gender: ""
+					id: "36D90FB79B1446B3"
+					max_level: 0
+					min_level: 0
+					natures: ""
+					poke_ball_used: ""
+					pokemon: ""
+					pokemon_type: ""
+					region: ""
+					shiny: true
+					time_max: 24000L
+					time_min: 0L
+					type: "cobblemon_tasks:cobblemon_task"
+				}
+			]
+			x: 2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"0E1C4EDE79670117"
+			]
+			id: "36F6418476E46599"
+			invisible: true
+			rewards: [
+				{
+					id: "0B9140D3668564DB"
+					type: "xp"
+					xp: 800
+				}
+				{
+					id: "396E076007FB25A1"
+					item: {
+						count: 1
+						id: "cobblemon:master_ball"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					action: "catch"
+					amount: 5L
+					biome: ""
+					dex_progress: ""
+					dimension: ""
+					form: ""
+					gender: ""
+					id: "3B5FA284841B8F95"
+					max_level: 0
+					min_level: 0
+					natures: ""
+					poke_ball_used: ""
+					pokemon: ""
+					pokemon_type: ""
+					region: ""
+					shiny: true
+					time_max: 24000L
+					time_min: 0L
+					type: "cobblemon_tasks:cobblemon_task"
+				}
+			]
+			x: 4.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"1640CEBBB5542594"
+				"7AA723EA4DCCC5EB"
+			]
+			id: "05A6DEDC3D8E43AD"
+			rewards: [
+				{
+					id: "3604C442B5BEFEE8"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "7C2DA2A4FD34D74B"
+					item: {
+						count: 1
+						id: "safari:kamiana_baba"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"05A6DEDC3D8E43AD"
+			]
+			id: "758425AC4B61B561"
+			rewards: [
+				{
+					id: "7AC1DAAC3327677C"
+					type: "xp"
+					xp: 400
+				}
+				{
+					id: "2859A3F9BDB513DB"
+					item: {
+						count: 16
+						id: "cobblemon:ultra_ball"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					action: "catch"
+					amount: 1L
+					biome: ""
+					dex_progress: ""
+					dimension: ""
+					form: ""
+					gender: ""
+					id: "777EF688B246A653"
+					max_level: 0
+					min_level: 0
+					natures: ""
+					poke_ball_used: ""
+					pokemon: "cobblemon:articuno, cobblemon:zapdos, cobblemon:moltres, cobblemon:mew, cobblemon:mewtwo, cobblemon:lugia, cobblemon:hooh, cobblemon:regirock, cobblemon:regice, cobblemon:registeel, cobblemon:latias, cobblemon:latios, cobblemon:kyogre, cobblemon:rayquaza, cobblemon:regigigas, cobblemon:tornadus, cobblemon:thundurus, cobblemon:landorus, cobblemon:kyurem, cobblemon:xerneas, cobblemon:zygarde, cobblemon:hoopa, cobblemon:necrozma, cobblemon:zarude, cobblemon:zacian, cobblemon:zamazenta, cobblemon:kubfu, cobblemon:regieleki, cobblemon:regidrago, cobblemon:calyrex, cobblemon:enamorus, cobblemon:chiyu, cobblemon:eternatus, cobblemon:terapagos"
+					pokemon_type: ""
+					region: ""
+					shiny: false
+					time_max: 24000L
+					time_min: 0L
+					type: "cobblemon_tasks:cobblemon_task"
+				}
+			]
+			x: 4.0d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"758425AC4B61B561"
+			]
+			id: "5EA17E1E4D6E43AF"
+			rewards: [
+				{
+					id: "6913941D1F095765"
+					type: "xp"
+					xp: 1000
+				}
+			]
+			tasks: [
+				{
+					action: "catch"
+					amount: 5L
+					biome: ""
+					dex_progress: ""
+					dimension: ""
+					form: ""
+					gender: ""
+					id: "0AC66778480F92AA"
+					max_level: 0
+					min_level: 0
+					natures: ""
+					poke_ball_used: ""
+					pokemon: "cobblemon:articuno, cobblemon:zapdos, cobblemon:moltres, cobblemon:mew, cobblemon:mewtwo, cobblemon:lugia, cobblemon:hooh, cobblemon:regirock, cobblemon:regice, cobblemon:registeel, cobblemon:latias, cobblemon:latios, cobblemon:kyogre, cobblemon:rayquaza, cobblemon:regigigas, cobblemon:tornadus, cobblemon:thundurus, cobblemon:landorus, cobblemon:kyurem, cobblemon:xerneas, cobblemon:zygarde, cobblemon:hoopa, cobblemon:necrozma, cobblemon:zarude, cobblemon:zacian, cobblemon:zamazenta, cobblemon:kubfu, cobblemon:regieleki, cobblemon:regidrago, cobblemon:calyrex, cobblemon:enamorus, cobblemon:chiyu, cobblemon:eternatus, cobblemon:terapagos"
+					pokemon_type: ""
+					region: ""
+					shiny: false
+					time_max: 24000L
+					time_min: 0L
+					type: "cobblemon_tasks:cobblemon_task"
+				}
+			]
+			x: 6.0d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"758425AC4B61B561"
+			]
+			id: "1420E6D8629E056F"
+			invisible: true
+			rewards: [
+				{
+					id: "78E1638C4D3881FC"
+					type: "xp"
+					xp: 2000
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @a [{\"text\":\"✦ Січ: \",\"color\":\"gold\",\"bold\":true},{\"text\":\"БЛИСКУЧА ЛЕГЕНДА! Про це співатимуть століттями.\",\"color\":\"white\",\"bold\":false}]"
+					elevate_perms: true
+					id: "51514E6865A48A26"
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					action: "catch"
+					amount: 1L
+					biome: ""
+					dex_progress: ""
+					dimension: ""
+					form: ""
+					gender: ""
+					id: "27E0807DDAB8BCCC"
+					max_level: 0
+					min_level: 0
+					natures: ""
+					poke_ball_used: ""
+					pokemon: "cobblemon:articuno, cobblemon:zapdos, cobblemon:moltres, cobblemon:mew, cobblemon:mewtwo, cobblemon:lugia, cobblemon:hooh, cobblemon:regirock, cobblemon:regice, cobblemon:registeel, cobblemon:latias, cobblemon:latios, cobblemon:kyogre, cobblemon:rayquaza, cobblemon:regigigas, cobblemon:tornadus, cobblemon:thundurus, cobblemon:landorus, cobblemon:kyurem, cobblemon:xerneas, cobblemon:zygarde, cobblemon:hoopa, cobblemon:necrozma, cobblemon:zarude, cobblemon:zacian, cobblemon:zamazenta, cobblemon:kubfu, cobblemon:regieleki, cobblemon:regidrago, cobblemon:calyrex, cobblemon:enamorus, cobblemon:chiyu, cobblemon:eternatus, cobblemon:terapagos"
+					pokemon_type: ""
+					region: ""
+					shiny: true
+					time_max: 24000L
+					time_min: 0L
+					type: "cobblemon_tasks:cobblemon_task"
+				}
+			]
+			x: 6.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"162EDA1D2C745353"
+				"5137B2BACA16C5EF"
+				"758425AC4B61B561"
+				"0E1FFE24A2C2C265"
+			]
+			id: "14B68835FC1BAC11"
+			rewards: [
+				{
+					id: "7031DAC746A95BC9"
+					type: "xp"
+					xp: 1000
+				}
+				{
+					id: "25D0F038DD1CF6D0"
+					item: {
+						count: 1
+						id: "safari:pernach"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @a [{\"text\":\"✦ Січ: \",\"color\":\"gold\",\"bold\":true},{\"text\":\"обрано нового кошового отамана! Слава і Пернач!\",\"color\":\"white\",\"bold\":false}]"
+					elevate_perms: true
+					id: "1D6FB3817E6D5F7C"
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 2.0d
+			tasks: [
+				{
+					id: "714F55672AA51FF2"
+					type: "checkmark"
+				}
+			]
+			x: 8.0d
+			y: 0.0d
+		}
+	]
+}

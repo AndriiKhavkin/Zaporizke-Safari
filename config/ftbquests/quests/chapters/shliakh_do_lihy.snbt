@@ -1,0 +1,536 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "shliakh_do_lihy"
+	group: ""
+	hide_quest_until_deps_complete: false
+	icon: {
+		count: 1
+		id: "rctmod:trainer_card"
+	}
+	id: "5B349019675F2B3E"
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"270072B9178F3196"
+				"4636A115A6CDC727"
+			]
+			id: "588A019AE5494A70"
+			rewards: [
+				{
+					id: "4E1BEC2C4E11F9BA"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "2DE60B2803F65F67"
+					item: {
+						count: 4
+						id: "cobblemon:potion"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "60DCF8E01731F0B2"
+					item: {
+						count: 1
+						id: "explorerscompass:explorerscompass"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"588A019AE5494A70"
+			]
+			id: "5E0268229CB8EE2C"
+			rewards: [
+				{
+					id: "12382DCDDAA4D852"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					advancement: "rctmod:trainers/defeat_any"
+					criterion: ""
+					id: "0B6B88551340ED6F"
+					type: "advancement"
+				}
+			]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"5E0268229CB8EE2C"
+			]
+			id: "6ED1B4C4370CE72E"
+			rewards: [
+				{
+					id: "162E5EEE46DC8B1F"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "5A1E686843EF205D"
+					item: {
+						count: 2
+						id: "cobblemon:exp_candy_m"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @a [{\"text\":\"✦ Січ: \",\"color\":\"gold\",\"bold\":true},{\"text\":\"значок «Кам'яний курінь» здобуто!\",\"color\":\"white\",\"bold\":false}]"
+					elevate_perms: true
+					id: "2C6AEF8769DC5005"
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "08E41628F909C338"
+					structure: "rgs:pewter_gym"
+					type: "structure"
+				}
+				{
+					advancement: "rctmod:trainers/defeat_leader_brock"
+					criterion: ""
+					id: "70A0A166202D3025"
+					type: "advancement"
+				}
+			]
+			x: 2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"6ED1B4C4370CE72E"
+			]
+			id: "6B67C3092F81308E"
+			rewards: [
+				{
+					id: "08339B2641DF7175"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "0C079A8834C0B523"
+					item: {
+						count: 2
+						id: "cobblemon:exp_candy_m"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @a [{\"text\":\"✦ Січ: \",\"color\":\"gold\",\"bold\":true},{\"text\":\"значок «Дніпровський курінь» здобуто!\",\"color\":\"white\",\"bold\":false}]"
+					elevate_perms: true
+					id: "7A57E65EE708F9CF"
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "163B4DB80B7CC048"
+					structure: "rgs:cerulean_gym"
+					type: "structure"
+				}
+				{
+					advancement: "rctmod:trainers/defeat_leader_misty"
+					criterion: ""
+					id: "3992B4BBAB82D93C"
+					type: "advancement"
+				}
+			]
+			x: 4.0d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"6B67C3092F81308E"
+			]
+			id: "25945A0EA5C391AC"
+			rewards: [
+				{
+					id: "6FF385487BF59A10"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "3DBD03E1571D1276"
+					item: {
+						count: 3
+						id: "cobblemon:exp_candy_m"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @a [{\"text\":\"✦ Січ: \",\"color\":\"gold\",\"bold\":true},{\"text\":\"значок «Громовий курінь» здобуто!\",\"color\":\"white\",\"bold\":false}]"
+					elevate_perms: true
+					id: "1A1568A7A5652D6B"
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "3445799BB644223D"
+					structure: "rgs:vermilion_gym"
+					type: "structure"
+				}
+				{
+					advancement: "rctmod:trainers/defeat_leader_lt_surge"
+					criterion: ""
+					id: "5270CE625DDCE8B6"
+					type: "advancement"
+				}
+			]
+			x: 6.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"25945A0EA5C391AC"
+			]
+			id: "74D7F2A70DCB0703"
+			rewards: [
+				{
+					id: "711819353450CCEF"
+					type: "xp"
+					xp: 140
+				}
+				{
+					id: "7FED67F6F1CF0C60"
+					item: {
+						count: 3
+						id: "cobblemon:exp_candy_m"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @a [{\"text\":\"✦ Січ: \",\"color\":\"gold\",\"bold\":true},{\"text\":\"значок «Садовий курінь» здобуто!\",\"color\":\"white\",\"bold\":false}]"
+					elevate_perms: true
+					id: "6B640EB89106CF9E"
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "063F70C502336D2C"
+					structure: "rgs:celadon_gym"
+					type: "structure"
+				}
+				{
+					advancement: "rctmod:trainers/defeat_leader_erika"
+					criterion: ""
+					id: "27E2C8E410153104"
+					type: "advancement"
+				}
+			]
+			x: 8.0d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"74D7F2A70DCB0703"
+			]
+			id: "7AA723EA4DCCC5EB"
+			rewards: [
+				{
+					id: "11C65412D6FC2FCA"
+					type: "xp"
+					xp: 160
+				}
+				{
+					id: "7F12FD2ECD3FBB9C"
+					item: {
+						count: 4
+						id: "cobblemon:exp_candy_l"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @a [{\"text\":\"✦ Січ: \",\"color\":\"gold\",\"bold\":true},{\"text\":\"значок «Курінь отруйників» здобуто!\",\"color\":\"white\",\"bold\":false}]"
+					elevate_perms: true
+					id: "3A310EAD6CC96DCD"
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "2E92F9EA8E41C180"
+					structure: "rgs:fuchsia_gym"
+					type: "structure"
+				}
+				{
+					advancement: "rctmod:trainers/defeat_leader_koga"
+					criterion: ""
+					id: "26CE2625A3412475"
+					type: "advancement"
+				}
+			]
+			x: 10.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"7AA723EA4DCCC5EB"
+			]
+			id: "306AD0BFDE3BA3B4"
+			rewards: [
+				{
+					id: "0AB8040E46DC5394"
+					type: "xp"
+					xp: 180
+				}
+				{
+					id: "3A6F7FA9462C120D"
+					item: {
+						count: 4
+						id: "cobblemon:exp_candy_l"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @a [{\"text\":\"✦ Січ: \",\"color\":\"gold\",\"bold\":true},{\"text\":\"значок «Курінь характерників» здобуто!\",\"color\":\"white\",\"bold\":false}]"
+					elevate_perms: true
+					id: "39A313838F0D6F02"
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "66133373CFDB237B"
+					structure: "rgs:saffron_gym"
+					type: "structure"
+				}
+				{
+					advancement: "rctmod:trainers/defeat_leader_sabrina"
+					criterion: ""
+					id: "5D228326F3C78EB8"
+					type: "advancement"
+				}
+			]
+			x: 12.0d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"306AD0BFDE3BA3B4"
+			]
+			id: "5664678B352925E9"
+			rewards: [
+				{
+					id: "7DD9FB1538A7205F"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "722082CD1AB21528"
+					item: {
+						count: 5
+						id: "cobblemon:exp_candy_l"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @a [{\"text\":\"✦ Січ: \",\"color\":\"gold\",\"bold\":true},{\"text\":\"значок «Вогняний курінь» здобуто!\",\"color\":\"white\",\"bold\":false}]"
+					elevate_perms: true
+					id: "5AAB2A605667A8FE"
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "109A74BC9627C974"
+					structure: "rgs:cinnabar_gym"
+					type: "structure"
+				}
+				{
+					advancement: "rctmod:trainers/defeat_leader_blaine"
+					criterion: ""
+					id: "4DE0D4FA5DEC4D4C"
+					type: "advancement"
+				}
+			]
+			x: 14.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"5664678B352925E9"
+			]
+			id: "4E025275B01F7AE1"
+			rewards: [
+				{
+					id: "74946A03EBBBA9EB"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "35EA4C4734163641"
+					item: {
+						count: 8
+						id: "cobblemon:ultra_ball"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "rctmod:trainers/defeat_leader_giovanni"
+					criterion: ""
+					id: "080DFC2DEB36A622"
+					type: "advancement"
+				}
+			]
+			x: 16.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"4E025275B01F7AE1"
+			]
+			id: "4F68CA2B5615DB62"
+			rewards: [
+				{
+					id: "23646EED19AE6CBF"
+					type: "xp"
+					xp: 400
+				}
+			]
+			tasks: [
+				{
+					id: "1A14805B1FE53D9A"
+					structure: "rgs:kanto_league"
+					type: "structure"
+				}
+				{
+					advancement: "rctmod:trainers/defeat_elite_four_kanto"
+					criterion: ""
+					id: "23212190EBD7F0CA"
+					type: "advancement"
+				}
+			]
+			x: 18.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"4F68CA2B5615DB62"
+			]
+			id: "162EDA1D2C745353"
+			rewards: [
+				{
+					id: "728BA6809ACC100A"
+					type: "xp"
+					xp: 600
+				}
+				{
+					id: "5649AC8D10C9599D"
+					item: {
+						count: 1
+						id: "safari:kleinod_pechatka"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @a [{\"text\":\"✦ Січ: \",\"color\":\"gold\",\"bold\":true},{\"text\":\"на Січі новий гетьман Ліги! Покемони салютують.\",\"color\":\"white\",\"bold\":false}]"
+					elevate_perms: true
+					id: "5E8706D07C3612AB"
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					advancement: "rctmod:trainers/defeat_champion_terry"
+					criterion: ""
+					id: "6B33CCDBBDAD0349"
+					type: "advancement"
+				}
+			]
+			x: 20.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"5664678B352925E9"
+			]
+			id: "5CFF585A334563BC"
+			optional: true
+			rewards: [
+				{
+					id: "562417FE5DE53427"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					id: "217F669D583C2D9A"
+					structure: "rgs:blackthorn_gym"
+					type: "structure"
+				}
+				{
+					advancement: "rctmod:trainers/defeat_leader_clair"
+					criterion: ""
+					id: "691233D1BA0C02E2"
+					type: "advancement"
+				}
+			]
+			x: 14.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"74D7F2A70DCB0703"
+			]
+			id: "411F0BAAB3A0362C"
+			optional: true
+			rewards: [
+				{
+					id: "1B624F3BD9AA9F3A"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					advancement: "rctmod:trainers/defeat_all_team_rocket"
+					criterion: ""
+					id: "25E281D840731091"
+					type: "advancement"
+				}
+			]
+			x: 8.0d
+			y: 3.0d
+		}
+	]
+}

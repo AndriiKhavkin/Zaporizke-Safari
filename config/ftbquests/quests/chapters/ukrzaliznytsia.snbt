@@ -1,0 +1,294 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "ukrzaliznytsia"
+	group: ""
+	hide_quest_until_deps_complete: false
+	icon: {
+		count: 1
+		id: "create:controls"
+	}
+	id: "4CCF33DC7A12A6F0"
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"5B81CDB348F32F1E"
+			]
+			id: "42FFE8BAAFD1749A"
+			rewards: [
+				{
+					id: "2BC930B65330A09E"
+					type: "xp"
+					xp: 40
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					count: 64L
+					id: "545EB3699A465DC1"
+					item: {
+						count: 1
+						id: "create:track"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"42FFE8BAAFD1749A"
+			]
+			id: "5FC4DA0F27F3414F"
+			rewards: [
+				{
+					id: "35C741DFE4D69096"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "0E8127F8A08723CF"
+					item: {
+						count: 1
+						id: "create:track_station"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"5FC4DA0F27F3414F"
+			]
+			id: "634EF9ABE41C098E"
+			rewards: [
+				{
+					id: "1EFF5AC479039FE5"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "4BC642B9055BCDAE"
+					item: {
+						count: 1
+						id: "create:railway_casing"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "7C738C5861052E92"
+					item: {
+						count: 1
+						id: "create:small_bogey"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"5FC4DA0F27F3414F"
+			]
+			id: "7FD6B696CB86A1E0"
+			rewards: [
+				{
+					id: "0E5D26E81D161571"
+					item: {
+						count: 4
+						id: "minecraft:honey_bottle"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					count: 1L
+					id: "01E8EAD15F8431DA"
+					item: {
+						count: 1
+						id: "create:controls"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"7FD6B696CB86A1E0"
+			]
+			id: "432C5FB70CAB0E07"
+			rewards: [
+				{
+					id: "4BC0FE1DBBB2A223"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "623CC6E205006F68"
+					item: {
+						count: 1
+						id: "create:schedule"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"42FFE8BAAFD1749A"
+			]
+			id: "1BE58896553780F3"
+			rewards: [
+				{
+					id: "543A28166D3E74EE"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "2D07FCD21BA90D5B"
+					item: {
+						count: 1
+						id: "create:track_signal"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"1BE58896553780F3"
+			]
+			id: "4784731FA8714632"
+			rewards: [
+				{
+					id: "1F3D4149DCB82917"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "027BF445E0DD3487"
+					item: {
+						count: 1
+						id: "railways:semaphore"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"42FFE8BAAFD1749A"
+			]
+			id: "65A34F4648628362"
+			rewards: [
+				{
+					id: "373F7E53161CEDD5"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "457A9F04A0B582F1"
+					item: {
+						count: 1
+						id: "railways:handcar"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"7FD6B696CB86A1E0"
+			]
+			id: "7C68E7A339A2ACE9"
+			rewards: [
+				{
+					id: "31983252CAE3A1A2"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "044C0686C964023A"
+					item: {
+						count: 1
+						id: "railways:smokestack_coalburner"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"432C5FB70CAB0E07"
+				"634EF9ABE41C098E"
+			]
+			icon: {
+				count: 1
+				id: "create:track_station"
+			}
+			id: "704DBFC19969DBA3"
+			rewards: [
+				{
+					id: "71D1600B23DC38A5"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "6F838281CD0D78A9"
+					type: "checkmark"
+				}
+			]
+			x: 8.0d
+			y: -2.0d
+		}
+	]
+}
