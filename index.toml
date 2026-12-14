@@ -6,47 +6,59 @@ hash = "e57d8311aec9f524911ed1313cabf138bb7fa5a2d3ba985a00a2a267ff35ef78"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/andezytova_doba.snbt"
-hash = "0556a744c7fdd2754cd124586bbacc872d563e9dafdfbcbf33b8825aec6ab37c"
+hash = "c264c342c9338a263a53b1e4520559c7044602d1a757db2c27f6baad0c91fafa"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/ivi.snbt"
+hash = "35276375f13b5c5449263f4ad9ddc155e73eea9aceffce98064c285138c7f0a8"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/kozatska_kukhnia.snbt"
-hash = "370ecd2c701d4651e490299f81b97d4fa0439c493677e7a86e9971c678d87d8f"
+hash = "b2e36c7b75bf96af4d8134299545686ace999984546eb56aa6688e24ad373d75"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/kreslennia.snbt"
-hash = "8c377e445df5644198bffbc83a08d444c0130039d3084f34e0eca87fa13c0ba3"
+hash = "0216c4d49ea3fb7c2b78ac95390b5d45c53072470b2c0fb4a6bc22ab2e9fee11"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/lehendy.snbt"
-hash = "d79f25a096af5f272e820f6b859d7dee1c1ad8595c7e5b02a6df22d75546bf93"
+hash = "2ba4c4bc02b082c0a304f56dfee7df882148e9e006d975fc1609e217cd56b4fd"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mandry.snbt"
-hash = "7cc85210c04a398d8101d557d15a26379bf941f86a14cb69b08cf84366d3594e"
+hash = "d987794a563ab706f8fc79ba0f5cbf4d6483c745262aed522888d052251cbfd7"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/mega.snbt"
+hash = "abbc68198f115eea90f492ce22fc3b8174c37371ec2cfd05524a5672aba17688"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/pekelne_vidriadzhennia.snbt"
-hash = "89b84dabf581deb83e2d3c89a67a973e2e1b7c48368237c773264dbc4685d0e2"
+hash = "fd8391f742b86972757327d06346cc4abcf4fe42a56095353c0e2e4db4a393ce"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/pershyi_den.snbt"
-hash = "175da447ef85b4170648600d9927557450f182e915df51e3ff1130fbff820e8a"
+hash = "d672242ea11ae91a806a65d6dfbdc0e3ac3f8194624fda6b153211c70269181f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/pokebolna_fabryka.snbt"
-hash = "d7add95bdfdf88ffb9f33fa6b6625e3176bf2b7f69176cb9da20cbc4ce244ff1"
+hash = "9e29743bc4c651e8b4c96f418544c3c3875b03da679f12edbc450621cfe470b9"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/shliakh_do_lihy.snbt"
-hash = "4f192ffa19f3f8bca839d540d48b21aeed5b8be0899edb35d3517b85ae506510"
+hash = "32e774ecf4a98baf198a35160401b804cf8902a7592bbaaf094831777c70fb92"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/step_i_plavni.snbt"
-hash = "7e0d4129156ed9de84a3ee0570fdf409e983b2d25cbc29c4db9384b8995bf7f3"
+hash = "6874c91fecb584cef1e3fd50f7998571960fd8a9c2c2c422a4def3fb949c6e5e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ukrzaliznytsia.snbt"
-hash = "4c048a31b5cb40d5d4b7d5fcd16ddbfa4e7d0a0e365e2e6e111ccc78ad52cb90"
+hash = "630e76de944ac987ef21edfc3887eb0deaf60f76db4053a672fdb4d998c58596"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/yaitsia_i_kistky.snbt"
+hash = "a5518c54ea131cad0a0533e13102e55cc15d08c183c41db0c8822d9f68ab47ab"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -54,15 +66,35 @@ hash = "e3ada90f79fba174e6e72045374cd27a2b62583cd6d1ef6ec00e4c2945285a5d"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "9b617b9480de6c06d1c2d9b5463f57c35700f3e7542d83d924136e58fb6c847f"
+hash = "8ddf50266e20724a52a13c10a288da3c64c8fef16b907fa503ef441b80a7007a"
 
 [[files]]
 file = "config/ftbquests/quests/lang/uk_ua.snbt"
-hash = "9b617b9480de6c06d1c2d9b5463f57c35700f3e7542d83d924136e58fb6c847f"
+hash = "8ddf50266e20724a52a13c10a288da3c64c8fef16b907fa503ef441b80a7007a"
 
 [[files]]
-file = "kubejs/assets/safari/textures/block/kamiana_baba.png"
-hash = "d835eea226801ca20abe6463baa75ca23aa0b4ab9e6f80aa82ef159208590d72"
+file = "config/waystones-common.toml"
+hash = "32eaafa8b96b13d402ed2438386ff167b8db8a51fc2ada677a79751fdc8ab980"
+
+[[files]]
+file = "kubejs/assets/safari/models/block/kamiana_baba.json"
+hash = "b48749b4b77084b4824874caadcefe5e950a92a0ebf54e9e9ed3d5f38769f545"
+
+[[files]]
+file = "kubejs/assets/safari/textures/block/kamiana_baba_body.png"
+hash = "aa79d1b0e72c56db90528fa81fc60e879f2aaae0684047ee8e6e985d12041926"
+
+[[files]]
+file = "kubejs/assets/safari/textures/block/kamiana_baba_face.png"
+hash = "643ae9606bde3a92948103bdbfc3972289d15f2830994ff047fd025862a999af"
+
+[[files]]
+file = "kubejs/assets/safari/textures/block/kamiana_baba_stone.png"
+hash = "f4e2351bd78cee0539d3490796bf317937f219e4af62637a84cf5bf327e313e5"
+
+[[files]]
+file = "kubejs/assets/safari/textures/block/plytka_medpunktu.png"
+hash = "3c0aab3ea7b53e6dd6858a8084d4bc47ccb5959ad5c47bf6e05116739c7d7dc1"
 
 [[files]]
 file = "kubejs/assets/safari/textures/item/chereshnia.png"
@@ -157,8 +189,1568 @@ file = "kubejs/data/safari/function/tick.mcfunction"
 hash = "8872709f8fc1b96dbc7a6dd390628c085271631c3cb2946f530c43cec3dd39fd"
 
 [[files]]
+file = "kubejs/data/safari/lithostitched/worldgen_modifier/medpunkt_v_selakh.json"
+hash = "afb9c4347d1ba8eb683fe25006ebb120bfbab48d9ee56db07da6266f30013da8"
+
+[[files]]
 file = "kubejs/data/safari/predicate/chance_glitch.json"
 hash = "505150d8adbd5f7f71d4c6a2ac00e638e4656c8516f54d30d464fc557d5c2607"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/absol.json"
+hash = "6562f99fdb163c03b07104eb5ca6e62e0ff52d9966a91446048eef228cc78f5e"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/accelgor.json"
+hash = "9231588c2833a8769fe37c5c5639a03452648d85d996b064efbac629f08df828"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/aipom.json"
+hash = "1a5b0c7ee00e680fa824491ae250dd51c998bc608c6a02a12dec6288c040a618"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/amaura.json"
+hash = "aba578abb11f487e9ae1f8bc75e00fbf44da017ea65819c3ee9837dad5490d31"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/ambipom.json"
+hash = "4641d4deda5193034840d86b87b9b58c31d7c5e0a2c5f1676722afe267fdc2d5"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/annihilape.json"
+hash = "11fa55bdc4fe20396685d4908eb01262592a5c894bc0398489910dd808e2594d"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/anorith.json"
+hash = "5e2d1d5d98aa59fcdf19842157e1be2aca0296521e8f2c241b2ae5ce73ca157a"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/araquanid.json"
+hash = "1dc24caf23429f33e30210e4276df91bfc9190762ad9219fbf1c6d48ef75c3ef"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/arbok.json"
+hash = "f966588418b19237576df4df0766a4910fb49e180854e44768afa9ea01bd7699"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/arboliva.json"
+hash = "b5f3a5ff2f81a10da339922dfc61be68b5e8010679d254a05453c4c9bae11046"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/archaludon.json"
+hash = "057bdd76a2204619d7c9a65ff6818b9289f90e697916e15f08c9699b2917824b"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/armaldo.json"
+hash = "7e18829e8af4e35977e5db86907cdac928518792e2ddde5fbe36a90ca07f26e9"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/aromatisse.json"
+hash = "191ba7b5f73c1eaa0d6b4efab2f7c162f8b4bb29f3fd24a2acba293fdada9ab6"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/audino.json"
+hash = "53bf68a79c72e8c7cd494638210b1104c465c760d56fe5b5fb4e3804bc933978"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/aurorus.json"
+hash = "f9813eda12d4826db373b29b38c162a24c3c917f90bd2e53e3be027dc5b73b09"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/avalugg.json"
+hash = "9ae3c23a8711583db6ae5bed7e5ecf4e74c6177130940cd5b4b871cec1a91760"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/axew.json"
+hash = "315174181a6ec24b77f9d1a5e5efc9bffe8f7ff5ed6513f615dd272139239681"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/azumarill.json"
+hash = "fad39c9ea2c5b08d38f8cff266c28990de937454d601bf01a32ca11046dfceb3"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/azurill.json"
+hash = "1a4d1a0fb917244c38646842c35457e8b65bfd4b44699fea380a5f95c0b4a0bf"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/bagon.json"
+hash = "9e653fa9be930f7270ec30e7055b226ebfc7dd05d06e8a659f6bd04d3c4802c7"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/barbaracle.json"
+hash = "8b80b4a3efd78ead006a44a0cf417f8fc0f7ab3db8724eb341c52f1290ffc845"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/bayleef.json"
+hash = "a1a984557631a9a4739cc298b212600f78637c5f826d544671ec47d230bf80c9"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/beautifly.json"
+hash = "baca1135c54e4f34e08a40e1987260138e234efe16ae7391ad22997e4f00fae5"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/beedrill.json"
+hash = "bd38a67df4cf45c5cfd089e0ff59a6ca9bc92a16a512160b7406425c76f4ea11"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/bellossom.json"
+hash = "51765a09792db591815799667e76556ce39ed1093e9faf69189ea290413b4aca"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/bellsprout.json"
+hash = "ea6f4f783fdd588403a5de1a19bd8e71d02d822b0bb5e3870af75666c59f26d0"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/bergmite.json"
+hash = "241f78b2db5eeb739b3a37f66109920316df0763a8926f4cfd0ebcde69a396e5"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/bewear.json"
+hash = "51f03fc2e6327cbf0b72bb2d58a1922deaae03745925466e08ea62fe198154f3"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/binacle.json"
+hash = "28e0748ec24dd717912d61d53bb706c8fb349f66d62ba22271568b72c5f089af"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/bonsly.json"
+hash = "e0ad6456b9df6927e570afa0188b49e5fcca83b66ffd2130ec22f526f14114f1"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/bounsweet.json"
+hash = "d91eb808205ffa95c1ef191d3b823c3603e22f7572c3d7670016a993dfe6f8c5"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/brionne.json"
+hash = "2d80b271ca36a179a72aeb4a0a1e22686d14cd45102db6e086b028d4de6db5df"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/budew.json"
+hash = "58928f262896e3298e909b56a75e64413cc2d4c9ef15667c7143c54e6e33ca1b"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/butterfree.json"
+hash = "1cf99f9c6c4e842186912ceaaba149cc9b8512750d9e465e47c9465e5b8d0a20"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/calyrex.json"
+hash = "14e0f3a35a697b6ad74b06426bea0737c2cf306fe24fe7eb0147c75989641e2a"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/capsakid.json"
+hash = "b499899e6d35e8d5a8e91e7a2646c2a31469da18b661d5b86b9370eb2ef5ad8a"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/carnivine.json"
+hash = "d33ba6efb72a5de861d8314a43aaba9d956039a8926e6445b143e040c98a0ba7"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/carvanha.json"
+hash = "07abe0eb2c529ac91f3a698d0338ed7cd9cea181bc89c79c6e1ebb78b93fa8e9"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/chesnaught.json"
+hash = "69a591e444deda3fc8c9f442865999e4f40f018d10f540e9cef3e79cc4590f61"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/chespin.json"
+hash = "5fdc3abd89e7bd72871e4c9567886fe1568a1593ffb8b1d0b85c3f1313f86449"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/chikorita.json"
+hash = "f04d1d29d57df5e3b1844d92878573f0106461b83cfe74e47f4173e3b5576984"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/chimchar.json"
+hash = "f3cf3cdf590c772df356e934107c9dee917328b88dd56ff4bed7f8446afeb61e"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/chimecho.json"
+hash = "d96d776f41c6072855079990f26e9ecf5350385c5a28cfd19deca4ce6d8062a8"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/chingling.json"
+hash = "4ebce90761a64f18fc7bc59034763070aac4e1e879cce7b22ab8e9dcceeba847"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/chiyu.json"
+hash = "ac7fcdd8a21f5ae515e5978d323ae73df1759f3bf92a4b6ab761dc1ba8130f7c"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/cinccino.json"
+hash = "150eb63c8c69b16e91b8e5bb83edcda2da7b197aee2e30f5ce8cad409fb3216f"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/clamperl.json"
+hash = "ae7a78b65866f4e36deecc0e07326280f1c28e911b3a5d7903b869cb7acb0d0c"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/clauncher.json"
+hash = "c14d1a3f691a9a0d50d9eefcd596a8ac1773aa979287dc42c010bb0b567499b6"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/clawitzer.json"
+hash = "545179454b4b219eeffae00695bb8d82a51c9abb984f807d6c90dc786fdd8f97"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/clefable.json"
+hash = "ad663698b69ff43a640d9bf5c07e1d519ec1bd489f4a185b2bedc58346e6b517"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/clefairy.json"
+hash = "e025d23b015672b5524cc1b0aedd9e3c48a7929dc95eb9dc3524062906230584"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/cleffa.json"
+hash = "637e9cc63201bce11fd98a3aff944b818bba2b89e426c08b99d306ea88493d33"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/cloyster.json"
+hash = "2a3cba76b37d7892fbe33f38addb7ed643eec24e60ba790a9420a3d9a5dbb7a3"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/cofagrigus.json"
+hash = "77470f3b6adb99000fc54aed7066df3700dbd1b3841a0558b6f665be4eaca1ea"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/comfey.json"
+hash = "953f024171ddec44099a4761597d2fd202821560317d2c25d397cb29d20bda91"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/conkeldurr.json"
+hash = "9232f6a519c9c8bee349f33d812ef6cf97f60533fdd9623e63973585a2e767b0"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/corphish.json"
+hash = "cd4026e5e945be4f3af9f3b1a4cd8d693e967eaf49c0f513475d03ccb6ba1655"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/corsola.json"
+hash = "fee4eb289d65ca0ae9deb728189689fb4a1277bc349d31e67d9a27be1691528c"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/crabominable.json"
+hash = "b000c9c7480235001dff5edcd3b249392a2f86239a39a6341e17bf0fb7ee8539"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/crabrawler.json"
+hash = "f1dce42717507e260c64aee0bf0498cd781c0a3674fc893ec4a784d4747cb023"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/cradily.json"
+hash = "0ca7cbbc67f1eee2d68e0ff1ca999cce618087e76b3583251e81763c579b6d04"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/crawdaunt.json"
+hash = "d6d64eb9f7f3e7ddd28d5551680fe966f5bb87efb1017be4909a19cb06cfd396"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/croagunk.json"
+hash = "d7f1295fc1893304372376cd068ec8a7b9d833981b0b6061b4697a926f9d1851"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/crocalor.json"
+hash = "aed2e13d425bb02a1597d52f4d7bb337bb8af7accfe4f9021f468acf22351542"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/croconaw.json"
+hash = "d0236f948ab9f881fb672aa954f03aa89543ebe5e2c7d35fb59901f9f10cab1f"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/cryogonal.json"
+hash = "e2cdf4b051898d986c59a950ca00af896e867b84a37825882aaaddae2bc15179"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/cursola.json"
+hash = "78795d17904606036ac1f54ed5404ff6439fb50c5d495506948022aea69b978b"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/cyclizar.json"
+hash = "e322876d9382b4044c5eb95c492407592f51f2e6ccf158444f7b23c7be91471e"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/cyndaquil.json"
+hash = "49578a223f75dde22d06f168f0fd72bb4c0630d7462fc90c8ed7281083b943b5"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/darmanitan.json"
+hash = "3f1b46c7f65f1f2b67149265d6f43f5e6b2dd68c8f7f6eba3ff68433da58cad0"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/darumaka.json"
+hash = "d7b71fb56845472753277264fe41570e7af3886d291227fe32797c53d37bb652"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/dedenne.json"
+hash = "3b771ffa95cc3132676293aa550e4bcd99c0f12d2cbd670be142b259f89b4a54"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/delcatty.json"
+hash = "a6b9de1b87d206e01a9c1764c6e9245734a79699346bdce2caa1b98f86fe5240"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/dewott.json"
+hash = "e366474f6724966416a99ebf173837d1329c341e7e0059fe76cd8f9610fec1b5"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/dewpider.json"
+hash = "e9b4eea192540bdb1a56f04a62fa86f258dc610a1110a27ecda1562a7327ab5f"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/dipplin.json"
+hash = "aa149b323b3d481c8c2693c4089daae01a32fdeac78c72f87b592e9d0b5c3a59"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/ditto.json"
+hash = "526dee53d7ae74ebaee05ec57736930f5f14ff1cda87f00210f592fb82a02840"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/dolliv.json"
+hash = "731e5e9b8a40cf5d7451dc92abfaa04aab16a4999b92c741ac78ba58e8136971"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/drapion.json"
+hash = "ccd73204a359d015e05f290dd9b5779146f3947e329add72c787acc01cfdf626"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/drizzile.json"
+hash = "ee4ea20a00f6d9103327d2111e6d0ab62795a80756fd942fd1dacf3262b6b5d2"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/drowzee.json"
+hash = "8a30f4dae7692ae5c576019171a380c593625176f6162cb056e92cd9f306f02d"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/druddigon.json"
+hash = "838059d79cf56204909f3b2626375e90b4bf662d4459c351c7457655f699cb33"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/dudunsparce.json"
+hash = "37e82270fcbe46fcfb138e8745b625cf7b4b0d19c7f9c75676ecd15777dc3dee"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/dunsparce.json"
+hash = "f008c8e43b57e39e5b88922c5a7e0f07b3b65914d841f9805a57cc5c39a07da4"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/dustox.json"
+hash = "462fef81abd30ed505a895d7aa5abf4fb1beae8ed2d1ed8e18d410c2e3753d88"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/eevee.json"
+hash = "99d06796cdb00b8e2e0637cb6c1d5fff4f1d9017c8f5a4115456e434845b079c"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/ekans.json"
+hash = "dc11d6323c2c06d3558d8968418983a6fb8fd8ac5d49578a176b1f3d6582008f"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/emolga.json"
+hash = "5d2eefc1d78a12085da262da39af3d229529eb585e38c94f2b320aa6685399f9"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/enamorus.json"
+hash = "b5d98d23f18e29686ff27b4833364a15b93b3960cd94281a269a84486c30a620"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/espeon.json"
+hash = "0258ee82e262546c797e871740c9e9c5ad8fe213b34eba82896e58d75e09eb64"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/espurr.json"
+hash = "64b06f3e272d46cc351f5ed2ba4640d5fee1e8401ca4003f884745e0acad6b79"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/eternatus.json"
+hash = "01a324be1f918845dfff592a836c549cc810cc7896acf18c909eef5c1f1a93c5"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/exploud.json"
+hash = "72952154b90e7be4b83e7319e2ca750e1678193c21e4f066b450525c243583ce"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/feraligatr.json"
+hash = "1aaaf070c24b8d25b7bfc3fecce6dfcd3fe9b4612132d55e84832f3669e40721"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/flareon.json"
+hash = "f84a2c76c0a55b0de949c83c65dde2dcb935eb0e18c74760b8e185c5e48e4c7f"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/floragato.json"
+hash = "93483b40f1e3471121020db45cbe11f69d4290e40f0c383c30d69ac8fee66ab8"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/flygon.json"
+hash = "8a75af7520494ad82ea81cd2e29e7277181f5fbc2898bc8d42336dff2ae1b2ad"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/fomantis.json"
+hash = "22d25fcb59bae057acbc05c94320127ce393af382c40fd2ff997c5cbfea6aafb"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/fraxure.json"
+hash = "a931351390eb9ee8c919a11e541c21cb6c5e64fbe084169c18f6caa1f6e981fd"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/fuecoco.json"
+hash = "eed03073b3ee45e94555b83f50ea515d110859f259888fe81621b7b9d4a42d2a"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/furret.json"
+hash = "9e4f68b6247178d2f7e4db5ad6dab781b4199db27bae71f30c0c798d11398a17"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/gabite.json"
+hash = "5c162cab5443994cb4ed5f4063b4d451133c068627cb16919e1441f3fa491d63"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/garbodor.json"
+hash = "e5c1493493a43c4165f65f7ac0ddda5670b567aef9c409a1e18275e1d06f1fb6"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/garchomp.json"
+hash = "e09c750c23b4c6bca7f4883d7765352e707fe5e848c079b0f336364b21fa3634"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/gastly.json"
+hash = "72a4b5cd82ff9f68b3cfb75ffe2cd9b9648461526bd2b62ebeb33038b85ea123"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/gengar.json"
+hash = "1b906043ba1d1e8c067694ea8fc15b2410461722f3e5ea1d41c84766c785a122"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/gholdengo.json"
+hash = "26477d86d5e1cf61ac96b64f1c4969313ef2291cc7184cc44e1ca517080b686a"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/gible.json"
+hash = "307edfa8a54a70a744434abc9da86ce62e09cd1334d16ce9487a1881de20ddd5"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/gimmighoul.json"
+hash = "56131c184cac06226c1cd5ddee10a5b1df3a80590149f01a400fc9843b642cb6"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/glaceon.json"
+hash = "40a35d963f53c1191708c29a75339a231d4ebf8490093587f530c37abd33adac"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/glameow.json"
+hash = "17c3ab98b6d2639335c243d5c823a9e1f74703d1409b0063ded15bf60d7fa4c6"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/golisopod.json"
+hash = "e259044ed576c7f2ab241dcee1bc48e39e1b227ddcc12af0bc9b46352ff2cf51"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/gorebyss.json"
+hash = "0bb1ee66bfaea14bd5c1ce0060e31fb995d4aa9ff5b6a528b3f48af41c71204a"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/gossifleur.json"
+hash = "1ed76a59e817142f08a8e6cbd58346de084b3890a4a620c5d187e39e6ac4cb87"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/grafaiai.json"
+hash = "2a1094bd4be0986c1d964f962a92404bd9445824826040577b4e626a06beb27c"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/greedent.json"
+hash = "888eb8c213e55dd0f64932d58b76843f34d7b41c3725d812edd43911a5661838"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/grimmsnarl.json"
+hash = "152e74736a1893b9ee54b5d4e421e84387e60d6e88d70bf50eb40b9c4c7a3e2a"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/gumshoos.json"
+hash = "7b6e02fbb769375865017efe5bf7f399085e1a7b9629ab9d89e8b949b5a53409"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/gurdurr.json"
+hash = "43580fcc1ce3fffad7260679d5da81d63939d153b385044d82f6f679a5bfab04"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/hakamoo.json"
+hash = "c9fff8ce8c64978e83924d4753d45895baf48d009ec225f02c15ac376b3ea1e8"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/happiny.json"
+hash = "1d59469185a64936820b407d2f20ad7c7709b93090dab8fff0a6817874be09d3"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/hariyama.json"
+hash = "693cf8cf41121a7cb997f5458f854354e05c5b55b92d6efd8c7d6d9aee41adf9"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/hatenna.json"
+hash = "e898edc404899a369a511f555e41b2d08be9212788c3caa4e852a5c13eac1915"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/hatterene.json"
+hash = "e8208187f3123877af84f7c637e84687c2b344f61eaaa46258ad63a3fde2c23a"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/hattrem.json"
+hash = "078ae8c0c08705ee5e90f2840cafb34fe663f0e90cf74c41bed905a5f9a4c4a7"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/haunter.json"
+hash = "dbe9bd7584bf54496a826ae83e0cc3552bdf9d92203355f93a5060a5ff7b8467"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/hawlucha.json"
+hash = "fca23ae3e94685b04931fe5fafe07f1e18bad06241bf1bb2755e2f6b051cb368"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/haxorus.json"
+hash = "59fb68159670142364a7527d41c9e2dbe5b32f623872a8836e1452ab873c05f8"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/heliolisk.json"
+hash = "54c0c1984536152ad48c617ac63716f9cc5155e9a146a906f7b8666a1838c354"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/helioptile.json"
+hash = "031a1c2d7085db5540f5e6fc09665dc3e8db72ef76b1cbe32878d83d3eca018a"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/heracross.json"
+hash = "bd86834bf13c31a226b10fd15c10f261f68b311d73b0d1b39699f7595ffdfe99"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/hitmonchan.json"
+hash = "1037f4d27bf60e3f8018ff39e02516fdde1be94fe860af2675e0b03dac6dd656"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/hitmonlee.json"
+hash = "03b603787917812d0291056ff4b1f915bca90e742ef44d1fb0edfa2af13cb23c"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/hitmontop.json"
+hash = "46c13261761b0ec2bd9aa261c8dae34db77e4b9ec663313ea6e8e5888aeff556"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/hoopa.json"
+hash = "eb59a7d067b91e791e005613e00e86ee90116a35378fb07587f10678ebef2a34"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/hoppip.json"
+hash = "19d4e9ae147525ccf4dd60b70065b68631adce740363f30e7ec24a666dc320ba"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/huntail.json"
+hash = "5a20388946f735c498823d103bba9db228251b5420ffabf2f56a9d6d41752497"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/hydrapple.json"
+hash = "264c402ed6affd7c34cf1fffaf4902efdf3d313d27042d905535de390035f3ad"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/hypno.json"
+hash = "e0c8f8c90080514be0012a65e608d0818901a961a128f292ce8aa56a65df55bc"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/igglybuff.json"
+hash = "c3cd3e5d72acb6a69c1b038c6535290df3afdb4f3753d09c1e06fd2bf5e21bdc"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/illumise.json"
+hash = "a5b4cd956cbd98bd918d2f481881a36ab291c146b8b94f19b25b802b8229f132"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/impidimp.json"
+hash = "8de821e7fcf3a9b694efeca953652f6d294a9aa590cdb1e59e2391392fa35d46"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/incineroar.json"
+hash = "74bf1ac49265dd4e0615490993aa7686016bf4df0d5d2a9a3568b79f4f1edd45"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/indeedee.json"
+hash = "b25767b9869b9979c07efeb5bd92f98988698fdc548f00566b036e3e329bf147"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/infernape.json"
+hash = "6376475c5fe7fd435a48f090be63cbe0a6c6e806d76684f2b04176cc8ec7a184"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/inteleon.json"
+hash = "ad340fddeb704da1515a53f324c4b37e820a415d3a62672bdbb2517732ee7faa"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/ironleaves.json"
+hash = "6d6f8e8c81cba65923df7c937160173ca3ba54f5797cd4e991e377567143cd4f"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/jangmoo.json"
+hash = "a4ec6ecd1fd3d4d6e1955321c246c316cd8c229c1607c81a58c19ce287edc2cc"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/jigglypuff.json"
+hash = "7ea68a135e0ef1c9aa2448fbb32807e66bce51a04a4a52faf045424d827acd9e"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/jolteon.json"
+hash = "18287c7cefa35658f87abac32a92eff89ad8d3ae95fd9bb126d734b9429d625d"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/jynx.json"
+hash = "3ce3808d51e2a9c928d7226da5d46ac9b2b9f7b5ec46de786ec5f0e9709af8ff"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/kangaskhan.json"
+hash = "00e56d3cff5d62a1afc8c1152df54f0d0685feeb805efa48592a336c8a45faa0"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/karrablast.json"
+hash = "38e8111f4228b87ca22fce7799a75783a2fb4a536a609805056e4f89b8668098"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/kecleon.json"
+hash = "423c87eac42dd72931faf719ae67ca676ffd821b9beaf8dee3dd3b4162f06cfa"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/kingambit.json"
+hash = "40b51a8eaff8db04cefa51ac6d12e5e30ec16a1a5e1aa6065acf4e8ef5b618c8"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/kingler.json"
+hash = "a8d3f0d9af8df9cc0fd174e64b525e828b4a8fab2be7b5b037304178fe01c7da"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/klawf.json"
+hash = "4224c061f18e6de9a5cee193a2f488de24c8dffaf671167d4906d6507cce1bf4"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/koffing.json"
+hash = "897d38c563d2ae287531e14dc0d545fc21ae5635409dbe6f3eb05b418a65b581"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/kommoo.json"
+hash = "a0c6ff1044b34020cf5f2bccb3a7b02cac0b0d116c0a29b900852798deb35731"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/krabby.json"
+hash = "6822cc071989f00708fe053b43366c81c8139e1c2fbd1ab4210d2f4799f5910f"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/kricketot.json"
+hash = "a54bb97c9b07d5082d3a7a14cd4d648db262f157b9955f48814dca116dfcb73c"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/kricketune.json"
+hash = "df3fdd03d14839d58e4d9a1a520390c2a13e7014e1f5b273f4eed50425e2b597"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/krokorok.json"
+hash = "9ec6e4c6374cd6d8078583cd1fd3ee2f102de8d9ec93c970d48f1d2a819cb66a"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/krookodile.json"
+hash = "a91173221c594a261f88b9f45749d0c57396145971bae60995649c9de22be089"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/kubfu.json"
+hash = "ef770dbee3d19aac6405265b5a07132b7753b4a9e907b4cd703458e94c9f1f9d"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/kyurem.json"
+hash = "293e060a97ebc38f855c9a191b3283179306125117ce9d6c47adced56d2d8586"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/landorus.json"
+hash = "481e970a1707432fbef728b35405e4cf0a32a58a3601378b23f5752f1cce0b2b"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/larvitar.json"
+hash = "604dda2096373ed5f52c23804b7b08f9d2f359defa0e55dce615932cb7dc9c33"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/leafeon.json"
+hash = "52378a16f32ad2acdd940a763f7750c03b7e6899044a317cb51479c23b53560f"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/ledian.json"
+hash = "7fb59b0e8071a52450f6b39e32b37713703b3d2aed25e513318fb927fd7b489e"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/ledyba.json"
+hash = "9e6f1a93d4f2c1f9a1d52c371cdd9146823d2408df38a880d6ad51ff4dcc4ee1"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/lileep.json"
+hash = "0de5505bd2670b1b7892582b39d02063f2c6a7113b3bbdc8b73a68d9f24b2630"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/lilligant.json"
+hash = "9a23b1380c3a459617a0eaadbd2b408d79882706b3094a611a7c5c2d1f1589ed"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/linoone.json"
+hash = "6758bb2a6d82875f35ecebd06886f0ca33848b43b34060030852dd2f38060b77"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/litten.json"
+hash = "361a841d8d5531265888be212ab888c09b4d838ffd70548e0c7f5e7a9d191d06"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/lokix.json"
+hash = "d6e584411fa64246c8ebfc1e0010e96903a68c88066d12f34f70496492aa2423"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/loudred.json"
+hash = "b0403d4ab0694c9576d979189f6060cd3c38ee10af9e1d9fdcc00ec918f599b6"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/lucario.json"
+hash = "d0cb32054b1a918d5ced24d95ffd99e6183e3588c918debdd1dfdac28b4a93c1"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/lunatone.json"
+hash = "d3e9691742b21d85f93ee7b9de7e58cd5c1ac4205ff6679874c5add0b0a65d69"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/lurantis.json"
+hash = "330fc2b80a2e4263f3932e4e80d009cca75554e576170ab8e8e1c9ae3e7667a4"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/luvdisc.json"
+hash = "64ba0681109274e87696d64679cf6aeccdd611a88059f405c8ccb5a58f39762b"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/luxio.json"
+hash = "412d288ded2a60414b51e388a7c8845833dfb81cf777898bf59c4f127f9b4bc2"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/luxray.json"
+hash = "9eb20e048f2ec186b4aaa5d1ff9726dea7006ba37755a5d1f1e24066e0792c7c"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/machamp.json"
+hash = "08c3994159b8e5c207c54140c86fec111c77dc271de6132555ff916cb003bc85"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/machoke.json"
+hash = "042071fa04c134d81994aecba359b182ad47eb97ee4f813e0cf49b6d50aec488"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/machop.json"
+hash = "f3b3f1ecbdc0734be23f1f4a877ae195030db0353dcdfa42a4c989251e14df02"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/makuhita.json"
+hash = "9b8eec9105635a4e5624ed9487d0fb20348a74bb7ba1201361a2a5905b5e6b0f"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/mankey.json"
+hash = "562d3fc4992fe178647ab19c877b0ccd9d1a375d3d3ab3075d3c01b3c09af9db"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/marill.json"
+hash = "2b850822c706cd6d0b8e4540afd8bec114f3c8fa6adbcaf33a6040f8e43a0c39"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/masquerain.json"
+hash = "be953924472aa3c0c2192f49276beeb45a102280418e97f7b03fb7c01b107f1b"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/mawile.json"
+hash = "5ccf6b4f2443ea43f6bc802d9e8dd37eb17dbf51a4e7e5ba7a0e274b2867dff4"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/medicham.json"
+hash = "6f05c87b4cebcde02591613bad592f8e50ffdb5f4a7ca2abcb7ab5b3b2b771ef"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/meditite.json"
+hash = "6d1bcd83c1c6baf4405ef8dbc30d1e711a60fe07187475fe3fee2bb4ff4db19c"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/meganium.json"
+hash = "690754cfcb8aaebce6713270b23232cd514172ed2ac0e3c2d6094f97c16cb3d7"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/meowscarada.json"
+hash = "4ab79cfcd3c1c8f197177415f7c75473c3e12ccca4916228fe36e6f198a5482f"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/meowstic.json"
+hash = "4a362266e2e4f731210ef201bab77581d1511bb2d265d2206c0192e07d0ce99b"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/mew.json"
+hash = "249613818fa01103c4d6d8d9efe3eff28b35d0059e02f3f4ec72df930307cc0c"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/mewtwo.json"
+hash = "309e2c443fe4d2c1a7c49234c716262ea15c5d5664357aad2972f135b82aca2d"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/mienfoo.json"
+hash = "c4ee19c9c3b30e85d396305af3de9e63cd44e328ca36a847873b41b35cb90945"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/mienshao.json"
+hash = "4523f09a8f1ae6ba788df85443b37b0e5a4dbfe075110d1b7c1b610edae699d9"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/mimejr.json"
+hash = "2600a7841bcf1de0f483d80e870748812d48666871aea15a184f1b90ad574f6d"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/mimikyu.json"
+hash = "05c7c071abbeeaccbd5e5f8cf03c34567b8c3e89d8f228f57274d0a4d1b60fdf"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/minccino.json"
+hash = "c6b391b9d89b94dd91760550ea6fd2c50fa573dd43a333c9d02df76e95cbe74e"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/minior.json"
+hash = "4743e831fa8f5395c4f6fa743d2acaaf1a33b278c20b23140d211cbdbcfd0c26"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/minun.json"
+hash = "74929d644236d0aed603f1ad09aaf4862ef8fd398f2988cd191d25b2da0dac0b"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/monferno.json"
+hash = "dfe225b6b70df5809d62ba2b4ad35e55851dbc2365bd5c19a898db298bd95336"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/morgrem.json"
+hash = "46c85345fe9252a4669b945ceeb52a2259b8587e07c6f53ea45d053878fa7bf5"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/morpeko.json"
+hash = "40a4d520c941b7df22af6c0fbb7674074890bdaecc34642788cde3884013909c"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/mothim.json"
+hash = "d046fe41ef5780d25bd64594544c2b47c95143b0333e10795016cf73485ab99c"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/mrmime.json"
+hash = "4abb352f19764491012406512f0de1d070b8fceb080308ebe1117821cb839ea5"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/mrrime.json"
+hash = "9f91ebf2f8e3e51d5dd1e44f8b2e7fb97d933a692359c9076a4d51c33e485f50"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/munna.json"
+hash = "598904a3bd97ab378051ade0ed6db77dbdd699642c6f9b23da3e9013bdafc42e"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/musharna.json"
+hash = "6082ce6fbeb91340261a4fbe474ce03235db363e6c662ef48c977532a7af84a5"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/necrozma.json"
+hash = "be420db6697e452b6ccbcb048c9a279c74de0ef6d478a40d0e4be5093e5c9247"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/nidoking.json"
+hash = "5bebf7d37924566d774e8f425fc6e1550bd9e79a3610ccd067ca4a0f0887c703"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/nidoqueen.json"
+hash = "5859eb416f58ac3b61f06d7df4146c13e1a79f0efeb2d7f61c6ac6a01d4d533c"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/nidoranf.json"
+hash = "2e9ae3c1b2bdbaf784d965efbfadba94b1eb192d4ba1952a5405de7202447224"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/nidoranm.json"
+hash = "4a3846757c17ad7e0cc3905efdb6de97a0ec2b6d3748ffd25908ea1842545905"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/nidorina.json"
+hash = "845bd68f9190d1aa5af5000bcdc490756e81dbc76369986dac6158128b5e5058"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/nidorino.json"
+hash = "7550e5ea9acbbc5209e51a5e182f0388d939be3dabacc737df20572b0cfe4f2b"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/nincada.json"
+hash = "364e7e18bbda724419774b0f06b93e7598e8d6ba2fcf9a808347cb00a8f513c1"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/ninjask.json"
+hash = "2c136c7dacd2d5412ca97bb75c1203cbddb2349ad89b6949755812c32306bfb1"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/nymble.json"
+hash = "6c9c91228719e46e1d5439232afaba3ed56f35e230a9fc7be5d22fbc73dd74f4"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/obstagoon.json"
+hash = "ffac262005b2b80eaddacacf2cb82bf96f5dc946e07983904355be0bff003da3"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/oddish.json"
+hash = "f2db511fc6171bad5d1afd118a6469d70bcc7bd9173e6894913bb15d5f69b289"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/oshawott.json"
+hash = "2faf82aa8cc88ee3fd0bde0082f7814ffca181944fbf91aa3adf6390d1651ead"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/pachirisu.json"
+hash = "733b928fd5b860d2837bf08faa80a794d11c0b5a1716fd0f98c75aaedbb24afa"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/panpour.json"
+hash = "3f87011153233caccf548c6e5bb389d1eaa1b9eff07b12b2c0a9ed304b9a3b20"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/pansage.json"
+hash = "a86565d66000f924d562aac1d5b15a3a16996819e558d65232299dc618df5edd"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/pansear.json"
+hash = "b777d8c300c2ca82d6ab9b87fdc901c088cba72f4d566e6fbbc49944f3c3a294"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/patrat.json"
+hash = "84fb74cb5500adfd91bcc867c72208e7abe03199547d2003e3d908e3207bd38a"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/perrserker.json"
+hash = "30459c7b2d3cba22376d25f5f7e6d71b350ab7202c216de9794f0cf170fd222a"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/petilil.json"
+hash = "39b8edd9f74d7ffa63e1f2d28e402371ac0c60e2df21b4f3502aa588db77ac20"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/pichu.json"
+hash = "04accc060874fc189ba04e20ffd882d617a19783ac08695fa8486c196a0c67aa"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/pikachu.json"
+hash = "f8bfdcd2894a42aca9a8610aaf29f7fb1a623a67c4861edb5d465674d920baf3"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/pincurchin.json"
+hash = "cb46bc3ccad90fddaa4b286707c0f916c814044f890dbda5ea186530f43dfb2a"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/pinsir.json"
+hash = "600f66c8f60e89c1c6aaa5b5340c9d8b7fa0d1a0d306dfebc8eeb295f809fba4"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/plusle.json"
+hash = "b34397117f83e6c16e6ee8bacacecd110259e7fa1d58c5a0db75cc3ee57c3e9a"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/poliwag.json"
+hash = "4d208b9b8532cdb53cafc5414da20ae650a26ef4673be113d2befe43f3d46b30"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/poliwhirl.json"
+hash = "e25000665b4a560be9290738023b54da58bbf6efd95c5fc98c8b84e9f076bbb0"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/poliwrath.json"
+hash = "7801ed82ade4340cbd955f4e8f01c2dfda74db7161ea4ae017d6b5e084703bbe"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/poltchageist.json"
+hash = "f4d7178aae54525836bb7b07990f79cc836797f59053fe79e7cf358c2af21fd7"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/polteageist.json"
+hash = "dd5dcdf8dd9904cce2d2524702e27f0036dfa811c9b8128c501d15c39578bf38"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/popplio.json"
+hash = "33586ea1607984062c87a46c00deb35477d46fd97708da15d501b93fc83f9831"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/porygon.json"
+hash = "369aa28a84173ae603f945db488d7b0069b6c4270abeebaef8dc56347ba68ede"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/porygon2.json"
+hash = "ba4b4f18048b08d343eac5df8da07478dfada14b5bd7594ae0ffa7d06c72c2b9"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/porygonz.json"
+hash = "9b6a5517cdce0b9a4e9935c13d4aee5ae5cda828e3d1bac427bd68286a226748"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/primarina.json"
+hash = "ddcabf2ad253d532d817867ceed10c874b655db12f28e49a73599d081f651fc6"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/primeape.json"
+hash = "7f72c29919ae1633b06640334c03864ed66e7d175710d86e91f709c98cf54b59"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/pupitar.json"
+hash = "2119cf00614a7583e9b3bb6624578a418b687f8dcac3275e447231caabcbc72d"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/purugly.json"
+hash = "a14675c003f9cf094adaba375e40a50f107fc44f5bcd723807b6826294e9addd"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/quaquaval.json"
+hash = "9f08a564bb913bd6f8140bb4b3d7ca4a4be9aaa435dc6c73ffbfbb091b21fbbb"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/quaxly.json"
+hash = "f50fee84372dabfba4c79aad5de9c23edd805b8acd38c70e5eab3cf7d09b4b48"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/quaxwell.json"
+hash = "ff6a1a4f5388e27a9fbf6bb04dafe06702bb820c916030e272f39ef089af8aa0"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/quilava.json"
+hash = "520eb78ece2b10e20a43ba88b478b31b632e89be7bbdb97166eb060488ce6c4c"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/quilladin.json"
+hash = "288fb634563982ae46771e5ef1df4a6936324d989c11f0b0194d6225c10c2d27"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/raichu.json"
+hash = "149c3e4bd7da46abb45335db0c5a052ab2abed196c03681d2915f5f78f23d678"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/regice.json"
+hash = "34e9bd92051770b52a5b5cd47402c124f2b99b0037b56679f166dc58ec38f33a"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/regidrago.json"
+hash = "08feab017cc4ca2747f85b3e40b7e0702a7cbf5678a5c055f939ec8a2e4de7a2"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/regieleki.json"
+hash = "789517cf68d04af6910d8481ac180074b66810ef9c92022d66abf67cb57aae35"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/regigigas.json"
+hash = "3b8e560c083e8239a85128c5fb125737c2caa3a86fed016c821eb6dcfdbc8739"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/regirock.json"
+hash = "80a32c6ec5243cbed3bc4097a98b2d4b798cffaa54c7ad2159a5df82e76b336e"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/registeel.json"
+hash = "1bc198f4a33d9e567e56e2b2ef048952e032a15241bdee0d3b752286c2cbd1dc"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/relicanth.json"
+hash = "4b5d9ff1a0d19e815d8830b85de2ade15826efec80d9cc0f052aaeb2d43f66b6"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/rhydon.json"
+hash = "14e48c102e336506336a4214e261ae4219f4fd75b132b986372b733623a4e93c"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/rhyhorn.json"
+hash = "07238009c804b411c28af9881fe3ea50f5c72683b9250977a6459c9c64f347e6"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/rhyperior.json"
+hash = "930244b3d3d2b92518544e4fb60c7aa1438a1c6fa771c4edc2431562371b0b86"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/riolu.json"
+hash = "ece6b71ffd05ab72cbeef6efd9f534e1afe20a35bf5834e42cb534c98a090673"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/rotom.json"
+hash = "9c045c4b12861edc61d5631e736bb93939a738ed3f976076bdb648a6c0b098ad"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/runerigus.json"
+hash = "d738c344eef7d60733a8c72e6cd832a9663660ea279d64a02cafcc20c28be80e"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/salamence.json"
+hash = "52544a0624a26c4842814eb727a34dcf47dedde27f1c610aae4a7e54612ca0b9"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/samurott.json"
+hash = "e34606875ad5d65def942c88d067761964099349b5bed15ca86410ede43a474b"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/sandaconda.json"
+hash = "5873d276a39bffeb540ba16f96c8f30c6a9d0a9abc7e505e2dd12ab30493cd42"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/sandile.json"
+hash = "c27aa517b07e3599c7a079b122f7c8ed26e73932528adc192e24ef49dcc810f5"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/sawk.json"
+hash = "6d78c35d4e19bb52dddab633f3c64fd926ee682ef331e2e5762fc6f3a7e3c9e6"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/scizor.json"
+hash = "df50269762db099510d6aa259f7cc56ca2b6af93d17fe0e40d4df6834931aebe"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/scolipede.json"
+hash = "f53d6ad3be192db2581dffdf38399312ba9e606070bc301b85d217f6a64680c9"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/scovillain.json"
+hash = "8680ea45b17f773b2311b8cab7e9a3813626fc8a7bb007b92540fab591d51141"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/scrafty.json"
+hash = "cb75c160749cfaafd7c63295f8efd8642a727a6427863c32f2bed7df31f9a5b6"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/scraggy.json"
+hash = "1c82965d6b88fabda93acb6e002beeee72b72226b5fe8d7a731fdb73bc6aadf8"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/scyther.json"
+hash = "5108f16305aca2cfaae530198a2364bc1834713e87edf5c77020b187bd0f5d07"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/sentret.json"
+hash = "538eb3743f43692e5534fa10cb5e0f1703c06d02b2172311d59891e49d59061d"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/serperior.json"
+hash = "8453d30e5474d64da9708a4dde0fe25f19c5f41a59466b9471e2681ca71b500b"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/servine.json"
+hash = "e78f773f069f3b699ea80ec899a0609de84a82ffaf2184dd0ea6b80c1bed7fec"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/seviper.json"
+hash = "5d8462f91fc8a7c15724d550575be991a597bfad3623ee629bdb616b6a8e1e28"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/sharpedo.json"
+hash = "f0f683363af13645ef286239ff988c4b2165d10e2c91c10d916e95888607c589"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/shedinja.json"
+hash = "45820252eaddf6d1e252aad6495d3b9b8b17d7f13acf1090e6e8b3ebf86e961b"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/shelgon.json"
+hash = "af692dc21412d49e5f92ed11ca1ea4460d80084b3997db13d27f1887f48d3bfa"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/shellder.json"
+hash = "7ff33db54fb229a2bf349d109b7ce82a2749f78101c4fc8ee3801eeff1a6b7e4"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/shinx.json"
+hash = "04e8d56efccd8d13b33c0b44758f8d8ecf02db97c11a7c9a421cc6df92ccb867"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/shroodle.json"
+hash = "314fdae7ecbc4fdf98908c1fbb42cc086373df53d302958f3af570c1ff2aeba7"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/shuckle.json"
+hash = "d50b91d3cbfa52e87c98a7db0a1ca6844229c8f9d67f6304732a100b7d54785c"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/silicobra.json"
+hash = "12a6960eaaff1e41778149527572bfe68fcaed21694840d2005b0f158c1d463d"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/simipour.json"
+hash = "59e7ef242a7b7b21c4b56fe67d1cdc22fafecf7764728cf1b02f65ba5d257a7e"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/simisage.json"
+hash = "42ecb20c9a4424ab892369215c9e19521705495fd862f8341db7c28132f62cb7"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/simisear.json"
+hash = "371b39d851ee62d0e5b9671873ff60c19bd02df899866e9a97f2938acb1f1613"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/sinistcha.json"
+hash = "41960c114e0f2737e4dc76bc3bdb262c76fde844675e3955902c3a98635c8dab"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/sinistea.json"
+hash = "f21ab3938cd8baace7b8f16fdd48d617d29d769e61eb2b2ec28cdcc59d8e09d9"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/skarmory.json"
+hash = "17aad1ba60c4b2857862061d35163f074a2b22f2f90367bac3d259e8dfc99a62"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/skeledirge.json"
+hash = "66359568f7b052d6176e1b85cff1b1829449eea1967e1e6b3cbd7d4e49fc1a4b"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/skitty.json"
+hash = "34d81e495a0b27b91683b21ced71fdf35cd9c185c648bb6d89bdb950d962d7b2"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/skorupi.json"
+hash = "64e271f552936de70b859d412a614d34d1f961a7f55741560216495513d1650c"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/skuntank.json"
+hash = "0c2d8da8fd82234725d667c6de8bec69873777edf62139644debc02dd963618c"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/skwovet.json"
+hash = "122951285ba31bbebef5da07e291af43dae774372ba73cc56e66d7cdbd8c9218"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/slaking.json"
+hash = "5cd8b571f9e2aea918df4ce9bb3705c68f939ba628cc10e3bd81f14202f20a2a"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/slakoth.json"
+hash = "5fb3ef40d4a0b79b634cac6c9a339713bdce6f700e0217a9f7c72089e23d20d7"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/slowbro.json"
+hash = "549d2b472a60d0993a6043dc86124bb7a5818fbc18406383dccd2666beff6226"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/slowking.json"
+hash = "d90f16a51aed54e7d373c8defbe5281a7d4061f59f23d1caa09e8cd8347d4161"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/slowpoke.json"
+hash = "15007c724a8253ded50dfb7914afa13682a09f5a10b4e414d70701adaffe3c35"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/smeargle.json"
+hash = "083c7d30ddeb86c07e77038cf1c9ce22568dd0504aede8dbd71ee59531f0a37f"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/smoliv.json"
+hash = "77ff25ffaab8a9a777006c7dc605731739e2267c0126a57c4345ebbc73d5ff74"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/smoochum.json"
+hash = "af75725a7eff7f6c85b9e93ee00f97b1475933195e9cdb824e44427f4955fef4"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/sneasel.json"
+hash = "b07bed7292fa4724b139b4c53f1e310d0daf9901771cf4e98f2e87b49c5b8251"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/sneasler.json"
+hash = "cec1243e78a27b9de906cc890b62b8f89ab8f7977fc6fd456e8deaba18461d2e"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/snivy.json"
+hash = "62d54c655faa210847d894973a4a5f9c65950e2c86ba6da05b5c00eeade3e04a"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/sobble.json"
+hash = "4b833cf459bbdc483ebabc461495fdf94e253b7a02f377b2fa45b9d07431d963"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/solrock.json"
+hash = "b12abb14b846a6d6d64ca36d6f8043f5966f44b72085d0c4c8a98cea649ff877"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/spiritomb.json"
+hash = "aadf8075a7dcd52c781e2271bd9cae8ff96640c994522a0be3f7455f16097391"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/sprigatito.json"
+hash = "5593263987533b75afebc52c881c013d617f7446aeaf0ef767fb1fa8fcdb4882"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/spritzee.json"
+hash = "94af41df0edd58fe5155e06419ac096ece5dfce451cfcd82bf1585052a3c282e"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/starmie.json"
+hash = "f1939a0eafd109bcfa4d1775e15bdebd907c1ff3e7e88be78fef75d7018da67d"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/staryu.json"
+hash = "e5f2f29e296a3f6a2c3a210ee78cdd18deb6a243f9194471d1096967f7de68c5"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/steenee.json"
+hash = "46eec1233ab98bb8ac5220961420fdaf88913976992a3249c0a906b166ee7e88"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/stufful.json"
+hash = "41f1e3f17a31a97e6467cf08a84ff2833fa690d9edcf97b2d77636a39f0c144a"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/stunky.json"
+hash = "500ee0c1b7ee6c81014be6b0938d5f03ddb22438ed4ec6008c8deacbb283f483"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/sudowoodo.json"
+hash = "dfc9a379f8516a8341e1ca120476b17335ab79494ad35f0fc9606fe0b5fde6fe"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/sylveon.json"
+hash = "0fb4ecca3fe7911e4096b5ddd09b884d9a37ecc309bd9f797de40f832cd3043a"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/terapagos.json"
+hash = "e9b5c7f68823b22e8e3c4bc9af80f348c0fe8ed9634ad4bb95eda3ec968c2bec"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/throh.json"
+hash = "537f7a1fb55758579642b45978676819de49daabe3bd6914aa723ce778e1c9d0"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/thundurus.json"
+hash = "a8647824054a02371a71445274973bbafeb674fc88c4fa668c079503ae4c180b"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/timburr.json"
+hash = "c2489d83c2169f53092f731af48459cbd5d076e0fedaa6d29e73f43c99deb566"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/togedemaru.json"
+hash = "e056baabad014a5357ad85a066d22d1f4b8f6104e0680c91bf7e1fe78ccc7c4d"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/togekiss.json"
+hash = "1a5078afdd5d9692bc546d926ed2fb8d19ae825d4d7a9b0f39886eba9c73821a"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/togepi.json"
+hash = "0696e54ed9824a990c31a0b1b74610aeda1110951f038f74f2c0e49866e40187"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/togetic.json"
+hash = "ee80d20413ad4906c1a6f66839e65a026d3ff3a71ca7444d1a7ebe642a222b6f"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/tornadus.json"
+hash = "4e12af6f55a7b1f45b3b6f31b76f27610bc97be48b8fb5dbfebd121d1271ca56"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/torracat.json"
+hash = "f5259ccb4c2cac7e3b54d6b66de103881f6bb1e40c35497ecf5a768713ea0d19"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/totodile.json"
+hash = "f1b70f898f64867946c6390567136c216f1fb595fb9949293f3a2b71975f27ce"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/toxel.json"
+hash = "c18159d0a9a386cd55eaa14771dd52fb74733961dabb8281839351b5f40a758c"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/toxicroak.json"
+hash = "be2957f5753a7f07ef2da21ca6f63292877a7ea99a1845c4f25fb707462a9a2c"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/toxtricity.json"
+hash = "6e88def8ca87d187c0d8fae6696b785ffd3a847fa4b86d9d2d78b87c9863e6f2"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/trapinch.json"
+hash = "40e26fc72de4e27e9964d22cc6db11f292e736d0175a45b565112ed5ca32e646"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/tropius.json"
+hash = "3a1d859c08ee9925e351461f72fb07fa3aa7fb6e4b13da9d66ec9d5f2ad41ebc"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/trubbish.json"
+hash = "8646c75e22c4e56ca3834bc3c0b8d456676d396f6b8a81ea77e58c0c7dffac8e"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/tsareena.json"
+hash = "1583356fbe98ebf58f2c103df84df328835f18472acb9347310955b3ab0b6d0c"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/typhlosion.json"
+hash = "7cf25348a57636da8df4205a622ae819dc2f8ba9826526029aa7dcc6fd83b775"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/tyranitar.json"
+hash = "07170fa168f5fa66c8b863d16faa271b46c06bac6b2aee7c9967700636577361"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/tyrantrum.json"
+hash = "dc8bf758430515cb65a1d1c98f7e95584f23004379a5414f3c7f04338673d6a1"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/tyrogue.json"
+hash = "3742d3a63b4b24b49cc858e1048f1294c2494c3dc6eac237b398cafddcd2bc41"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/tyrunt.json"
+hash = "7daab654563c58410f11e51dedbf102de98f9fac9cc11c7c83d47474333e18d7"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/umbreon.json"
+hash = "7449c6413f65cc5ff4d99b7d22d44945d5a284a30d7406f6619e5894dbd23bd0"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/vaporeon.json"
+hash = "eb8cad7fb77688a3c154fb85e6073752ae43b5fa3eb30c76e75552f5a4897fb8"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/venipede.json"
+hash = "009766ac241edb49fcdbeb0a46f964b9647e7b289ba8bb9d777a1fbabd5112ae"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/vibrava.json"
+hash = "9d794a93f71c003b1ef90c5d2880e253ff6d7c8e87b9b8025192fdda8a81545b"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/victreebel.json"
+hash = "c4eeb70cbe0f59ab5ac86ee25e45fd0d43955bd597a7a665dd3998f72ca7e8ea"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/vigoroth.json"
+hash = "ead731b368ea6413fa3499de474f73e869eea456712227491c97ae5f64d589eb"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/vikavolt.json"
+hash = "1b79476d39da5cb6fe245c7d774d7601b6c2c32977cfb3e2582d016d57056d87"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/vileplume.json"
+hash = "09df26f195700849a9d0e3fe69b08176fbe0dcf9d9a5e48a20bab6385c9af0e1"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/vivillon.json"
+hash = "6c02c26475afb0d039fcc34d63cb7bb8bd3e3c4a6bc0d91c68dad18f2f8818c7"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/volbeat.json"
+hash = "7cb07232912b93385aef7a4194f1f7b6f7dc44aba525d939d2610c4b9db217d5"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/walkingwake.json"
+hash = "275f1e02504926a81ea070e5cbe9a3c4f858e1a741649095f2c4a18c75efe828"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/watchog.json"
+hash = "a7b680ccc2e5242b8ebe302d876650250808a75ab86ae84f7b6bd409b4778d1e"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/weavile.json"
+hash = "b7e9eb6f94d6ab69fe4815ed57aa24661fd53843ca33a84610404653b2e274c6"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/weepinbell.json"
+hash = "ce58583c1aeb13f36ef91c33d65ecc33ea51c8f879be3cd036a7b7c81b46e84c"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/weezing.json"
+hash = "c122ba21715d8f523fb058d52c8fcbd8002f724096db37b6c4dbfceca9b5fae9"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/whirlipede.json"
+hash = "d3f4b501d4393d412fea2db55ef4b2abca3facc50c79b3c9b5eac8b11f4a73cf"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/whismur.json"
+hash = "444b5878638c3cc04d918b714758696397882d3739dab0737c4ae11d7508a8df"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/wigglytuff.json"
+hash = "33f3047e6b46cf6715877b8cba9dc5b91a8a74e67fc1de3df1200e15d771e46e"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/wiglett.json"
+hash = "0930a356fb7cf4555a22a0b19f23f2078c8f422a9ae586e0107781f3bd55fc45"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/wimpod.json"
+hash = "405506eeb66039de5e01643242948345d40f0737d5756bc736b3b2366854e6d0"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/wobbuffet.json"
+hash = "9fc7564b746892e51b2fb1428c2c992fb793ee7f99cc3e8ec479fe1291e52a28"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/wugtrio.json"
+hash = "14392383de0d0d99a52ea53f8afe4c891c461406ee1174c136ada18180aa5d3a"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/wynaut.json"
+hash = "f0cad42bd7e6907b5741ee97bb1c9d9e49d200516a88f5b5619549ddbe1db471"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/xerneas.json"
+hash = "f4f82d39a7d3ffbdda51a691bf08f598eb7c9f83d94618d357bd9f861d47b0a8"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/yamask.json"
+hash = "0dfedfdef8f2a2f6102d19c307be973a889499eb893f5b6028091ff4bda4083a"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/yanma.json"
+hash = "3d2fd92f5d141f319d54976e3edffc150bea328a818b41703deae15613776ec1"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/yanmega.json"
+hash = "9dc937ddc640837ec0d1db449f102e86e592a4875744cac5b7c50a5bdaa854e7"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/yungoos.json"
+hash = "2153f7adb26d1176b931d76404fe9c6518d64089f2f45c28cd6b8676ff619e77"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/zamazenta.json"
+hash = "a054f2e30aff98d230fca4da1e2ed67fd2e03666db99e907b31659db4189e217"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/zangoose.json"
+hash = "c48e77ac1f54b7f969807cad7a7fa837a8b814f524afbf415565ed8aab05dd8f"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/zarude.json"
+hash = "05e2a8edbc68f9e42db18c62e06d74db09cab5aad1a73932325f798d1d980826"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/zigzagoon.json"
+hash = "38f0c41e18569b40a58c6763cabac54fe6b2a6f23fbbfb22fb5ffbb58152cf19"
+
+[[files]]
+file = "kubejs/data/safari/species_additions/zygarde.json"
+hash = "4331b7756428c5b032afe0cc35c36cf3d9d40f54f81702a15e2532fbb0deba11"
+
+[[files]]
+file = "kubejs/data/safari/structure/medpunkt.nbt"
+hash = "e0c2bb0a6821949152afce1d99a6a6bf66dbf62307db01631230a17b0c95b61b"
+
+[[files]]
+file = "kubejs/data/safari/structure/ruina_baby.nbt"
+hash = "8cfc7f52c7ceecbe500fb9e2e5bfa881f2d4aab0bd13ab86afeadeb0bf139a1c"
+
+[[files]]
+file = "kubejs/data/safari/tags/worldgen/biome/has_ruina_baby.json"
+hash = "9f8652fd76e936ab5344980b66b47b174b454414a13102cf979c59a3aab924dc"
+
+[[files]]
+file = "kubejs/data/safari/worldgen/structure/ruina_baby.json"
+hash = "2ede98ddb3afd7c5a57dbc69bdce92eb98e3f3aef973882554b8cf16411cb7ad"
+
+[[files]]
+file = "kubejs/data/safari/worldgen/structure_set/ruina_baby.json"
+hash = "3bf6ce95798f7e9c2c21685d78dc47e496516d7057fe58721c156e6ce8849ddf"
+
+[[files]]
+file = "kubejs/data/safari/worldgen/template_pool/ruina_baby.json"
+hash = "7841d3f95daf4db78344359fe8b775faeea4165721159a94a72ce471709116bb"
 
 [[files]]
 file = "kubejs/server_scripts/chutky.js"
@@ -170,7 +1762,11 @@ hash = "db13696d7238033d5c3879a693cf3c5e238ba60f2b25478e2e080fe5ccf63600"
 
 [[files]]
 file = "kubejs/server_scripts/fabryka.js"
-hash = "fe631b02c0725caf2c7715966ea83de7225e7cd92a74a6d2ee394b3ebbf768e1"
+hash = "7da53089ae5e9bfe972d40d7170ec8a685aa52e2f5c310b65846b60b28ca8c34"
+
+[[files]]
+file = "kubejs/server_scripts/medpunkt.js"
+hash = "34c81c05c3695307fb88e2705852187bd549c308cdb6c758b9eb22ba96d4e13b"
 
 [[files]]
 file = "kubejs/server_scripts/novachok.js"
@@ -190,7 +1786,7 @@ hash = "9cfab2a5333332f444cbe86c0ed464a063b470991b327f5f999667aed3fcaaea"
 
 [[files]]
 file = "kubejs/server_scripts/svyatylyshcha.js"
-hash = "7bd8260147928662e379df4a6c8afc2422d42e72b35a7f07780450afbedb5f70"
+hash = "5e11ab06118b4ee5db08ac71dc5839723ee5251d69249135cf478d91cb551e32"
 
 [[files]]
 file = "kubejs/server_scripts/vechornytsi.js"
@@ -198,11 +1794,11 @@ hash = "2da401bfb95dfec773774672a82760cd6456be6ca76f6c5732cb23b01daa42ac"
 
 [[files]]
 file = "kubejs/server_scripts/versiia.js"
-hash = "825972d66baccdfe73d9d82ce002479169239d3685ac7e61481827a22c2242a0"
+hash = "63d011b1a88c426e2db43e30b3083ca0391c317135b75db8c4316050e762ed8b"
 
 [[files]]
 file = "kubejs/startup_scripts/safari_registry.js"
-hash = "8a59fc43dfd5bebb7544bfaa5e97beeef914289d5bf75cde9a8fa8facc46195e"
+hash = "5b95391c50a6126797f15d8dac3bb28a60d54e5a9fe69504a0644ced693fd02a"
 
 [[files]]
 file = "mods/accessories.pw.toml"
