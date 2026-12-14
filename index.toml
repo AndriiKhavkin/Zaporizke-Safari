@@ -22,7 +22,7 @@ hash = "0216c4d49ea3fb7c2b78ac95390b5d45c53072470b2c0fb4a6bc22ab2e9fee11"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/lehendy.snbt"
-hash = "2ba4c4bc02b082c0a304f56dfee7df882148e9e006d975fc1609e217cd56b4fd"
+hash = "ecd01d8f1afb06838fc7d265480fbf1ab5de0578e990f7bf993ecf0fd3890800"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mandry.snbt"
@@ -30,7 +30,11 @@ hash = "d987794a563ab706f8fc79ba0f5cbf4d6483c745262aed522888d052251cbfd7"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mega.snbt"
-hash = "abbc68198f115eea90f492ce22fc3b8174c37371ec2cfd05524a5672aba17688"
+hash = "af6bad5f327b4fb31ca06418203e3d824d001a4085ee685a86159e4a3fd5b4ba"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/panteon.snbt"
+hash = "1fa2baaaf896b9e5035676972607921e8fa7a06a7480313a836b6f9a601b0456"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/pekelne_vidriadzhennia.snbt"
@@ -38,7 +42,7 @@ hash = "fd8391f742b86972757327d06346cc4abcf4fe42a56095353c0e2e4db4a393ce"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/pershyi_den.snbt"
-hash = "d672242ea11ae91a806a65d6dfbdc0e3ac3f8194624fda6b153211c70269181f"
+hash = "fb754e701f58938ae152e07f6b740bb0efb982c6ea220d4fc481abedf3509dfc"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/pokebolna_fabryka.snbt"
@@ -46,11 +50,11 @@ hash = "9e29743bc4c651e8b4c96f418544c3c3875b03da679f12edbc450621cfe470b9"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/shliakh_do_lihy.snbt"
-hash = "32e774ecf4a98baf198a35160401b804cf8902a7592bbaaf094831777c70fb92"
+hash = "f31f9cd601643c3b6f36d24853bd7fbf165892f3a1db018e062f191c138bdf06"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/step_i_plavni.snbt"
-hash = "6874c91fecb584cef1e3fd50f7998571960fd8a9c2c2c422a4def3fb949c6e5e"
+hash = "cc38ef43e14401344b0e372b9839c24052f91b7216db779dd68857575eed641b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ukrzaliznytsia.snbt"
@@ -66,27 +70,35 @@ hash = "e3ada90f79fba174e6e72045374cd27a2b62583cd6d1ef6ec00e4c2945285a5d"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "8ddf50266e20724a52a13c10a288da3c64c8fef16b907fa503ef441b80a7007a"
+hash = "b5a399811a687dbd38302c7819dc7c4e56018c9349aaef7558fd96acf4be4197"
 
 [[files]]
 file = "config/ftbquests/quests/lang/uk_ua.snbt"
-hash = "8ddf50266e20724a52a13c10a288da3c64c8fef16b907fa503ef441b80a7007a"
+hash = "b5a399811a687dbd38302c7819dc7c4e56018c9349aaef7558fd96acf4be4197"
 
 [[files]]
 file = "config/waystones-common.toml"
 hash = "32eaafa8b96b13d402ed2438386ff167b8db8a51fc2ada677a79751fdc8ab980"
 
 [[files]]
+file = "kubejs/assets/cobbledollars/lang/uk_ua.json"
+hash = "eea3e04056e5fdd72997dd6975a65ca9058567015de1815e6792f689462a09a1"
+
+[[files]]
+file = "kubejs/assets/rctmod/lang/uk_ua.json"
+hash = "2a0d85d26a7d8c16c11c61fdcf7f9dc9dc224e44d91b22f026cd47c7c89be69b"
+
+[[files]]
 file = "kubejs/assets/safari/models/block/kamiana_baba.json"
-hash = "b48749b4b77084b4824874caadcefe5e950a92a0ebf54e9e9ed3d5f38769f545"
+hash = "04cf79ab401b3b705104ccdeaa5bf00775e751422f2ef9d24fe96447a5698022"
 
 [[files]]
 file = "kubejs/assets/safari/textures/block/kamiana_baba_body.png"
-hash = "aa79d1b0e72c56db90528fa81fc60e879f2aaae0684047ee8e6e985d12041926"
+hash = "97eb26cea051e6d193a7be958b8f0e407bbc7c660dfa7f73f14043609dbab008"
 
 [[files]]
 file = "kubejs/assets/safari/textures/block/kamiana_baba_face.png"
-hash = "643ae9606bde3a92948103bdbfc3972289d15f2830994ff047fd025862a999af"
+hash = "d835eea226801ca20abe6463baa75ca23aa0b4ab9e6f80aa82ef159208590d72"
 
 [[files]]
 file = "kubejs/assets/safari/textures/block/kamiana_baba_stone.png"
@@ -141,12 +153,968 @@ file = "kubejs/assets/safari/textures/item/taranka.png"
 hash = "03a6ce4618bad26eefd0e5512d86b3e5ab708faefe03216ed2c8729a89cb4871"
 
 [[files]]
+file = "kubejs/assets/safari/textures/item/zrazok_dnk_mew.png"
+hash = "3b1f138c365a6369edda2d4f29fc577a7842f097975806e57d0aa73f10e7bbec"
+
+[[files]]
+file = "kubejs/data/ccs/advancement/kanto/celadon/erika.json"
+hash = "61749d6ee515bd8ccfa6c5bf0ba6feb0be8aeef0c2f6617f792cae95a5cfc101"
+
+[[files]]
+file = "kubejs/data/ccs/advancement/kanto/celadon/giovanni.json"
+hash = "9f1848156f86ef4bd6ba7d36dbdf5c0d4a0af7a4ae45ae57d7537f8e7773fb90"
+
+[[files]]
+file = "kubejs/data/ccs/advancement/kanto/celadon/root.json"
+hash = "8e25cacb6035f27d5666c0754337e9e5e981b50f1f024266da0603577d76c387"
+
+[[files]]
+file = "kubejs/data/ccs/advancement/kanto/cerulean/ariana_archer.json"
+hash = "9c9512e9d3d3ba65f37e6821c1b9e6d863264cca58bf706f0cd01b46827dc2c8"
+
+[[files]]
+file = "kubejs/data/ccs/advancement/kanto/cerulean/gary.json"
+hash = "0ff45c0889c8aa87b4d7d751e687146f2eaa9507e0520b5d8a1ead437456a238"
+
+[[files]]
+file = "kubejs/data/ccs/advancement/kanto/cerulean/giovanni.json"
+hash = "504620157a1bd093a7ad8a1d1baf9a81374283f4a127ee9959f974de09abf7e6"
+
+[[files]]
+file = "kubejs/data/ccs/advancement/kanto/cerulean/misty.json"
+hash = "a46c5e3935f0352be331aa2312a19f3a781db54e4bc3d02befe9433c545ca46f"
+
+[[files]]
+file = "kubejs/data/ccs/advancement/kanto/cerulean/root.json"
+hash = "e6b0cf1650f3b9213634d79c492311acb02d48add17bf8ef92e39194620173de"
+
+[[files]]
+file = "kubejs/data/ccs/advancement/kanto/cinnabar/blaine.json"
+hash = "295578593af6cda3cd133da7d13a0ab46fb6053bff1400e40c3ac260acac5d81"
+
+[[files]]
+file = "kubejs/data/ccs/advancement/kanto/cinnabar/may.json"
+hash = "dfe7b67c2ac08f822f5532cff12ceae68ff6ff795fe7ce79b2e1ce6957a9f173"
+
+[[files]]
+file = "kubejs/data/ccs/advancement/kanto/cinnabar/root.json"
+hash = "30f7721096c82b4c52af0d7a8e7239f4574a9fbdab2423ae5ec58e3a7f1f364f"
+
+[[files]]
+file = "kubejs/data/ccs/advancement/kanto/fuchsia/brendan.json"
+hash = "3d2c31edc491e377f648bf292414a5c67c37851cd183be1a30cdc10b1e3fd472"
+
+[[files]]
+file = "kubejs/data/ccs/advancement/kanto/fuchsia/koga.json"
+hash = "1085f82d43f630c65cf652b0414aa583ca761d571c769680af2834aecfc62aeb"
+
+[[files]]
+file = "kubejs/data/ccs/advancement/kanto/fuchsia/root.json"
+hash = "2f1e2507f6e9c2193e3f776a03ddc479f8ec1b9c6e47561b94090645370e569c"
+
+[[files]]
+file = "kubejs/data/ccs/advancement/kanto/indigo_plateau/badges_collected.json"
+hash = "97648f6a07f88dcb71580e78e61ebc5bce82d3193eef7ea5d63b3b8982daf206"
+
+[[files]]
+file = "kubejs/data/ccs/advancement/kanto/indigo_plateau/champion.json"
+hash = "491a01bd7c38e9636aac4530740d8bc2adb9ba66a8f6610d0a0448667ccd9309"
+
+[[files]]
+file = "kubejs/data/ccs/advancement/kanto/indigo_plateau/root.json"
+hash = "2c17e47e7cf2c32be5c34cb35a2635b6ec0b188505b9933dba23d5698a38af6b"
+
+[[files]]
+file = "kubejs/data/ccs/advancement/kanto/pewter/archer.json"
+hash = "aa41185f2001278fffb0a5c453e26f2dadfc8620d2f1fbfbe79b06ec2ff28e3d"
+
+[[files]]
+file = "kubejs/data/ccs/advancement/kanto/pewter/brock.json"
+hash = "9ef73aaadc70cf2736866703f02d1d1c26557bfa28276d979b7488320937b57b"
+
+[[files]]
+file = "kubejs/data/ccs/advancement/kanto/pewter/root.json"
+hash = "c8fd1f50c98542772e5954f68ebb201df5c2b13af681b9928434a001d06f9948"
+
+[[files]]
+file = "kubejs/data/ccs/advancement/kanto/root.json"
+hash = "c9ad5bf358b64348b177f5d26feb209acf0df76d93fe2853a56cb781eceb9c3b"
+
+[[files]]
+file = "kubejs/data/ccs/advancement/kanto/saffron/ariana_archer.json"
+hash = "129d3b9be81b119bdaa6eef70543b3f725e7bb9a5677f284116f92a030e463f3"
+
+[[files]]
+file = "kubejs/data/ccs/advancement/kanto/saffron/gary.json"
+hash = "c6d76445bf234ce409e731fb183dd39b1b05ff9f03fcec2a369efa5eebe1f126"
+
+[[files]]
+file = "kubejs/data/ccs/advancement/kanto/saffron/giovanni.json"
+hash = "ea54c098d5532ec406e5c6514a48ff15b8ce44167f2ba1f38f2632384a4913aa"
+
+[[files]]
+file = "kubejs/data/ccs/advancement/kanto/saffron/root.json"
+hash = "ae73bb8e57f57c6779f6ceaa41bd802aadc3c3f905f9f31d2daa54c8457683ca"
+
+[[files]]
+file = "kubejs/data/ccs/advancement/kanto/saffron/sabrina.json"
+hash = "0e4f97010c7f06756acabc65a58c6d0c45cc7d27ad67f46a69f76c8496103d47"
+
+[[files]]
+file = "kubejs/data/ccs/advancement/kanto/vermilion/brendan.json"
+hash = "1da22abfe0b104ca8a568f63810d1e7f58679322f40430b4fa1600c647ab7330"
+
+[[files]]
+file = "kubejs/data/ccs/advancement/kanto/vermilion/lt_surge.json"
+hash = "e38ab8528b18966c02d04b1fdca56c5d3f90eb55ea516f179fe901489969a9fa"
+
+[[files]]
+file = "kubejs/data/ccs/advancement/kanto/vermilion/root.json"
+hash = "500a133c25d85427220ab2cc8fcbac05885916785bd04b39483d31fcd7a3d12f"
+
+[[files]]
+file = "kubejs/data/ccs/advancement/kanto/viridian/clair.json"
+hash = "a8ef5963a6967347de59f5b1ab6533259dfaab4579016bc7c364287fa38f4b9a"
+
+[[files]]
+file = "kubejs/data/ccs/advancement/kanto/viridian/root.json"
+hash = "c0239b968de4d1be57e660ad5e7bb70f688dc3346b9f561baaff31fb48a4e7eb"
+
+[[files]]
+file = "kubejs/data/ccs/advancement/root.json"
+hash = "ddba6eb2efac17ac4062e47b21950d04c7d2a74a109359cb57f85eb3ada15f48"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/celadon/game_center.json"
+hash = "6440587b93c4d07795e2781cd229b6e3f5e6c796fc397a4c64c2c7e79c4fa09b"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/celadon/slot_machine.json"
+hash = "0402fc6112c5b1fd9c7396015cda00d6f402316452c8757c5a4571b7f661a5b2"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/cerulean_cave_archer.json"
+hash = "987f8b1cb421d48183c7311cd15b035ac7c00dfd12a31edb4b5a5ea1ae34367f"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/cerulean_cave_giovanni.json"
+hash = "587f31288507f41c27c80930efca72c1c5ee8fce08c864100dd5a9b4d06d6094"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/celadon/celadon_1.json"
+hash = "f4aa16fb3a99e3621616bd86fe39d90a2f239043134ced0410c3cd24b4e8567a"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/celadon/celadon_10.json"
+hash = "dd7bb3ee81e51bcf6429b651ced7285ca9aab69e6b797094127b5a06b7b5f88e"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/celadon/celadon_1f.json"
+hash = "81067d96ea23ec99305fea63b14f38c63f61f3fe0654a072a7ce27ec5842626e"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/celadon/celadon_2.json"
+hash = "ce0cd47d66550783c0f7210b13ef58e97ee98fdb620c948ede085baaf94c4333"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/celadon/celadon_2f.json"
+hash = "f5d881ecff3025d52e46fa8ae8976d07d62adce8803911498e2d2def63ae3b04"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/celadon/celadon_3.json"
+hash = "aa2f726b1f711ebd81d3446fec9a3e899289df38fa35ae931e8059bea49885d8"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/celadon/celadon_3f.json"
+hash = "eeeb4ff21716a035eb20c12c3c4dbf5f0c1d1bd892eeaaf6dc7993fcef626dad"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/celadon/celadon_4.json"
+hash = "ae1509f9703d905f6d4bf1ae280e2b8399ea6cc30e43a7bdc4627a101d6e2410"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/celadon/celadon_4f.json"
+hash = "ddc8a51ab078627e476a433bef59108cf069ce78b2d596f2c30d849012710c3d"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/celadon/celadon_5.json"
+hash = "c46db632fd1c5aab1076a6a2c7f17b019237002ed16a7198d5af95d3514cfbca"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/celadon/celadon_5f.json"
+hash = "85d1b0370834052535a5440568b4d0fadda92a65c418fba7b673d1e66c7cbb72"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/celadon/celadon_6.json"
+hash = "c30ec7210e5f4814883a1a6a0506a8aef49ce48958412f10055abf953506cb1d"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/celadon/celadon_7.json"
+hash = "bb05bc9e1001f1cfcdb5758b84c6257c12542540bd992af0fee6e0361fde45b4"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/celadon/celadon_8.json"
+hash = "d83cd9b76782974069087384171e5cb4f6aa0350a9e3effd0bc5df21db9d4152"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/celadon/celadon_9.json"
+hash = "903bea9fd9cb59ebce6337ca6363868945c6891ac5e2f9037a02f32959245845"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/celadon/celadon_erika.json"
+hash = "cac8c7381121614ebccc70354518ff49d95fdc9e0d0d8f131c1b22b50e15e22b"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/celadon/celadon_flower_shop.json"
+hash = "c0042bc79e7b4437a73bea4426dadcb8cb6e300083b610b6efcd53d5cbaf3e82"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/celadon/celadon_game_center.json"
+hash = "8140ef38202375174a076f72f10bfd048e8e589d15889ff191cb80a8b5e5fa37"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/celadon/celadon_giovanni.json"
+hash = "c210ea51fb614bb0480a5c520c6f22479da52a494e664df4b9537752c3e3fd2c"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/celadon/celadon_grunt_1.json"
+hash = "9751360a775a05d5093dfa875577a7814d7e52c0f97bc4e6fe4f6d1aac89083b"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/celadon/celadon_grunt_2.json"
+hash = "8873f74f2760e87d7f6e6315b0d6fc5f74966be01cdf23007d222aa92b797c43"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/celadon/celadon_grunt_3.json"
+hash = "dc285c969ba821e832ab72289814e2cab323a27d765f2c2f2e18a1af1e3fcb9e"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/celadon/celadon_grunt_4.json"
+hash = "5aee6a03da2e410e5fadf4ab16217516c2c52b1e13535de8184a1cacd7f16a54"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/celadon/celadon_pokemart.json"
+hash = "4f1dab553a6dc5899ef9ea13c6c54acc2e9be6340f1136444b7741d88fe4a718"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/cerulean/cerulean_1.json"
+hash = "8a5fe84ebf2b451189a7196ed62df412fcf65ea699d48da0f3add9a2957fb558"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/cerulean/cerulean_2.json"
+hash = "1e2f07915d583c0c40d224383b8bf00b8e39048581e704bb3070b315c030eeea"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/cerulean/cerulean_day_care.json"
+hash = "502bee9d910d08842541008f3b20511d5437f8eb6db576013da35113f1613422"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/cerulean/cerulean_food_truck.json"
+hash = "fb59a0f2052cf251144a0f881e2fe038c58aaa5593667353cff2fa8b27c7c3f9"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/cerulean/cerulean_gary.json"
+hash = "4484fb15d89a1526ebab58b422a400ed5ce253ad8beb1f0a275386ed26ead8e3"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/cerulean/cerulean_misty.json"
+hash = "f1ea31ae2c2465aaa7d27a45e450ff36c3a8bd6635af7f594caf88d4c286c870"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/cerulean/cerulean_old_man.json"
+hash = "d8cfdebbbcadf12a11e5ae9b6f4e9985c6b1730549a2e8fee43af6ccaddaf10c"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/cerulean/cerulean_pokemart.json"
+hash = "c6c319a0e583a2a0de9169f07c8c9727525a0e3b552a8c2717820462949eaa13"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/cerulean_cave/cerulean_cave_1.json"
+hash = "94c1abb872b6fa30a29601f825b54332fb167f6ec6114f1f7e084c0e3e709a22"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/cerulean_cave/cerulean_cave_2.json"
+hash = "0dba34d1d576fc9fe84617a2cf520a163e2fe3e6e3a910995316799065403c14"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/cerulean_cave/cerulean_cave_3.json"
+hash = "545d66878d0057c7b986780e2817c539fb329b5806902879a47274af153c4e11"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/cerulean_cave/cerulean_cave_4.json"
+hash = "1b198c4cafd1ad4fd7a1cfa3b98d63902782505269828dd221d25f6654496c6d"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/cinnabar/cinnabar_1.json"
+hash = "f93d1a34cb515e8521f4c5edefa4de4fe0e6b1477bddc2fd531730ba04af8379"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/cinnabar/cinnabar_2.json"
+hash = "54f9391636e2c4023755bace76a1f068bea509ed823c5481f47f60e176f8235f"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/cinnabar/cinnabar_3.json"
+hash = "99588f5f092fa7c5e4d4f949e6b5ac19ce6e564a5aadc255a10218f720a2a1c8"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/cinnabar/cinnabar_4.json"
+hash = "0aa403306f8294c5f94729c08038013e09d5fb9b05f30376a6a64a98872514c2"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/cinnabar/cinnabar_blaine.json"
+hash = "225a2ee101cc2430df1e2daf04decb5c78156e2aa5f4ea424f3a6c057253156b"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/cinnabar/cinnabar_food_truck.json"
+hash = "fa1ab1db3f5de49c6a631d0f81d624f0a9faa8575dc1f4a3cb6a6b5a8e1cf010"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/cinnabar/cinnabar_may.json"
+hash = "1b7fcb79878d8b2fc254cc589926c555850b02a1d3fa92edb3d9545943a3562b"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/cinnabar/cinnabar_pokemart.json"
+hash = "55bc4368eff250a457d8807376f62fcb9dec6e29d1ee1328973122060147230b"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/fuchsia/fuchsia_1.json"
+hash = "0148fcad9bd02a9083fe6aec7e807cfd6372da759093b22636e331586e7f2c60"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/fuchsia/fuchsia_2.json"
+hash = "b489861078309b737a8b75a16972d9e32a715063ee244408242d683431e7fd0f"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/fuchsia/fuchsia_brendan.json"
+hash = "849f374b98a7b83ca2953179e2629859567e8efa545a5ee47e4e64e39eb1afa6"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/fuchsia/fuchsia_food_truck.json"
+hash = "ac0d0fe343b4f14bf63cdba60359f421462c87c17e17ef5a875658ce4a3ce74c"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/fuchsia/fuchsia_koga.json"
+hash = "2b2bbf1a2ea7ad2cd397fc5567a4b8d101158bfb999b68bf93761ba7cbd9ff85"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/fuchsia/fuchsia_pokemart.json"
+hash = "ca73ebd21835f0234d3143d560436505aaf280b071be451f789b9782bdf8840f"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/general/general_1.json"
+hash = "26afa88082b305bf5a0d04657c444aee491f99177c77695fce5c68513594c694"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/general/general_10.json"
+hash = "3b6f4c6ad2ee4ff800a58d04c7f3dfdf51d2011f545e0330df152abd3abbd00e"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/general/general_11.json"
+hash = "22ed98c08f3bceee8891150cc2bf3c4fd904f8599c3af5507264951d50380bfe"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/general/general_12.json"
+hash = "c9fd72e719be8119c1b5070523bb943c044930fe527d4b27802d9ce95ad97c23"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/general/general_13.json"
+hash = "c55d2a1c501662e33c41858e4a3ff5aec35d10e0cab53c3011b1ebec2ae7175e"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/general/general_14.json"
+hash = "ddad4201fd7bd194349e0658e592fb10ed4c9fbb0a6e0e789c7ec4ef78ae95f4"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/general/general_15.json"
+hash = "6e95a1998d5336e9f0cdf50ce26f4205820874ef9f9342f797012999a3061d16"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/general/general_16.json"
+hash = "2851353dd3dbb36e65b416a6411c44a2e1defaedab2cbc2b7a9562eb9d86aa4f"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/general/general_17.json"
+hash = "987cb0b152b1e634767cb0d36f8e757ec2466b2b2f1793198415a8d442f3789c"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/general/general_18.json"
+hash = "d55fe13852ddc9d3d6c703e5871dbc6f55d36fdbdbb53733c44af0a037eefcab"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/general/general_19.json"
+hash = "ea3f0c2d9b127e7251097efb546ce5b07d00fa235bea00319abc725291c1b52e"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/general/general_2.json"
+hash = "ba6654dcc749586b92f11bba86481624f8e5b8d4da48745e3e496e055d036eac"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/general/general_20.json"
+hash = "af9f2eeeefcd949af0c3c4afbb28e5e2d7d52eb77a62a68213128d7516529699"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/general/general_3.json"
+hash = "0b4a2a6840a1709e108f2e397b0125d94ebbf31286e46688b83d3a985d7b7e5b"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/general/general_4.json"
+hash = "a482a032f532268a6296c6ca7303d5513a7f783fc2c9e5bc1e09b6b7cb2ef497"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/general/general_5.json"
+hash = "3eea4ac070421150e84a511d32628e6199915d4ef768b5efce324a1506d02e7a"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/general/general_6.json"
+hash = "a22d913ea63cec053d6c05d9788fe8d45faba4db7cad666a37e248be4a7559cf"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/general/general_7.json"
+hash = "af152cc75726d3a8650f4540952cba5c957ff252f8ba057606cd829613e29b6a"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/general/general_8.json"
+hash = "f20531f87960fd371e7d5c6b0d6e100853806ba1b2d33345e6fa952ba78d1129"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/general/general_9.json"
+hash = "74f953185a496cb1fcfd540437fe25318cc6c52b8e73cdcff26d6e9b6f03d726"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/general/general_pokemart.json"
+hash = "ae81b53bcc5845b443524937190ca5c79d6e97e9b3133a04b71f76e4405def56"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/general/general_pokemart_2.json"
+hash = "73e1cd5ffb710d846c9e1f528e89d7c91d856d40f1233f227b18a7aefc4c7881"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/indigo_plateau/indigo_plateau_agatha.json"
+hash = "d9f762ab2e01fcc6de92930a7a5c47e775131088101f47cfb8fbe3f0f79f706e"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/indigo_plateau/indigo_plateau_badges_incomplete.json"
+hash = "aa5bc09349adbfa0a217db46c1a093c507a23bcecf84080e834530587f765dbf"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/indigo_plateau/indigo_plateau_bruno.json"
+hash = "1edce77442d8daf00f8ac2c385dd16b653aff74ed5774fd1e6d6df26f291e66f"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/indigo_plateau/indigo_plateau_champion.json"
+hash = "7a41f19ed22ce83d8f2b6c02bcc11ac37f8bafe7f71b271b3b7f8831ec931071"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/indigo_plateau/indigo_plateau_gary.json"
+hash = "73c8ebc884ae43f64f745bda28f56b46c482d0505a2cae3105a53e778068ac51"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/indigo_plateau/indigo_plateau_lance.json"
+hash = "106720f8ace8e3d8a21f65cee32b86d445b34cae96ecaaa0ab497adf5bbcc3e3"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/indigo_plateau/indigo_plateau_lorelei.json"
+hash = "9b7cbc396c7b0ae2862f697c409b725753ad95ade2037ce8cf86f7fd74c48662"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/indigo_plateau/indigo_plateau_oak.json"
+hash = "c4620f11242904f4a5255fd77287a3f16f3639e46539a471f52f4b89f984d717"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/indigo_plateau/indigo_plateau_room_1.json"
+hash = "cc5eb3ef7267a87e98a161507a9f3b5877a26dd77ea3878a7563b5a5fae703b7"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/indigo_plateau/indigo_plateau_room_2.json"
+hash = "f13e2952c2bc67d70211c771e97588afbd603330585988208890144fecf3e308"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/indigo_plateau/indigo_plateau_room_3.json"
+hash = "b171347a04555cb4cbbc188d4dbe92b97f5291fc2d1694085047edfc9666271a"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/indigo_plateau/indigo_plateau_room_4.json"
+hash = "419ede798f9d0256638f09a1a51eea169395c57b734f7724c6e6a5397abcc2ab"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/lavender/lavender_1.json"
+hash = "8f9d11cf5b70396b774fe7d5dc40946d6cd098d9708c20acc6579631bdecb5ff"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/lavender/lavender_10.json"
+hash = "621b720842b3e5bac612acb467c6d951a80308c64e7855d70ee00ab7824b2565"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/lavender/lavender_11.json"
+hash = "3b7c6c85c89c97d74f7deb4fa234f6ce56c128b4db9da422faf12226ba19c59c"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/lavender/lavender_12.json"
+hash = "c0ebf8009d0b48647a36ecbdc304bcd5bbff82e63ff769d67b6234f3eb9d82a9"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/lavender/lavender_13.json"
+hash = "8a83691c0c711cd63ca0abe0d1e80f1ef3f652bc04fc1b82c3631f4725cf84b0"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/lavender/lavender_14.json"
+hash = "52e9332c3e3b35b135766c8bdc57567d036412499307ceb2054c609f6f70f24d"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/lavender/lavender_15.json"
+hash = "7047d27cda3062594d674c02b7907e3f35b1a34f53ffe9a4d4285fc649662a98"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/lavender/lavender_16.json"
+hash = "ecb4140771b2083983ee3ce0f081c855a8231eb6a64a93eaa253f7b595a83e55"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/lavender/lavender_17.json"
+hash = "9c7b577d7348bd5fbb13d42ca762fa435afc29187f8594dd102a32ddfc6915d7"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/lavender/lavender_2.json"
+hash = "699678c2a9197f51982537ca499b003d548c95fb45da2ba7eb333b007b90cda4"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/lavender/lavender_3.json"
+hash = "927985e057803ce174c3ce1bc25d04807292dfb94d1ac3eedf4b565bdb2b2428"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/lavender/lavender_4.json"
+hash = "2f44edd37c5e61f588ed8231ce988b300f94d2498514de5f13aaf05d822285a6"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/lavender/lavender_45.json"
+hash = "ba80ab4a90d35c4b9d3071b93b3fbf9a8dc511e7b473d2ac94072b623b79d431"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/lavender/lavender_5.json"
+hash = "726e9b4f4bd4d57bc34fbaf18a2e1875f4d4764c8f7b758f93db6c91534441c5"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/lavender/lavender_6.json"
+hash = "d8fb7ba511ce821d4f5b1d7f5ff3c02efc04b2732f44d1cdf733549cf05155cf"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/lavender/lavender_7.json"
+hash = "b2a6e1636a91e6e419e810d069a8e5531a9d0b2aeb8aed52b8be89865bcf3790"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/lavender/lavender_8.json"
+hash = "6a44ff8d3e89186eaa9e1861ac85f22caeba36141a041408f318c676a7d8bbe8"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/lavender/lavender_9.json"
+hash = "e2d99e6813e5ca3dc87808f4d17900cf35cfde466baa44a702ccff7efdebcfac"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/lavender/lavender_fuji.json"
+hash = "629adc4c2d02aa2f1c380985c0fbc01663511b66c3b72e0c7d50a9ec2e0fdb5d"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/lavender/lavender_gary.json"
+hash = "8bb4b79c959d17d243e1e2ec1d026d6bd207c0218d74c9db570e46d67cd0174d"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/mom/mom_1.json"
+hash = "8f68f5ca64eb6d5bbb3c55237118a8d0dae4e2432087deee243fb31cd78b8c94"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/pallet/pallet_1.json"
+hash = "fd3440cff912f5e06eaa8c2bf9d9676b212e8e73fbe11e644968ce1efd94acaa"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/pallet/pallet_daisy.json"
+hash = "60abbd037a26186611239b91da6a76671252d5ec4aae8c2f66454ef523eddcca"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/pallet/pallet_mom.json"
+hash = "146f910da16d6b39b1f4864159427fab57e9c42f46fa40965ecb413bef797b60"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/pewter/pewter_1.json"
+hash = "8bc9ef89244ef1cd60ceb18495934d065b2187fdce27633ac436f9da0a23d981"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/pewter/pewter_2.json"
+hash = "6913b2c18e1ca286c2383aa5da18235c4abaa8b7fd68038b3038aa8d1657c088"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/pewter/pewter_3.json"
+hash = "35977c71d4a7bb4f1f4b1261d2662536f6a8d4734f97915bb498f06423a02224"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/pewter/pewter_4.json"
+hash = "e7872a45f7d474dbb3d9d807ce52ca614cde45b5d7ff4094e179e497b6c29bd8"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/pewter/pewter_archer.json"
+hash = "2497acdf5188878d65d5b3b4b2e51298f95355c1e43322b63745402b7542df75"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/pewter/pewter_brock.json"
+hash = "1358f68c2b2eaf19da24d21668ebf09aa18dc82afc4649d79d420edc52c8640d"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/pewter/pewter_food_truck.json"
+hash = "6fdf8160aafd226877d9dca08794ff4febc70f057acb075c6e41c8c101ca2707"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/pewter/pewter_grunt_1.json"
+hash = "7e74245c2d7f039f2e261f6ae7591f4d0031a25a2bbe7be280e83f88c72d9cf9"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/pewter/pewter_museum_1.json"
+hash = "d5f86810e5853487faf6b1ba8d496098639e5aeae9b74d58883ada04fcad3491"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/pewter/pewter_museum_2.json"
+hash = "d390acfde0194fa680766dfcbe081da7a576a957a5f59220efd21d01fa1cd21e"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/pewter/pewter_pokemart.json"
+hash = "67c2af1a11456d7d04aec42902bf8ec9aa4bdbbb96278f85e4eeed9e33f7efc6"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/pewter/pewter_shop.json"
+hash = "25198e06e2f399955a446df249c1b0c1b83096c50d8fa6fe07c8c0715f8ff336"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/saffron/saffron_1.json"
+hash = "3e8d4e726a99d6b257611d71a0f8182a90a9376aaff0fcec43429b7fb4842e94"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/saffron/saffron_2.json"
+hash = "5558267344d6e98ee09c36e7234c02f6b4a09c01e4909288ee99549627b2e2dd"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/saffron/saffron_3.json"
+hash = "7c84dc52a7021343f217aded78cd41e80b7ee1ff7c9b15aec9d162cd60ee657d"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/saffron/saffron_4.json"
+hash = "24d8c056d17f3c914f6e66ba3a72b2edecbeffa897cb91462d6fe775f92da5d0"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/saffron/saffron_5.json"
+hash = "d7b54046d38c6da4e3b9d498918d130bf2a59ec9bd3d9e669898e7640f7ec7e2"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/saffron/saffron_black_belt_1.json"
+hash = "bfd84a1fce3fee692d3de6b718c4139cad2d0ffac207d2c75b720d18f28ccfae"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/saffron/saffron_black_belt_2.json"
+hash = "eb2f825e78c1df8c32c9512e3781c92e284575ce5c82af0bb35821fff5584c6c"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/saffron/saffron_karate_master.json"
+hash = "5b8204aaf1c86cfbe603dc68b8d54746d29e4c76d31b0b7788356a4ec4b10477"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/saffron/saffron_pokemart.json"
+hash = "d6584a2e87fb88b499fbf22ff7fe475aaff774bbebfe90210534db9a45be220b"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/saffron/saffron_sabrina.json"
+hash = "90c0c57eae8472f93494ccbe1a4199f75a445fa1f0549d50f79dd15a2da0bf2c"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/silph/silph_1.json"
+hash = "e363bb8ffd3d6ba93a6e29c52aa2d9716ba31d171f01c079a33445ad6316563c"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/silph/silph_10.json"
+hash = "0bd3d910ad2097d9db1cf20f879275ef0dd8e484d48437cf3cb4952af4a4bdf7"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/silph/silph_11.json"
+hash = "a99801843047ca6e4ff990aa610fe192c7f8744ae577cf288d9ff65872d42ec8"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/silph/silph_2.json"
+hash = "0313690c229e1d520e3c370906c278eccf4030c1c6ba8bbedab15b7de1106958"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/silph/silph_3.json"
+hash = "d3ae2da4dd5ef8ecb34d1eddf9139fe19fd849fb468d9fac2f2479730dfced5a"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/silph/silph_4.json"
+hash = "40d8feb451241308ff7b26bba39e21ae48dd7c831a04198fea202cd1195030a5"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/silph/silph_5.json"
+hash = "480fe270934decfc9a36cdfc0377c81c6bbe603e912863033d96b7b3808acb6e"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/silph/silph_6.json"
+hash = "a5c5d2ec3792e6cb0957b1368abb6597873e67bf1a974f0b9aaa97783c260731"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/silph/silph_7.json"
+hash = "29af2d01e0261b2e4058f23ee866ceab70b326b5e53e62e8920cadf1af0677df"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/silph/silph_8.json"
+hash = "8a67f62d52f70ed202bf6a95fc78df42a7f2378f4950afd63673a9344afceb57"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/silph/silph_9.json"
+hash = "1cc1556ce48977184e35f8fc8c99225ed29b1e088d5905b804418e33ef0d4755"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/silph/silph_gary.json"
+hash = "cceee6a0fa5b1eac2241a18452ca9daf2d398e4539c0217eff7670f0e0bf14d1"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/silph/silph_giovanni.json"
+hash = "c56f2061fe387a9a14c4907aac027fa561ae7067ce434cd8cb4dbb0471be7465"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/silph/silph_lapras.json"
+hash = "051daebffbc643d8f702506b49124504d19f12daec97800abe687b667b469857"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/ss_anne/ss_anne_1.json"
+hash = "dab4d4c0353b0df89325d3bb55058908e65a190b79fe076c07f12cef06f86c94"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/ss_anne/ss_anne_10.json"
+hash = "a734685334e6cff185c7a2c1cfdd36ea31eb9e44d8dc3ecef58a58ba33923dc1"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/ss_anne/ss_anne_11.json"
+hash = "b1289f693908b8d967c549d3e4d910030bbbcc76e5621de729aab57689b3d4f1"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/ss_anne/ss_anne_12.json"
+hash = "fb84df0fd52d297b4dfeef8c1878e5616eceb045e9fbfa87d2f23e5ea84b8f0d"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/ss_anne/ss_anne_2.json"
+hash = "9e35315893158e60ae223204d833321277c07230ea49c3ed28d81ad518f98bb9"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/ss_anne/ss_anne_3.json"
+hash = "ccdcdf7d44f4d1289bb02725fbff5fdf2b973ddadc0c49f72f672344602e50a0"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/ss_anne/ss_anne_4.json"
+hash = "45cc99509994ed68efdb84bbf181f2d62aefe4808b69693d1d0dac47ee06bf25"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/ss_anne/ss_anne_5.json"
+hash = "ec22f709f5bbc33be2a69440e50803c8c60833760f1c9a3d8b355e9a6e2e6f4c"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/ss_anne/ss_anne_6.json"
+hash = "9310ddb613ec3ee40868eb558b79fca59e34ee1ddbe879c0fdc296a7b9d22300"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/ss_anne/ss_anne_7.json"
+hash = "fbba503ae853dcd1dabd9d607ed9a3813240bdf84d7ad66146faaa2388fd2a76"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/ss_anne/ss_anne_8.json"
+hash = "f21f8527e1b46b37bedc663b0107d3803d063b81178076a331e33e49f31d67c5"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/ss_anne/ss_anne_9.json"
+hash = "588d9950941bdf9fa975bd4a225983a40ef54bc9a5dae017004ec13465ebbf0e"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/ss_anne/ss_anne_gary.json"
+hash = "dfa6b713e2ed2440cdec5b21d1d8d41c948d87ef5d8ee7ee485f9768c0ad6d2a"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/vermilion/vermilion_1.json"
+hash = "f95a7134f6df697378f8673a989c2a9c313283caa78098cab6f8971263d60c49"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/vermilion/vermilion_2.json"
+hash = "c731f609dfc5d15df03a65160ef164d4fda1c80170f1001c3b5b9b51ba37679b"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/vermilion/vermilion_3.json"
+hash = "a3072f72d8ba7d4fd8f51f318801640b677e80bae8fa53e4899a670a6f74999c"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/vermilion/vermilion_4.json"
+hash = "7e0cdb552c54bc6c966079bf2d907aed52b720d78443729221bfb637b5e44b6b"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/vermilion/vermilion_5.json"
+hash = "73b89f7a97a62a3c08dc83506517d382dd3411e5b3ed7106145b06972ef8ecb2"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/vermilion/vermilion_brendan.json"
+hash = "ff51d7a95134319c113e5c9b9a6d3c265c3e2c011a29ab2316b7a039c321e540"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/vermilion/vermilion_chairman.json"
+hash = "6c8f3a7353d13bb84c03924d38983d227fa262fa9adfea7cb6b6b8723b7c55d4"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/vermilion/vermilion_pokemart.json"
+hash = "e8db1cf810d52ecabe42696a3e3791ffbbbf9d0f5371cba44bc29dc6ee6eb821"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/vermilion/vermilion_surge.json"
+hash = "34f7c110e4023eb87174102c46c3381543b96167691a226cafefa4b74920802b"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/viridian/viridian_1.json"
+hash = "50f57bc85eb7808676738ff38c66da239feab62acd4460efc6c5d3fd0f767546"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/viridian/viridian_2.json"
+hash = "24f9292331b529b4df1e7fd5cce68d0e86e18efbbe54769c98a22587b36d64bc"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/viridian/viridian_clair.json"
+hash = "a67b9de0d78d3913600fee3d1ba11ce22a32031cbea9e63b0fbcdd85e70b0429"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/viridian/viridian_farmer_1.json"
+hash = "f50c742b2820c8ffbcafe2ea7d55407cce48b94dce89f939d23d4700beb89827"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/viridian/viridian_farmer_2.json"
+hash = "18180d503d3980e524992b714223c527fc5ac7a808e7389ac5858a351886b218"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/generated/viridian/viridian_pokemart.json"
+hash = "263ce584c2f570bfcfa7f5fc7d29109449e6f6298463f74610d1e30a6b7dd4b1"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/guide/guide_celadon.json"
+hash = "0c8891c3928ae281e521bde9bcbea4206bc6c51f979c9f1e5c312a7220b359b2"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/guide/guide_cerulean.json"
+hash = "37086158920424e8d9e6038a5904a8c427bb0032c4fe2012fcf0347a16cfa3eb"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/guide/guide_cinnabar.json"
+hash = "ee77eac8f56e93ca42c00ce8c9297d4dd6dcab5d63ec9bf098ec56e63c8f3087"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/guide/guide_fuchsia.json"
+hash = "f0c12b6c2f67b19c946c1907eff29a224730c4919d3bf085125e5b6671e8b718"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/guide/guide_pewter.json"
+hash = "3fc4199459af565d4898e2e19c3a46db19bd11d5a4b29d2364cd7e3ff486a795"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/guide/guide_saffron.json"
+hash = "8722420744a6ab07c539ad52b6d96bcf6a7ad6103adc0526c3c0c6a4be5455b6"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/guide/guide_vermilion.json"
+hash = "c7681400cb2557476974ad0c1a8b01f4809da250c18c4113bed30c4e73b6ee0a"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/guide/guide_viridian.json"
+hash = "b2e9c591bca04df56961fb2fab5ed3f3f984355f71948e4e644cb9ea06b50959"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/item_loot.json"
+hash = "718319c39d70689f1dac907596c9054e6623da64fdb444abeec2d8bdd609835e"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/nurse_joy.json"
+hash = "bc49030be5b2c627520606cc9638ba4908cf74df3e6b65ad91587deada3dd11f"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/pallet/mom_food.json"
+hash = "0264ef28445838ff29f0b69b1ac4ac50aac17161de6cf00bbf053412a5f48d2d"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/pallet/mom_heal.json"
+hash = "27032ca94e5dd6c41674adcc691f6f5143402448c6fe9157916436f3576d97f1"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/pallet/oak_give_dex.json"
+hash = "ef4e12c1f22720464f542681bfa91c13c8d3b0d8242be1361aa7271590220d07"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/pallet/oak_rating.json"
+hash = "3501eb063e1b8ffedb22349de5df53432507fb2044961af52c1f6c8b24e5558b"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/saffron/saffron_ariana.json"
+hash = "9525e44b60f3bef7d9b63a40004a6dd39fc58b9831fcf71cd91aeb1d891472c2"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/saffron/saffron_president.json"
+hash = "390751c583a96338f4016eda228ae10107838c14d623c12df066223d6396c1ae"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/server_config.json"
+hash = "ce9d7b4f5608fd94dc0a20c8486df8e9b1ab27a1ffd603581e4b21d715cdcb22"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/teleport.json"
+hash = "1f327d9b84910762963a4389877ccf6826ecd7bb9f4f99dcac89c0bb8dbbea23"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/trainer.json"
+hash = "60443e02a43ac23bafb910b22c4b2181750b6dd70f9de17bac6d809b6a971269"
+
+[[files]]
+file = "kubejs/data/ccs/dialogues/welcome.json"
+hash = "550a237002195033de3ea4ce40f52d59d41c25c7b0ee617f8da295bdaf96e50c"
+
+[[files]]
 file = "kubejs/data/minecraft/tags/function/load.json"
 hash = "9a0f8517f3d7a19bad701615daf1deba9ff0ec1894e7f76a170ed82e83a9f11b"
 
 [[files]]
 file = "kubejs/data/minecraft/tags/function/tick.json"
 hash = "5812667265e19a4d9bc9d2fa368e8dd6184528f49478d1c0112e0659ed94bbaa"
+
+[[files]]
+file = "kubejs/data/neoforge/loot_modifiers/global_loot_modifiers.json"
+hash = "eeb4d89dc4fbeb67a48e4ec733629feb2920405e3ee2bafa8815c859ceea7808"
+
+[[files]]
+file = "kubejs/data/safari/advancement/badges/blaine.json"
+hash = "69a92acf42f911f9ef30f583acf2db608ea8434f1f3f81838331e35b9c67a698"
+
+[[files]]
+file = "kubejs/data/safari/advancement/badges/brock.json"
+hash = "b1652f949624e5c171f411b1d9eb7da0b7cb8b074e09d228f572c70ef9d5612a"
+
+[[files]]
+file = "kubejs/data/safari/advancement/badges/champion.json"
+hash = "63502152342848b50df074c860e717b7564317fd9afc73758920048c87f80ea5"
+
+[[files]]
+file = "kubejs/data/safari/advancement/badges/erika.json"
+hash = "c95908561edbe2547360ffbb1178bbe34e064943c097d211db8805fdf673e2d6"
+
+[[files]]
+file = "kubejs/data/safari/advancement/badges/koga.json"
+hash = "c1a1fc5427abc65278c0f59cd7e78edee867410df8a216c75815b8db66560201"
+
+[[files]]
+file = "kubejs/data/safari/advancement/badges/lt_surge.json"
+hash = "249b468a6292956d8476348c87d0adf253576af7843a7e9a16a863e8490dd09d"
+
+[[files]]
+file = "kubejs/data/safari/advancement/badges/misty.json"
+hash = "a1a79f6cb1a8f7c0152753ee929989e55a2148cdd9d5012ddd58f73ee1b4bf1a"
+
+[[files]]
+file = "kubejs/data/safari/advancement/badges/sabrina.json"
+hash = "6b003ce2eee2ba8edc801be6c3da1591de09c452af99031dda06e4349b99d37f"
+
+[[files]]
+file = "kubejs/data/safari/advancement/badges/vosmyi.json"
+hash = "1c93e6023e97f3cd7450fde9e720b34c4f8897e89e6d078e25e7f1ed55b6bb05"
 
 [[files]]
 file = "kubejs/data/safari/advancement/root.json"
@@ -193,8 +1161,132 @@ file = "kubejs/data/safari/lithostitched/worldgen_modifier/medpunkt_v_selakh.jso
 hash = "afb9c4347d1ba8eb683fe25006ebb120bfbab48d9ee56db07da6266f30013da8"
 
 [[files]]
+file = "kubejs/data/safari/loot_modifiers/dnk_mew.json"
+hash = "0dacc6082cbda621ad482dcf9abb6c4d869c1ab1b7e2610ac8c211a3fb36cf68"
+
+[[files]]
+file = "kubejs/data/safari/loot_table/archeologiia/dnk_mew.json"
+hash = "7f23d33b4b21abf7560d8daf0154515a582fde9b113b7f6906a7a2bfc8941ef2"
+
+[[files]]
 file = "kubejs/data/safari/predicate/chance_glitch.json"
 hash = "505150d8adbd5f7f71d4c6a2ac00e638e4656c8516f54d30d464fc557d5c2607"
+
+[[files]]
+file = "kubejs/data/safari/predicate/rytual/articuno.json"
+hash = "ed956ee360910f72354252156fc87f897cc4d4d49ca334615f2bed322d69ed15"
+
+[[files]]
+file = "kubejs/data/safari/predicate/rytual/calyrex.json"
+hash = "d677ab3bc1f45917bb5912a4e7036d80c23089d2738c7d894dae0ea6bfcbc5fd"
+
+[[files]]
+file = "kubejs/data/safari/predicate/rytual/enamorus.json"
+hash = "0dc9ac77401dc546e9813e242ffa9d24debc7298770248ed600f68e731727126"
+
+[[files]]
+file = "kubejs/data/safari/predicate/rytual/eternatus.json"
+hash = "6517554fa9a569ad72becc995da9551ecfd742880878925755d5a69aaa283942"
+
+[[files]]
+file = "kubejs/data/safari/predicate/rytual/hooh.json"
+hash = "253439c821d69f5aecc9f89ccbf024763082c97a57220dc2f5465f8bd01d8c91"
+
+[[files]]
+file = "kubejs/data/safari/predicate/rytual/kubfu.json"
+hash = "d4ef9ae3b2c18fc350b5f124d37587cc488ba8dbba0cf0bac1b31093d0e80f1d"
+
+[[files]]
+file = "kubejs/data/safari/predicate/rytual/kyogre.json"
+hash = "d804ce137bb50fdb827d8496bace588723682fe2d243db007b6b7628d537eff7"
+
+[[files]]
+file = "kubejs/data/safari/predicate/rytual/kyurem.json"
+hash = "9bb6b9365b94fadec2894892dd47f5a912e122180d5069f881b1247f0b97fc2d"
+
+[[files]]
+file = "kubejs/data/safari/predicate/rytual/landorus.json"
+hash = "5f545dfadfa33a36123f87b15885299cf2f214b8b914577c03b938d48e5d224c"
+
+[[files]]
+file = "kubejs/data/safari/predicate/rytual/latias.json"
+hash = "596c37e1846abda430931326235066fd185a2bf2bb88174a015eb4b63cce9a24"
+
+[[files]]
+file = "kubejs/data/safari/predicate/rytual/latios.json"
+hash = "eb0685dab295745f142bc813498b789e219f9b916b449bbf27117c44d5f0ff31"
+
+[[files]]
+file = "kubejs/data/safari/predicate/rytual/lugia.json"
+hash = "49abac20682e3c77165d30473a59a8431ad864cccfb7d956de53bfff30c9b70b"
+
+[[files]]
+file = "kubejs/data/safari/predicate/rytual/mew.json"
+hash = "39400ef2fa1589c2896a3c6fca3e6d655ea174e5cdb0f7b8a92209fd61ee3aed"
+
+[[files]]
+file = "kubejs/data/safari/predicate/rytual/necrozma.json"
+hash = "3ca2a93a9c9057d28da85471d441a724f748c5f761b118d7edd915971aa11e3d"
+
+[[files]]
+file = "kubejs/data/safari/predicate/rytual/rayquaza.json"
+hash = "bf05edf300e92bef92cdf3641123e5ec710eda959aedc0567c64a67af8a8e5b4"
+
+[[files]]
+file = "kubejs/data/safari/predicate/rytual/regice.json"
+hash = "f8a1fb6e9c809e29343b1423d3227bb36e708108a0b772b5ad0e71242e51ab70"
+
+[[files]]
+file = "kubejs/data/safari/predicate/rytual/regidrago.json"
+hash = "f6a45570b916f3dd37fb273df5a64f827241628d5df216af0a9081268a051721"
+
+[[files]]
+file = "kubejs/data/safari/predicate/rytual/regieleki.json"
+hash = "54cbd3098b6ac9f5d9f4672378df1ff3e9bccb5200b5cf9f9704af15668fde6e"
+
+[[files]]
+file = "kubejs/data/safari/predicate/rytual/regigigas.json"
+hash = "227a78f955d6ff062db02948c905f5844201f4894d8f9b2be654e976288dfb9f"
+
+[[files]]
+file = "kubejs/data/safari/predicate/rytual/regirock.json"
+hash = "e9d4ecfdc7a800ade2cc55d8294e4cdd6273b634991af20388a33694751904df"
+
+[[files]]
+file = "kubejs/data/safari/predicate/rytual/registeel.json"
+hash = "9c488cdcba6fccc50b55b108c0fca6bbee2e0765a99fb229abfed1f381635f23"
+
+[[files]]
+file = "kubejs/data/safari/predicate/rytual/terapagos.json"
+hash = "128626a8aa376b9935f5c23248547eb6b6fbff37a550fc67080d8f61f8d91604"
+
+[[files]]
+file = "kubejs/data/safari/predicate/rytual/thundurus.json"
+hash = "011fa486add17a9821826764d559069287f8af9430d6352b68e80f3decff038a"
+
+[[files]]
+file = "kubejs/data/safari/predicate/rytual/tornadus.json"
+hash = "0f62fd1a3ecd737d17594c312b5bef96386e7a43aa9195cf002c1c24381f9c73"
+
+[[files]]
+file = "kubejs/data/safari/predicate/rytual/xerneas.json"
+hash = "410a0d625e448869ebc618e46a632153597e7209e73a55bad62a6f26293bc9e7"
+
+[[files]]
+file = "kubejs/data/safari/predicate/rytual/zacian.json"
+hash = "2d52d015b295614131650b000c99d28dc926f3312654c707f33bc596f0c277f8"
+
+[[files]]
+file = "kubejs/data/safari/predicate/rytual/zamazenta.json"
+hash = "2d52d015b295614131650b000c99d28dc926f3312654c707f33bc596f0c277f8"
+
+[[files]]
+file = "kubejs/data/safari/predicate/rytual/zarude.json"
+hash = "b9c57a824bbbe93bafa82de694ebc4e4d7374085bf5ab535dbc26b7cb2e4d4bd"
+
+[[files]]
+file = "kubejs/data/safari/predicate/zakhyshcheno.json"
+hash = "f8236069f4b32a7bfa98ecced9423de628b777bfa54cbc540b926bc4e165f87b"
 
 [[files]]
 file = "kubejs/data/safari/species_additions/absol.json"
@@ -1741,6 +2833,46 @@ file = "kubejs/data/safari/tags/worldgen/biome/has_ruina_baby.json"
 hash = "9f8652fd76e936ab5344980b66b47b174b454414a13102cf979c59a3aab924dc"
 
 [[files]]
+file = "kubejs/data/safari/tags/worldgen/structure/kurin_celadon.json"
+hash = "e03ec5f91d0bd1cfc838ad7eec3ea3f60f421bf0febb10ac7f765e6254cf0372"
+
+[[files]]
+file = "kubejs/data/safari/tags/worldgen/structure/kurin_cerulean.json"
+hash = "3bc484ed6e7a17c133a367dd975611b6f0c3526f38f3417a8fb889146bae3caf"
+
+[[files]]
+file = "kubejs/data/safari/tags/worldgen/structure/kurin_cinnabar.json"
+hash = "3f7d8a74993130a0c1838235ea21a897cd038759dd60a5915d09a007a52d8db5"
+
+[[files]]
+file = "kubejs/data/safari/tags/worldgen/structure/kurin_fuchsia.json"
+hash = "2e15ae78b6d2fd1ec78bbccbb47246907b5dce6a74ff324eb01d8a71d6a1a3ea"
+
+[[files]]
+file = "kubejs/data/safari/tags/worldgen/structure/kurin_pewter.json"
+hash = "5e6f3a817bd447487232e7593d288a9f3841865f20d923bf7e6ed800003e7ad1"
+
+[[files]]
+file = "kubejs/data/safari/tags/worldgen/structure/kurin_saffron.json"
+hash = "f5b6b7d5a7a50273e5853f38e950c42e5b8f0b62c2b8c7f4dcb6fdd24cf450a4"
+
+[[files]]
+file = "kubejs/data/safari/tags/worldgen/structure/kurin_vermilion.json"
+hash = "86e3073a7261aab5f5eefd18e1d5a8c54cb5c890efa44c7a8db96417f9a1b898"
+
+[[files]]
+file = "kubejs/data/safari/tags/worldgen/structure/kurin_viridian.json"
+hash = "bb62a54cf1ec58b28422224f74da31bcf30696d39d36613a5405ef5a76d19908"
+
+[[files]]
+file = "kubejs/data/safari/tags/worldgen/structure/liga.json"
+hash = "e2a89e5a38f063547539751e050b3df083eea438fa91052c6ff63559bf5b1c6b"
+
+[[files]]
+file = "kubejs/data/safari/tags/worldgen/structure/zakhyshcheni.json"
+hash = "9f43a9a38bb08029069c778809a557dca6c8b7f801e05092c61b3f8f65030878"
+
+[[files]]
 file = "kubejs/data/safari/worldgen/structure/ruina_baby.json"
 hash = "2ede98ddb3afd7c5a57dbc69bdce92eb98e3f3aef973882554b8cf16411cb7ad"
 
@@ -1762,11 +2894,11 @@ hash = "db13696d7238033d5c3879a693cf3c5e238ba60f2b25478e2e080fe5ccf63600"
 
 [[files]]
 file = "kubejs/server_scripts/fabryka.js"
-hash = "7da53089ae5e9bfe972d40d7170ec8a685aa52e2f5c310b65846b60b28ca8c34"
+hash = "935f8c4742b8b45e6faa2084cd8880f123233434593e9aa708f70dc67c8493ec"
 
 [[files]]
 file = "kubejs/server_scripts/medpunkt.js"
-hash = "34c81c05c3695307fb88e2705852187bd549c308cdb6c758b9eb22ba96d4e13b"
+hash = "9f44bc18a4dad6690a499034430e5464bb2fca392a92a284da2f93fa72b91fca"
 
 [[files]]
 file = "kubejs/server_scripts/novachok.js"
@@ -1781,8 +2913,12 @@ file = "kubejs/server_scripts/recepty.js"
 hash = "8b8294a65db07d00f81a5ae57f2e05565fbe902a59dc56de71dce6559a8cfb00"
 
 [[files]]
+file = "kubejs/server_scripts/rytualy.js"
+hash = "5331c2ed6a52500592f12d77dfb052c7047e7aed24f47991809ec28f85471ede"
+
+[[files]]
 file = "kubejs/server_scripts/shaini.js"
-hash = "9cfab2a5333332f444cbe86c0ed464a063b470991b327f5f999667aed3fcaaea"
+hash = "8f6e9a2d0e8ce1d4f6a53860d6dc9d9ec99d38c15c01dfbfc7c15967b7f64849"
 
 [[files]]
 file = "kubejs/server_scripts/svyatylyshcha.js"
@@ -1794,11 +2930,11 @@ hash = "2da401bfb95dfec773774672a82760cd6456be6ca76f6c5732cb23b01daa42ac"
 
 [[files]]
 file = "kubejs/server_scripts/versiia.js"
-hash = "63d011b1a88c426e2db43e30b3083ca0391c317135b75db8c4316050e762ed8b"
+hash = "0aa3893e146759cb125da41bdfd119ebd80781d149594b57d472e315341c6e6f"
 
 [[files]]
 file = "kubejs/startup_scripts/safari_registry.js"
-hash = "5b95391c50a6126797f15d8dac3bb28a60d54e5a9fe69504a0644ced693fd02a"
+hash = "80aa00c1a0225509e633726bcee4995aa44c9981960d6f17faad63dc28fce571"
 
 [[files]]
 file = "mods/accessories.pw.toml"
@@ -2153,6 +3289,11 @@ metafile = true
 file = "mods/yungs-better-strongholds.pw.toml"
 hash = "18d6fa610f39f818c2c983d4c29e00b71136b3f8756bb018d9449b6394f2dfc5"
 metafile = true
+
+[[files]]
+file = "options.txt"
+hash = "afd13918a7cbe546ded8b752af6a9ed5b36129b2e923b54fc32a7718c4454fc2"
+preserve = true
 
 [[files]]
 file = "shaderpacks/complementary-reimagined.pw.toml"
