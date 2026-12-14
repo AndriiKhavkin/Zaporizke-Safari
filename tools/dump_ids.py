@@ -7,7 +7,7 @@ import io, json, os, re, sys, urllib.request, zipfile
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, 'dist', 'ids')
-RECIPE_NS = {'create', 'createcobblemonintegrations', 'cobblemon', 'create_cobblemon_integrations', 'cobblemon_create', 'createcobblemon', 'cobblebadges', 'rctmod'}
+RECIPE_NS = {'mega_showdown', 'mythsandlegends', 'create', 'createcobblemonintegrations', 'cobblemon', 'create_cobblemon_integrations', 'cobblemon_create', 'createcobblemon', 'cobblebadges', 'rctmod'}
 
 
 def toml_get(txt, key):
@@ -82,6 +82,15 @@ def main():
             if m and m.group(1) in RECIPE_NS:
                 try: recipes[f'{m.group(1)}:{m.group(2)}'] = json.loads(z.read(f))
                 except Exception: pass
+        if any(t in name for t in ('cities', 'cobbledollars', 'rctmod', 'pokenav', 'myths', 'mega-showdown')):
+            rawdir = os.path.join(OUT, 'raw', name)
+            for f in z.namelist():
+                keep = re.match(r'assets/[^/]+/lang/(en_us|uk_ua)\.json$', f) or (f.startswith('data/') and f.endswith('.json') and
+                       any(k in f for k in ('dialogue', 'npc', 'advancement', 'loot_table/chests', 'tags/worldgen/structure', 'worldgen/structure/')))
+                if keep and not f.endswith('/'):
+                    dst = os.path.join(rawdir, f)
+                    os.makedirs(os.path.dirname(dst), exist_ok=True)
+                    open(dst, 'wb').write(z.read(f))
         print('ok', name)
     for fn, rows in (('items.tsv', items), ('advancements.tsv', advs), ('structures.tsv', structs), ('species.tsv', species), ('questkeys.tsv', langkeys)):
         open(os.path.join(OUT, fn), 'w', encoding='utf-8').write('\n'.join(sorted(set(rows))) + '\n')
