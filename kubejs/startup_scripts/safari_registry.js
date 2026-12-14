@@ -33,5 +33,5 @@ StartupEvents.registry('block', event => {
     .soundType('stone')
     .hardness(4.0).resistance(12.0)
     .requiresTool(true).tagBlock('minecraft:mineable/pickaxe')
-    .textureAll('safari:block/kamiana_baba')
+    // текстура береться сама: kubejs/assets/safari/textures/block/kamiana_baba.png
 })
