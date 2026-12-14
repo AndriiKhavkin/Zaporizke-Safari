@@ -1841,8 +1841,18 @@ hash = "d2763e165640658b1da180782a5c31904a73f7dc1078fab6bb0fee9e3f45e56a"
 metafile = true
 
 [[files]]
+file = "mods/cobbledollars.pw.toml"
+hash = "711311ff799d0fb1d78426f06cb8175fbc41c5bb20d102f3a304484af1fb370c"
+metafile = true
+
+[[files]]
 file = "mods/cobblefurnies.pw.toml"
 hash = "bdbe107522fb0ffefa464e4940fb5bf47380dcfb2c58e57f95e0b68c5399102c"
+metafile = true
+
+[[files]]
+file = "mods/cobblemon-cities-structures.pw.toml"
+hash = "91698c20919eb4b8a04fb70852ad3db28a69267ab54daed20ec5f63be6b205be"
 metafile = true
 
 [[files]]

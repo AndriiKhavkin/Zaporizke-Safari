@@ -1,0 +1,14 @@
+name = "Cobblemon Cities & Structures"
+filename = "Cobblemon Cities & Structures-1.0.24.jar"
+side = "both"
+x-safari-auto = true
+x-safari-version-number = "1.0.24"
+
+[download]
+url = "https://cdn.modrinth.com/data/IqCPvv9e/versions/YKXpJYD1/Cobblemon%20Cities%20%26%20Structures-1.0.24.jar"
+hash-format = "sha512"
+hash = "bdbe90da06f5259503a8bd5c900c38b9d145f5d66d883f81e22c42193719d0a4e1c4c52589d7228e21fb51d0ff68f3127b71fbf6cadae2ef86e008a2770c4256"
+
+[update.modrinth]
+mod-id = "IqCPvv9e"
+version = "YKXpJYD1"
