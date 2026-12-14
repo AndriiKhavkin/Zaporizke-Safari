@@ -1,0 +1,24 @@
+{
+ "target": "cobblemon:bonsly",
+ "drops": {
+  "amount": 4,
+  "entries": [
+   {
+    "item": "cobblemon:hard_stone",
+    "percentage": 2.5
+   },
+   {
+    "item": "cobblemon:passho_berry",
+    "percentage": 2.5
+   },
+   {
+    "item": "minecraft:cobblestone",
+    "quantityRange": "1-2"
+   },
+   {
+    "item": "minecraft:flint",
+    "percentage": 30.0
+   }
+  ]
+ }
+}

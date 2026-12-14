@@ -1,0 +1,24 @@
+{
+ "target": "cobblemon:bounsweet",
+ "drops": {
+  "amount": 4,
+  "entries": [
+   {
+    "item": "cobblemon:grassy_seed",
+    "percentage": 2.5
+   },
+   {
+    "item": "cobblemon:persim_berry",
+    "percentage": 2.5
+   },
+   {
+    "item": "minecraft:wheat_seeds",
+    "quantityRange": "1-2"
+   },
+   {
+    "item": "minecraft:bone_meal",
+    "percentage": 25.0
+   }
+  ]
+ }
+}

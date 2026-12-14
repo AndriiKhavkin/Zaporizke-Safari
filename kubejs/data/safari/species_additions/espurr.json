@@ -1,0 +1,20 @@
+{
+ "target": "cobblemon:espurr",
+ "drops": {
+  "amount": 3,
+  "entries": [
+   {
+    "item": "cobblemon:colbur_berry",
+    "percentage": 2.5
+   },
+   {
+    "item": "minecraft:amethyst_shard",
+    "quantityRange": "0-1"
+   },
+   {
+    "item": "minecraft:lapis_lazuli",
+    "percentage": 10.0
+   }
+  ]
+ }
+}

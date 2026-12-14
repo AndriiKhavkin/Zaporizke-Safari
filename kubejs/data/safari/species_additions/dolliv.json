@@ -1,0 +1,24 @@
+{
+ "target": "cobblemon:dolliv",
+ "drops": {
+  "amount": 4,
+  "entries": [
+   {
+    "item": "cobblemon:big_root",
+    "percentage": 5.0
+   },
+   {
+    "item": "cobblemon:kebia_berry",
+    "percentage": 5.0
+   },
+   {
+    "item": "minecraft:wheat_seeds",
+    "quantityRange": "1-2"
+   },
+   {
+    "item": "minecraft:bone_meal",
+    "percentage": 25.0
+   }
+  ]
+ }
+}

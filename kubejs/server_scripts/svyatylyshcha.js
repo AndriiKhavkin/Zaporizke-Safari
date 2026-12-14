@@ -13,14 +13,18 @@ const SAFARI_SHRINE = {
 }
 // Пули легендарок. Обирається перший пул, умова якого виконується.
 const SAFARI_LEGENDS = [
-  { name: 'Незер', when: c => c.dim.indexOf('nether') >= 0, pool: ['moltres', 'hooh', 'hoopa', 'chiyu'] },
+  { name: 'Край', when: c => c.dim.indexOf('the_end') >= 0, pool: ['eternatus', 'necrozma'] },
+  { name: 'Небо', when: c => c.y >= 150, pool: ['rayquaza'] },
+  { name: 'Незер', when: c => c.dim.indexOf('nether') >= 0, pool: ['moltres', 'chiyu', 'hoopa'] },
   { name: 'Гроза', when: c => c.thunder, pool: ['zapdos', 'thundurus', 'tornadus', 'regieleki'] },
-  { name: 'Вода', when: c => /ocean|beach|river|swamp/.test(c.biome), pool: ['lugia', 'kyogre', 'latias'] },
+  { name: 'Злива', when: c => c.rain && /ocean|beach|river|swamp/.test(c.biome), pool: ['kyogre'] },
+  { name: 'Вода', when: c => /ocean|beach|river|swamp/.test(c.biome), pool: ['lugia', 'latias'] },
   { name: 'Сніги', when: c => /snow|frozen|ice|grove|jagged/.test(c.biome), pool: ['articuno', 'regice', 'kyurem', 'calyrex'] },
   { name: 'Гори', when: c => /peak|mountain|stony|hills|windswept|badlands/.test(c.biome), pool: ['regirock', 'registeel', 'landorus', 'regidrago', 'zamazenta'] },
-  { name: 'Ліс', when: c => /forest|jungle|taiga|cherry|grove/.test(c.biome), pool: ['xerneas', 'zarude', 'zacian'] },
-  { name: 'Ніч', when: c => c.night, pool: ['latios', 'necrozma', 'enamorus'] },
-  { name: 'Степ', when: c => true, pool: ['mew', 'mewtwo', 'kubfu', 'zygarde', 'regigigas', 'rayquaza'] }
+  { name: 'Ліс', when: c => /forest|jungle|taiga|cherry/.test(c.biome), pool: ['xerneas', 'zarude', 'zacian'] },
+  { name: 'Світанок', when: c => c.time >= 23000 || c.time < 1000, pool: ['hooh'] },
+  { name: 'Ніч', when: c => c.night, pool: ['latios', 'enamorus'] },
+  { name: 'Степ', when: c => true, pool: ['mew', 'mewtwo', 'kubfu', 'zygarde', 'regigigas'] }
 ]
 
 let safariAfk = {}
@@ -45,10 +49,14 @@ function safariFindShrine(level, p) {
   }
   return null
 }
+function safariShrineCtx(level, pos) {
+  let t = level.getDayTime() % 24000
+  return { dim: safariShrineDim(level), biome: safariBiome(level, pos[0], pos[1], pos[2]), y: pos[1], time: t,
+           thunder: level.isThundering(), rain: level.isRaining(), night: t > 13000 && t < 23000 }
+}
 function safariSpawnLegend(server, level, pos, players) {
   let dim = safariShrineDim(level)
-  let t = level.getDayTime() % 24000
-  let ctx = { dim: dim, biome: safariBiome(level, pos[0], pos[1], pos[2]), thunder: level.isThundering(), night: t > 13000 && t < 23000 }
+  let ctx = safariShrineCtx(level, pos)
   let group = SAFARI_LEGENDS.find(g => g.when(ctx))
   let species = group.pool[Math.floor(Math.random() * group.pool.length)]
   let sx = pos[0] + 0.5, sy = pos[1] + 1, sz = pos[2] + 2.5
@@ -69,7 +77,7 @@ ServerEvents.tick(event => {
   let server = event.server
   let shrines = {}
   server.getPlayerList().getPlayers().forEach(p => {
-    if (p.isSpectator() || p.isCreative()) return
+    if (p.isSpectator()) return
     let key = String(p.uuid), prev = safariAfk[key]
     let moved = !prev || Math.abs(prev.x - p.x) + Math.abs(prev.y - p.y) + Math.abs(prev.z - p.z) > 0.6
     let secs = moved ? 0 : prev.secs + SAFARI_SHRINE.rollEvery
@@ -104,4 +112,32 @@ ServerEvents.recipes(event => {
   event.shaped('safari:kamiana_baba', ['SGS', 'SMS', 'SPS'], {
     S: 'minecraft:chiseled_stone_bricks', G: 'minecraft:gold_block', M: 'cobblemon:moon_stone', P: 'create:precision_mechanism'
   })
+})
+
+// /baba — стан найближчого святилища; /baba test (оператор) — викликати легенду негайно
+ServerEvents.commandRegistry(event => {
+  const Commands = event.commands
+  const status = (ctx, force) => {
+    let p = ctx.source.getPlayer()
+    if (!p) return 0
+    let pos = safariFindShrine(p.level, p)
+    if (!pos) { p.tell(Text.of('§7Поруч (6 блоків) немає Кам\'яної баби.')); return 1 }
+    let c = safariShrineCtx(p.level, pos)
+    let group = SAFARI_LEGENDS.find(g => g.when(c))
+    let k = safariShrineDim(p.level) + '|' + pos.join(',')
+    let cdKey = 'safari_shrine_' + k.replace(/[^a-z0-9,_-]/gi, '_')
+    let left = SAFARI_SHRINE.cooldownMs - (Date.now() - p.server.persistentData.getLong(cdKey))
+    let afk = safariAfk[String(p.uuid)]
+    p.tell(Text.of('§6Кам\'яна баба §7[' + pos.join(', ') + ']'))
+    p.tell(Text.of('§7Біом: §f' + c.biome + ' §7· висота §f' + c.y + ' §7· погода: §f' + (c.thunder ? 'гроза' : c.rain ? 'дощ' : 'ясно')))
+    p.tell(Text.of('§7Пул зараз: §e' + group.name + ' §7(' + group.pool.join(', ') + ')'))
+    p.tell(Text.of('§7Відпочинок: §f' + (left > 0 ? Math.ceil(left / 60000) + ' хв' : 'готова') + ' §7· твій AFK: §f' + (afk ? afk.secs : 0) + ' с з потрібних ' + SAFARI_SHRINE.afkSeconds))
+    if (force) {
+      if (safariSpawnLegend(p.server, p.level, pos, [p])) p.server.persistentData.putLong(cdKey, Date.now())
+    }
+    return 1
+  }
+  event.register(Commands.literal('baba')
+    .executes(ctx => status(ctx, false))
+    .then(Commands.literal('test').requires(src => src.hasPermission(2)).executes(ctx => status(ctx, true))))
 })

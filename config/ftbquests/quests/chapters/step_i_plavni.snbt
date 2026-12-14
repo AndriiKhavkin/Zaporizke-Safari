@@ -8,18 +8,18 @@
 		count: 1
 		id: "naturescompass:naturescompass"
 	}
-	id: "39FD30875066C956"
+	id: "2F04BC6C42AC22C9"
 	order_index: 1
 	quest_links: [ ]
 	quests: [
 		{
 			dependencies: [
-				"270072B9178F3196"
+				"4DBA1A9FAA9AB33D"
 			]
-			id: "63A415292F29DC69"
+			id: "728C31650C58635D"
 			rewards: [
 				{
-					id: "5319AE36081E2D18"
+					id: "342E999A08C2BB87"
 					type: "xp"
 					xp: 30
 				}
@@ -28,7 +28,7 @@
 			size: 1.5d
 			tasks: [
 				{
-					id: "4488DE9475307AEA"
+					id: "617DAD8B216F46AE"
 					item: {
 						count: 1
 						id: "naturescompass:naturescompass"
@@ -41,17 +41,17 @@
 		}
 		{
 			dependencies: [
-				"63A415292F29DC69"
+				"728C31650C58635D"
 			]
-			id: "15CABB9C10E54E8F"
+			id: "0F5D3B8EDF10C548"
 			rewards: [
 				{
-					id: "49B686DDA9D3157F"
+					id: "5E90A838A88E842A"
 					type: "xp"
 					xp: 30
 				}
 				{
-					id: "02E0DA7BA5BB4AF6"
+					id: "35BFF0DE5655A5E4"
 					item: {
 						count: 1
 						id: "cobblemon:water_stone"
@@ -68,7 +68,7 @@
 					dimension: ""
 					form: ""
 					gender: ""
-					id: "3E3AF3139BC686F7"
+					id: "1A92F2F8C1142C53"
 					max_level: 0
 					min_level: 0
 					natures: ""
@@ -87,17 +87,17 @@
 		}
 		{
 			dependencies: [
-				"63A415292F29DC69"
+				"728C31650C58635D"
 			]
-			id: "17EEE4851B0F5D2D"
+			id: "619360C50151A2E9"
 			rewards: [
 				{
-					id: "4A8C14D3FC4C1C7D"
+					id: "055B24C969A890D1"
 					type: "xp"
 					xp: 30
 				}
 				{
-					id: "0EB70287C00A26BB"
+					id: "5AA023519197824C"
 					item: {
 						count: 1
 						id: "cobblemon:leaf_stone"
@@ -114,7 +114,7 @@
 					dimension: ""
 					form: ""
 					gender: ""
-					id: "0DFEA37B6B0A23B4"
+					id: "7AC1BFFFC1109D1B"
 					max_level: 0
 					min_level: 0
 					natures: ""
@@ -133,17 +133,17 @@
 		}
 		{
 			dependencies: [
-				"63A415292F29DC69"
+				"728C31650C58635D"
 			]
-			id: "561EBAB507D48781"
+			id: "1D7398AD1589599E"
 			rewards: [
 				{
-					id: "6918B8538E2C3B40"
+					id: "2DC970F2E28254E4"
 					type: "xp"
 					xp: 30
 				}
 				{
-					id: "641F53D4B2650A3B"
+					id: "0B4B81E15EFCEB34"
 					item: {
 						count: 1
 						id: "cobblemon:fire_stone"
@@ -160,7 +160,7 @@
 					dimension: ""
 					form: ""
 					gender: ""
-					id: "3EA0C32803990D87"
+					id: "0D3A74B6CAE310CC"
 					max_level: 0
 					min_level: 0
 					natures: ""
@@ -179,17 +179,17 @@
 		}
 		{
 			dependencies: [
-				"63A415292F29DC69"
+				"728C31650C58635D"
 			]
-			id: "706ABFE3C8E89BD9"
+			id: "2787B2D9AF7FA44F"
 			rewards: [
 				{
-					id: "11515C73D57556D7"
+					id: "65A85422DFE1F9A0"
 					type: "xp"
 					xp: 30
 				}
 				{
-					id: "508FFF14583BFF93"
+					id: "1083E9E1A1FACF1A"
 					item: {
 						count: 1
 						id: "cobblemon:thunder_stone"
@@ -206,7 +206,7 @@
 					dimension: ""
 					form: ""
 					gender: ""
-					id: "7A99AA5D1198221E"
+					id: "2B3F9C66E2D22EF1"
 					max_level: 0
 					min_level: 0
 					natures: ""
@@ -225,17 +225,17 @@
 		}
 		{
 			dependencies: [
-				"63A415292F29DC69"
+				"728C31650C58635D"
 			]
-			id: "42E0C046FC14D10B"
+			id: "27E03E7815212EB7"
 			rewards: [
 				{
-					id: "2D6A483DA5519378"
+					id: "4D65290C0A0E6B7F"
 					type: "xp"
 					xp: 30
 				}
 				{
-					id: "2D0EAB50877FF533"
+					id: "1B5F55565849D8C6"
 					item: {
 						count: 1
 						id: "cobblemon:moon_stone"
@@ -252,7 +252,7 @@
 					dimension: ""
 					form: ""
 					gender: ""
-					id: "5F562BBCF72B55D3"
+					id: "30C51CC57FD0FB05"
 					max_level: 0
 					min_level: 0
 					natures: ""
@@ -271,12 +271,12 @@
 		}
 		{
 			dependencies: [
-				"63A415292F29DC69"
+				"728C31650C58635D"
 			]
-			id: "50775819CD7428E8"
+			id: "7DF7680CC19A40AB"
 			rewards: [
 				{
-					id: "52B1CFABA4B147F8"
+					id: "4C9EF59A487F6FB8"
 					type: "xp"
 					xp: 25
 				}
@@ -284,7 +284,7 @@
 			tasks: [
 				{
 					biome: "minecraft:swamp"
-					id: "133813A0D6E569B2"
+					id: "649EEC387B429724"
 					type: "biome"
 				}
 				{
@@ -295,7 +295,7 @@
 					dimension: ""
 					form: ""
 					gender: ""
-					id: "4AC3E52910E6F106"
+					id: "7D38FA6B5721896C"
 					max_level: 0
 					min_level: 0
 					natures: ""
@@ -314,19 +314,19 @@
 		}
 		{
 			dependencies: [
-				"15CABB9C10E54E8F"
-				"17EEE4851B0F5D2D"
-				"561EBAB507D48781"
+				"0F5D3B8EDF10C548"
+				"619360C50151A2E9"
+				"1D7398AD1589599E"
 			]
-			id: "60F24F9A0FD09A3D"
+			id: "653B8AE49B8C8A28"
 			rewards: [
 				{
-					id: "39875D86F85CBFE9"
+					id: "794D3140FBB5A319"
 					type: "xp"
 					xp: 40
 				}
 				{
-					id: "2825DEC5501CA19C"
+					id: "43CAC2D9F4D63287"
 					item: {
 						count: 2
 						id: "cobblemon:exp_candy_s"
@@ -343,7 +343,7 @@
 					dimension: ""
 					form: ""
 					gender: ""
-					id: "6523C74085CB0DDF"
+					id: "509C5FD8F10CDD50"
 					max_level: 0
 					min_level: 0
 					natures: ""
@@ -362,17 +362,17 @@
 		}
 		{
 			dependencies: [
-				"60F24F9A0FD09A3D"
+				"653B8AE49B8C8A28"
 			]
-			id: "794A7488F989C1B1"
+			id: "6BFED08BF20DD122"
 			rewards: [
 				{
-					id: "30CBAFED7D8499AC"
+					id: "420D19B938DAE266"
 					type: "xp"
 					xp: 80
 				}
 				{
-					id: "7327B6AC0C515C27"
+					id: "35553BEA36046EFB"
 					item: {
 						count: 3
 						id: "cobblemon:exp_candy_m"
@@ -389,7 +389,7 @@
 					dimension: ""
 					form: ""
 					gender: ""
-					id: "5566BFAFFCC62BEE"
+					id: "641D0B944205A031"
 					max_level: 0
 					min_level: 0
 					natures: ""
@@ -408,19 +408,19 @@
 		}
 		{
 			dependencies: [
-				"706ABFE3C8E89BD9"
-				"42E0C046FC14D10B"
-				"50775819CD7428E8"
+				"2787B2D9AF7FA44F"
+				"27E03E7815212EB7"
+				"7DF7680CC19A40AB"
 			]
-			id: "54DE7C99374B28AC"
+			id: "0C38F5A3CF5412EB"
 			rewards: [
 				{
-					id: "5D0957616E349C90"
+					id: "4E159EDC8271B345"
 					type: "xp"
 					xp: 60
 				}
 				{
-					id: "32A7474695A15427"
+					id: "3A7C0466D03240A0"
 					item: {
 						count: 4
 						id: "cobblemon:great_ball"
@@ -437,7 +437,7 @@
 					dimension: ""
 					form: ""
 					gender: ""
-					id: "49C81FA62FC15B0E"
+					id: "7E957BAC83FB9A12"
 					max_level: 0
 					min_level: 0
 					natures: ""
@@ -456,17 +456,17 @@
 		}
 		{
 			dependencies: [
-				"54DE7C99374B28AC"
+				"0C38F5A3CF5412EB"
 			]
-			id: "48B6BC613301545B"
+			id: "4CC2166D2442CB0A"
 			rewards: [
 				{
-					id: "1C399D148B94811F"
+					id: "261B322BAD0EF60C"
 					type: "xp"
 					xp: 150
 				}
 				{
-					id: "0D3C97288CE6E799"
+					id: "493B47A62234E15D"
 					item: {
 						count: 4
 						id: "cobblemon:ultra_ball"
@@ -483,7 +483,7 @@
 					dimension: ""
 					form: ""
 					gender: ""
-					id: "639E50F62A01E075"
+					id: "160D8F2F199B3A91"
 					max_level: 0
 					min_level: 0
 					natures: ""
@@ -502,18 +502,18 @@
 		}
 		{
 			dependencies: [
-				"794A7488F989C1B1"
-				"48B6BC613301545B"
+				"6BFED08BF20DD122"
+				"4CC2166D2442CB0A"
 			]
-			id: "0E1FFE24A2C2C265"
+			id: "641F618D9445D6D0"
 			rewards: [
 				{
-					id: "604104C75E63D5CA"
+					id: "42ED4BA445D9470D"
 					type: "xp"
 					xp: 80
 				}
 				{
-					id: "3681D900D00E14CA"
+					id: "2664CA38A3DE2F87"
 					item: {
 						count: 1
 						id: "safari:kleinod_bunchuk"
@@ -525,11 +525,35 @@
 			size: 1.5d
 			tasks: [
 				{
-					id: "111BD4D23D3DEA79"
+					id: "6C3F5F8F1B7FE213"
 					type: "checkmark"
 				}
 			]
 			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"641F618D9445D6D0"
+			]
+			id: "38F4743482891ABC"
+			optional: true
+			rewards: [
+				{
+					id: "35F9158CB0CC1543"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					advancement: "mega_showdown:mega_showdown/mega/find_keystone"
+					criterion: ""
+					id: "19EEA872BF7E6ED4"
+					type: "advancement"
+				}
+			]
+			x: 10.0d
 			y: 0.0d
 		}
 	]

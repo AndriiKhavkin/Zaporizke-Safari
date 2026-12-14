@@ -1,0 +1,20 @@
+{
+ "target": "cobblemon:obstagoon",
+ "drops": {
+  "amount": 3,
+  "entries": [
+   {
+    "item": "cobblemon:chople_berry",
+    "percentage": 10.0
+   },
+   {
+    "item": "minecraft:ink_sac",
+    "quantityRange": "0-1"
+   },
+   {
+    "item": "minecraft:coal",
+    "percentage": 20.0
+   }
+  ]
+ }
+}

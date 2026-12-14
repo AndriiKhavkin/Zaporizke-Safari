@@ -1,0 +1,20 @@
+{
+ "target": "cobblemon:slaking",
+ "drops": {
+  "amount": 3,
+  "entries": [
+   {
+    "item": "cobblemon:chesto_berry",
+    "percentage": 10.0
+   },
+   {
+    "item": "minecraft:leather",
+    "quantityRange": "0-1"
+   },
+   {
+    "item": "minecraft:bone",
+    "percentage": 20.0
+   }
+  ]
+ }
+}

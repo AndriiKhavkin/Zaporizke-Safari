@@ -1,0 +1,16 @@
+{
+ "target": "cobblemon:calyrex",
+ "drops": {
+  "amount": 2,
+  "entries": [
+   {
+    "item": "minecraft:amethyst_shard",
+    "quantityRange": "0-1"
+   },
+   {
+    "item": "minecraft:lapis_lazuli",
+    "percentage": 10.0
+   }
+  ]
+ }
+}

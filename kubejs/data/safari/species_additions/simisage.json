@@ -1,0 +1,28 @@
+{
+ "target": "cobblemon:simisage",
+ "drops": {
+  "amount": 5,
+  "entries": [
+   {
+    "item": "cobblemon:leaf_stone",
+    "percentage": 5.0
+   },
+   {
+    "item": "cobblemon:miracle_seed",
+    "percentage": 5.0
+   },
+   {
+    "item": "cobblemon:occa_berry",
+    "percentage": 5.0
+   },
+   {
+    "item": "minecraft:wheat_seeds",
+    "quantityRange": "1-2"
+   },
+   {
+    "item": "minecraft:bone_meal",
+    "percentage": 25.0
+   }
+  ]
+ }
+}

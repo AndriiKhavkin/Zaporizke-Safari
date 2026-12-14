@@ -1,0 +1,24 @@
+{
+ "target": "cobblemon:jolteon",
+ "drops": {
+  "amount": 4,
+  "entries": [
+   {
+    "item": "cobblemon:thunder_stone",
+    "percentage": 25.0
+   },
+   {
+    "item": "cobblemon:magnet",
+    "percentage": 10.0
+   },
+   {
+    "item": "minecraft:redstone",
+    "quantityRange": "0-2"
+   },
+   {
+    "item": "minecraft:raw_copper",
+    "percentage": 15.0
+   }
+  ]
+ }
+}

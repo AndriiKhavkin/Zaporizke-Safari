@@ -1,0 +1,195 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "yaitsia_i_kistky"
+	group: ""
+	hide_quest_until_deps_complete: false
+	icon: {
+		count: 1
+		id: "cobblemon:fossil_analyzer"
+	}
+	id: "58A0ECB4D1915721"
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"4DBA1A9FAA9AB33D"
+			]
+			id: "271904AE4B933464"
+			rewards: [
+				{
+					id: "5C993F99B78FC1FA"
+					type: "xp"
+					xp: 40
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					advancement: "cobblemon:catching/use_pasture"
+					criterion: ""
+					id: "2A7DC4B984DA2041"
+					type: "advancement"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"271904AE4B933464"
+			]
+			id: "7F74562DC088BA19"
+			rewards: [
+				{
+					id: "1071A761FEC903AA"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "73AEC62CAE381851"
+					type: "checkmark"
+				}
+			]
+			x: 2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"7F74562DC088BA19"
+				"243C2A61CFF8FF4B"
+			]
+			id: "29ED5D0D92CC0E5B"
+			rewards: [
+				{
+					id: "527522B59B3C660C"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "5F95D6849E5F1FB5"
+					item: {
+						count: 1
+						id: "cobblemon_incubator:egg_incubator"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"29ED5D0D92CC0E5B"
+			]
+			id: "186DD96527E4DFA2"
+			optional: true
+			rewards: [
+				{
+					id: "2C9F39F940EF4024"
+					type: "xp"
+					xp: 60
+				}
+			]
+			tasks: [
+				{
+					id: "7208595E4D83F657"
+					item: {
+						count: 1
+						id: "cobblemon_incubator:breeding_scanner"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"271904AE4B933464"
+			]
+			id: "371293A4AD7830EE"
+			rewards: [
+				{
+					id: "74588A02D3B620C3"
+					type: "xp"
+					xp: 60
+				}
+			]
+			tasks: [
+				{
+					advancement: "cobblemon:geological/obtain_fossil"
+					criterion: ""
+					id: "76B08FB61F1AEA68"
+					type: "advancement"
+				}
+			]
+			x: 2.0d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"371293A4AD7830EE"
+			]
+			id: "0B3AA773C3E08788"
+			rewards: [
+				{
+					id: "2056B2BF9CCD45D7"
+					type: "xp"
+					xp: 80
+				}
+			]
+			tasks: [
+				{
+					id: "052D2AE7EC9DCE3B"
+					item: {
+						count: 1
+						id: "cobblemon:fossil_analyzer"
+					}
+					type: "item"
+				}
+				{
+					id: "4AAA84D043455CBD"
+					item: {
+						count: 1
+						id: "cobblemon:restoration_tank"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"0B3AA773C3E08788"
+			]
+			id: "4C92141CCC5D9419"
+			rewards: [
+				{
+					id: "7B9136E6E75B47CB"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					advancement: "cobblemon:geological/resurrect_pokemon"
+					criterion: ""
+					id: "63ABCD247842C5BB"
+					type: "advancement"
+				}
+			]
+			x: 6.0d
+			y: 1.0d
+		}
+	]
+}

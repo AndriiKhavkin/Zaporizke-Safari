@@ -1,0 +1,24 @@
+{
+ "target": "cobblemon:espeon",
+ "drops": {
+  "amount": 4,
+  "entries": [
+   {
+    "item": "cobblemon:sun_stone",
+    "percentage": 25.0
+   },
+   {
+    "item": "cobblemon:twisted_spoon",
+    "percentage": 10.0
+   },
+   {
+    "item": "minecraft:amethyst_shard",
+    "quantityRange": "0-1"
+   },
+   {
+    "item": "minecraft:lapis_lazuli",
+    "percentage": 10.0
+   }
+  ]
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "target": "cobblemon:regirock",
+ "drops": {
+  "amount": 3,
+  "entries": [
+   {
+    "item": "cobblemon:hard_stone"
+   },
+   {
+    "item": "minecraft:cobblestone",
+    "quantityRange": "1-2"
+   },
+   {
+    "item": "minecraft:flint",
+    "percentage": 30.0
+   }
+  ]
+ }
+}

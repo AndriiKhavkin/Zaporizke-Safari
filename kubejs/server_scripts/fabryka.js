@@ -20,6 +20,23 @@ ServerEvents.recipes(event => {
     ingredients: [{ item: 'cobblemon:exp_candy_l' }, { item: 'cobblemon:exp_candy_l' }, { item: 'minecraft:golden_apple' }],
     results: [{ id: 'cobblemon:rare_candy' }]
   })
+  // Скам'янілості: кістяний блок під дробильними колесами
+  event.custom({
+    type: 'create:crushing', processing_time: 300,
+    ingredients: [{ item: 'minecraft:bone_block' }],
+    results: [{ id: 'minecraft:bone_meal', count: 6 },
+      { id: 'cobblemon:helix_fossil', chance: 0.02 }, { id: 'cobblemon:dome_fossil', chance: 0.02 },
+      { id: 'cobblemon:old_amber_fossil', chance: 0.015 }, { id: 'cobblemon:root_fossil', chance: 0.02 },
+      { id: 'cobblemon:claw_fossil', chance: 0.02 }, { id: 'cobblemon:skull_fossil', chance: 0.02 },
+      { id: 'cobblemon:armor_fossil', chance: 0.02 }, { id: 'cobblemon:cover_fossil', chance: 0.02 },
+      { id: 'cobblemon:plume_fossil', chance: 0.02 }, { id: 'cobblemon:jaw_fossil', chance: 0.02 },
+      { id: 'cobblemon:sail_fossil', chance: 0.02 }]
+  })
+  // Інкубатор — з деталей Create (оригінальний рецепт прибрано)
+  event.remove({ output: 'cobblemon_incubator:egg_incubator' })
+  event.shaped('cobblemon_incubator:egg_incubator', ['GGG', 'BHB', 'CPC'], {
+    G: 'minecraft:glass', B: 'create:brass_sheet', H: 'minecraft:hay_block', C: 'create:brass_casing', P: 'create:precision_mechanism'
+  })
   // Наша кухня на Create: тараня в коптильному вентиляторі вже працює (вентилятор крізь вогонь = копчення)
   event.custom({
     type: 'create:mixing', heat_requirement: 'heated',
@@ -32,7 +49,9 @@ ServerEvents.recipes(event => {
 const SAFARI_POWERED = {
   'cobblemon:healing_machine': 'Лікувальна машина',
   'cobblemon:fossil_analyzer': 'Аналізатор скам\'янілостей',
-  'cobblemon:restoration_tank': 'Резервуар відновлення'
+  'cobblemon:restoration_tank': 'Резервуар відновлення',
+  'cobblemon_incubator:egg_incubator': 'Інкубатор',
+  'cobblemon_incubator:gene_fusion': 'Машина злиття генів'
 }
 function safariSpinning(block) {
   const dirs = [[1, 0, 0], [-1, 0, 0], [0, 1, 0], [0, -1, 0], [0, 0, 1], [0, 0, -1]]

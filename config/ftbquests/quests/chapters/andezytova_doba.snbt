@@ -9,12 +9,12 @@
 		id: "create:andesite_alloy"
 	}
 	id: "09197870389BB01C"
-	order_index: 3
+	order_index: 5
 	quest_links: [ ]
 	quests: [
 		{
 			dependencies: [
-				"270072B9178F3196"
+				"4DBA1A9FAA9AB33D"
 			]
 			id: "71A05B05CCB713BD"
 			rewards: [

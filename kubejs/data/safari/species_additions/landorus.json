@@ -1,0 +1,16 @@
+{
+ "target": "cobblemon:landorus",
+ "drops": {
+  "amount": 2,
+  "entries": [
+   {
+    "item": "minecraft:clay_ball",
+    "quantityRange": "0-2"
+   },
+   {
+    "item": "minecraft:sand",
+    "percentage": 25.0
+   }
+  ]
+ }
+}

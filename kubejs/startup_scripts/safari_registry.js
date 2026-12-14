@@ -35,3 +35,11 @@ StartupEvents.registry('block', event => {
     .requiresTool(true).tagBlock('minecraft:mineable/pickaxe')
     // текстура береться сама: kubejs/assets/safari/textures/block/kamiana_baba.png
 })
+
+// Плитка медпункту: підлога сільських медпунктів. Незламна — по ній скрипт впізнає захищену хату.
+StartupEvents.registry('block', event => {
+  event.create('safari:plytka_medpunktu')
+    .displayName('Плитка медпункту')
+    .soundType('stone')
+    .hardness(-1.0).resistance(3600000.0)
+})

@@ -1,0 +1,28 @@
+{
+ "target": "cobblemon:minun",
+ "drops": {
+  "amount": 5,
+  "entries": [
+   {
+    "item": "cobblemon:magnet",
+    "percentage": 5.0
+   },
+   {
+    "item": "cobblemon:cell_battery",
+    "percentage": 5.0
+   },
+   {
+    "item": "cobblemon:cheri_berry",
+    "percentage": 5.0
+   },
+   {
+    "item": "minecraft:redstone",
+    "quantityRange": "0-2"
+   },
+   {
+    "item": "minecraft:raw_copper",
+    "percentage": 15.0
+   }
+  ]
+ }
+}

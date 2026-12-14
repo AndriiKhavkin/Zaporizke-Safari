@@ -1,0 +1,20 @@
+{
+ "target": "cobblemon:hatterene",
+ "drops": {
+  "amount": 3,
+  "entries": [
+   {
+    "item": "cobblemon:babiri_berry",
+    "percentage": 10.0
+   },
+   {
+    "item": "minecraft:amethyst_shard",
+    "quantityRange": "0-1"
+   },
+   {
+    "item": "minecraft:lapis_lazuli",
+    "percentage": 10.0
+   }
+  ]
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "target": "cobblemon:regice",
+ "drops": {
+  "amount": 3,
+  "entries": [
+   {
+    "item": "cobblemon:never_melt_ice"
+   },
+   {
+    "item": "minecraft:snowball",
+    "quantityRange": "1-2"
+   },
+   {
+    "item": "minecraft:ice",
+    "percentage": 20.0
+   }
+  ]
+ }
+}

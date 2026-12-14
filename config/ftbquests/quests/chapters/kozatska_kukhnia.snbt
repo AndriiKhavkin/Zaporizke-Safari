@@ -8,18 +8,18 @@
 		count: 1
 		id: "safari:kulish"
 	}
-	id: "34D61E21CA3B5DE4"
-	order_index: 9
+	id: "4B0151642D2B7BF8"
+	order_index: 11
 	quest_links: [ ]
 	quests: [
 		{
 			dependencies: [
-				"270072B9178F3196"
+				"4DBA1A9FAA9AB33D"
 			]
-			id: "772793DDEE60B0DC"
+			id: "6C8A5A1FE4CD929B"
 			rewards: [
 				{
-					id: "7AEF5AD362396243"
+					id: "318113364DE02861"
 					type: "xp"
 					xp: 25
 				}
@@ -28,7 +28,7 @@
 			size: 1.5d
 			tasks: [
 				{
-					id: "63B02DE3CD22D9C5"
+					id: "58E2DDA168ABAEC5"
 					item: {
 						count: 1
 						id: "farmersdelight:cooking_pot"
@@ -41,12 +41,12 @@
 		}
 		{
 			dependencies: [
-				"772793DDEE60B0DC"
+				"6C8A5A1FE4CD929B"
 			]
-			id: "4DA88D05A429EBF8"
+			id: "20A8F6C1035ED334"
 			rewards: [
 				{
-					id: "327A68808885F3CD"
+					id: "415A3520C1A3DA09"
 					type: "xp"
 					xp: 20
 				}
@@ -54,7 +54,7 @@
 			tasks: [
 				{
 					count: 4L
-					id: "38CFCD5A29E2A1DB"
+					id: "578374835C80500E"
 					item: {
 						count: 1
 						id: "safari:taranka"
@@ -67,19 +67,19 @@
 		}
 		{
 			dependencies: [
-				"772793DDEE60B0DC"
+				"6C8A5A1FE4CD929B"
 			]
-			id: "208A5771429FA86E"
+			id: "667CF853929DAB7D"
 			rewards: [
 				{
-					id: "21B5393C733E0909"
+					id: "147675A19E67789F"
 					type: "xp"
 					xp: 30
 				}
 			]
 			tasks: [
 				{
-					id: "2F1F4BB8064F2916"
+					id: "48A4C16CE0AFA822"
 					item: {
 						count: 1
 						id: "safari:kulish"
@@ -92,19 +92,19 @@
 		}
 		{
 			dependencies: [
-				"772793DDEE60B0DC"
+				"6C8A5A1FE4CD929B"
 			]
-			id: "6B30CAF69BEE7F79"
+			id: "34BCA0237EB19A6E"
 			rewards: [
 				{
-					id: "3D9E6074A1289176"
+					id: "5CF6E9817711B293"
 					type: "xp"
 					xp: 25
 				}
 			]
 			tasks: [
 				{
-					id: "79306314CFD5369F"
+					id: "6BFABDEEE8F8A023"
 					item: {
 						count: 1
 						id: "safari:salamakha"
@@ -117,14 +117,14 @@
 		}
 		{
 			dependencies: [
-				"4DA88D05A429EBF8"
-				"208A5771429FA86E"
-				"6B30CAF69BEE7F79"
+				"20A8F6C1035ED334"
+				"667CF853929DAB7D"
+				"34BCA0237EB19A6E"
 			]
-			id: "3324BB3041386981"
+			id: "3D1D6B8522199FD2"
 			rewards: [
 				{
-					id: "7195DA29E43DB3CF"
+					id: "6E052D1BF1654205"
 					type: "xp"
 					xp: 20
 				}
@@ -132,7 +132,7 @@
 			tasks: [
 				{
 					count: 8L
-					id: "7145CF4812EA7CF0"
+					id: "3DF8052E01EDBFCD"
 					item: {
 						count: 1
 						id: "safari:chereshnia"
@@ -145,12 +145,12 @@
 		}
 		{
 			dependencies: [
-				"3324BB3041386981"
+				"3D1D6B8522199FD2"
 			]
-			id: "5C134E51D7D57106"
+			id: "1296AF307051F556"
 			rewards: [
 				{
-					id: "06F5F5911BEE8CF7"
+					id: "34300B3152A6373B"
 					type: "xp"
 					xp: 40
 				}
@@ -158,7 +158,7 @@
 			tasks: [
 				{
 					count: 2L
-					id: "06E1BEB797527063"
+					id: "2C81E4502F0A62BE"
 					item: {
 						count: 1
 						id: "safari:kozatskyi_pyrih"
@@ -171,17 +171,17 @@
 		}
 		{
 			dependencies: [
-				"5C134E51D7D57106"
+				"1296AF307051F556"
 			]
-			id: "4F65784EED219486"
+			id: "0E12D5859B6434C6"
 			rewards: [
 				{
-					id: "7B1787F92A245255"
+					id: "3FC4DF8CCAEC9E69"
 					type: "xp"
 					xp: 60
 				}
 				{
-					id: "6B059D253D1C520C"
+					id: "03730E74BEDF3C90"
 					item: {
 						count: 4
 						id: "safari:kozatskyi_pyrih"
@@ -191,7 +191,7 @@
 			]
 			tasks: [
 				{
-					id: "7F9D76A4DB9122A1"
+					id: "313C51CDD81DB543"
 					type: "checkmark"
 				}
 			]

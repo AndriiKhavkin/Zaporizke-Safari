@@ -1,0 +1,28 @@
+{
+ "target": "cobblemon:zangoose",
+ "drops": {
+  "amount": 5,
+  "entries": [
+   {
+    "item": "cobblemon:razor_claw",
+    "percentage": 5.0
+   },
+   {
+    "item": "cobblemon:quick_claw",
+    "percentage": 5.0
+   },
+   {
+    "item": "cobblemon:pecha_berry",
+    "percentage": 5.0
+   },
+   {
+    "item": "minecraft:leather",
+    "quantityRange": "0-1"
+   },
+   {
+    "item": "minecraft:bone",
+    "percentage": 20.0
+   }
+  ]
+ }
+}

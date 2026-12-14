@@ -1,0 +1,19 @@
+{
+ "target": "cobblemon:zamazenta",
+ "drops": {
+  "amount": 3,
+  "entries": [
+   {
+    "item": "cobblemon:ability_shield"
+   },
+   {
+    "item": "minecraft:leather",
+    "quantityRange": "0-1"
+   },
+   {
+    "item": "minecraft:iron_nugget",
+    "percentage": 20.0
+   }
+  ]
+ }
+}

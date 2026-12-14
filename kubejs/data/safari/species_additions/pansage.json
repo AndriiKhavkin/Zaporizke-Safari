@@ -1,0 +1,28 @@
+{
+ "target": "cobblemon:pansage",
+ "drops": {
+  "amount": 5,
+  "entries": [
+   {
+    "item": "cobblemon:leaf_stone",
+    "percentage": 2.5
+   },
+   {
+    "item": "cobblemon:miracle_seed",
+    "percentage": 2.5
+   },
+   {
+    "item": "cobblemon:occa_berry",
+    "percentage": 2.5
+   },
+   {
+    "item": "minecraft:wheat_seeds",
+    "quantityRange": "1-2"
+   },
+   {
+    "item": "minecraft:bone_meal",
+    "percentage": 25.0
+   }
+  ]
+ }
+}

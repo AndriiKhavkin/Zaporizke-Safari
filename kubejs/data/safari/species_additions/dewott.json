@@ -1,0 +1,24 @@
+{
+ "target": "cobblemon:dewott",
+ "drops": {
+  "amount": 4,
+  "entries": [
+   {
+    "item": "cobblemon:mystic_water",
+    "percentage": 10.0
+   },
+   {
+    "item": "cobblemon:shell_bell",
+    "percentage": 10.0
+   },
+   {
+    "item": "minecraft:cod",
+    "quantityRange": "0-1"
+   },
+   {
+    "item": "minecraft:ink_sac",
+    "percentage": 15.0
+   }
+  ]
+ }
+}

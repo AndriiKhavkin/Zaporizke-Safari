@@ -1,0 +1,20 @@
+{
+ "target": "cobblemon:clamperl",
+ "drops": {
+  "amount": 3,
+  "entries": [
+   {
+    "item": "cobblemon:shell_bell",
+    "percentage": 2.5
+   },
+   {
+    "item": "minecraft:cod",
+    "quantityRange": "0-1"
+   },
+   {
+    "item": "minecraft:ink_sac",
+    "percentage": 15.0
+   }
+  ]
+ }
+}

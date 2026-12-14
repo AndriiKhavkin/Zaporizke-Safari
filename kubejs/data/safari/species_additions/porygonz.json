@@ -1,0 +1,20 @@
+{
+ "target": "cobblemon:porygonz",
+ "drops": {
+  "amount": 3,
+  "entries": [
+   {
+    "item": "cobblemon:dubious_disc",
+    "percentage": 25.0
+   },
+   {
+    "item": "minecraft:leather",
+    "quantityRange": "0-1"
+   },
+   {
+    "item": "minecraft:bone",
+    "percentage": 20.0
+   }
+  ]
+ }
+}

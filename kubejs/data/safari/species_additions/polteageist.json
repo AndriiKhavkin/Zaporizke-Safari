@@ -1,0 +1,20 @@
+{
+ "target": "cobblemon:polteageist",
+ "drops": {
+  "amount": 3,
+  "entries": [
+   {
+    "item": "cobblemon:spell_tag",
+    "percentage": 5.0
+   },
+   {
+    "item": "minecraft:soul_sand",
+    "percentage": 20.0
+   },
+   {
+    "item": "minecraft:phantom_membrane",
+    "percentage": 8.0
+   }
+  ]
+ }
+}

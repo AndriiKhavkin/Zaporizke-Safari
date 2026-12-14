@@ -1,0 +1,16 @@
+{
+ "target": "cobblemon:regidrago",
+ "drops": {
+  "amount": 2,
+  "entries": [
+   {
+    "item": "minecraft:bone",
+    "quantityRange": "0-1"
+   },
+   {
+    "item": "minecraft:gold_nugget",
+    "percentage": 20.0
+   }
+  ]
+ }
+}

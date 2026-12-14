@@ -1,0 +1,28 @@
+{
+ "target": "cobblemon:machop",
+ "drops": {
+  "amount": 5,
+  "entries": [
+   {
+    "item": "cobblemon:focus_band",
+    "percentage": 2.5
+   },
+   {
+    "item": "cobblemon:muscle_band",
+    "percentage": 2.5
+   },
+   {
+    "item": "cobblemon:wepear_berry",
+    "percentage": 2.5
+   },
+   {
+    "item": "minecraft:leather",
+    "quantityRange": "0-1"
+   },
+   {
+    "item": "minecraft:iron_nugget",
+    "percentage": 20.0
+   }
+  ]
+ }
+}

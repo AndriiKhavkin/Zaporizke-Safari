@@ -1,0 +1,16 @@
+{
+ "target": "cobblemon:ironleaves",
+ "drops": {
+  "amount": 2,
+  "entries": [
+   {
+    "item": "minecraft:wheat_seeds",
+    "quantityRange": "1-2"
+   },
+   {
+    "item": "minecraft:bone_meal",
+    "percentage": 25.0
+   }
+  ]
+ }
+}

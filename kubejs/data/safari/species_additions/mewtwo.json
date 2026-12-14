@@ -1,0 +1,19 @@
+{
+ "target": "cobblemon:mewtwo",
+ "drops": {
+  "amount": 3,
+  "entries": [
+   {
+    "item": "cobblemon:twisted_spoon"
+   },
+   {
+    "item": "minecraft:amethyst_shard",
+    "quantityRange": "0-1"
+   },
+   {
+    "item": "minecraft:lapis_lazuli",
+    "percentage": 10.0
+   }
+  ]
+ }
+}

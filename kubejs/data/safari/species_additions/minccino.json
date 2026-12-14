@@ -1,0 +1,24 @@
+{
+ "target": "cobblemon:minccino",
+ "drops": {
+  "amount": 4,
+  "entries": [
+   {
+    "item": "cobblemon:silk_scarf",
+    "percentage": 2.5
+   },
+   {
+    "item": "cobblemon:chesto_berry",
+    "percentage": 2.5
+   },
+   {
+    "item": "minecraft:leather",
+    "quantityRange": "0-1"
+   },
+   {
+    "item": "minecraft:bone",
+    "percentage": 20.0
+   }
+  ]
+ }
+}

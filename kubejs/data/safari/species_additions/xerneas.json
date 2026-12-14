@@ -1,0 +1,16 @@
+{
+ "target": "cobblemon:xerneas",
+ "drops": {
+  "amount": 2,
+  "entries": [
+   {
+    "item": "minecraft:glowstone_dust",
+    "quantityRange": "0-1"
+   },
+   {
+    "item": "minecraft:pink_petals",
+    "percentage": 20.0
+   }
+  ]
+ }
+}

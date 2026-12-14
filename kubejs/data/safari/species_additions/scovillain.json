@@ -1,0 +1,24 @@
+{
+ "target": "cobblemon:scovillain",
+ "drops": {
+  "amount": 5,
+  "entries": [
+   {
+    "item": "cobblemon:roasted_leek",
+    "quantityRange": "0-2"
+   },
+   {
+    "item": "cobblemon:rawst_berry",
+    "percentage": 5.0
+   },
+   {
+    "item": "minecraft:wheat_seeds",
+    "quantityRange": "1-2"
+   },
+   {
+    "item": "minecraft:bone_meal",
+    "percentage": 25.0
+   }
+  ]
+ }
+}

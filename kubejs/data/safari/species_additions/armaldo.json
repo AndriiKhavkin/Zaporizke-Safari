@@ -1,0 +1,20 @@
+{
+ "target": "cobblemon:armaldo",
+ "drops": {
+  "amount": 3,
+  "entries": [
+   {
+    "item": "cobblemon:quick_claw",
+    "percentage": 10.0
+   },
+   {
+    "item": "minecraft:cobblestone",
+    "quantityRange": "1-2"
+   },
+   {
+    "item": "minecraft:flint",
+    "percentage": 30.0
+   }
+  ]
+ }
+}

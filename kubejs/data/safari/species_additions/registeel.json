@@ -1,0 +1,15 @@
+{
+ "target": "cobblemon:registeel",
+ "drops": {
+  "amount": 2,
+  "entries": [
+   {
+    "item": "cobblemon:metal_coat"
+   },
+   {
+    "item": "minecraft:iron_nugget",
+    "quantityRange": "1-3"
+   }
+  ]
+ }
+}

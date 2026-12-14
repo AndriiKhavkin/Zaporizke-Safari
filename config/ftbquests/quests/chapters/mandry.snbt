@@ -9,12 +9,12 @@
 		id: "minecraft:compass"
 	}
 	id: "0CC94473CE0FCADD"
-	order_index: 8
+	order_index: 10
 	quest_links: [ ]
 	quests: [
 		{
 			dependencies: [
-				"270072B9178F3196"
+				"4DBA1A9FAA9AB33D"
 			]
 			id: "67750AAE478F3036"
 			rewards: [

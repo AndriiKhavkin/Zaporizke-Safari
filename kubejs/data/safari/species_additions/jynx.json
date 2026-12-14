@@ -1,0 +1,20 @@
+{
+ "target": "cobblemon:jynx",
+ "drops": {
+  "amount": 3,
+  "entries": [
+   {
+    "item": "cobblemon:aspear_berry",
+    "percentage": 5.0
+   },
+   {
+    "item": "minecraft:snowball",
+    "quantityRange": "1-2"
+   },
+   {
+    "item": "minecraft:ice",
+    "percentage": 20.0
+   }
+  ]
+ }
+}

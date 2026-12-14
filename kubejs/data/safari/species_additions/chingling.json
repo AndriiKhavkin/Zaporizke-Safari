@@ -1,0 +1,28 @@
+{
+ "target": "cobblemon:chingling",
+ "drops": {
+  "amount": 5,
+  "entries": [
+   {
+    "item": "cobblemon:colbur_berry",
+    "percentage": 2.5
+   },
+   {
+    "item": "cobblemon:soothe_bell",
+    "percentage": 2.5
+   },
+   {
+    "item": "cobblemon:cleanse_tag",
+    "percentage": 2.5
+   },
+   {
+    "item": "minecraft:amethyst_shard",
+    "quantityRange": "0-1"
+   },
+   {
+    "item": "minecraft:lapis_lazuli",
+    "percentage": 10.0
+   }
+  ]
+ }
+}

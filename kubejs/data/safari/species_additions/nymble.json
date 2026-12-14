@@ -1,0 +1,20 @@
+{
+ "target": "cobblemon:nymble",
+ "drops": {
+  "amount": 3,
+  "entries": [
+   {
+    "item": "cobblemon:coba_berry",
+    "percentage": 2.5
+   },
+   {
+    "item": "minecraft:string",
+    "quantityRange": "0-2"
+   },
+   {
+    "item": "minecraft:spider_eye",
+    "percentage": 15.0
+   }
+  ]
+ }
+}

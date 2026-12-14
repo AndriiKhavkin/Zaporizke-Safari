@@ -1,0 +1,24 @@
+{
+ "target": "cobblemon:gengar",
+ "drops": {
+  "amount": 4,
+  "entries": [
+   {
+    "item": "cobblemon:spell_tag",
+    "percentage": 10.0
+   },
+   {
+    "item": "cobblemon:payapa_berry",
+    "percentage": 10.0
+   },
+   {
+    "item": "minecraft:soul_sand",
+    "percentage": 20.0
+   },
+   {
+    "item": "minecraft:phantom_membrane",
+    "percentage": 8.0
+   }
+  ]
+ }
+}

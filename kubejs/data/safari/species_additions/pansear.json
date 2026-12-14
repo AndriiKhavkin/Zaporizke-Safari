@@ -1,0 +1,28 @@
+{
+ "target": "cobblemon:pansear",
+ "drops": {
+  "amount": 5,
+  "entries": [
+   {
+    "item": "cobblemon:fire_stone",
+    "percentage": 2.5
+   },
+   {
+    "item": "cobblemon:charcoal_stick",
+    "percentage": 2.5
+   },
+   {
+    "item": "cobblemon:passho_berry",
+    "percentage": 2.5
+   },
+   {
+    "item": "minecraft:charcoal",
+    "quantityRange": "0-1"
+   },
+   {
+    "item": "minecraft:blaze_powder",
+    "percentage": 8.0
+   }
+  ]
+ }
+}

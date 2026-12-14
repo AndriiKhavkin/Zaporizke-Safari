@@ -1,0 +1,16 @@
+{
+ "target": "cobblemon:tornadus",
+ "drops": {
+  "amount": 2,
+  "entries": [
+   {
+    "item": "minecraft:feather",
+    "quantityRange": "1-2"
+   },
+   {
+    "item": "minecraft:chicken",
+    "percentage": 30.0
+   }
+  ]
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "target": "cobblemon:gholdengo",
+ "drops": {
+  "amount": 49,
+  "entries": [
+   {
+    "item": "cobblemon:relic_coin",
+    "quantityRange": "24-48"
+   },
+   {
+    "item": "minecraft:iron_nugget",
+    "quantityRange": "1-3"
+   }
+  ]
+ }
+}

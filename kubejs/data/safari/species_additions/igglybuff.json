@@ -1,0 +1,28 @@
+{
+ "target": "cobblemon:igglybuff",
+ "drops": {
+  "amount": 5,
+  "entries": [
+   {
+    "item": "cobblemon:moon_stone",
+    "percentage": 2.5
+   },
+   {
+    "item": "cobblemon:air_balloon",
+    "percentage": 2.5
+   },
+   {
+    "item": "cobblemon:oran_berry",
+    "percentage": 2.5
+   },
+   {
+    "item": "minecraft:leather",
+    "quantityRange": "0-1"
+   },
+   {
+    "item": "minecraft:bone",
+    "percentage": 20.0
+   }
+  ]
+ }
+}

@@ -1,0 +1,414 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "ivi"
+	group: ""
+	hide_quest_until_deps_complete: false
+	icon: {
+		count: 1
+		id: "cobblemon:shiny_stone"
+	}
+	id: "2B59BC65253246E8"
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"4DBA1A9FAA9AB33D"
+			]
+			id: "11CB8774DF08E4D1"
+			rewards: [
+				{
+					id: "700320FF278B15C6"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "0CBCEC0CB8D8A7C8"
+					item: {
+						count: 8
+						id: "cobblemon:poke_ball"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					action: "catch"
+					amount: 1L
+					biome: ""
+					dex_progress: ""
+					dimension: ""
+					form: ""
+					gender: ""
+					id: "3880C267D2EEF5CB"
+					max_level: 0
+					min_level: 0
+					natures: ""
+					poke_ball_used: ""
+					pokemon: "cobblemon:eevee"
+					pokemon_type: ""
+					region: ""
+					shiny: false
+					time_max: 24000L
+					time_min: 0L
+					type: "cobblemon_tasks:cobblemon_task"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"11CB8774DF08E4D1"
+			]
+			id: "6369CB3488D2A3AC"
+			rewards: [
+				{
+					id: "152E092E6B15CBC2"
+					type: "xp"
+					xp: 80
+				}
+			]
+			tasks: [
+				{
+					action: "evolve_into"
+					amount: 1L
+					biome: ""
+					dex_progress: ""
+					dimension: ""
+					form: ""
+					gender: ""
+					id: "74ABB2578789B996"
+					max_level: 0
+					min_level: 0
+					natures: ""
+					poke_ball_used: ""
+					pokemon: "cobblemon:vaporeon"
+					pokemon_type: ""
+					region: ""
+					shiny: false
+					time_max: 24000L
+					time_min: 0L
+					type: "cobblemon_tasks:cobblemon_task"
+				}
+			]
+			x: 2.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"11CB8774DF08E4D1"
+			]
+			id: "28387933C044F41B"
+			rewards: [
+				{
+					id: "52479F073954CEE5"
+					type: "xp"
+					xp: 80
+				}
+			]
+			tasks: [
+				{
+					action: "evolve_into"
+					amount: 1L
+					biome: ""
+					dex_progress: ""
+					dimension: ""
+					form: ""
+					gender: ""
+					id: "3B3BA98ACB4460DE"
+					max_level: 0
+					min_level: 0
+					natures: ""
+					poke_ball_used: ""
+					pokemon: "cobblemon:jolteon"
+					pokemon_type: ""
+					region: ""
+					shiny: false
+					time_max: 24000L
+					time_min: 0L
+					type: "cobblemon_tasks:cobblemon_task"
+				}
+			]
+			x: 4.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"11CB8774DF08E4D1"
+			]
+			id: "1743B59BA0FDE964"
+			rewards: [
+				{
+					id: "7B083EF0BA608D2E"
+					type: "xp"
+					xp: 80
+				}
+			]
+			tasks: [
+				{
+					action: "evolve_into"
+					amount: 1L
+					biome: ""
+					dex_progress: ""
+					dimension: ""
+					form: ""
+					gender: ""
+					id: "6FE8B51C3B375852"
+					max_level: 0
+					min_level: 0
+					natures: ""
+					poke_ball_used: ""
+					pokemon: "cobblemon:flareon"
+					pokemon_type: ""
+					region: ""
+					shiny: false
+					time_max: 24000L
+					time_min: 0L
+					type: "cobblemon_tasks:cobblemon_task"
+				}
+			]
+			x: 6.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"11CB8774DF08E4D1"
+			]
+			id: "568682C76715FA44"
+			rewards: [
+				{
+					id: "474F02751613B0F3"
+					type: "xp"
+					xp: 80
+				}
+			]
+			tasks: [
+				{
+					action: "evolve_into"
+					amount: 1L
+					biome: ""
+					dex_progress: ""
+					dimension: ""
+					form: ""
+					gender: ""
+					id: "5650E156CCAA8A98"
+					max_level: 0
+					min_level: 0
+					natures: ""
+					poke_ball_used: ""
+					pokemon: "cobblemon:leafeon"
+					pokemon_type: ""
+					region: ""
+					shiny: false
+					time_max: 24000L
+					time_min: 0L
+					type: "cobblemon_tasks:cobblemon_task"
+				}
+			]
+			x: 8.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"11CB8774DF08E4D1"
+			]
+			id: "03B8F235C12550CA"
+			rewards: [
+				{
+					id: "529DDC0933D3258D"
+					type: "xp"
+					xp: 80
+				}
+			]
+			tasks: [
+				{
+					action: "evolve_into"
+					amount: 1L
+					biome: ""
+					dex_progress: ""
+					dimension: ""
+					form: ""
+					gender: ""
+					id: "740451ADE5A08990"
+					max_level: 0
+					min_level: 0
+					natures: ""
+					poke_ball_used: ""
+					pokemon: "cobblemon:glaceon"
+					pokemon_type: ""
+					region: ""
+					shiny: false
+					time_max: 24000L
+					time_min: 0L
+					type: "cobblemon_tasks:cobblemon_task"
+				}
+			]
+			x: 2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"11CB8774DF08E4D1"
+			]
+			id: "0D2BED7C66B58467"
+			rewards: [
+				{
+					id: "3ECBA3E9D0885E1F"
+					type: "xp"
+					xp: 80
+				}
+			]
+			tasks: [
+				{
+					action: "evolve_into"
+					amount: 1L
+					biome: ""
+					dex_progress: ""
+					dimension: ""
+					form: ""
+					gender: ""
+					id: "40B5F193A14B196F"
+					max_level: 0
+					min_level: 0
+					natures: ""
+					poke_ball_used: ""
+					pokemon: "cobblemon:espeon"
+					pokemon_type: ""
+					region: ""
+					shiny: false
+					time_max: 24000L
+					time_min: 0L
+					type: "cobblemon_tasks:cobblemon_task"
+				}
+			]
+			x: 4.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"11CB8774DF08E4D1"
+			]
+			id: "4F146AED672A474A"
+			rewards: [
+				{
+					id: "013FD3424D6CDA76"
+					type: "xp"
+					xp: 80
+				}
+			]
+			tasks: [
+				{
+					action: "evolve_into"
+					amount: 1L
+					biome: ""
+					dex_progress: ""
+					dimension: ""
+					form: ""
+					gender: ""
+					id: "0B46F2A37668ECEF"
+					max_level: 0
+					min_level: 0
+					natures: ""
+					poke_ball_used: ""
+					pokemon: "cobblemon:umbreon"
+					pokemon_type: ""
+					region: ""
+					shiny: false
+					time_max: 24000L
+					time_min: 0L
+					type: "cobblemon_tasks:cobblemon_task"
+				}
+			]
+			x: 6.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"11CB8774DF08E4D1"
+			]
+			id: "4EDDBEF838147077"
+			rewards: [
+				{
+					id: "678F334D12C35911"
+					type: "xp"
+					xp: 80
+				}
+			]
+			tasks: [
+				{
+					action: "evolve_into"
+					amount: 1L
+					biome: ""
+					dex_progress: ""
+					dimension: ""
+					form: ""
+					gender: ""
+					id: "7F53C1863C8D136A"
+					max_level: 0
+					min_level: 0
+					natures: ""
+					poke_ball_used: ""
+					pokemon: "cobblemon:sylveon"
+					pokemon_type: ""
+					region: ""
+					shiny: false
+					time_max: 24000L
+					time_min: 0L
+					type: "cobblemon_tasks:cobblemon_task"
+				}
+			]
+			x: 8.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"6369CB3488D2A3AC"
+				"28387933C044F41B"
+				"1743B59BA0FDE964"
+				"568682C76715FA44"
+				"03B8F235C12550CA"
+				"0D2BED7C66B58467"
+				"4F146AED672A474A"
+				"4EDDBEF838147077"
+			]
+			id: "51932D97D133B66A"
+			rewards: [
+				{
+					id: "1FD9E60FE9F83969"
+					type: "xp"
+					xp: 500
+				}
+				{
+					id: "1CBDBDCE8413857D"
+					item: {
+						count: 2
+						id: "cobblemon:shiny_stone"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @a [{\"text\":\"✦ Січ: \",\"color\":\"gold\",\"bold\":true},{\"text\":\"хтось зібрав усіх іволюцій! Іві-клуб Хортиці вітає.\",\"color\":\"white\",\"bold\":false}]"
+					elevate_perms: true
+					id: "3F1035CF00FA975E"
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "1C6FBB3F9870CE38"
+					type: "checkmark"
+				}
+			]
+			x: 10.0d
+			y: 0.0d
+		}
+	]
+}

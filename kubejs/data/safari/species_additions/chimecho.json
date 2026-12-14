@@ -1,0 +1,28 @@
+{
+ "target": "cobblemon:chimecho",
+ "drops": {
+  "amount": 5,
+  "entries": [
+   {
+    "item": "cobblemon:colbur_berry",
+    "percentage": 5.0
+   },
+   {
+    "item": "cobblemon:cleanse_tag",
+    "percentage": 5.0
+   },
+   {
+    "item": "cobblemon:soothe_bell",
+    "percentage": 5.0
+   },
+   {
+    "item": "minecraft:amethyst_shard",
+    "quantityRange": "0-1"
+   },
+   {
+    "item": "minecraft:lapis_lazuli",
+    "percentage": 10.0
+   }
+  ]
+ }
+}

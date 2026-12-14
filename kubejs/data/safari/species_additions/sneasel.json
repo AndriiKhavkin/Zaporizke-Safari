@@ -1,0 +1,32 @@
+{
+ "target": "cobblemon:sneasel",
+ "drops": {
+  "amount": 6,
+  "entries": [
+   {
+    "item": "cobblemon:razor_claw",
+    "percentage": 2.5
+   },
+   {
+    "item": "cobblemon:grip_claw",
+    "percentage": 2.5
+   },
+   {
+    "item": "cobblemon:quick_claw",
+    "percentage": 2.5
+   },
+   {
+    "item": "cobblemon:chople_berry",
+    "percentage": 2.5
+   },
+   {
+    "item": "minecraft:ink_sac",
+    "quantityRange": "0-1"
+   },
+   {
+    "item": "minecraft:coal",
+    "percentage": 20.0
+   }
+  ]
+ }
+}

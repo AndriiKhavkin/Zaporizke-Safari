@@ -1,0 +1,16 @@
+{
+ "target": "cobblemon:kubfu",
+ "drops": {
+  "amount": 2,
+  "entries": [
+   {
+    "item": "minecraft:leather",
+    "quantityRange": "0-1"
+   },
+   {
+    "item": "minecraft:iron_nugget",
+    "percentage": 20.0
+   }
+  ]
+ }
+}

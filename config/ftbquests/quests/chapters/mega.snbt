@@ -1,0 +1,369 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "mega"
+	group: ""
+	hide_quest_until_deps_complete: true
+	icon: {
+		count: 1
+		id: "mega_showdown:keystone"
+	}
+	id: "13A8CCC3DC2767DA"
+	order_index: 13
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"38F4743482891ABC"
+				"2554D7F2C39600ED"
+			]
+			dependency_requirement: "one_completed"
+			id: "306CC7B4CF90187C"
+			rewards: [
+				{
+					id: "1D1D64CB8D661FEF"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "39AEC6358BC4DD2F"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"306CC7B4CF90187C"
+			]
+			id: "4408C333411DF124"
+			rewards: [
+				{
+					id: "5405A0E49B0D2C63"
+					type: "xp"
+					xp: 80
+				}
+			]
+			tasks: [
+				{
+					advancement: "mega_showdown:mega_showdown/mega/find_mega_structure"
+					criterion: ""
+					id: "0C72E09D9D377721"
+					type: "advancement"
+				}
+			]
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"4408C333411DF124"
+			]
+			id: "4C46E24F7FC2F696"
+			rewards: [
+				{
+					id: "6D370F21CEC6DAE1"
+					type: "xp"
+					xp: 80
+				}
+			]
+			tasks: [
+				{
+					advancement: "mega_showdown:mega_showdown/mega/get_any_mega_stone"
+					criterion: ""
+					id: "441C13B884CABA9C"
+					type: "advancement"
+				}
+			]
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"306CC7B4CF90187C"
+			]
+			id: "7B5AF0F2F74EFCD3"
+			rewards: [
+				{
+					id: "563BCD1B9300D107"
+					type: "xp"
+					xp: 80
+				}
+			]
+			tasks: [
+				{
+					advancement: "mega_showdown:mega_showdown/mega/get_any_mega_bracelet"
+					criterion: ""
+					id: "35329F0851F79868"
+					type: "advancement"
+				}
+			]
+			x: 2.0d
+			y: -3.5d
+		}
+		{
+			dependencies: [
+				"4C46E24F7FC2F696"
+				"7B5AF0F2F74EFCD3"
+			]
+			id: "32CB2E38597542BF"
+			rewards: [
+				{
+					id: "683BD82A5367C4A8"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "3436061E65E1610D"
+					item: {
+						count: 2
+						id: "cobblemon:rare_candy"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					advancement: "mega_showdown:mega_showdown/mega/mega_evolve"
+					criterion: ""
+					id: "7B1EBDBCABB64B92"
+					type: "advancement"
+				}
+			]
+			x: 6.0d
+			y: -2.5d
+		}
+		{
+			dependencies: [
+				"306CC7B4CF90187C"
+			]
+			id: "19251D7016729B0E"
+			rewards: [
+				{
+					id: "3E423F3F2F72C529"
+					type: "xp"
+					xp: 80
+				}
+			]
+			tasks: [
+				{
+					advancement: "mega_showdown:mega_showdown/z/find_z_structure"
+					criterion: ""
+					id: "6951FEF84CC2E734"
+					type: "advancement"
+				}
+			]
+			x: 2.0d
+			y: -0.5d
+		}
+		{
+			dependencies: [
+				"19251D7016729B0E"
+			]
+			id: "4948C9B2C5164801"
+			rewards: [
+				{
+					id: "02A77F00F7ABDECD"
+					type: "xp"
+					xp: 80
+				}
+			]
+			tasks: [
+				{
+					advancement: "mega_showdown:mega_showdown/z/get_z_ring"
+					criterion: ""
+					id: "2D9869C15D212FCF"
+					type: "advancement"
+				}
+			]
+			x: 4.0d
+			y: -0.5d
+		}
+		{
+			dependencies: [
+				"4948C9B2C5164801"
+			]
+			id: "71C6F0B8F4ED6869"
+			rewards: [
+				{
+					id: "5D33A6CEA1E2096A"
+					type: "xp"
+					xp: 300
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					advancement: "mega_showdown:mega_showdown/z/z_moves"
+					criterion: ""
+					id: "7CD7C8E805D5B8E4"
+					type: "advancement"
+				}
+			]
+			x: 6.0d
+			y: -0.5d
+		}
+		{
+			dependencies: [
+				"306CC7B4CF90187C"
+			]
+			id: "7F88224CBFEBAD27"
+			rewards: [
+				{
+					id: "4E31E0F2EAAC8958"
+					type: "xp"
+					xp: 80
+				}
+			]
+			tasks: [
+				{
+					advancement: "mega_showdown:mega_showdown/dynamax/find_dynamax_structure"
+					criterion: ""
+					id: "4F59AAF211541ABB"
+					type: "advancement"
+				}
+			]
+			x: 2.0d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"7F88224CBFEBAD27"
+			]
+			id: "2A571945BC78C9F6"
+			rewards: [
+				{
+					id: "1A83876277CBD8C5"
+					type: "xp"
+					xp: 80
+				}
+			]
+			tasks: [
+				{
+					advancement: "mega_showdown:mega_showdown/dynamax/get_dynamax_band"
+					criterion: ""
+					id: "450FCA99D6C42EDC"
+					type: "advancement"
+				}
+			]
+			x: 4.0d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"2A571945BC78C9F6"
+			]
+			id: "0F56642A0224FCB1"
+			rewards: [
+				{
+					id: "09C330DAFCF658FE"
+					type: "xp"
+					xp: 300
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					advancement: "mega_showdown:mega_showdown/dynamax/dynamax"
+					criterion: ""
+					id: "68EA028278CF4536"
+					type: "advancement"
+				}
+			]
+			x: 6.0d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"306CC7B4CF90187C"
+			]
+			id: "341E4FEA4593CEE2"
+			rewards: [
+				{
+					id: "09B2EEFAD33B8A96"
+					type: "xp"
+					xp: 80
+				}
+			]
+			tasks: [
+				{
+					advancement: "mega_showdown:mega_showdown/tera/get_tera_orb"
+					criterion: ""
+					id: "5E36A5D0107C1234"
+					type: "advancement"
+				}
+			]
+			x: 2.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"341E4FEA4593CEE2"
+			]
+			id: "31EE361F41F791CF"
+			rewards: [
+				{
+					id: "328235C3E27E58D9"
+					type: "xp"
+					xp: 300
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					advancement: "mega_showdown:mega_showdown/tera/terastallized"
+					criterion: ""
+					id: "30238B726BD8B57B"
+					type: "advancement"
+				}
+			]
+			x: 4.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"32CB2E38597542BF"
+				"71C6F0B8F4ED6869"
+				"0F56642A0224FCB1"
+				"31EE361F41F791CF"
+			]
+			id: "088CC86DE61CDE6F"
+			invisible: true
+			rewards: [
+				{
+					id: "55466C032B9B6DD9"
+					type: "xp"
+					xp: 1000
+				}
+				{
+					id: "6556415A755CE28B"
+					item: {
+						count: 1
+						id: "safari:kleinod_pechatka"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "mega_showdown:mega_showdown/hidden/all_gimmick"
+					criterion: ""
+					id: "264AB7866EC064D5"
+					type: "advancement"
+				}
+			]
+			x: 8.0d
+			y: 0.0d
+		}
+	]
+}

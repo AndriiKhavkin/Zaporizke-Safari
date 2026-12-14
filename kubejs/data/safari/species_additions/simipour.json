@@ -1,0 +1,28 @@
+{
+ "target": "cobblemon:simipour",
+ "drops": {
+  "amount": 5,
+  "entries": [
+   {
+    "item": "cobblemon:water_stone",
+    "percentage": 5.0
+   },
+   {
+    "item": "cobblemon:mystic_water",
+    "percentage": 5.0
+   },
+   {
+    "item": "cobblemon:rindo_berry",
+    "percentage": 5.0
+   },
+   {
+    "item": "minecraft:cod",
+    "quantityRange": "0-1"
+   },
+   {
+    "item": "minecraft:ink_sac",
+    "percentage": 15.0
+   }
+  ]
+ }
+}

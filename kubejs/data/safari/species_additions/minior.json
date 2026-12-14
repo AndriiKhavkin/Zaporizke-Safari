@@ -1,0 +1,20 @@
+{
+ "target": "cobblemon:minior",
+ "drops": {
+  "amount": 3,
+  "entries": [
+   {
+    "item": "cobblemon:float_stone",
+    "percentage": 5.0
+   },
+   {
+    "item": "minecraft:cobblestone",
+    "quantityRange": "1-2"
+   },
+   {
+    "item": "minecraft:flint",
+    "percentage": 30.0
+   }
+  ]
+ }
+}

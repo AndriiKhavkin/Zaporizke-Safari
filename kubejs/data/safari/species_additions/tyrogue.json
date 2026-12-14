@@ -1,0 +1,24 @@
+{
+ "target": "cobblemon:tyrogue",
+ "drops": {
+  "amount": 4,
+  "entries": [
+   {
+    "item": "cobblemon:black_belt",
+    "percentage": 2.5
+   },
+   {
+    "item": "cobblemon:payapa_berry",
+    "percentage": 2.5
+   },
+   {
+    "item": "minecraft:leather",
+    "quantityRange": "0-1"
+   },
+   {
+    "item": "minecraft:iron_nugget",
+    "percentage": 20.0
+   }
+  ]
+ }
+}

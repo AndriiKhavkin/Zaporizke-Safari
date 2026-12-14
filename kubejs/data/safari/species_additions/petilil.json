@@ -1,0 +1,28 @@
+{
+ "target": "cobblemon:petilil",
+ "drops": {
+  "amount": 5,
+  "entries": [
+   {
+    "item": "cobblemon:revival_herb",
+    "percentage": 2.5
+   },
+   {
+    "item": "cobblemon:persim_berry",
+    "percentage": 2.5
+   },
+   {
+    "item": "cobblemon:absorb_bulb",
+    "percentage": 2.5
+   },
+   {
+    "item": "minecraft:wheat_seeds",
+    "quantityRange": "1-2"
+   },
+   {
+    "item": "minecraft:bone_meal",
+    "percentage": 25.0
+   }
+  ]
+ }
+}

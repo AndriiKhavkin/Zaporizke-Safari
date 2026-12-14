@@ -1,0 +1,28 @@
+{
+ "target": "cobblemon:pikachu",
+ "drops": {
+  "amount": 5,
+  "entries": [
+   {
+    "item": "cobblemon:light_ball",
+    "percentage": 5.0
+   },
+   {
+    "item": "cobblemon:thunder_stone",
+    "percentage": 5.0
+   },
+   {
+    "item": "cobblemon:oran_berry",
+    "percentage": 5.0
+   },
+   {
+    "item": "minecraft:redstone",
+    "quantityRange": "0-2"
+   },
+   {
+    "item": "minecraft:raw_copper",
+    "percentage": 15.0
+   }
+  ]
+ }
+}

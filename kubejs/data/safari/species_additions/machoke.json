@@ -1,0 +1,28 @@
+{
+ "target": "cobblemon:machoke",
+ "drops": {
+  "amount": 5,
+  "entries": [
+   {
+    "item": "cobblemon:focus_band",
+    "percentage": 5.0
+   },
+   {
+    "item": "cobblemon:muscle_band",
+    "percentage": 5.0
+   },
+   {
+    "item": "cobblemon:wepear_berry",
+    "percentage": 5.0
+   },
+   {
+    "item": "minecraft:leather",
+    "quantityRange": "0-1"
+   },
+   {
+    "item": "minecraft:iron_nugget",
+    "percentage": 20.0
+   }
+  ]
+ }
+}

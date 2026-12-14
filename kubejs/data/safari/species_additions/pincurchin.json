@@ -1,0 +1,16 @@
+{
+ "target": "cobblemon:pincurchin",
+ "drops": {
+  "amount": 2,
+  "entries": [
+   {
+    "item": "minecraft:redstone",
+    "quantityRange": "0-2"
+   },
+   {
+    "item": "minecraft:raw_copper",
+    "percentage": 15.0
+   }
+  ]
+ }
+}

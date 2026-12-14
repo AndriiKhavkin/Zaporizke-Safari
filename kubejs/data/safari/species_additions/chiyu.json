@@ -1,0 +1,16 @@
+{
+ "target": "cobblemon:chiyu",
+ "drops": {
+  "amount": 2,
+  "entries": [
+   {
+    "item": "minecraft:ink_sac",
+    "quantityRange": "0-1"
+   },
+   {
+    "item": "minecraft:coal",
+    "percentage": 20.0
+   }
+  ]
+ }
+}

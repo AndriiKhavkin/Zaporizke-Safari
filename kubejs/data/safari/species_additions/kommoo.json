@@ -1,0 +1,28 @@
+{
+ "target": "cobblemon:kommoo",
+ "drops": {
+  "amount": 7,
+  "entries": [
+   {
+    "item": "cobblemon:dragon_scale",
+    "quantityRange": "0-3"
+   },
+   {
+    "item": "cobblemon:razor_claw",
+    "percentage": 10.0
+   },
+   {
+    "item": "cobblemon:roseli_berry",
+    "percentage": 2.5
+   },
+   {
+    "item": "minecraft:bone",
+    "quantityRange": "0-1"
+   },
+   {
+    "item": "minecraft:gold_nugget",
+    "percentage": 20.0
+   }
+  ]
+ }
+}

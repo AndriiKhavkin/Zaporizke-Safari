@@ -1,0 +1,28 @@
+{
+ "target": "cobblemon:simisear",
+ "drops": {
+  "amount": 5,
+  "entries": [
+   {
+    "item": "cobblemon:fire_stone",
+    "percentage": 5.0
+   },
+   {
+    "item": "cobblemon:charcoal_stick",
+    "percentage": 5.0
+   },
+   {
+    "item": "cobblemon:passho_berry",
+    "percentage": 5.0
+   },
+   {
+    "item": "minecraft:charcoal",
+    "quantityRange": "0-1"
+   },
+   {
+    "item": "minecraft:blaze_powder",
+    "percentage": 8.0
+   }
+  ]
+ }
+}

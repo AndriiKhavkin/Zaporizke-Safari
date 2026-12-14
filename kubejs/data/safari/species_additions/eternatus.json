@@ -1,0 +1,16 @@
+{
+ "target": "cobblemon:eternatus",
+ "drops": {
+  "amount": 2,
+  "entries": [
+   {
+    "item": "minecraft:spider_eye",
+    "quantityRange": "0-1"
+   },
+   {
+    "item": "minecraft:slime_ball",
+    "percentage": 20.0
+   }
+  ]
+ }
+}

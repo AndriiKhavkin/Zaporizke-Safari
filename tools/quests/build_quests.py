@@ -15,13 +15,21 @@ ITEMS = {l.split('\t')[0] for l in open(f'{IDS}/items.tsv', encoding='utf-8') if
 ITEMS |= {'safari:' + x for x in ['kulish', 'taranka', 'chereshnia', 'kavun', 'salamakha', 'kozatskyi_pyrih', 'pasport_trenera',
                                    'hramota_kosha', 'kleinod_bunchuk', 'kleinod_pechatka', 'pernach', 'kamiana_baba']}
 ADVS = {l.split('\t')[0] for l in open(f'{IDS}/advancements.tsv', encoding='utf-8') if l.strip()} | {'safari:tck', 'safari:tck_pass', 'safari:root'}
-STRUCTS = {l.split('\t')[0] for l in open(f'{IDS}/structures.tsv', encoding='utf-8') if l.strip()}
+STRUCTS = {l.split('\t')[0] for l in open(f'{IDS}/structures.tsv', encoding='utf-8') if l.strip()} | {'safari:ruina_baby'}
 problems = []
 
 
 def item_ok(i):
     return i.startswith('minecraft:') or i in ITEMS
 
+
+import hashlib
+def sid(*parts):
+    """Стабільний ID з ключа: однаковий при кожній збірці, тож прогрес гравців не злітає."""
+    v = int(hashlib.sha1('|'.join(parts).encode()).hexdigest()[:16], 16) & 0x7FFFFFFFFFFFFFFF
+    s = '%016X' % v
+    USED.add(s)
+    return s
 
 USED = set()
 def nid():
@@ -36,7 +44,7 @@ for f in os.listdir(f'{DQ}/chapters'):
     for m in re.finditer(r'id: "([0-9A-F]{16})"', open(f'{DQ}/chapters/{f}', encoding='utf-8').read()):
         USED.add(m.group(1))
 
-DZHURA = nid()                     # квест «Джура більше не джура» — відкриває решту
+DZHURA = sid('q', 'dzhura_done')                     # квест «Джура більше не джура» — відкриває решту
 PORT = ['andezytova_doba', 'kreslennia', 'ukrzaliznytsia', 'pekelne_vidriadzhennia', 'mandry']
 DROP_TITLES = {'Будувати руками: Litematica', 'Інтерсіті Київ — Пекло', 'Посилка в пекло'}
 ITEM_SWAP = {'svitlo:palianytsia': 'minecraft:bread'}
@@ -115,15 +123,15 @@ K = {'dzhura_done': DZHURA}
 CH = []
 
 
-def Q(k, title, desc, tasks, rewards=(), deps=(), x=0, y=0, shape=None, size=None, optional=False, invisible=False, subtitle=None):
+def Q(k, title, desc, tasks, rewards=(), deps=(), x=0, y=0, shape=None, size=None, optional=False, invisible=False, subtitle=None, any_dep=False):
     return dict(k=k, title=title, desc=desc, tasks=tasks, rewards=rewards, deps=deps, x=x, y=y, shape=shape, size=size,
-                optional=optional, invisible=invisible, subtitle=subtitle)
+                optional=optional, invisible=invisible, subtitle=subtitle, any_dep=any_dep)
 
 
 def chapter(fn, title, subtitle, icon, quests):
     for q in quests:
-        K.setdefault(q['k'], nid())
-    CH.append(dict(fn=fn, title=title, subtitle=subtitle, icon=icon, quests=quests, id=nid()))
+        K.setdefault(q['k'], sid('q', q['k']))
+    CH.append(dict(fn=fn, title=title, subtitle=subtitle, icon=icon, quests=quests, id=sid('ch', fn)))
 
 
 I = lambda i, n=1: ('item', i, n)
@@ -183,6 +191,9 @@ chapter('pershyi_den', 'Перший день на Хортиці', 'Острі�
     Q('diia', 'Дія', ['Загинув? Після воскресіння в чат прийде витяг з Дії з координатами місця смерті — і готова точка для JourneyMap (натисни на неї в чаті).',
       '', 'Речі чекають біля надгробку (мод GraveStone): відкрий його ПКМ.'],
       [C], [XP(5)], deps=['start'], x=0, y=3, optional=True),
+    Q('medpunkt', 'Медпункт у селі', ['У селах трапляються хати-медпункти з червоним хрестом. Лікувальна машина там крутиться від прихованого двигуна — лікуйся безкоштовно.', '',
+      'Медпункт належить громаді: у виживанні там нічого не можна зламати, а вибухи поруч гасяться.'],
+      [C], [XP(10)], deps=['start'], x=4, y=3, optional=True),
     Q('tck_pass', 'Документики покажемо?', ['На Січі з\'явились ТЦК (зелені, шиплять, виглядають як кріпери). Підходять і перевіряють документи.', '',
       '• Паспорт тренера в інвентарі — «все в порядку», і ТЦК зникає.', '• Без паспорта — 3 секунди, щоб тікати.',
       '• Іноді Резерв+ не завантажується. Тоді теж тікай.', '', 'Загубив паспорт? Рецепт: 2 папери + синій і жовтий барвники + покебол.'],
@@ -219,6 +230,9 @@ step += [
       'Далі — розділ «Мандри» з усіма куточками світу.'],
       [C], [XP(80), R('safari:kleinod_bunchuk')], deps=['evolve10', 'dex100'], x=8, y=0, shape='gear', size=1.5),
 ]
+step.append(Q('hint_step', 'Камінь, що світиться зсередини', ['Чумаки розповідали: глибоко під землею трапляється руда, що світиться, як зоря. А деякі метеорити впали в степ ще за козаків…', '',
+    'Знайди ключ-камінь (keystone) — і відкриється таємна глава.'],
+    [A('mega_showdown:mega_showdown/mega/find_keystone')], [XP(100)], deps=['mandrivnyk'], x=10, y=0, optional=True))
 chapter('step_i_plavni', 'Степ і плавні', 'Від дніпровських плавнів до гірських полонин: кожен біом — свої покемони.', 'naturescompass:naturescompass', step)
 
 # 3. Шлях до Ліги
@@ -257,6 +271,9 @@ liga += [
     Q('rocket', 'Банда «Ракета»', ['Ракетники крадуть покемонів по всьому степу. Розжени їх усіх.'],
       [A('rctmod:trainers/defeat_all_team_rocket')], [XP(200)], deps=['gym_erika'], x=8, y=3, optional=True),
 ]
+liga.append(Q('hint_liga', 'Сильніший за чемпіона?', ['Гетьман Ліги — це ще не межа. Кажуть, є покемони, що перетворюються посеред бою: від каменя на браслеті, кристала чи дивної енергії.', '',
+    'Знайди метеорит мега-сили або ключ-камінь — і відкриється таємна глава.'],
+    [A('mega_showdown:mega_showdown/mega/find_raw_megastone')], [XP(200)], deps=['champion'], x=22, y=0, optional=True))
 chapter('shliakh_do_lihy', 'Шлях до Ліги', 'Від куреня до куреня зі значками в кишені. Як в аніме, тільки по-козацьки.', 'rctmod:trainer_card', liga)
 
 # 4. Покебольна фабрика
@@ -308,7 +325,7 @@ fab = [
       [I('cobblemon:rare_candy')], [XP(100)], deps=['f_candy'], x=12, y=3, optional=True),
     Q('f_fossil', 'Юрський період', ['Аналізатор скам\'янілостей і резервуар відновлення теж працюють лише від обертання Create поруч.', '',
       'Скам\'янілості — в археологічних місцях і під землею. Оживи хоч одну.'],
-      [CT('revive_fossil', 1)], [XP(120)], deps=['f_potion'], x=14, y=3, optional=True),
+      [A('cobblemon:geological/resurrect_pokemon')], [XP(120)], deps=['f_potion'], x=14, y=3, optional=True),
     Q('f_steam', 'Фабрика на парі', ['Повна фабрика їсть багато навантаження. Водяні колеса не тягнуть — став паровий двигун (розділ «Андезитова доба», котел).'],
       [I('create:steam_engine')], [XP(60)], deps=['f_line'], x=8, y=-2),
     Q('f_done', 'Завод «Мотор Січ»', ['Кулі, ліки й цукерки сходять з конвеєра. Січ забезпечена на роки вперед.'],
@@ -336,6 +353,25 @@ chapter('kozatska_kukhnia', 'Козацька кухня', 'Голодний к�
 ])
 
 # 6. Легенди Хортиці
+LEG = [  # (вид, укр. назва, умова) — ті самі пули, що в svyatylyshcha.js
+    ('rayquaza', 'Рейкваза', 'Небо: баба на висоті Y ≥ 150 (верхівки гір, вежа). Будь-яка погода. Небесний змій не спускається на землю.'),
+    ('eternatus', 'Етернатус', 'Край: баба у вимірі Краю.'), ('necrozma', 'Некрозма', 'Край: баба у вимірі Краю.'),
+    ('moltres', 'Молтрес', 'Незер: баба в Незері.'), ('chiyu', 'Чі-Ю', 'Незер.'), ('hoopa', 'Хупа', 'Незер.'),
+    ('zapdos', 'Запдос', 'Гроза (будь-де, крім Незеру й Краю).'), ('thundurus', 'Тандурус', 'Гроза.'), ('tornadus', 'Торнадус', 'Гроза.'), ('regieleki', 'Реджиелекі', 'Гроза.'),
+    ('kyogre', 'Кайогр', 'Злива: дощ і баба в океані, на пляжі, у річці чи болоті.'),
+    ('lugia', 'Лугія', 'Вода: баба біля океану, пляжу, річки чи болота в суху погоду.'), ('latias', 'Латіас', 'Вода в суху погоду.'),
+    ('articuno', 'Артікуно', 'Сніги: засніжені біоми, гаї, льодовики.'), ('regice', 'Реджайс', 'Сніги.'), ('kyurem', 'Кюрем', 'Сніги.'), ('calyrex', 'Калірекс', 'Сніги.'),
+    ('regirock', 'Реджирок', 'Гори: кам\'яні вершини, пагорби, бедленд.'), ('registeel', 'Реджистіл', 'Гори.'), ('landorus', 'Ландорус', 'Гори.'),
+    ('regidrago', 'Реджидраго', 'Гори.'), ('zamazenta', 'Замазента', 'Гори.'),
+    ('xerneas', 'Ксернеас', 'Ліс: будь-який ліс, джунглі, тайга, вишневий гай.'), ('zarude', 'Заруд', 'Ліс.'), ('zacian', 'Зашіан', 'Ліс.'),
+    ('hooh', 'Хо-Ох', 'Світанок: з 23000 до 1000 тіків (схід сонця), у степу чи на луках.'),
+    ('latios', 'Латіос', 'Ніч у степу, на луках чи в пустелі.'), ('enamorus', 'Енаморус', 'Ніч.'),
+    ('mew', 'Мю', 'Степ: решта місць удень.'), ('mewtwo', 'Мьюту', 'Степ удень.'), ('kubfu', 'Кубфу', 'Степ удень.'),
+    ('zygarde', 'Зайгард', 'Степ удень.'), ('regigigas', 'Реджигігас', 'Степ удень. Кажуть, приходить до тих, хто вже має трьох Реджі.')]
+lq = []
+for n, (sp, ua, cond) in enumerate(LEG):
+    lq.append(Q('leg_' + sp, ua, [cond, '', 'Святилище: кам\'яна баба, AFK поруч. Хто прийде — вирішує місце, погода й час.'],
+                [CT('catch', 1, pokemon=[sp])], [XP(250)], deps=['baba'], x=10 + (n % 6) * 1.5, y=-4 + (n // 6) * 1.5))
 chapter('lehendy', 'Легенди Хортиці', 'Блискучі покемони, кам\'яні баби і ті, про кого співають кобзарі.', 'safari:kamiana_baba', [
     Q('shiny_info', 'Блискучі', ['Приблизно один покемон на 8 тисяч народжується блискучим — іншого кольору, з іскрами.', '',
       'Коли блискучий з\'являється біля когось із вас:', '• у чаті — оголошення і точка для JourneyMap (натисни — і вона на мапі);',
@@ -351,9 +387,11 @@ chapter('lehendy', 'Легенди Хортиці', 'Блискучі покем
       'Як працює:', '• Стань у радіусі 6 блоків від баби і не рухайся (AFK) хоча б хвилину.',
       '• Кожні 20 секунд — шанс 2% приманити легендарного покемона (рівень 70); +1% за кожного друга поруч.',
       '• Після появи легенди баба відпочиває 30 хвилин.', '', 'Хто прийде — залежить від місця:',
-      '• Незер — Молтрес, Хо-Ох…  • Гроза — Запдос, Торнадус…', '• Вода, пляж, болото — Лугія, Кайогр, Латіас',
-      '• Сніги — Артікуно, Реджайс, Кюрем  • Гори — Реджирок, Ландорус…', '• Ліси — Ксернеас, Заруд, Зашіан', '• Ніч — Латіос, Некрозма  • Інакше — Мю, Мьюту, Зайгард…'],
+      'Кожна легенда — свій квест у цьому розділі з умовою, де і коли ставити бабу.', '', 'Перевірка: /baba біля баби.'],
       [I('safari:kamiana_baba')], [XP(100)], deps=['shiny_info', 'gym_koga'], x=2, y=1),
+    Q('ruina', 'Курган у степу', ['Дуже рідко в степах, на луках і в саванах трапляються руїни з кам\'яною бабою. Вона працює так само, як скрафтована.', '',
+      'Перевірити бабу: стань поруч і введи /baba — побачиш пул, відпочинок і свій AFK.'],
+      [S('safari:ruina_baby')], [XP(150)], deps=['shiny_info'], x=0, y=2.5, optional=True),
     Q('legend1', 'Легенда в покеболі', ['Впіймай будь-якого легендарного покемона. Майстербол — не сором.'],
       [CT('catch', 1, pokemon=LEGENDS)], [XP(400), R('cobblemon:ultra_ball', 16)], deps=['baba'], x=4, y=1),
     Q('legend5', 'Пантеон', ['П\'ять легенд у ПК. Кобзарі вже складають думу.'],
@@ -364,11 +402,85 @@ chapter('lehendy', 'Легенди Хортиці', 'Блискучі покем
     Q('pernach', 'Кошовий отаман', ['Ліга підкорена, фабрика гуде, легенди в ПК, степ обійдено.', '', 'Рада одноголосно обирає тебе кошовим отаманом. Тримай пернач.'],
       [C], [XP(1000), R('safari:pernach'), SAY('обрано нового кошового отамана! Слава і Пернач!')],
       deps=['champion', 'f_done', 'legend1', 'mandrivnyk'], x=8, y=0, shape='diamond', size=2.0),
-])
+] + lq)
+
+
+# 7. Мега-таємниця (прихована, відкривається натяками)
+MS = 'mega_showdown:mega_showdown/'
+mega = [
+    Q('m_start', 'Мега-таємниця', ['Ти знайшов ключ-камінь. Тепер ти бачиш те, чого не бачать інші: покемони можуть ставати сильнішими просто в бою.', '',
+      'Чотири шляхи: мега-еволюція, Z-кристали, динамакс і терасталізація. Можна йти будь-яким.'],
+      [C], [XP(100)], deps=['hint_step', 'hint_liga'], x=0, y=0, shape='gear', size=1.5, any_dep=True),
+    Q('m_struct', 'Скарбниця мега-каменів', ['Мега-камені лежать у спеціальних спорудах. Компас дослідника знайде їх (шукай споруди mega_showdown).'],
+      [A(MS + 'mega/find_mega_structure')], [XP(80)], deps=['m_start'], x=2, y=-2),
+    Q('m_stone', 'Мега-камінь', ['Знайди будь-який мега-камінь — для конкретного покемона (Чарізардит, Генгарит…).'],
+      [A(MS + 'mega/get_any_mega_stone')], [XP(80)], deps=['m_struct'], x=4, y=-2),
+    Q('m_bracelet', 'Мега-браслет', ['Ключ-камінь у браслеті — і ти можеш активувати мега-еволюцію в бою. Рецепт браслета — у JEI.'],
+      [A(MS + 'mega/get_any_mega_bracelet')], [XP(80)], deps=['m_start'], x=2, y=-3.5),
+    Q('m_evolve', 'Мега-еволюція!', ['Дай покемону його мега-камінь, вдягни браслет і в бою натисни мега-кнопку.'],
+      [A(MS + 'mega/mega_evolve')], [XP(300), R('cobblemon:rare_candy', 2)], deps=['m_stone', 'm_bracelet'], x=6, y=-2.5, shape='gear', size=1.25),
+    Q('z_struct', 'Руїни Z-сили', ['Стародавні руїни, де ховаються Z-кристали. Компас дослідника — у поміч.'],
+      [A(MS + 'z/find_z_structure')], [XP(80)], deps=['m_start'], x=2, y=-0.5),
+    Q('z_ring', 'Z-кільце', ['Z-кільце дозволяє раз за бій вивільнити Z-прийом.'],
+      [A(MS + 'z/get_z_ring')], [XP(80)], deps=['z_struct'], x=4, y=-0.5),
+    Q('z_move', 'Z-прийом', ['Дай покемону Z-кристал його типу і проведи Z-прийом у бою.'],
+      [A(MS + 'z/z_moves')], [XP(300)], deps=['z_ring'], x=6, y=-0.5, shape='gear', size=1.25),
+    Q('d_struct', 'Казковий ліс динамаксу', ['Динамакс-енергія б\'є з-під землі в особливих місцях. Знайди казковий ліс.'],
+      [A(MS + 'dynamax/find_dynamax_structure')], [XP(80)], deps=['m_start'], x=2, y=1),
+    Q('d_band', 'Динамакс-пов\'язка', ['Без пов\'язки динамакс неможливий. Рецепт — у JEI.'],
+      [A(MS + 'dynamax/get_dynamax_band')], [XP(80)], deps=['d_struct'], x=4, y=1),
+    Q('d_max', 'Козак-велетень', ['Динамаксуй покемона в бою — він виросте до розмірів Запорізької вежі.'],
+      [A(MS + 'dynamax/dynamax')], [XP(300)], deps=['d_band'], x=6, y=1, shape='gear', size=1.25),
+    Q('t_orb', 'Тера-сфера', ['Тера-сфера змінює тип покемона просто в бою. Створи її (рецепт у JEI).'],
+      [A(MS + 'tera/get_tera_orb')], [XP(80)], deps=['m_start'], x=2, y=2.5),
+    Q('t_tera', 'Терасталізація', ['Терасталізуй покемона в бою — він засяє кристалом.'],
+      [A(MS + 'tera/terastallized')], [XP(300)], deps=['t_orb'], x=4, y=2.5, shape='gear', size=1.25),
+    Q('m_all', 'Більше фокусів, ніж у цирку', ['Таємний квест: спробуй усі чотири силові прийоми.'],
+      [A(MS + 'hidden/all_gimmick')], [XP(1000), R('safari:kleinod_pechatka')], deps=['m_evolve', 'z_move', 'd_max', 't_tera'], x=8, y=0, invisible=True),
+]
+chapter('mega', 'Мега-таємниця', 'Ключ-камінь, Z-кристали, динамакс і тера. Для тих, хто знайшов камінь, що світиться.', 'mega_showdown:keystone', mega)
+
+# 8. Іві та родина
+EEV = [('vaporeon', 'Вапореон', 'водяний камінь'), ('jolteon', 'Джолтеон', 'громовий камінь'), ('flareon', 'Флареон', 'вогняний камінь'),
+       ('leafeon', 'Ліфеон', 'листяний камінь'), ('glaceon', 'Гласеон', 'крижаний камінь'),
+       ('espeon', 'Еспеон', 'висока дружба вдень (гуляй, годуй, лікуй, не давай знепритомніти)'),
+       ('umbreon', 'Амбреон', 'висока дружба вночі'),
+       ('sylveon', 'Сільвеон', 'висока дружба + Іві знає прийом типу «фея»')]
+ivi = [Q('eevee', 'Іві', ['Іві — покемон, що може стати вісьмома різними. Найчастіше трапляється на рівнинах і в лісах, поруч із селами.', '',
+         'Впіймай кількох Іві: щоб зібрати всю родину, знадобиться вісім.'],
+         [CT('catch', 1, pokemon=['eevee'])], [XP(40), R('cobblemon:poke_ball', 8)], deps=['dzhura_done'], x=0, y=0, shape='gear', size=1.5)]
+for n, (sp, ua, how) in enumerate(EEV):
+    ivi.append(Q('ev_' + sp, ua, [f'Як отримати: {how}.', '', 'Квест відстежує саме еволюцію в цього покемона.'],
+                 [CT('evolve_into', 1, pokemon=[sp])], [XP(80)], deps=['eevee'], x=2 + (n % 4) * 2, y=-1.5 if n < 4 else 1.5))
+ivi.append(Q('ev_all', 'Уся родина в зборі', ['Вісім іволюцій у твоєму ПК. Можна відкривати фотостудію.'],
+             [C], [XP(500), R('cobblemon:shiny_stone', 2), SAY('хтось зібрав усіх іволюцій! Іві-клуб Хортиці вітає.')],
+             deps=['ev_' + e[0] for e in EEV], x=10, y=0, shape='gear', size=1.5))
+chapter('ivi', 'Іві та родина', 'Вісім доріг одного покемона. Збери їх усі.', 'cobblemon:shiny_stone', ivi)
+
+# 9. Яйця й кістки
+yk = [
+    Q('pasture', 'Пасовище', ['Пасовище: дошки, ПК і лійка. Випусти туди двох покемонів однієї групи яєць — і з часом з\'явиться яйце.', '',
+      'Яйце забирається з самого блоку пасовища. Ношене в інвентарі — вилуплюється саме.'],
+      [A('cobblemon:catching/use_pasture')], [XP(40)], deps=['dzhura_done'], x=0, y=0, shape='gear', size=1.5),
+    Q('egg', 'Перше яйце', ['Тисни галочку, коли знайдеш перше яйце в пасовищі. Покемони з яєць знають «яєчні» прийоми батьків.'],
+      [C], [XP(40)], deps=['pasture'], x=2, y=-1),
+    Q('incubator', 'Інкубатор', ['Інкубатор висиджує яйця в рази швидше за кишеню. У нас його рецепт — із латуні Create, і відкривається він лише від обертання поруч.', '',
+      'Рецепт: скло зверху, латунний лист — тюк сіна — латунний лист, латунний корпус — прецизійний механізм — латунний корпус.'],
+      [I('cobblemon_incubator:egg_incubator')], [XP(100)], deps=['egg', 'f_line'], x=4, y=-1),
+    Q('scanner', 'Сканер розведення', ['Сканер (ПКМ по пасовищу) показує, які яйця можуть з\'явитися. Знадобиться, щоб вивести блискучого чи з потрібною природою.'],
+      [I('cobblemon_incubator:breeding_scanner')], [XP(60)], deps=['incubator'], x=6, y=-1, optional=True),
+    Q('fossil', 'Скам\'янілість', ['Скам\'янілості лежать у пісковику, глині, під водою й у руїнах. А ще: кістяний блок під дробильними колесами Create дає кістне борошно і ~2% шансу на кожну скам\'янілість.'],
+      [A('cobblemon:geological/obtain_fossil')], [XP(60)], deps=['pasture'], x=2, y=1),
+    Q('analyzer', 'Аналізатор', ['Аналізатор скам\'янілостей + резервуар відновлення (два блоки поверх) оживляють скам\'янілість. Обидва працюють лише від обертання Create впритул.'],
+      [I('cobblemon:fossil_analyzer'), I('cobblemon:restoration_tank')], [XP(80)], deps=['fossil'], x=4, y=1),
+    Q('jurassic', 'Юрський період на Хортиці', ['Оживи першого стародавнього покемона.'],
+      [A('cobblemon:geological/resurrect_pokemon')], [XP(200)], deps=['analyzer'], x=6, y=1, shape='gear', size=1.25),
+]
+chapter('yaitsia_i_kistky', 'Яйця й кістки', 'Розведення, інкубатори і скам\'янілості — на обертанні Create.', 'cobblemon:fossil_analyzer', yk)
 
 # ── запис ───────────────────────────────────────────────
-def task_obj(t):
-    d = {'id': nid()}
+def task_obj(t, key=None):
+    d = {'id': sid('t', *key) if key else nid()}
     if t[0] == 'item':
         d.update(type='item', item={'count': Raw('1'), 'id': t[1]})
         if t[2] > 1: d['count'] = Raw(f'{t[2]}L')
@@ -390,30 +502,32 @@ def task_obj(t):
     return d
 
 
-def reward_obj(r):
-    if r[0] == 'xp': return {'id': nid(), 'type': 'xp', 'xp': Raw(str(r[1]))}
+def reward_obj(r, key=None):
+    rid = sid('r', *key) if key else nid()
+    if r[0] == 'xp': return {'id': rid, 'type': 'xp', 'xp': Raw(str(r[1]))}
     if r[0] == 'ritem':
         if not item_ok(r[1]): problems.append('нагорода ' + r[1])
-        return {'id': nid(), 'type': 'item', 'item': {'count': Raw(str(r[2])), 'id': r[1]}}
-    if r[0] == 'cmd': return {'id': nid(), 'type': 'command', 'command': r[1], 'elevate_perms': Raw('true'), 'silent': Raw('true'), 'auto': 'invisible'}
+        return {'id': rid, 'type': 'item', 'item': {'count': Raw(str(r[2])), 'id': r[1]}}
+    if r[0] == 'cmd': return {'id': rid, 'type': 'command', 'command': r[1], 'elevate_perms': Raw('true'), 'silent': Raw('true'), 'auto': 'invisible'}
 
 
-ORDER = ['pershyi_den', 'step_i_plavni', 'shliakh_do_lihy', 'andezytova_doba', 'kreslennia', 'ukrzaliznytsia', 'pokebolna_fabryka',
-         'pekelne_vidriadzhennia', 'mandry', 'kozatska_kukhnia', 'lehendy']
+ORDER = ['pershyi_den', 'step_i_plavni', 'shliakh_do_lihy', 'ivi', 'yaitsia_i_kistky', 'andezytova_doba', 'kreslennia', 'ukrzaliznytsia',
+         'pokebolna_fabryka', 'pekelne_vidriadzhennia', 'mandry', 'kozatska_kukhnia', 'lehendy', 'mega']
 chapters = {}
 for ch in CH:
     qs = []
     for q in ch['quests']:
-        d = {'id': K[q['k']], 'x': Raw(f"{float(q['x'])}d"), 'y': Raw(f"{float(q['y'])}d"), 'tasks': [task_obj(t) for t in q['tasks']]}
+        d = {'id': K[q['k']], 'x': Raw(f"{float(q['x'])}d"), 'y': Raw(f"{float(q['y'])}d"), 'tasks': [task_obj(t, (q['k'], str(i))) for i, t in enumerate(q['tasks'])]}
         if q['deps']:
             for dk in q['deps']:
                 if dk not in K: problems.append(f'залежність {dk} у {q["k"]}')
             d['dependencies'] = [K[dk] for dk in q['deps'] if dk in K]
-        if q['rewards']: d['rewards'] = [reward_obj(r) for r in q['rewards']]
+        if q['rewards']: d['rewards'] = [reward_obj(r, (q['k'], str(i))) for i, r in enumerate(q['rewards'])]
         if q['shape']: d['shape'] = q['shape']
         if q['size']: d['size'] = Raw(f"{q['size']}d")
         if q['optional']: d['optional'] = Raw('true')
         if q['invisible']: d['invisible'] = Raw('true')
+        if q['any_dep']: d['dependency_requirement'] = 'one_completed'
         qs.append(d)
         lang[f'quest.{d["id"]}.title'] = q['title']
         lang[f'quest.{d["id"]}.quest_desc'] = q['desc']
@@ -430,12 +544,12 @@ for f in os.listdir(f'{OUT}/chapters'): os.remove(f'{OUT}/chapters/{f}')
 for i, fn in enumerate(ORDER):
     ch = chapters[fn]
     ch['order_index'] = Raw(str(i))
-    ch.setdefault('hide_quest_until_deps_complete', Raw('false'))
+    ch['hide_quest_until_deps_complete'] = Raw('true' if fn == 'mega' else 'false')
     open(f'{OUT}/chapters/{fn}.snbt', 'w', encoding='utf-8', newline='\n').write(snbt.dump(ch) + '\n')
 
 data = snbt.parse(open(f'{DQ}/data.snbt', encoding='utf-8').read())
 data['id'] = nid() if not re.fullmatch(r'[0-7][0-9A-F]{15}', str(data.get('id', ''))) else data['id']
-lang[f'file.{data["id"]}.title'] = 'Запорізьке сафарі v0.2'
+lang[f'file.{data["id"]}.title'] = 'Запорізьке сафарі v0.3'
 open(f'{OUT}/data.snbt', 'w', encoding='utf-8', newline='\n').write(snbt.dump(data) + '\n')
 open(f'{OUT}/chapter_groups.snbt', 'w', encoding='utf-8', newline='\n').write('{\n\tchapter_groups: [ ]\n}\n')
 txt = snbt.dump(lang) + '\n'

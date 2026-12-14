@@ -1,0 +1,20 @@
+{
+ "target": "cobblemon:toxtricity",
+ "drops": {
+  "amount": 3,
+  "entries": [
+   {
+    "item": "cobblemon:shuca_berry",
+    "percentage": 5.0
+   },
+   {
+    "item": "minecraft:redstone",
+    "quantityRange": "0-2"
+   },
+   {
+    "item": "minecraft:raw_copper",
+    "percentage": 15.0
+   }
+  ]
+ }
+}

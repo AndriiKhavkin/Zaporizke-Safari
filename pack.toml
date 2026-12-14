@@ -1,6 +1,6 @@
 name = "Запорізьке сафарі"
 author = "Andryhex"
-version = "0.2"
+version = "0.3"
 pack-format = "packwiz:1.1.0"
 
 [index]

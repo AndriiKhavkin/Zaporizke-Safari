@@ -8,20 +8,20 @@
 		count: 1
 		id: "safari:pasport_trenera"
 	}
-	id: "34148F47847FE74C"
+	id: "6CAB8CA6EC5FA131"
 	order_index: 0
 	quest_links: [ ]
 	quests: [
 		{
-			id: "094078B0579783C2"
+			id: "37F7D4AFD676D09B"
 			rewards: [
 				{
-					id: "4C03C24E7135F046"
+					id: "77051CFE9F679CAD"
 					type: "xp"
 					xp: 20
 				}
 				{
-					id: "4D83253F933F22E5"
+					id: "6C82F3CBC47E6D43"
 					item: {
 						count: 5
 						id: "cobblemon:poke_ball"
@@ -40,7 +40,7 @@
 					dimension: ""
 					form: ""
 					gender: ""
-					id: "33DB599974807D38"
+					id: "331C445F5E71CBEB"
 					max_level: 0
 					min_level: 0
 					natures: ""
@@ -59,12 +59,12 @@
 		}
 		{
 			dependencies: [
-				"094078B0579783C2"
+				"37F7D4AFD676D09B"
 			]
-			id: "04DC841FE1A96F46"
+			id: "1D4636C6092F1221"
 			rewards: [
 				{
-					id: "6D51457C9CB6461E"
+					id: "7E7AD03FA700A04F"
 					type: "xp"
 					xp: 15
 				}
@@ -72,7 +72,7 @@
 			tasks: [
 				{
 					count: 4L
-					id: "663A6BCF45EA2638"
+					id: "45908DE7972191E9"
 					item: {
 						count: 1
 						id: "cobblemon:red_apricorn"
@@ -85,17 +85,17 @@
 		}
 		{
 			dependencies: [
-				"04DC841FE1A96F46"
+				"1D4636C6092F1221"
 			]
-			id: "151ED3063D12BB74"
+			id: "2395EB5680151576"
 			rewards: [
 				{
-					id: "2EBE087341A5172B"
+					id: "65EAB5660653A4A0"
 					type: "xp"
 					xp: 25
 				}
 				{
-					id: "301EAF6698FED94F"
+					id: "6CEA06110E385789"
 					item: {
 						count: 2
 						id: "cobblemon:potion"
@@ -106,7 +106,7 @@
 			tasks: [
 				{
 					count: 8L
-					id: "78A5ED2E4DBE78CB"
+					id: "2832DD8F3C655920"
 					item: {
 						count: 1
 						id: "cobblemon:poke_ball"
@@ -119,17 +119,17 @@
 		}
 		{
 			dependencies: [
-				"151ED3063D12BB74"
+				"2395EB5680151576"
 			]
-			id: "74313625F58E207A"
+			id: "520F99F324A4A68B"
 			rewards: [
 				{
-					id: "0FB17085E1E6C5AD"
+					id: "3CDA0E45C753C8CC"
 					type: "xp"
 					xp: 30
 				}
 				{
-					id: "2CBC565957669894"
+					id: "52432AC342909194"
 					item: {
 						count: 4
 						id: "cobblemon:poke_ball"
@@ -146,7 +146,7 @@
 					dimension: ""
 					form: ""
 					gender: ""
-					id: "7583626C6F302D06"
+					id: "6487135DBBFEC5B6"
 					max_level: 0
 					min_level: 0
 					natures: ""
@@ -165,12 +165,12 @@
 		}
 		{
 			dependencies: [
-				"74313625F58E207A"
+				"520F99F324A4A68B"
 			]
-			id: "0A6B550FAF73BB3F"
+			id: "748693925FAE1E7B"
 			rewards: [
 				{
-					id: "4576EFA72943E7F4"
+					id: "4455F1C7464F0B96"
 					type: "xp"
 					xp: 20
 				}
@@ -184,7 +184,7 @@
 					dimension: ""
 					form: ""
 					gender: ""
-					id: "36A0C53042EE1805"
+					id: "40BD76D07694D774"
 					max_level: 0
 					min_level: 0
 					natures: ""
@@ -203,19 +203,19 @@
 		}
 		{
 			dependencies: [
-				"094078B0579783C2"
+				"37F7D4AFD676D09B"
 			]
-			id: "6878A3A04CA21AEA"
+			id: "5EB4E24545431CDA"
 			rewards: [
 				{
-					id: "5986583530A94EB7"
+					id: "2E7AE8096628F01F"
 					type: "xp"
 					xp: 30
 				}
 			]
 			tasks: [
 				{
-					id: "1F3316142B0AAE29"
+					id: "3CAB7C93478CE74B"
 					item: {
 						count: 1
 						id: "cobblemon:pc"
@@ -228,17 +228,17 @@
 		}
 		{
 			dependencies: [
-				"6878A3A04CA21AEA"
+				"5EB4E24545431CDA"
 			]
-			id: "07CF73EF8DF85BA8"
+			id: "41A7763242EE7FC3"
 			rewards: [
 				{
-					id: "177ED180ADE4A477"
+					id: "618EB810BCD5A866"
 					type: "xp"
 					xp: 50
 				}
 				{
-					id: "7F7B553DAC6A2434"
+					id: "17C3A889B1374D42"
 					item: {
 						count: 1
 						id: "create:water_wheel"
@@ -246,7 +246,7 @@
 					type: "item"
 				}
 				{
-					id: "7F58803EBB22EAD6"
+					id: "1F66F9E85F6116FD"
 					item: {
 						count: 4
 						id: "create:shaft"
@@ -256,7 +256,7 @@
 			]
 			tasks: [
 				{
-					id: "030117BD89E4254D"
+					id: "658E0F850FD5C84A"
 					item: {
 						count: 1
 						id: "cobblemon:healing_machine"
@@ -269,19 +269,19 @@
 		}
 		{
 			dependencies: [
-				"094078B0579783C2"
+				"37F7D4AFD676D09B"
 			]
-			id: "4636A115A6CDC727"
+			id: "2FAC8E8209140656"
 			rewards: [
 				{
-					id: "5D826DFD3FC3242D"
+					id: "5B95D9FA31FE7157"
 					type: "xp"
 					xp: 20
 				}
 			]
 			tasks: [
 				{
-					id: "1F992377CC59B5EC"
+					id: "57300339474C3168"
 					item: {
 						count: 1
 						id: "rctmod:trainer_card"
@@ -294,20 +294,20 @@
 		}
 		{
 			dependencies: [
-				"74313625F58E207A"
-				"07CF73EF8DF85BA8"
+				"520F99F324A4A68B"
+				"41A7763242EE7FC3"
 			]
-			id: "757E2D02066F687F"
+			id: "3D10B968C8643943"
 			rewards: [
 				{
-					id: "3DB7547536851E80"
+					id: "3CD16D3B3329ECDD"
 					type: "xp"
 					xp: 30
 				}
 			]
 			tasks: [
 				{
-					id: "4370B5DE8EE0B043"
+					id: "50C5A006CBB71513"
 					item: {
 						count: 1
 						id: "waystones:waystone"
@@ -320,18 +320,18 @@
 		}
 		{
 			dependencies: [
-				"757E2D02066F687F"
-				"4636A115A6CDC727"
+				"3D10B968C8643943"
+				"2FAC8E8209140656"
 			]
-			id: "270072B9178F3196"
+			id: "4DBA1A9FAA9AB33D"
 			rewards: [
 				{
-					id: "6210E22D3072CF1C"
+					id: "0A0658D1B772B22C"
 					type: "xp"
 					xp: 60
 				}
 				{
-					id: "19859A2CCB23C4C6"
+					id: "20FD82424906EBC2"
 					item: {
 						count: 1
 						id: "safari:hramota_kosha"
@@ -342,7 +342,7 @@
 					auto: "invisible"
 					command: "tellraw @a [{\"text\":\"✦ Січ: \",\"color\":\"gold\",\"bold\":true},{\"text\":\"ще один джура став козаком. Перед ним — увесь степ.\",\"color\":\"white\",\"bold\":false}]"
 					elevate_perms: true
-					id: "1457C733EECAD9CC"
+					id: "72B8BD56BC84BE0B"
 					silent: true
 					type: "command"
 				}
@@ -351,7 +351,7 @@
 			size: 1.5d
 			tasks: [
 				{
-					id: "710D679A3AEDB6E8"
+					id: "3F92778C4D29F365"
 					type: "checkmark"
 				}
 			]
@@ -360,20 +360,20 @@
 		}
 		{
 			dependencies: [
-				"094078B0579783C2"
+				"37F7D4AFD676D09B"
 			]
-			id: "4EE001209D25E5E4"
+			id: "129AB4FE9897D070"
 			optional: true
 			rewards: [
 				{
-					id: "2348082B54D1EE40"
+					id: "4CF4879DC372CF98"
 					type: "xp"
 					xp: 5
 				}
 			]
 			tasks: [
 				{
-					id: "3D5CC6666C126FC8"
+					id: "5F56D9D2C596666B"
 					type: "checkmark"
 				}
 			]
@@ -382,13 +382,35 @@
 		}
 		{
 			dependencies: [
-				"094078B0579783C2"
+				"37F7D4AFD676D09B"
 			]
-			id: "75F5F2A8B92D3B7E"
+			id: "5D079D517834E9CA"
 			optional: true
 			rewards: [
 				{
-					id: "523F298ADC03278B"
+					id: "42430148A1051BF6"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "43C5D56CD0322423"
+					type: "checkmark"
+				}
+			]
+			x: 4.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"37F7D4AFD676D09B"
+			]
+			id: "3096F6AFFCDD3344"
+			optional: true
+			rewards: [
+				{
+					id: "5D11AE92039F9E9D"
 					type: "xp"
 					xp: 30
 				}
@@ -397,7 +419,7 @@
 				{
 					advancement: "safari:tck_pass"
 					criterion: ""
-					id: "44C20ED788D0FFE3"
+					id: "7E1639B70DB9BF9B"
 					type: "advancement"
 				}
 			]
@@ -406,18 +428,18 @@
 		}
 		{
 			dependencies: [
-				"75F5F2A8B92D3B7E"
+				"3096F6AFFCDD3344"
 			]
-			id: "0441CBDD926A6318"
+			id: "6715308E0D521770"
 			optional: true
 			rewards: [
 				{
-					id: "6258ACF0838F0087"
+					id: "1A2F7F06C0EBF96A"
 					type: "xp"
 					xp: 20
 				}
 				{
-					id: "180DAF6240B014C7"
+					id: "3BB98C92C730F986"
 					item: {
 						count: 4
 						id: "minecraft:gunpowder"
@@ -429,7 +451,7 @@
 				{
 					advancement: "safari:tck"
 					criterion: ""
-					id: "6696558BFEB08E77"
+					id: "59B26C9219984303"
 					type: "advancement"
 				}
 			]

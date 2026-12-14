@@ -1,0 +1,24 @@
+{
+ "target": "cobblemon:litten",
+ "drops": {
+  "amount": 4,
+  "entries": [
+   {
+    "item": "cobblemon:charcoal_stick",
+    "percentage": 5.0
+   },
+   {
+    "item": "cobblemon:expert_belt",
+    "percentage": 5.0
+   },
+   {
+    "item": "minecraft:charcoal",
+    "quantityRange": "0-1"
+   },
+   {
+    "item": "minecraft:blaze_powder",
+    "percentage": 8.0
+   }
+  ]
+ }
+}
