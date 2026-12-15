@@ -14,7 +14,7 @@ hash = "35276375f13b5c5449263f4ad9ddc155e73eea9aceffce98064c285138c7f0a8"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/kozatska_kukhnia.snbt"
-hash = "b2e36c7b75bf96af4d8134299545686ace999984546eb56aa6688e24ad373d75"
+hash = "614abbba94e0f0c9b65225b94f0ff3b267c46a3426cdbea594af0e73688761f6"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/kreslennia.snbt"
@@ -22,23 +22,23 @@ hash = "0216c4d49ea3fb7c2b78ac95390b5d45c53072470b2c0fb4a6bc22ab2e9fee11"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/lehendy.snbt"
-hash = "ecd01d8f1afb06838fc7d265480fbf1ab5de0578e990f7bf993ecf0fd3890800"
+hash = "368a8bc027bfc921b63bd120211a7fcd9f48cd4c6b3acb9696187438056c4256"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mandry.snbt"
-hash = "d987794a563ab706f8fc79ba0f5cbf4d6483c745262aed522888d052251cbfd7"
+hash = "848ae70ac0c6329a4ee92110b567412a9acff12d5459cbbbc3a01a588aefac36"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mega.snbt"
-hash = "af6bad5f327b4fb31ca06418203e3d824d001a4085ee685a86159e4a3fd5b4ba"
+hash = "b140c3110f14f802f90787a289bf90c2495f7ddbf7b62b1c2cc6c9ded5e90001"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/panteon.snbt"
-hash = "1fa2baaaf896b9e5035676972607921e8fa7a06a7480313a836b6f9a601b0456"
+hash = "526afd5d5f1262ee90640ae489ded26b69c9568bcd852bc935616d956f13c333"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/pekelne_vidriadzhennia.snbt"
-hash = "fd8391f742b86972757327d06346cc4abcf4fe42a56095353c0e2e4db4a393ce"
+hash = "fc6f1b6276e886ecd83da619046e40c005247c5e5d02ab5178dce765a87233f2"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/pershyi_den.snbt"
@@ -54,7 +54,11 @@ hash = "f31f9cd601643c3b6f36d24853bd7fbf165892f3a1db018e062f191c138bdf06"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/step_i_plavni.snbt"
-hash = "cc38ef43e14401344b0e372b9839c24052f91b7216db779dd68857575eed641b"
+hash = "7d749f0af0de004401948d3a6ee5183463f62a6f51e315de08759c2c91621d3d"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/svii_dtek.snbt"
+hash = "b598ddb347e74ab6c78a01fcf70a4ab65182245c88f32e47ba308ccf38e1e64e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ukrzaliznytsia.snbt"
@@ -70,11 +74,11 @@ hash = "e3ada90f79fba174e6e72045374cd27a2b62583cd6d1ef6ec00e4c2945285a5d"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "6ae2464b9fd26009a0d69ff6242ca72dff5e8c4a85b6a210e715f9fc32e0924d"
+hash = "7e34bbc186a8771c3247cd509ad7e0485f752fdb402f4ace7b0aee050a39c47e"
 
 [[files]]
 file = "config/ftbquests/quests/lang/uk_ua.snbt"
-hash = "6ae2464b9fd26009a0d69ff6242ca72dff5e8c4a85b6a210e715f9fc32e0924d"
+hash = "7e34bbc186a8771c3247cd509ad7e0485f752fdb402f4ace7b0aee050a39c47e"
 
 [[files]]
 file = "config/waystones-common.toml"
@@ -2946,7 +2950,7 @@ hash = "2da401bfb95dfec773774672a82760cd6456be6ca76f6c5732cb23b01daa42ac"
 
 [[files]]
 file = "kubejs/server_scripts/versiia.js"
-hash = "43d059136018cfc82e7cefc9f17c50fb86862f8ea5a1cef7a3e62665d42242c6"
+hash = "650a0eab66714aa8b668e07619220fd4caf2f1c90ff85923d6b9efc3edad4bcc"
 
 [[files]]
 file = "kubejs/server_scripts/zorepad.js"
