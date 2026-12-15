@@ -37,7 +37,7 @@ def load(url):
 
 def main():
     os.makedirs(OUT, exist_ok=True)
-    items, advs, structs, recipes, species, langkeys = [], [], [], {}, [], []
+    items, advs, structs, recipes, species, langkeys, advtree = [], [], [], {}, [], [], []
     for name, url in jars():
         try:
             z = zipfile.ZipFile(io.BytesIO(load(url)))
@@ -64,6 +64,16 @@ def main():
                     t = j.get('display', {}).get('title', '')
                     if isinstance(t, dict): t = en.get(t.get('translate', ''), t.get('text', t.get('translate', '')))
                     title = t
+                    d = j.get('display')
+                    if d:
+                        ic = d.get('icon', {})
+                        ic = ic.get('id', ic.get('item', '')) if isinstance(ic, dict) else ''
+                        tt = d.get('title', ''); tk = tt.get('translate', '') if isinstance(tt, dict) else ''
+                        tu = uk.get(tk, '') if tk else ''
+                        dd = d.get('description', ''); dk = dd.get('translate', '') if isinstance(dd, dict) else ''
+                        desc = en.get(dk, dd.get('text', '') if isinstance(dd, dict) else str(dd)) if isinstance(dd, (dict, str)) else ''
+                        advtree.append('\t'.join([f'{m.group(1)}:{m.group(2)}', str(j.get('parent', '')), ic, str(d.get('frame', 'task')),
+                                                   str(d.get('hidden', False)), str(title).replace('\t', ' '), tu.replace('\t', ' '), str(desc).replace('\t', ' ').replace('\n', ' ')]))
                 except Exception: pass
                 advs.append(f'{m.group(1)}:{m.group(2)}\t{title}\t[{name}]')
             m = re.match(r'data/([^/]+)/worldgen/structure/(.+)\.json$', f)
@@ -92,7 +102,7 @@ def main():
                     os.makedirs(os.path.dirname(dst), exist_ok=True)
                     open(dst, 'wb').write(z.read(f))
         print('ok', name)
-    for fn, rows in (('items.tsv', items), ('advancements.tsv', advs), ('structures.tsv', structs), ('species.tsv', species), ('questkeys.tsv', langkeys)):
+    for fn, rows in (('items.tsv', items), ('advancements.tsv', advs), ('advtree.tsv', advtree), ('structures.tsv', structs), ('species.tsv', species), ('questkeys.tsv', langkeys)):
         open(os.path.join(OUT, fn), 'w', encoding='utf-8').write('\n'.join(sorted(set(rows))) + '\n')
     json.dump(recipes, open(os.path.join(OUT, 'recipes.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1, sort_keys=True)
     print(f'предметів {len(items)}, ачівок {len(advs)}, споруд {len(structs)}, рецептів {len(recipes)}')
