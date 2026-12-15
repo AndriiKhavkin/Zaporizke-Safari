@@ -137,6 +137,10 @@ file = "kubejs/assets/safari/textures/item/kulish.png"
 hash = "d10295e9289ddab138791c8dd7bfbdf031a3b9e12993565016c3baf2eacaf05f"
 
 [[files]]
+file = "kubejs/assets/safari/textures/item/kvytok_mohyla.png"
+hash = "e924bdf97afeabd5d66ad2c93b95119c058390e1926a32e3bbd37e1a2491e2ef"
+
+[[files]]
 file = "kubejs/assets/safari/textures/item/pasport_trenera.png"
 hash = "575e6305ba165ffdda2aac30606bf838e25116d9018e1a0ff99bde78745f299d"
 
@@ -151,6 +155,10 @@ hash = "de05b5e3563fe3259af26ecb2fe046466cb17d8ea5c3a157c3e2462840307673"
 [[files]]
 file = "kubejs/assets/safari/textures/item/taranka.png"
 hash = "03a6ce4618bad26eefd0e5512d86b3e5ab708faefe03216ed2c8729a89cb4871"
+
+[[files]]
+file = "kubejs/assets/safari/textures/item/zoriana_svichka.png"
+hash = "5957236c157f28e48336d7999b2f7aae0c8f3440536abd77571d8e6ec3bcd497"
 
 [[files]]
 file = "kubejs/assets/safari/textures/item/zrazok_dnk_mew.png"
@@ -590,7 +598,7 @@ hash = "73e1cd5ffb710d846c9e1f528e89d7c91d856d40f1233f227b18a7aefc4c7881"
 
 [[files]]
 file = "kubejs/data/ccs/dialogues/generated/indigo_plateau/indigo_plateau_agatha.json"
-hash = "d9f762ab2e01fcc6de92930a7a5c47e775131088101f47cfb8fbe3f0f79f706e"
+hash = "4b4025957f68b173362b74b42b3e41f229760de2f34d7dd8155f2be9e8b20b48"
 
 [[files]]
 file = "kubejs/data/ccs/dialogues/generated/indigo_plateau/indigo_plateau_badges_incomplete.json"
@@ -722,7 +730,7 @@ hash = "8f68f5ca64eb6d5bbb3c55237118a8d0dae4e2432087deee243fb31cd78b8c94"
 
 [[files]]
 file = "kubejs/data/ccs/dialogues/generated/pallet/pallet_1.json"
-hash = "fd3440cff912f5e06eaa8c2bf9d9676b212e8e73fbe11e644968ce1efd94acaa"
+hash = "2a990fc54c527a961be37a874765124f90548585ea984626e117cbb2d10b578e"
 
 [[files]]
 file = "kubejs/data/ccs/dialogues/generated/pallet/pallet_daisy.json"
@@ -1038,7 +1046,7 @@ hash = "27032ca94e5dd6c41674adcc691f6f5143402448c6fe9157916436f3576d97f1"
 
 [[files]]
 file = "kubejs/data/ccs/dialogues/pallet/oak_give_dex.json"
-hash = "ef4e12c1f22720464f542681bfa91c13c8d3b0d8242be1361aa7271590220d07"
+hash = "00f78a9071fe2463d25b82fac564624b4ae6da13dacce5e124e9a99e480482e3"
 
 [[files]]
 file = "kubejs/data/ccs/dialogues/pallet/oak_rating.json"
@@ -1054,7 +1062,7 @@ hash = "390751c583a96338f4016eda228ae10107838c14d623c12df066223d6396c1ae"
 
 [[files]]
 file = "kubejs/data/ccs/dialogues/server_config.json"
-hash = "ce9d7b4f5608fd94dc0a20c8486df8e9b1ab27a1ffd603581e4b21d715cdcb22"
+hash = "7ee3c90992c70c8c15b58ade27aba8ce5911d4275f026fea4b86847ec8740484"
 
 [[files]]
 file = "kubejs/data/ccs/dialogues/teleport.json"
@@ -1066,7 +1074,7 @@ hash = "60443e02a43ac23bafb910b22c4b2181750b6dd70f9de17bac6d809b6a971269"
 
 [[files]]
 file = "kubejs/data/ccs/dialogues/welcome.json"
-hash = "21c510845857f4a3ae41aa0905654dfb6fc95f62d63279b677dcdfed3573236d"
+hash = "d3383b90f6d163ca9066b2242e05f0f6ccb37328b0f93fb1a59357ec6ca7f034"
 
 [[files]]
 file = "kubejs/data/minecraft/tags/function/load.json"
@@ -2893,12 +2901,20 @@ file = "kubejs/server_scripts/diia.js"
 hash = "db13696d7238033d5c3879a693cf3c5e238ba60f2b25478e2e080fe5ccf63600"
 
 [[files]]
+file = "kubejs/server_scripts/dtek.js"
+hash = "14f59c2bc9d1b70957a1d39e0e0dca5bf97a4fd8cb3962f6c312a2c6427f633e"
+
+[[files]]
 file = "kubejs/server_scripts/fabryka.js"
-hash = "935f8c4742b8b45e6faa2084cd8880f123233434593e9aa708f70dc67c8493ec"
+hash = "337e6a6ee253a3f4fe59afc9d6e37d3d3697970614140edf7cb459d1e3904de1"
 
 [[files]]
 file = "kubejs/server_scripts/medpunkt.js"
 hash = "9f44bc18a4dad6690a499034430e5464bb2fca392a92a284da2f93fa72b91fca"
+
+[[files]]
+file = "kubejs/server_scripts/mohyla.js"
+hash = "d8922c4bc2e28137ebaf370acb97624980e7786a2137130e1bdd2a3c2001d794"
 
 [[files]]
 file = "kubejs/server_scripts/novachok.js"
@@ -2930,11 +2946,15 @@ hash = "2da401bfb95dfec773774672a82760cd6456be6ca76f6c5732cb23b01daa42ac"
 
 [[files]]
 file = "kubejs/server_scripts/versiia.js"
-hash = "0aa3893e146759cb125da41bdfd119ebd80781d149594b57d472e315341c6e6f"
+hash = "43d059136018cfc82e7cefc9f17c50fb86862f8ea5a1cef7a3e62665d42242c6"
+
+[[files]]
+file = "kubejs/server_scripts/zorepad.js"
+hash = "dc8cc37b1a5cf6fc4e9ba9115a05be1ec818a1abb42cb3d395f3229a9efc5639"
 
 [[files]]
 file = "kubejs/startup_scripts/safari_registry.js"
-hash = "80aa00c1a0225509e633726bcee4995aa44c9981960d6f17faad63dc28fce571"
+hash = "fa811e246ed2c80fd692b1d9ea8e63a29c4a26f990025eda40dc7cd21592d5eb"
 
 [[files]]
 file = "mods/accessories.pw.toml"
