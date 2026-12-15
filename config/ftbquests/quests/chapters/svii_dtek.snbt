@@ -1,0 +1,651 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "svii_dtek"
+	group: ""
+	hide_quest_until_deps_complete: false
+	icon: {
+		count: 1
+		id: "create_new_age:lamp_post"
+	}
+	id: "4A5A995A81894D15"
+	order_index: 9
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"5B81CDB348F32F1E"
+			]
+			id: "3124E0F6C3E680AA"
+			rewards: [
+				{
+					id: "52F95BC6B71A5319"
+					type: "xp"
+					xp: 40
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					count: 4L
+					id: "61D36ADBD69C4FF6"
+					item: {
+						count: 1
+						id: "create_new_age:magnetite_block"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"3124E0F6C3E680AA"
+			]
+			id: "299B2B5CA321D78F"
+			rewards: [
+				{
+					id: "7F08371EE7B973E9"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "0AB400920487AB70"
+					item: {
+						count: 1
+						id: "create_new_age:generator_coil"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"3124E0F6C3E680AA"
+			]
+			id: "08E31D6F5A0E8484"
+			rewards: [
+				{
+					id: "794003854AADAE05"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "1C64A1C97D91AF41"
+					item: {
+						count: 1
+						id: "create_new_age:carbon_brushes"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"299B2B5CA321D78F"
+				"08E31D6F5A0E8484"
+			]
+			icon: {
+				count: 1
+				id: "create_new_age:generator_coil"
+			}
+			id: "4A28C7FD80369994"
+			rewards: [
+				{
+					id: "3C3379D86A04CAF5"
+					item: {
+						count: 32
+						id: "create_new_age:copper_wire"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "1C200070788411D0"
+					type: "checkmark"
+				}
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"4A28C7FD80369994"
+			]
+			id: "161B982AB8ED4BCA"
+			rewards: [
+				{
+					id: "6A75B6D02D615992"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "0DF4E7E12079B182"
+					item: {
+						count: 1
+						id: "create_new_age:electrical_connector"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"161B982AB8ED4BCA"
+			]
+			id: "2E65061DB4494E06"
+			rewards: [
+				{
+					id: "1FBA35C1AC0CD70C"
+					item: {
+						count: 4
+						id: "create_new_age:street_light"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "title @a times 10 80 20"
+					elevate_perms: true
+					id: "05DCA521B657AF64"
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "title @a subtitle {\"text\":\"Графік відключень на сьогодні скасовано\",\"color\":\"gray\"}"
+					elevate_perms: true
+					id: "48805831E9D48FF7"
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "title @a title {\"text\":\"☀ СВІТЛО ДАЛИ\",\"color\":\"yellow\",\"bold\":true}"
+					elevate_perms: true
+					id: "4AB0EAC5390BD2DB"
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "execute as @a run playsound minecraft:block.note_block.chime master @s ~ ~ ~ 1 1.2"
+					elevate_perms: true
+					id: "6C6ACB7016A6B4A1"
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					count: 1L
+					id: "62D9CACAACAA8453"
+					item: {
+						count: 1
+						id: "create_new_age:lamp_post"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"2E65061DB4494E06"
+			]
+			id: "06C6E878DC6499C4"
+			rewards: [
+				{
+					id: "2DA0178E0F05A169"
+					type: "xp"
+					xp: 60
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "386185A27694BD36"
+					item: {
+						count: 1
+						id: "create_new_age:street_light"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"4A28C7FD80369994"
+			]
+			id: "1CD5C25D251D9EDA"
+			rewards: [
+				{
+					id: "7625C36D9BDE5C94"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "6E3E363B5DA3E2A9"
+					item: {
+						count: 1
+						id: "create_new_age:basic_motor"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"1CD5C25D251D9EDA"
+			]
+			id: "374D7E8375BA68F9"
+			rewards: [
+				{
+					id: "0320F3BFB279B651"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "6273C80786ECE70B"
+					item: {
+						count: 1
+						id: "create_new_age:heater"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"1CD5C25D251D9EDA"
+			]
+			id: "4DD465DCD5892244"
+			rewards: [
+				{
+					id: "51CDD26CC2ADEAC0"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "06E976E8A0A88DB0"
+					item: {
+						count: 1
+						id: "create_new_age:basic_energiser"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"4DD465DCD5892244"
+			]
+			id: "6E8E1F8CC10A5FC6"
+			rewards: [
+				{
+					id: "730831F671FA01F4"
+					type: "xp"
+					xp: 80
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "67DD24A711883D00"
+					item: {
+						count: 1
+						id: "create_new_age:stirling_engine"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"374D7E8375BA68F9"
+			]
+			id: "54989F991CF6952C"
+			rewards: [
+				{
+					id: "778ACBCFFF5388C3"
+					type: "xp"
+					xp: 60
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "7693678AB7D750C4"
+					item: {
+						count: 1
+						id: "create_new_age:basic_solar_heating_plate"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"3B0D7674E1118F98"
+			]
+			id: "6EF1C92DD810DCC1"
+			rewards: [
+				{
+					id: "00F8CE8CB49FDA4A"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "6ACFB95D6B087231"
+					item: {
+						count: 1
+						id: "createdieselgenerators:plant_oil_bucket"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"3B0D7674E1118F98"
+			]
+			id: "41DD894B93047988"
+			rewards: [
+				{
+					id: "7F1EEC11CCE7177F"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "6D2D6DAEFAA28D3B"
+					item: {
+						count: 1
+						id: "createdieselgenerators:ethanol_bucket"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"6EF1C92DD810DCC1"
+				"41DD894B93047988"
+			]
+			id: "18EB1F8F180B827E"
+			rewards: [
+				{
+					id: "792007300B5878A4"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "3AB6111F14ED206A"
+					item: {
+						count: 1
+						id: "createdieselgenerators:biodiesel_bucket"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 7.0d
+		}
+		{
+			dependencies: [
+				"18EB1F8F180B827E"
+				"2EA47E207DE37896"
+			]
+			id: "48C5F1CB3E9363C2"
+			rewards: [
+				{
+					id: "600BC0ED347C0610"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			tasks: [
+				{
+					count: 1L
+					id: "38EBA4EDE75E64FA"
+					item: {
+						count: 1
+						id: "createdieselgenerators:diesel_engine"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 7.0d
+		}
+		{
+			dependencies: [
+				"48C5F1CB3E9363C2"
+			]
+			id: "216FC3E08E416FCF"
+			rewards: [
+				{
+					id: "03B45D42325FCDA4"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "6FDB835892CBDAD5"
+					item: {
+						count: 1
+						id: "createdieselgenerators:oil_scanner"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 9.0d
+		}
+		{
+			dependencies: [
+				"216FC3E08E416FCF"
+			]
+			id: "27BC5D863BAD736E"
+			rewards: [
+				{
+					id: "59AE1407EEBEAAA6"
+					type: "xp"
+					xp: 80
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "4F98B67B980324D8"
+					item: {
+						count: 1
+						id: "createdieselgenerators:pumpjack_head"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 9.0d
+		}
+		{
+			dependencies: [
+				"27BC5D863BAD736E"
+				"6E1A96130807DD93"
+			]
+			id: "35B01A5A02B9DFDA"
+			rewards: [
+				{
+					id: "57D889552AA6BCDF"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "02825824B399191B"
+					item: {
+						count: 1
+						id: "createdieselgenerators:distillation_controller"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 9.0d
+		}
+		{
+			dependencies: [
+				"27BC5D863BAD736E"
+			]
+			id: "362CAF79EC3C47FC"
+			rewards: [
+				{
+					id: "2827241FAFDB76E8"
+					type: "xp"
+					xp: 60
+				}
+			]
+			tasks: [
+				{
+					count: 64L
+					id: "30532271E9C3A56F"
+					item: {
+						count: 1
+						id: "createdieselgenerators:asphalt_block"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 7.0d
+		}
+		{
+			dependencies: [
+				"35B01A5A02B9DFDA"
+			]
+			id: "15128A730E615B88"
+			rewards: [
+				{
+					id: "5939AF8F3A364355"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					count: 1L
+					id: "345322A8D82B25DC"
+					item: {
+						count: 1
+						id: "createdieselgenerators:huge_diesel_engine"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"161B982AB8ED4BCA"
+				"7FD6B696CB86A1E0"
+			]
+			id: "400F9982FF9A47DE"
+			rewards: [
+				{
+					id: "4EA300BF29690F99"
+					type: "xp"
+					xp: 80
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					count: 4L
+					id: "53EEAF9461046DB3"
+					item: {
+						count: 1
+						id: "pantographsandwires:wire_coil"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "1BB554B9D4307503"
+					item: {
+						count: 1
+						id: "pantographsandwires:pantograph"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 3.0d
+		}
+	]
+}

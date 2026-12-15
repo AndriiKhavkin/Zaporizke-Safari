@@ -9,7 +9,7 @@
 		id: "mythsandlegends:jade_orb"
 	}
 	id: "0F83C01175C8BCFA"
-	order_index: 13
+	order_index: 14
 	quest_links: [ ]
 	quests: [
 		{
@@ -2363,6 +2363,314 @@
 				}
 			]
 			x: 5.2d
+			y: 15.0d
+		}
+		{
+			dependencies: [
+				"0751B090246C3AB7"
+			]
+			icon: {
+				count: 1
+				id: "minecraft:compass"
+			}
+			id: "58A423A30C040D9D"
+			optional: true
+			rewards: [
+				{
+					id: "1A488FC6CD1E7B3E"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "02D9D35357C68E3D"
+					structure: "cobblemonextrastructures:sky_pillar"
+					type: "structure"
+				}
+			]
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"7E2AB079633A61C0"
+			]
+			icon: {
+				count: 1
+				id: "minecraft:compass"
+			}
+			id: "08584FA3818EE131"
+			optional: true
+			rewards: [
+				{
+					id: "04D8C41ECACCC3B2"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "13A69F88C1AF934E"
+					structure: "legendarymonuments:lugia_temple"
+					type: "structure"
+				}
+			]
+			x: 13.200000000000001d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"7E2AB079633A61C0"
+			]
+			icon: {
+				count: 1
+				id: "minecraft:compass"
+			}
+			id: "267A61E91CCE9D64"
+			optional: true
+			rewards: [
+				{
+					id: "427320B7CCE4F1E4"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "285684F502EC0DAF"
+					structure: "legendarymonuments:southern_island"
+					type: "structure"
+				}
+			]
+			x: 14.8d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"7E2AB079633A61C0"
+			]
+			icon: {
+				count: 1
+				id: "minecraft:compass"
+			}
+			id: "380BCB09DF48F2D5"
+			optional: true
+			rewards: [
+				{
+					id: "364DB9DB71A5E3D9"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "25F7B91C2DA1F384"
+					structure: "legendarymonuments:kyuremcave"
+					type: "structure"
+				}
+			]
+			x: 16.4d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"017F3A83D0BA1216"
+			]
+			icon: {
+				count: 1
+				id: "minecraft:compass"
+			}
+			id: "326FCA985E8AD054"
+			optional: true
+			rewards: [
+				{
+					id: "1E870CBDBCD6B9F6"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "163255F1B30EB752"
+					structure: "legendarymonuments:snowpoint_temple"
+					type: "structure"
+				}
+			]
+			x: 14.8d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"017F3A83D0BA1216"
+			]
+			icon: {
+				count: 1
+				id: "minecraft:compass"
+			}
+			id: "1672C07F59E8A162"
+			optional: true
+			rewards: [
+				{
+					id: "4A394CA60A7B3048"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6054A0659D3DC9D5"
+					structure: "legendarymonuments:throneroom_of_knightly_heroes"
+					type: "structure"
+				}
+			]
+			x: 16.4d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"1BA44BC26E5F723F"
+			]
+			icon: {
+				count: 1
+				id: "minecraft:compass"
+			}
+			id: "23E85956C0816D48"
+			optional: true
+			rewards: [
+				{
+					id: "046F32C1DB156974"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "395C768EDA6A03F0"
+					structure: "legendarymonuments:tree_of_life"
+					type: "structure"
+				}
+			]
+			x: 10.0d
+			y: 7.5d
+		}
+		{
+			dependencies: [
+				"1BA44BC26E5F723F"
+			]
+			icon: {
+				count: 1
+				id: "minecraft:compass"
+			}
+			id: "4A8BBD7B1A8FDBDD"
+			optional: true
+			rewards: [
+				{
+					id: "2BA3D9604D1445D5"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "10D03425CE890905"
+					structure: "legendarymonuments:crown_shrine"
+					type: "structure"
+				}
+			]
+			x: 11.600000000000001d
+			y: 7.5d
+		}
+		{
+			dependencies: [
+				"1D793B8A3D43819F"
+			]
+			icon: {
+				count: 1
+				id: "minecraft:compass"
+			}
+			id: "7D743C00F30F9972"
+			optional: true
+			rewards: [
+				{
+					id: "7BEF868B3EA9105D"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "0A8277290A2BEA95"
+					structure: "legendarymonuments:final_island"
+					type: "structure"
+				}
+			]
+			x: 8.4d
+			y: 10.0d
+		}
+		{
+			dependencies: [
+				"1C9D51EA208D930B"
+			]
+			icon: {
+				count: 1
+				id: "minecraft:compass"
+			}
+			id: "55D60C36B2781BBA"
+			optional: true
+			rewards: [
+				{
+					id: "31460EF96C7F9905"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "0772D66109597A00"
+					structure: "legendarymonuments:eternatus_cocoon"
+					type: "structure"
+				}
+			]
+			x: 5.2d
+			y: 12.5d
+		}
+		{
+			dependencies: [
+				"3470DAEA1BCB194F"
+			]
+			icon: {
+				count: 1
+				id: "minecraft:compass"
+			}
+			id: "6181C422765F64E9"
+			optional: true
+			rewards: [
+				{
+					id: "5F09050FE730AB1B"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "3F6980784212CE20"
+					structure: "legendarymonuments:hoopa_pyramid"
+					type: "structure"
+				}
+			]
+			x: 6.800000000000001d
 			y: 15.0d
 		}
 	]

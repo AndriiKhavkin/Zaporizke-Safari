@@ -9,7 +9,7 @@
 		id: "safari:kamiana_baba"
 	}
 	id: "20BE822426F54A49"
-	order_index: 12
+	order_index: 13
 	quest_links: [ ]
 	quests: [
 		{
@@ -34,6 +34,36 @@
 			]
 			x: 0.0d
 			y: 0.0d
+		}
+		{
+			dependencies: [
+				"66412578FBCEDEF2"
+			]
+			icon: {
+				count: 1
+				id: "safari:zoriana_svichka"
+			}
+			id: "47A36CFBF920DDED"
+			optional: true
+			rewards: [
+				{
+					id: "7AA7B93A1B8C7060"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					id: "008E9E7CA577922E"
+					item: {
+						count: 1
+						id: "safari:zoriana_svichka"
+					}
+					type: "item"
+				}
+			]
+			x: -2.0d
+			y: -1.0d
 		}
 		{
 			dependencies: [

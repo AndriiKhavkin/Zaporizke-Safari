@@ -12,7 +12,7 @@ DQ = os.path.join(DALI, 'config/ftbquests/quests')
 random.seed(20261214)
 
 ITEMS = {l.split('\t')[0] for l in open(f'{IDS}/items.tsv', encoding='utf-8') if l.strip()}
-ITEMS |= {'safari:' + x for x in ['zrazok_dnk_mew', 'kulish', 'taranka', 'chereshnia', 'kavun', 'salamakha', 'kozatskyi_pyrih', 'pasport_trenera',
+ITEMS |= {'safari:' + x for x in ['zoriana_svichka', 'kvytok_mohyla', 'zrazok_dnk_mew', 'kulish', 'taranka', 'chereshnia', 'kavun', 'salamakha', 'kozatskyi_pyrih', 'pasport_trenera',
                                    'hramota_kosha', 'kleinod_bunchuk', 'kleinod_pechatka', 'pernach', 'kamiana_baba']}
 ADVS = {l.split('\t')[0] for l in open(f'{IDS}/advancements.tsv', encoding='utf-8') if l.strip()} | {'safari:tck', 'safari:tck_pass', 'safari:root'} | {'safari:badges/' + b for b in ['brock', 'misty', 'lt_surge', 'erika', 'koga', 'sabrina', 'blaine', 'vosmyi', 'champion']}
 STRUCTS = {l.split('\t')[0] for l in open(f'{IDS}/structures.tsv', encoding='utf-8') if l.strip()} | {'safari:ruina_baby'}
@@ -45,7 +45,7 @@ for f in os.listdir(f'{DQ}/chapters'):
         USED.add(m.group(1))
 
 DZHURA = sid('q', 'dzhura_done')                     # квест «Джура більше не джура» — відкриває решту
-PORT = ['andezytova_doba', 'kreslennia', 'ukrzaliznytsia', 'pekelne_vidriadzhennia', 'mandry']
+PORT = ['andezytova_doba', 'kreslennia', 'ukrzaliznytsia', 'pekelne_vidriadzhennia', 'mandry', 'svii_dtek']
 DROP_TITLES = {'Будувати руками: Litematica', 'Інтерсіті Київ — Пекло', 'Посилка в пекло'}
 ITEM_SWAP = {'svitlo:palianytsia': 'minecraft:bread'}
 TEXT_SWAP = [('А потім — під\'єднай до них генератор з розділу «Свій ДТЕК».', 'Цього вистачить, щоб тягнути цілу покебольну фабрику.'), ('перший крок до Інтерсіті', 'перший крок до своєї фабрики'), ('Хлібозавод «Світло Дали»', 'Хлібозавод «Хортиця»'), ('«Світло Дали»', '«Запорізьке сафарі»'), ('Світло Дали', 'Запорізьке сафарі')]
@@ -60,7 +60,7 @@ ported = []
 
 def tr(s):
     for a, b in TEXT_SWAP: s = s.replace(a, b)
-    return s
+    return s.replace(' & ', ' і ')  # FTB: «&» + пробіл = помилка форматування
 
 
 for fn in PORT:
@@ -226,6 +226,12 @@ step += [
       [CT('have_registered', 30, dex='caught')], [XP(60), R('cobblemon:great_ball', 4)], deps=['type_electric', 'type_ghost', 'plavni'], x=4, y=2),
     Q('dex100', 'Великий перепис', ['Сто видів у Покедексі. Писарі Січі втомились записувати.'],
       [CT('have_registered', 100, dex='caught')], [XP(150), R('cobblemon:ultra_ball', 4)], deps=['dex30'], x=6, y=2),
+    Q('scan25', 'Експедиція професора Оука', ['Професор Оук просив повний довідник — а повний довідник пишуть не з чуток.', '',
+      'Проскануй Покедексом 25 покемонів (затисни ПКМ з Покедексом і наведи). Сканування записує вид навіть без ловлі.', '',
+      'У місті професора Оука можна показати йому Покедекс — він оцінить твій прогрес.'],
+      [CT('scan', 25)], [XP(80), R('cobblemon:exp_candy_s', 4)], deps=['scan'], x=4, y=4),
+    Q('scan100', 'Польовий натураліст', ['Сто сканувань. Писарі Січі вже просять у тебе конспекти.'],
+      [CT('scan', 100)], [XP(150), R('cobblemon:exp_candy_m', 3)], deps=['scan25'], x=6, y=4),
     Q('mandrivnyk', 'Чумак', ['Чумаки ходили по сіль до Криму. Ти обійшов пів світу за покемонами. Порівнянно.', '',
       'Далі — розділ «Мандри» з усіма куточками світу.'],
       [C], [XP(80), R('safari:kleinod_bunchuk')], deps=['evolve10', 'dex100'], x=8, y=0, shape='gear', size=1.5),
@@ -243,7 +249,7 @@ GYMS = [('pewter', 'brock', 'Кам\'яний курінь', 'Кам\'янець
         ('fuchsia', 'koga', 'Курінь отруйників', 'Батурин', 'отруйні', 'Кога — ніндзя-отруйник. Психічні й земляні йому не до смаку.'),
         ('saffron', 'sabrina', 'Курінь характерників', 'Харків', 'психічні', 'Сабріна читає думки, як справжній характерник. Темні й привиди — її слабке місце.'),
         ('cinnabar', 'blaine', 'Вогняний курінь', 'Кривий Ріг', 'вогняні', 'Блейн серед вогню й диму. Вода, каміння і земля гасять будь-яку пожежу.')]
-liga = [Q('explorer', 'Намагнічений компас', ['Курені стоять по всьому світу — і в містах (Cities & Structures), і окремими стадіонами (RGS). Годиться будь-який.', '',
+liga = [Q('explorer', 'Намагнічений компас', ['Курені стоять по всьому світу — і в містах (Cities and Structures), і окремими стадіонами (RGS). Годиться будь-який.', '',
           'Компас дослідника: ПКМ → обери місто ccs:… (наприклад ccs:pewter — Кам\'янець) або стадіон rgs:… → компас вкаже напрям і відстань.', '',
           'Картка тренера світиться біля ключового тренера й підказує, кого бити наступним.'],
           [I('explorerscompass:explorerscompass')], [XP(30), R('cobblemon:potion', 4)], deps=['dzhura_done', 'card'], x=0, y=0, shape='gear', size=1.5),
@@ -351,7 +357,7 @@ chapter('kozatska_kukhnia', 'Козацька кухня', 'Голодний к�
 
 # 6. Легенди Хортиці
 ML = 'mythsandlegends:'
-KEYS = 'Ключі легенд (Myths and Legends) лежать у скринях споруд, руїн і данжів. /mal items — що вже маєш. /rytual з ключем у руці — чого бракує.'
+KEYS = 'Ключі легенд (Myths and Legends) лежать у скринях споруд, руїн і данжів. /mal items — що вже маєш. /rytual з ключем у руці — чого бракує. Крім ритуалів, по світу стоять святилища легенд: Дзвонова вежа, Небесний стовп, храми титанів, острів у небі, п\'єдестали (Legendary Monuments і Extra Structures). Компас дослідника знайде їх за назвою.'
 GROUPS = [
  ('nebo', 'Небо і грози', 'minecraft:lightning_rod', ['Ті, хто живе в хмарах і гримить над степом.'], [
    ('rayquaza', 'Рейкваза', ML + 'jade_orb', 'Нефритова сфера', ['Небесний змій ніколи не спускається на землю. Значить, тобі доведеться піднятися до нього.'],
@@ -447,12 +453,34 @@ for gi, (gk, gname, gicon, gdesc, legends) in enumerate(GROUPS):
         pan.append(Q('leg_' + sp, ua, lore + ['', 'Ритуал: ' + how, '', 'Ключ: ' + keyua + '.'],
                      tasks, [XP(300 if sp != 'regigigas' else 800), R('cobblemon:rare_candy', 2)], deps=deps,
                      x=2 + li * 1.6, y=gi * 2.5, shape='hexagon', size=1.2, icon=key if key != 'minecraft:blaze_rod' else 'minecraft:magma_cream'))
+SHRINES = {
+ 'nebo': [('cobblemonextrastructures:sky_pillar', 'Небесний стовп', 'Вежа до хмар, де ночує небесний змій.')],
+ 'voda': [('legendarymonuments:lugia_temple', 'Храм у глибинах', 'Храм, де Лугія ховається від світу.'),
+          ('legendarymonuments:southern_island', 'Південний острів', 'Острів, куди прилітають Латіас і Латіос.'),
+          ('legendarymonuments:kyuremcave', 'Печера Кюрема', 'Крижана печера порожнього дракона.')],
+ 'zemlia': [('legendarymonuments:snowpoint_temple', 'Сніговий храм', 'Під ним спить Реджигігас.'),
+            ('legendarymonuments:throneroom_of_knightly_heroes', 'Тронна зала героїв', 'Тут чекають меч і щит.')],
+ 'lis': [('legendarymonuments:tree_of_life', 'Дерево життя', 'Ксернеас спить під його корінням.'),
+         ('legendarymonuments:crown_shrine', 'Святилище корони', 'Король урожаю шукає свого коня.')],
+ 'hlybyny': [('legendarymonuments:final_island', 'Острів у небі', 'Кажуть, Мю там грається серед хмар. Карту шукай у храмах джунглів.')],
+ 'krai': [('legendarymonuments:eternatus_cocoon', 'Кокон Етернатуса', 'Щось космічне спить у коконі.')],
+ 'nezer': [('legendarymonuments:hoopa_pyramid', 'Піраміда Хупи', 'Пустун сховав тут свої кільця.')],
+}
+for gi, (gk, gname, gicon, gdesc, legends) in enumerate(GROUPS):
+    for si, (st, sname, sdesc) in enumerate(SHRINES.get(gk, [])):
+        pan.append(Q('shr_' + st.split(':')[1], sname, [sdesc, '', 'Святилище з мода Legendary Monuments / Extra Structures. Компас дослідника: шукай ' + st + '.',
+                     'Усередині — свій спосіб покликати легенду (п\'єдестал, ключ або випробування).'],
+                     [S(st)], [XP(150)], deps=['pan_' + gk], x=2 + (len(legends) + si) * 1.6, y=gi * 2.5, shape='diamond', optional=True, icon='minecraft:compass'))
 chapter('panteon', 'Пантеон легенд', 'Ритуали: кожна легенда приходить по-своєму.', 'mythsandlegends:jade_orb', pan)
 chapter('lehendy', 'Легенди Хортиці', 'Блискучі покемони, кам\'яні баби і ті, про кого співають кобзарі.', 'safari:kamiana_baba', [
     Q('shiny_info', 'Блискучі', ['Приблизно один покемон на 8 тисяч народжується блискучим — іншого кольору, з іскрами.', '',
       'Коли блискучий з\'являється біля когось із вас:', '• у чаті — оголошення і точка для JourneyMap (натисни — і вона на мапі);',
       '• дзвін кришталю;', '• покемон світиться крізь стіни 2 хвилини.', '', 'Біжи всі разом. Він не чекатиме.'],
       [C], [XP(10)], deps=['dzhura_done'], x=0, y=0, shape='gear', size=1.5),
+    Q('zorepad', 'Зорепад', ['Раз на багато ночей (шанс 4%) над степом починається зорепад: до ранку кожен, хто стоїть під відкритим небом, може побачити, як зірка падає блискучим покемоном.', '',
+      'Не хочеш чекати долі — запали Зоряну свічку: ПКМ уночі під небом, і три зірки впадуть до тебе (по одній за хвилину).', '',
+      'Рецепт дорогий, бо бажання — штука дорога: 4 діамантові блоки, 2 смарагдові, 2 відлунки з древнього міста, кластер аметисту й рідкісна цукерка.'],
+      [I('safari:zoriana_svichka')], [XP(200)], deps=['shiny_info'], x=-2, y=-1, optional=True, icon='safari:zoriana_svichka'),
     Q('shiny1', 'Блиск у траві', ['Таємний квест: впіймай блискучого покемона.'],
       [CT('catch', 1, shiny=True)], [XP(300), R('cobblemon:ultra_ball', 8), SAY('хтось упіймав блискучого покемона! Січ у захваті.')],
       deps=['shiny_info'], x=2, y=-1, invisible=True),
@@ -589,7 +617,7 @@ def reward_obj(r, key=None):
 
 
 ORDER = ['pershyi_den', 'step_i_plavni', 'shliakh_do_lihy', 'ivi', 'yaitsia_i_kistky', 'andezytova_doba', 'kreslennia', 'ukrzaliznytsia',
-         'pokebolna_fabryka', 'pekelne_vidriadzhennia', 'mandry', 'kozatska_kukhnia', 'lehendy', 'panteon', 'mega']
+         'pokebolna_fabryka', 'svii_dtek', 'pekelne_vidriadzhennia', 'mandry', 'kozatska_kukhnia', 'lehendy', 'panteon', 'mega']
 chapters = {}
 for ch in CH:
     qs = []
@@ -631,10 +659,12 @@ for i, fn in enumerate(ORDER):
 
 data = snbt.parse(open(f'{DQ}/data.snbt', encoding='utf-8').read())
 data['id'] = nid() if not re.fullmatch(r'[0-7][0-9A-F]{15}', str(data.get('id', ''))) else data['id']
-lang[f'file.{data["id"]}.title'] = 'Запорізьке сафарі v0.4'
+lang[f'file.{data["id"]}.title'] = 'Запорізьке сафарі v0.5'
 open(f'{OUT}/data.snbt', 'w', encoding='utf-8', newline='\n').write(snbt.dump(data) + '\n')
 open(f'{OUT}/chapter_groups.snbt', 'w', encoding='utf-8', newline='\n').write('{\n\tchapter_groups: [ ]\n}\n')
 txt = snbt.dump(lang) + '\n'
+for k, v in list(lang.items()):
+    lang[k] = [x.replace(' & ', ' і ') for x in v] if isinstance(v, list) else v.replace(' & ', ' і ')
 for l in ('uk_ua', 'en_us'):
     open(f'{OUT}/lang/{l}.snbt', 'w', encoding='utf-8', newline='\n').write(txt)
 

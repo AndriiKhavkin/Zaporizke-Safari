@@ -542,6 +542,106 @@
 		}
 		{
 			dependencies: [
+				"748693925FAE1E7B"
+			]
+			id: "71EF34EFBAD22FC6"
+			rewards: [
+				{
+					id: "54370CAB92BC670C"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "486306A2C03038B7"
+					item: {
+						count: 4
+						id: "cobblemon:exp_candy_s"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					action: "scan"
+					amount: 25L
+					biome: ""
+					dex_progress: ""
+					dimension: ""
+					form: ""
+					gender: ""
+					icon: {
+						count: 1
+						id: "cobblemon:poke_ball"
+					}
+					id: "0F6B8E9B2B76E514"
+					max_level: 0
+					min_level: 0
+					natures: ""
+					poke_ball_used: ""
+					pokemon: ""
+					pokemon_type: ""
+					region: ""
+					shiny: false
+					time_max: 24000L
+					time_min: 0L
+					type: "cobblemon_tasks:cobblemon_task"
+				}
+			]
+			x: 4.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"71EF34EFBAD22FC6"
+			]
+			id: "298E16E4CBB8AD8F"
+			rewards: [
+				{
+					id: "5F8A2B4654473C89"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "54663DC4C4AF337D"
+					item: {
+						count: 3
+						id: "cobblemon:exp_candy_m"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					action: "scan"
+					amount: 100L
+					biome: ""
+					dex_progress: ""
+					dimension: ""
+					form: ""
+					gender: ""
+					icon: {
+						count: 1
+						id: "cobblemon:poke_ball"
+					}
+					id: "048B5A5A4E17E6EA"
+					max_level: 0
+					min_level: 0
+					natures: ""
+					poke_ball_used: ""
+					pokemon: ""
+					pokemon_type: ""
+					region: ""
+					shiny: false
+					time_max: 24000L
+					time_min: 0L
+					type: "cobblemon_tasks:cobblemon_task"
+				}
+			]
+			x: 6.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
 				"6BFED08BF20DD122"
 				"4CC2166D2442CB0A"
 			]
