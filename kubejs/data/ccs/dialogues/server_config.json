@@ -48,7 +48,7 @@
           {
             "text": {
               "type": "expression",
-              "expression": "'Привітання Дуба: ' + q.run_script('ccs:config_oak_welcome')"
+              "expression": "'Привітання Оука: ' + q.run_script('ccs:config_oak_welcome')"
             },
             "value": "oak_welcome",
             "action": [
@@ -209,7 +209,7 @@
       "id": "oak_welcome",
       "speaker": "npc",
       "lines": [
-        "§nПривітання професора Дуба для новачків",
+        "§nПривітання професора Оука для новачків",
         {
           "type": "expression",
           "expression": "'Зараз: ' + q.run_script('ccs:config_oak_welcome')"

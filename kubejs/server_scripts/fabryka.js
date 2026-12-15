@@ -71,8 +71,16 @@ Object.keys(SAFARI_POWERED).forEach(id => {
   BlockEvents.broken(id, event => { event.block.level.server.persistentData.remove(safariMachineKey(event.block)) })
   BlockEvents.rightClicked(id, event => {
     if (String(event.hand) != 'MAIN_HAND') return
-    if (!event.block.level.server.persistentData.getBoolean(safariMachineKey(event.block))) return
-    if (safariSpinning(event.block)) return
+    let srv = event.block.level.server
+    if (!srv.persistentData.getBoolean(safariMachineKey(event.block))) return
+    if (safariSpinning(event.block)) {
+      // відключення ДТЕК: машина стоїть, якщо в гравця нема власного генератора (див. dtek.js)
+      if (srv.persistentData.getLong('safari_blackout_until') > event.block.level.getTime() && !event.player.getTags().contains('safari.energy')) {
+        event.player.setStatusMessage(Text.of('§e⚡ ДТЕК: §7у твоєму районі відключення. Постав власний генератор (Стірлінг чи дизель) — і світло буде.'))
+        event.cancel()
+      }
+      return
+    }
     event.player.setStatusMessage(Text.of('§c⚙ ' + SAFARI_POWERED[id] + ' без струму: §7постав впритул вал або шестерню Create, що крутиться'))
     event.cancel()
   })

@@ -26,6 +26,8 @@ StartupEvents.registry('item', event => {
   award('pernach', 'Пернач кошового отамана', 'epic')
   // Археологія: зразок ДНК для лабораторного ритуалу Мьюту
   event.create('safari:zrazok_dnk_mew').displayName('Зразок ДНК Мю').maxStackSize(16).rarity('rare')
+  event.create('safari:kvytok_mohyla').displayName('Квиток до могили').maxStackSize(1).rarity('uncommon')
+  event.create('safari:zoriana_svichka').displayName('Зоряна свічка').maxStackSize(1).rarity('epic')
 })
 
 // Святилище «Кам'яна баба»: біля неї гравці, що стоять AFK, можуть приманити легендарного покемона
