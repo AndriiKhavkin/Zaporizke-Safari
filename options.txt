@@ -7,3 +7,4 @@ key_key.cobblemon.upshiftparty:key.keyboard.up
 key_key.cobblemon.downshiftparty:key.keyboard.down
 key_key.cobblemon.ridingfreelook:key.keyboard.g
 key_iris.keybind.reload:key.keyboard.unknown
+resourcePacks:["vanilla","mod_resources","file/Maxi's-JM+CM_Pixel-U11.zip"]
