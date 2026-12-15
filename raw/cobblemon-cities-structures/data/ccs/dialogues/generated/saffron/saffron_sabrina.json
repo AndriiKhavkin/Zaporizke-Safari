@@ -1,0 +1,113 @@
+{
+  "initializationAction": [
+    "v.min_level=55;",
+    "v.advancement='ccs:kanto/saffron/sabrina';",
+    "q.npc.data.advancement=v.advancement;",
+    "q.npc.data.trainer_id='leader_sabrina';",
+    "q.npc.data.battle_type = 'single';",
+    "t.next_page = q.run_script('ccs:battle__landing');",
+    "q.dialogue.set_page(t.next_page);"
+  ],
+  "speakers": {
+    "npc": {
+      "name": {
+        "type": "expression",
+        "expression": "q.npc.name"
+      },
+      "face": "q.npc.face();"
+    }
+  },
+  "pages": [
+    {
+      "id": "line_1",
+      "speaker": "npc",
+      "lines": [
+        "I had a vision of your arrival!"
+      ],
+      "input": [
+        "q.dialogue.set_page('line_2');"
+      ]
+    },
+    {
+      "id": "line_2",
+      "speaker": "npc",
+      "lines": [
+        "I have had psychic powers since I was a child. I first learned to bend spoons with my mind."
+      ],
+      "input": [
+        "q.dialogue.set_page('battle');"
+      ]
+    },
+    {
+      "id": "battle",
+      "speaker": "npc",
+      "lines": [
+        "I dislike fighting, but if you wish, I will show you my powers!"
+      ],
+      "input": [
+        "q.dialogue.close();",
+        "!q.is_blank(v.min_level) ? {q.npc.data.min_level=v.min_level;};",
+        "!q.is_blank(v.advancement) ?{ q.run_command('/execute at @e[type=marker,tag=leader_sabrina,limit=1,sort=nearest] run tp ' + q.player.username() + ' ~ ~ ~ facing entity ' + q.npc.uuid() );};",
+        "q.run_script('ccs:battle__start');"
+      ]
+    },
+    {
+      "id": "win",
+      "speaker": "npc",
+      "lines": [
+        "I'm shocked! But, a loss is a loss. I admit I didn't work hard enough to win! You earned the Marsh Badge!"
+      ],
+      "escapeAction": "q.dialogue.input();",
+      "input": [
+        "v.reward_type='tm';",
+        "v.reward='trickroom';",
+        "t.next_page = q.run_script('ccs:battle__landing_win');",
+        "q.dialogue.set_page(t.next_page)"
+      ]
+    },
+    {
+      "id": "reward_give",
+      "speaker": "npc",
+      "lines": [
+        "Wait, please take this TM with you!"
+      ],
+      "input": [
+        "q.run_script('ccs:give_reward');",
+        "q.dialogue.set_page('reward_gave');"
+      ]
+    },
+    {
+      "id": "reward_gave",
+      "speaker": "npc",
+      "lines": [
+        "TM116 is Trick Room. It flips dimensions to allow slower Pok\u00e9mon to go first. It's quite a potent strategy in Doubles."
+      ],
+      "input": [
+        "q.dialogue.close();"
+      ]
+    },
+    {
+      "id": "won",
+      "speaker": "npc",
+      "lines": [
+        "Everyone has psychic power! People just don't realize it!"
+      ],
+      "input": [
+        "q.dialogue.close();"
+      ]
+    },
+    {
+      "id": "bye",
+      "speaker": "npc",
+      "lines": [],
+      "input": {
+        "type": "auto-continue",
+        "delay": 0.01,
+        "allowSkip": false,
+        "action": [
+          "q.dialogue.close();"
+        ]
+      }
+    }
+  ]
+}

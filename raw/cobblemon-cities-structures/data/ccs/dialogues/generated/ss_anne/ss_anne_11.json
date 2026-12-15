@@ -1,0 +1,80 @@
+{
+  "initializationAction": [
+    "v.min_level=30;",
+    "v.advancement='';",
+    "q.npc.data.advancement=v.advancement;",
+    "q.npc.data.trainer_id='gentleman';",
+    "q.npc.data.battle_type = 'single';",
+    "t.next_page = q.run_script('ccs:battle__landing');",
+    "q.dialogue.set_page(t.next_page);"
+  ],
+  "speakers": {
+    "npc": {
+      "name": {
+        "type": "expression",
+        "expression": "q.npc.name"
+      },
+      "face": "q.npc.face();"
+    }
+  },
+  "pages": [
+    {
+      "id": "line_1",
+      "speaker": "npc",
+      "lines": [
+        "You insolent pup!"
+      ],
+      "input": [
+        "q.dialogue.set_page('battle');"
+      ]
+    },
+    {
+      "id": "battle",
+      "speaker": "npc",
+      "lines": [
+        "How dare you barge in!"
+      ],
+      "input": [
+        "q.dialogue.close();",
+        "!q.is_blank(v.min_level) ? {q.npc.data.min_level=v.min_level;};",
+        "!q.is_blank(v.advancement) ?{ q.run_command('/execute at @e[type=marker,tag=gentleman,limit=1,sort=nearest] run tp ' + q.player.username() + ' ~ ~ ~ facing entity ' + q.npc.uuid() );};",
+        "q.run_script('ccs:battle__start');"
+      ]
+    },
+    {
+      "id": "win",
+      "speaker": "npc",
+      "lines": [
+        "Humph! You rude child! You have no sense of courtesy!"
+      ],
+      "escapeAction": "q.dialogue.input();",
+      "input": [
+        "t.next_page = q.run_script('ccs:battle__landing_win');",
+        "q.dialogue.set_page(t.next_page);"
+      ]
+    },
+    {
+      "id": "won",
+      "speaker": "npc",
+      "lines": [
+        "I wish to be left alone! Get out!"
+      ],
+      "input": [
+        "q.dialogue.close();"
+      ]
+    },
+    {
+      "id": "bye",
+      "speaker": "npc",
+      "lines": [],
+      "input": {
+        "type": "auto-continue",
+        "delay": 0.01,
+        "allowSkip": false,
+        "action": [
+          "q.dialogue.close();"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "speakers": {
+    "player": {
+      "name": {
+        "type": "expression",
+        "expression": "q.player.name"
+      },
+      "face": "q.player.face();"
+    }
+  },
+  "pages": [
+    {
+      "id": "line_0",
+      "speaker": "npc",
+      "lines": [],
+      "input": {
+        "type": "auto-continue",
+        "delay": 0.01,
+        "allowSkip": false,
+        "action": [
+          "v.reward_type='item';",
+          "v.reward = q.npc.config.item_id;",
+          "t.reward_landing = q.run_script('ccs:reward__landing');",
+          "q.dialogue.set_page(t.reward_landing)"
+        ]
+      }
+    },
+    {
+      "id": "reward_give",
+      "speaker": "player",
+      "lines": [],
+      "input": {
+        "type": "auto-continue",
+        "delay": 0.01,
+        "allowSkip": false,
+        "action": [
+          "q.run_script('ccs:give_reward');",
+          "q.dialogue.set_page('reward_give_1')"
+        ]
+      }
+    },
+    {
+      "id": "reward_give_1",
+      "speaker": "player",
+      "lines": [
+        {
+          "type": "expression",
+          "expression": "'You found a ' + q.npc.config.item_name + '!'"
+        }
+      ],
+      "input": [
+        "q.dialogue.close();"
+      ]
+    },
+    {
+      "id": "reward_gave",
+      "speaker": "player",
+      "lines": [
+        "You've already claimed this loot!"
+      ],
+      "input": [
+        "q.dialogue.close();"
+      ]
+    }
+  ]
+}

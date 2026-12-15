@@ -1,0 +1,14 @@
+{
+    "values": [
+        "ccs:cerulean",
+        "ccs:ss_anne",
+        {
+            "id": "bca:village/water_large",
+            "required": false
+        },
+        {
+            "id": "bca:village/water_mid",
+            "required": false
+        }
+    ]
+}

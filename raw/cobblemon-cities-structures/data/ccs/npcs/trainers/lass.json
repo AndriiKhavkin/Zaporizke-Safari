@@ -1,0 +1,30 @@
+{
+  "resourceIdentifier": "ccs:lass",
+  "presets": [
+    "ccs:trainer"
+  ],
+  "names": [
+    "Lass"
+  ],
+  "ai": [
+    {
+      "type": "apply_behaviours",
+      "behaviours": [
+        "cobblemon:npc_scale_configuration"
+      ]
+    },
+    {
+      "type": "set_variables",
+      "variableValues": {
+        "npc_render_scale": "0.95"
+      }
+    }
+  ],
+  "config": [
+    {
+      "variableName": "trainer_id",
+      "type": "TEXT",
+      "defaultValue": "lass"
+    }
+  ]
+}

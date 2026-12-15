@@ -1,0 +1,26 @@
+{
+  "hitbox": "player",
+  "names": [
+    "Teleport"
+  ],
+  "hideNameTag": true,
+  "isMovable": false,
+  "canDespawn": false,
+  "isInvulnerable": true,
+  "allowProjectileHits": false,
+  "ai": [
+    {
+      "type": "apply_behaviours",
+      "behaviours": [
+        "cobblemon:resource_identifier",
+        "ccs:tp_on_touch"
+      ]
+    },
+    {
+      "type": "set_variables",
+      "variableValues": {
+        "resource_identifier": "ccs:placeholder"
+      }
+    }
+  ]
+}

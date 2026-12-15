@@ -1,0 +1,43 @@
+{
+  "hitbox": "player",
+  "names": [
+    "Item"
+  ],
+  "isMovable": false,
+  "isInvulnerable": true,
+  "canDespawn": false,
+  "ai": [
+    {
+      "type": "apply_behaviours",
+      "behaviours": [
+        "cobblemon:resource_identifier",
+        "cobblemon:stationary"
+      ]
+    },
+    {
+      "type": "set_variables",
+      "variableValues": {
+        "resource_identifier": "ccs:poke_ball"
+      }
+    }
+  ],
+  "config": [
+    {
+      "variableName": "item_name",
+      "displayName": "item_name",
+      "type": "TEXT",
+      "defaultValue": ""
+    },
+    {
+      "variableName": "item_id",
+      "displayName": "item_id",
+      "type": "TEXT",
+      "defaultValue": ""
+    }
+  ],
+  "interaction": {
+    "type": "dialogue",
+    "dialogue": "ccs:item_loot"
+  },
+  "hideNameTag": true
+}

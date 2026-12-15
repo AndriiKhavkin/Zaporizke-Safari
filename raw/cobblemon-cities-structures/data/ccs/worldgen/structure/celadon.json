@@ -1,0 +1,101 @@
+{
+	"type": "lithostitched:jigsaw",
+	"biomes": "#ccs:celadon",
+	"adapt_noise": false,
+	"spawn_overrides": {
+		"monster": {
+			"bounding_box": "piece",
+			"spawns": []
+		},
+		"creature": {
+			"bounding_box": "piece",
+			"spawns": []
+		},
+		"ambient": {
+			"bounding_box": "piece",
+			"spawns": []
+		},
+		"water_creature": {
+			"bounding_box": "piece",
+			"spawns": []
+		},
+		"water_ambient": {
+			"bounding_box": "piece",
+			"spawns": []
+		},
+		"underground_water_creature": {
+			"bounding_box": "piece",
+			"spawns": []
+		},
+		"axolotls": {
+			"bounding_box": "piece",
+			"spawns": []
+		}
+	},
+	"terrain_adaptation": "none",
+	"start_pool": "ccs:celadon/center",
+	"size": 20,
+	"step": "surface_structures",
+	"start_height": {
+		"absolute": -19
+	},
+	"project_start_to_heightmap": "WORLD_SURFACE_WG",
+	"max_distance_from_center": {
+		"horizontal": 61,
+		"vertical": 4064
+	},
+	"use_expansion_hack": true,
+	"pool_aliases": [
+		{
+			"type": "direct",
+			"alias": "ccs:roads",
+			"target": "ccs:celadon/roads"
+		},
+		{
+			"type": "direct",
+			"alias": "ccs:houses/1x1",
+			"target": "ccs:celadon/houses/1x1"
+		},
+		{
+			"type": "direct",
+			"alias": "ccs:houses/2x1",
+			"target": "ccs:celadon/houses/2x1"
+		},
+		{
+			"type": "direct",
+			"alias": "ccs:houses/2x2",
+			"target": "ccs:celadon/houses/2x2"
+		},
+		{
+			"type": "direct",
+			"alias": "ccs:houses/3x2",
+			"target": "ccs:celadon/houses/3x2"
+		},
+		{
+			"type": "direct",
+			"alias": "ccs:houses/start",
+			"target": "ccs:celadon/houses/start"
+		},
+		{
+			"type": "direct",
+			"alias": "ccs:foundations",
+			"target": "ccs:celadon/foundations"
+		},
+		{
+			"type": "direct",
+			"alias": "ccs:decos",
+			"target": "ccs:celadon/decos"
+		},
+		{
+			"type": "direct",
+			"alias": "ccs:city_npc",
+			"target": "ccs:celadon/city_npc"
+		},
+		{
+			"type": "direct",
+			"alias": "ccs:trees",
+			"target": "ccs:celadon/trees"
+		}
+	],
+	"liquid_settings": "ignore_waterlogging"
+}

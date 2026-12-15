@@ -1,0 +1,1042 @@
+abomasnow	True	gen4	Abomasnow	grass	ice	{"amount":8,"entries":[{"item":"minecraft:snowball","quantityRange":"0-2"},{"item":"minecraft:sweet_berries","quantityRange":"2-4"},{"item":"cobblemon:never_melt_ice","percentage":5.0},{"item":"cobblemon:occa_berry","percentage":5.0}]}	
+abra	True	gen1	Abra	psychic		{"amount":3,"entries":[{"item":"minecraft:ender_pearl","quantityRange":"0-1"},{"item":"cobblemon:twisted_spoon","percentage":2.5},{"item":"cobblemon:kasib_berry","percentage":2.5}]}	kadabra
+absol	True	gen3	Absol	dark		{"amount":3,"entries":[{"item":"cobblemon:razor_claw","percentage":5.0},{"item":"cobblemon:life_orb","percentage":5.0},{"item":"cobblemon:roseli_berry","percentage":5.0}]}	
+accelgor	True	gen5	Accelgor	bug		{"amount":1,"entries":[{"item":"cobblemon:shed_shell","percentage":5.0}]}	
+aegislash	True	gen6	Aegislash	steel	ghost	{"amount":6,"entries":[{"item":"minecraft:iron_nugget","quantityRange":"0-3"},{"item":"minecraft:iron_sword","percentage":10.0},{"item":"cobblemon:dusk_stone","percentage":10.0},{"item":"cobblemon:ability_shield","percentage":10.0}]}	
+aerodactyl	True	gen1,fossil	Aerodactyl	rock	flying	{"amount":4,"entries":[{"item":"minecraft:bone","quantityRange":"0-3"},{"item":"cobblemon:rocky_helmet","percentage":10.0}]}	
+aggron	True	gen3	Aggron	steel	rock	{"amount":5,"entries":[{"item":"minecraft:raw_iron","quantityRange":"0-3"},{"item":"cobblemon:hard_stone","percentage":10.0},{"item":"cobblemon:chople_berry","percentage":10.0}]}	
+aipom	True	gen2	Aipom	normal		{"amount":1,"entries":[{"item":"cobblemon:nanab_berry","percentage":2.5}]}	ambipom
+alakazam	True	gen1	Alakazam	psychic		{"amount":5,"entries":[{"item":"minecraft:ender_pearl","quantityRange":"0-3"},{"item":"cobblemon:twisted_spoon","percentage":10.0},{"item":"cobblemon:kasib_berry","percentage":10.0}]}	
+alcremie	True	gen8	Alcremie	fairy		{"amount":3,"entries":[{"item":"minecraft:sugar","quantityRange":"0-2"},{"item":"minecraft:cake","percentage":5.0}]}	
+alomomola	True	gen5	Alomomola	water		{"amount":3,"entries":[{"item":"minecraft:cod"},{"item":"minecraft:bone_meal","percentage":5.0},{"item":"cobblemon:deep_sea_scale","percentage":5.0}]}	
+altaria	True	gen3	Altaria	dragon	flying	{"amount":4,"entries":[{"item":"minecraft:white_wool","quantityRange":"0-2"},{"item":"minecraft:chicken"},{"item":"cobblemon:yache_berry","percentage":5.0}]}	
+amaura	True	gen6,fossil	Amaura	rock	ice	{"amount":1,"entries":[{"item":"cobblemon:never_melt_ice","percentage":5.0}]}	aurorus
+ambipom	True	gen4	Ambipom	normal		{"amount":1,"entries":[{"item":"cobblemon:nanab_berry","percentage":5.0}]}	
+amoonguss	True	gen5	Amoonguss	grass	poison	{"amount":3,"entries":[{"item":"minecraft:red_mushroom","quantityRange":"0-2"},{"item":"cobblemon:cheri_berry","percentage":5.0}]}	
+ampharos	True	gen2	Ampharos	electric		{"amount":5,"entries":[{"item":"minecraft:mutton","quantityRange":"2-4"},{"item":"cobblemon:cheri_berry","percentage":10.0}]}	
+annihilape	True	gen9	Annihilape	fighting	ghost	{"amount":2,"entries":[{"item":"cobblemon:muscle_band","percentage":10.0},{"item":"cobblemon:payapa_berry","percentage":10.0}]}	
+anorith	True	gen3,fossil	Anorith	rock	bug	{"amount":1,"entries":[{"item":"cobblemon:quick_claw","percentage":5.0}]}	armaldo
+appletun	True	gen8	Appletun	grass	dragon	{"amount":2,"entries":[{"item":"minecraft:apple"},{"item":"cobblemon:yache_berry","percentage":10.0}]}	
+applin	True	gen8	Applin	grass	dragon	{"amount":2,"entries":[{"item":"minecraft:apple"},{"item":"cobblemon:yache_berry","percentage":2.5}]}	flapple,appletun,dipplin
+araquanid	True	gen7	Araquanid	water	bug	{"amount":2,"entries":[{"item":"cobblemon:mystic_water","percentage":5.0},{"item":"cobblemon:wepear_berry","percentage":5.0}]}	
+arbok	True	gen1	Arbok	poison		{"amount":1,"entries":[{"item":"cobblemon:razor_fang","percentage":5.0}]}	
+arboliva	True	gen9	Arboliva	grass	normal	{"amount":2,"entries":[{"item":"cobblemon:big_root","percentage":10.0},{"item":"cobblemon:kebia_berry","percentage":10.0}]}	
+arcanine	True	gen1,kantonian_form	Arcanine	fire		{"amount":3,"entries":[{"item":"minecraft:bone","quantityRange":"0-2"},{"item":"cobblemon:rawst_berry","percentage":5.0}]}	
+arceus	False	gen4,mythical	Arceus	normal		{}	
+archaludon	True	gen9	Archaludon	steel	dragon	{}	
+archen	True	gen5,fossil	Archen	rock	flying	{"amount":2,"entries":[{"item":"minecraft:feather","quantityRange":"0-2"}]}	archeops
+archeops	True	gen5,fossil	Archeops	rock	flying	{"amount":3,"entries":[{"item":"minecraft:feather","quantityRange":"0-3"}]}	
+arctibax	False	gen9	Arctibax	dragon	ice	{"amount":1,"entries":[{"item":"cobblemon:haban_berry","percentage":5.0}]}	baxcalibur
+arctovish	True	gen8	Arctovish	water	ice	{"amount":3,"entries":[{"item":"minecraft:bone","quantityRange":"0-2"},{"item":"minecraft:cod"}]}	
+arctozolt	True	gen8	Arctozolt	electric	ice	{"amount":4,"entries":[{"item":"minecraft:bone","quantityRange":"0-2"},{"item":"minecraft:feather","quantityRange":"0-2"}]}	
+ariados	True	gen2	Ariados	bug	poison	{"amount":7,"entries":[{"item":"minecraft:string","quantityRange":"0-2"},{"item":"minecraft:spider_eye","quantityRange":"0-2"},{"item":"minecraft:rotten_flesh","quantityRange":"0-2"},{"item":"cobblemon:poison_barb","percentage":5.0}]}	
+armaldo	True	gen3,fossil	Armaldo	rock	bug	{"amount":1,"entries":[{"item":"cobblemon:quick_claw","percentage":10.0}]}	
+armarouge	True	gen9	Armarouge	fire	psychic	{"amount":5,"entries":[{"item":"minecraft:charcoal","quantityRange":"0-2"},{"item":"cobblemon:charcoal_stick","percentage":5.0},{"item":"cobblemon:auspicious_armor","percentage":5.0},{"item":"cobblemon:rawst_berry","percentage":5.0}]}	
+aromatisse	True	gen6	Aromatisse	fairy		{"amount":2,"entries":[{"item":"cobblemon:kebia_berry","percentage":5.0},{"item":"cobblemon:fairy_feather","percentage":5.0}]}	
+aron	True	gen3	Aron	steel	rock	{"amount":3,"entries":[{"item":"minecraft:raw_iron","quantityRange":"0-1"},{"item":"cobblemon:hard_stone","percentage":2.5},{"item":"cobblemon:chople_berry","percentage":2.5}]}	lairon
+arrokuda	True	gen8	Arrokuda	water		{"amount":2,"entries":[{"item":"minecraft:salmon"},{"item":"minecraft:bone_meal","percentage":5.0}]}	barraskewda
+articuno	True	gen1,legendary,kantonian_form	Articuno	ice	flying	{"amount":6,"entries":[{"item":"minecraft:feather","quantityRange":"2-4"},{"item":"minecraft:chicken"},{"item":"cobblemon:never_melt_ice"}]}	
+audino	True	gen5	Audino	normal		{"amount":2,"entries":[{"item":"cobblemon:oran_berry","percentage":5.0},{"item":"cobblemon:fairy_feather","percentage":5.0}]}	
+aurorus	True	gen6,fossil	Aurorus	rock	ice	{"amount":1,"entries":[{"item":"cobblemon:never_melt_ice","percentage":10.0}]}	
+avalugg	True	gen6,kalosian_form	Avalugg	ice		{"amount":2,"entries":[{"item":"cobblemon:never_melt_ice","percentage":5.0},{"item":"cobblemon:aspear_berry","percentage":5.0}]}	
+axew	True	gen5	Axew	dragon		{"amount":2,"entries":[{"item":"cobblemon:dragon_fang","percentage":2.5},{"item":"cobblemon:haban_berry","percentage":2.5}]}	fraxure
+azelf	False	gen4,legendary	Azelf	psychic		{}	
+azumarill	True	gen2	Azumarill	water	fairy	{"amount":1,"entries":[{"item":"cobblemon:kebia_berry","percentage":10.0}]}	
+azurill	True	gen3,baby	Azurill	normal	fairy	{"amount":1,"entries":[{"item":"cobblemon:kebia_berry","percentage":2.5}]}	marill
+bagon	True	gen3	Bagon	dragon		{"amount":3,"entries":[{"item":"cobblemon:dragon_fang","percentage":2.5},{"item":"cobblemon:dragon_scale","percentage":2.5},{"item":"cobblemon:yache_berry","percentage":2.5}]}	shelgon
+baltoy	True	gen3	Baltoy	ground	psychic	{"amount":3,"entries":[{"item":"minecraft:clay_ball","quantityRange":"0-1"},{"item":"cobblemon:light_clay","percentage":2.5},{"item":"cobblemon:colbur_berry","percentage":2.5}]}	claydol
+banette	True	gen3	Banette	ghost		{"amount":2,"entries":[{"item":"minecraft:phantom_membrane","percentage":5.0},{"item":"cobblemon:spell_tag","percentage":5.0}]}	
+barbaracle	True	gen6	Barbaracle	rock	water	{"amount":1,"entries":[{"item":"cobblemon:rindo_berry","percentage":5.0}]}	
+barboach	True	gen3	Barboach	water	ground	{"amount":2,"entries":[{"item":"minecraft:clay_ball","quantityRange":"0-1"},{"item":"cobblemon:rindo_berry","percentage":2.5}]}	whiscash
+barraskewda	True	gen8	Barraskewda	water		{"amount":2,"entries":[{"item":"minecraft:salmon"},{"item":"minecraft:bone_meal","percentage":10.0}]}	
+basculegion	True	gen8a	Basculegion	water	ghost	{"amount":2,"entries":[{"item":"minecraft:salmon"},{"item":"minecraft:bone_meal","percentage":5.0}]}	
+basculin	True	gen5,unovan_form	Basculin	water		{"amount":3,"entries":[{"item":"minecraft:salmon"},{"item":"minecraft:bone_meal","percentage":5.0},{"item":"cobblemon:deep_sea_tooth","percentage":5.0}]}	
+bastiodon	True	gen4,fossil	Bastiodon	rock	steel	{"amount":2,"entries":[{"item":"minecraft:bone","quantityRange":"0-2"}]}	
+baxcalibur	False	gen9,powerhouse	Baxcalibur	dragon	ice	{"amount":1,"entries":[{"item":"cobblemon:haban_berry","percentage":10.0}]}	
+bayleef	True	gen2	Bayleef	grass		{"amount":1,"entries":[{"item":"cobblemon:miracle_seed","percentage":10.0}]}	meganium
+beartic	True	gen5	Beartic	ice		{"amount":5,"entries":[{"item":"minecraft:snowball","quantityRange":"0-2"},{"item":"minecraft:cod","quantityRange":"0-2"},{"item":"cobblemon:aspear_berry","percentage":5.0}]}	
+beautifly	True	gen3	Beautifly	bug	flying	{"amount":3,"entries":[{"item":"cobblemon:bright_powder","percentage":5.0},{"item":"cobblemon:shed_shell","percentage":5.0},{"item":"cobblemon:pecha_berry","percentage":5.0}]}	
+beedrill	True	gen1	Beedrill	bug	poison	{"amount":3,"entries":[{"item":"cobblemon:poison_barb","percentage":5.0},{"item":"cobblemon:shed_shell","percentage":5.0},{"item":"cobblemon:pinap_berry","percentage":5.0}]}	
+beheeyem	True	gen5	Beheeyem	psychic		{"amount":4,"entries":[{"item":"minecraft:ender_pearl","quantityRange":"0-2"},{"item":"cobblemon:light_clay","percentage":5.0},{"item":"cobblemon:colbur_berry","percentage":5.0}]}	
+beldum	True	gen3	Beldum	steel	psychic	{"amount":2,"entries":[{"item":"minecraft:ender_pearl","quantityRange":"0-1"},{"item":"cobblemon:metal_coat","percentage":2.5}]}	metang
+bellibolt	True	gen9	Bellibolt	electric		{"amount":2,"entries":[{"item":"minecraft:ochre_froglight","percentage":5.0},{"item":"cobblemon:wepear_berry","percentage":5.0}]}	
+bellossom	True	gen2	Bellossom	grass		{"amount":2,"entries":[{"item":"cobblemon:absorb_bulb","percentage":10.0},{"item":"cobblemon:pecha_berry","percentage":10.0}]}	
+bellsprout	True	gen1	Bellsprout	grass	poison	{"amount":2,"entries":[{"item":"cobblemon:big_root","percentage":2.5},{"item":"cobblemon:pinap_berry","percentage":2.5}]}	weepinbell
+bergmite	True	gen6,kalosian_form	Bergmite	ice		{"amount":2,"entries":[{"item":"cobblemon:never_melt_ice","percentage":2.5},{"item":"cobblemon:aspear_berry","percentage":2.5}]}	avalugg,avalugg
+bewear	True	gen7	Bewear	normal	fighting	{"amount":1,"entries":[{"item":"cobblemon:chople_berry","percentage":5.0}]}	
+bibarel	True	gen4	Bibarel	normal	water	{"amount":3,"entries":[{"item":"minecraft:stick","quantityRange":"0-2"},{"item":"cobblemon:oran_berry","percentage":5.0}]}	
+bidoof	True	gen4	Bidoof	normal		{"amount":2,"entries":[{"item":"minecraft:stick","quantityRange":"0-1"},{"item":"cobblemon:oran_berry","percentage":2.5}]}	bibarel
+binacle	True	gen6	Binacle	rock	water	{"amount":1,"entries":[{"item":"cobblemon:rindo_berry","percentage":2.5}]}	barbaracle
+bisharp	True	gen5	Bisharp	dark	steel	{"amount":2,"entries":[{"item":"minecraft:iron_helmet","percentage":5.0},{"item":"cobblemon:chople_berry","percentage":5.0}]}	kingambit
+blacephalon	False	gen7,ultra_beast	Blacephalon	fire	ghost	{"amount":3,"entries":[{"item":"minecraft:echo_shard","quantityRange":"1-3"}]}	
+blastoise	True	gen1	Blastoise	water		{"amount":4,"entries":[{"item":"minecraft:turtle_scute","quantityRange":"0-3"},{"item":"cobblemon:mystic_water","percentage":25.0}]}	
+blaziken	True	gen3	Blaziken	fire	fighting	{"amount":5,"entries":[{"item":"minecraft:feather","quantityRange":"0-3"},{"item":"minecraft:chicken"},{"item":"cobblemon:charcoal_stick","percentage":25.0}]}	
+blipbug	False	gen8	Blipbug	bug		{"amount":2,"entries":[{"item":"cobblemon:psychic_seed","percentage":2.5},{"item":"cobblemon:razz_berry","percentage":2.5}]}	dottler
+blissey	True	gen2	Blissey	normal		{"amount":1,"entries":[{"item":"cobblemon:lucky_egg","percentage":25.0},{"item":"cobblemon:oval_stone","percentage":25.0},{"item":"minecraft:egg","percentage":50.0}]}	
+blitzle	True	gen5	Blitzle	electric		{"amount":2,"entries":[{"item":"minecraft:leather","quantityRange":"0-1"},{"item":"cobblemon:cheri_berry","percentage":2.5}]}	zebstrika
+boldore	True	gen5	Boldore	rock		{"amount":5,"entries":[{"item":"minecraft:raw_copper","quantityRange":"0-2"},{"item":"cobblemon:hard_stone","percentage":5.0},{"item":"cobblemon:everstone","percentage":5.0},{"item":"cobblemon:black_augurite","percentage":5.0}]}	gigalith
+boltund	True	gen8	Boltund	electric		{"amount":3,"entries":[{"item":"minecraft:bone","quantityRange":"0-2"},{"item":"cobblemon:wepear_berry","percentage":5.0}]}	
+bombirdier	False	gen9	Bombirdier	flying	dark	{"amount":4,"entries":[{"item":"minecraft:feather","quantityRange":"0-2"},{"item":"minecraft:chicken"},{"item":"cobblemon:razz_berry","percentage":5.0}]}	
+bonsly	True	gen4,baby	Bonsly	rock		{"amount":2,"entries":[{"item":"cobblemon:hard_stone","percentage":2.5},{"item":"cobblemon:passho_berry","percentage":2.5}]}	sudowoodo
+bouffalant	True	gen5	Bouffalant	normal		{"amount":8,"entries":[{"item":"minecraft:leather","quantityRange":"0-2"},{"item":"minecraft:beef","quantityRange":"1-3"},{"item":"minecraft:brown_wool","quantityRange":"1-2"},{"item":"cobblemon:wepear_berry","percentage":5.0}]}	
+bounsweet	True	gen7	Bounsweet	grass		{"amount":2,"entries":[{"item":"cobblemon:grassy_seed","percentage":2.5},{"item":"cobblemon:persim_berry","percentage":2.5}]}	steenee
+braixen	True	gen6	Braixen	fire		{"amount":4,"entries":[{"item":"minecraft:stick"},{"item":"minecraft:blaze_powder","quantityRange":"0-2"},{"item":"cobblemon:charcoal_stick","percentage":10.0}]}	delphox
+brambleghast	True	gen9	Brambleghast	grass	ghost	{"amount":5,"entries":[{"item":"minecraft:dead_bush","quantityRange":"0-2"},{"item":"minecraft:stick","quantityRange":"0-2"},{"item":"cobblemon:kasib_berry","percentage":5.0}]}	
+bramblin	True	gen9	Bramblin	grass	ghost	{"amount":3,"entries":[{"item":"minecraft:dead_bush","quantityRange":"0-1"},{"item":"minecraft:stick","quantityRange":"0-1"},{"item":"cobblemon:kasib_berry","percentage":2.5}]}	brambleghast
+braviary	True	gen5,unovan_form	Braviary	normal	flying	{"amount":5,"entries":[{"item":"minecraft:feather","quantityRange":"0-2"},{"item":"minecraft:chicken"},{"item":"cobblemon:sharp_beak","percentage":2.5},{"item":"cobblemon:razz_berry","percentage":5.0}]}	
+breloom	True	gen3	Breloom	grass	fighting	{"amount":3,"entries":[{"item":"minecraft:brown_mushroom","quantityRange":"0-2"},{"item":"cobblemon:kebia_berry","percentage":5.0}]}	
+brionne	True	gen7	Brionne	water		{"amount":2,"entries":[{"item":"cobblemon:mystic_water","percentage":10.0},{"item":"cobblemon:throat_spray","percentage":10.0}]}	primarina
+bronzong	True	gen4	Bronzong	steel	psychic	{"amount":5,"entries":[{"item":"minecraft:raw_iron","quantityRange":"0-2"},{"item":"cobblemon:mental_herb","percentage":5.0},{"item":"cobblemon:light_clay","percentage":5.0},{"item":"cobblemon:occa_berry","percentage":5.0}]}	
+bronzor	True	gen4	Bronzor	steel	psychic	{"amount":4,"entries":[{"item":"minecraft:raw_iron","quantityRange":"0-1"},{"item":"cobblemon:mental_herb","percentage":2.5},{"item":"cobblemon:light_clay","percentage":2.5},{"item":"cobblemon:occa_berry","percentage":2.5}]}	bronzong
+brutebonnet	False	gen9,paradox	Brute Bonnet	grass	dark	{}	
+bruxish	True	gen7	Bruxish	water	psychic	{"amount":3,"entries":[{"item":"minecraft:cod"},{"item":"minecraft:bone_meal","percentage":5.0},{"item":"cobblemon:razor_fang","percentage":5.0}]}	
+budew	True	gen4,baby	Budew	grass	poison	{"amount":3,"entries":[{"item":"cobblemon:poison_barb","percentage":2.5},{"item":"cobblemon:absorb_bulb","percentage":2.5},{"item":"cobblemon:pecha_berry","percentage":2.5}]}	roselia
+buizel	True	gen4	Buizel	water		{"amount":2,"entries":[{"item":"minecraft:salmon","quantityRange":"0-1"},{"item":"cobblemon:wacan_berry","percentage":2.5}]}	floatzel
+bulbasaur	True	gen1,starter	Bulbasaur	grass	poison	{"amount":2,"entries":[{"item":"minecraft:melon_seeds","quantityRange":"0-1"},{"item":"cobblemon:miracle_seed","percentage":5.0}]}	ivysaur
+buneary	True	gen4	Buneary	normal		{"amount":5,"entries":[{"item":"minecraft:rabbit"},{"item":"minecraft:rabbit_hide","quantityRange":"0-1"},{"item":"minecraft:rabbit_foot","percentage":2.5},{"item":"minecraft:carrot","percentage":2.5},{"item":"cobblemon:chople_berry","percentage":2.5}]}	lopunny
+bunnelby	True	gen6	Bunnelby	normal		{"amount":5,"entries":[{"item":"minecraft:rabbit"},{"item":"minecraft:rabbit_hide","quantityRange":"0-1"},{"item":"minecraft:rabbit_foot","percentage":2.5},{"item":"minecraft:carrot","percentage":2.5},{"item":"cobblemon:chilan_berry","percentage":2.5}]}	diggersby
+burmy	True	gen4	Burmy	bug		{"amount":2,"entries":[{"item":"minecraft:string","quantityRange":"0-1"},{"item":"cobblemon:occa_berry","percentage":2.5}]}	wormadam,mothim
+butterfree	True	gen1	Butterfree	bug	flying	{"amount":3,"entries":[{"item":"cobblemon:silver_powder","percentage":5.0},{"item":"cobblemon:shed_shell","percentage":5.0},{"item":"cobblemon:wepear_berry","percentage":5.0}]}	
+buzzwole	False	gen7,ultra_beast	Buzzwole	bug	fighting	{"amount":3,"entries":[{"item":"minecraft:echo_shard","quantityRange":"1-3"}]}	
+cacnea	True	gen3	Cacnea	grass		{"amount":4,"entries":[{"item":"minecraft:cactus","quantityRange":"0-1"},{"item":"cobblemon:poison_barb","percentage":2.5},{"item":"cobblemon:tanga_berry","percentage":2.5},{"item":"cobblemon:sticky_barb","percentage":2.5}]}	cacturne
+cacturne	True	gen3	Cacturne	grass	dark	{"amount":5,"entries":[{"item":"minecraft:cactus","quantityRange":"0-2"},{"item":"cobblemon:poison_barb","percentage":5.0},{"item":"cobblemon:tanga_berry","percentage":5.0},{"item":"cobblemon:sticky_barb","percentage":5.0}]}	
+calyrex	False	gen8,legendary,restricted	Calyrex	psychic	grass	{}	
+calyrex	True	gen8,legendary	Calyrex	psychic	grass	{}	
+camerupt	True	gen3	Camerupt	fire	ground	{"amount":2,"entries":[{"item":"minecraft:magma_cream","percentage":5.0},{"item":"cobblemon:rawst_berry","percentage":5.0}]}	
+capsakid	True	gen9	Capsakid	grass		{"amount":2,"entries":[{"item":"cobblemon:roasted_leek","quantityRange":"0-1"},{"item":"cobblemon:rawst_berry","percentage":2.5}]}	scovillain
+carbink	True	gen6	Carbink	rock	fairy	{"amount":3,"entries":[{"item":"minecraft:diamond","percentage":5.0},{"item":"cobblemon:babiri_berry","percentage":5.0},{"item":"cobblemon:float_stone","percentage":5.0}]}	
+carkol	True	gen8	Carkol	rock	fire	{"amount":4,"entries":[{"item":"minecraft:coal","quantityRange":"0-2"},{"item":"cobblemon:black_augurite","percentage":5.0},{"item":"cobblemon:passho_berry","percentage":5.0}]}	coalossal
+carnivine	True	gen4	Carnivine	grass		{"amount":3,"entries":[{"item":"cobblemon:miracle_seed","percentage":5.0},{"item":"cobblemon:big_root","percentage":5.0},{"item":"cobblemon:kebia_berry","percentage":5.0}]}	
+carracosta	True	gen5,fossil	Carracosta	water	rock	{"amount":3,"entries":[{"item":"minecraft:turtle_scute","quantityRange":"0-3"}]}	
+carvanha	True	gen3	Carvanha	water	dark	{"amount":2,"entries":[{"item":"cobblemon:deep_sea_tooth","percentage":2.5},{"item":"cobblemon:aspear_berry","percentage":2.5}]}	sharpedo
+cascoon	True	gen3	Cascoon	bug		{"amount":3,"entries":[{"item":"minecraft:string","quantityRange":"0-2"},{"item":"cobblemon:pecha_berry","percentage":2.5}]}	dustox
+castform	False	gen3	Castform	normal		{"amount":1,"entries":[{"item":"cobblemon:mystic_water","percentage":5.0}]}	
+caterpie	True	gen1	Caterpie	bug		{"amount":2,"entries":[{"item":"minecraft:string","quantityRange":"0-1"},{"item":"cobblemon:wepear_berry","percentage":2.5}]}	metapod
+celebi	False	gen2,mythical	Celebi	psychic	grass	{"amount":1,"entries":[{"item":"cobblemon:miracle_seed"}]}	
+celesteela	False	gen7,ultra_beast	Celesteela	steel	flying	{"amount":3,"entries":[{"item":"minecraft:echo_shard","quantityRange":"1-3"}]}	
+centiskorch	True	gen8	Centiskorch	fire	bug	{"amount":2,"entries":[{"item":"minecraft:blaze_powder","percentage":5.0},{"item":"cobblemon:charti_berry","percentage":5.0}]}	
+ceruledge	True	gen9	Ceruledge	fire	ghost	{"amount":5,"entries":[{"item":"minecraft:charcoal","quantityRange":"0-2"},{"item":"cobblemon:charcoal_stick","percentage":5.0},{"item":"cobblemon:malicious_armor","percentage":5.0},{"item":"cobblemon:rawst_berry","percentage":5.0}]}	
+cetitan	True	gen9	Cetitan	ice		{"amount":3,"entries":[{"item":"minecraft:bone_block","quantityRange":"0-2"},{"item":"cobblemon:aspear_berry","percentage":5.0}]}	
+cetoddle	True	gen9	Cetoddle	ice		{"amount":2,"entries":[{"item":"minecraft:bone_block","quantityRange":"0-1"},{"item":"cobblemon:aspear_berry","percentage":2.5}]}	cetitan
+chandelure	True	gen5	Chandelure	ghost	fire	{"amount":5,"entries":[{"item":"minecraft:candle","quantityRange":"1-3"},{"item":"cobblemon:dusk_stone","percentage":10.0},{"item":"cobblemon:rawst_berry","percentage":10.0}]}	
+chansey	True	gen1	Chansey	normal		{"amount":1,"entries":[{"item":"cobblemon:lucky_egg","percentage":10.0},{"item":"cobblemon:oval_stone","percentage":10.0},{"item":"minecraft:egg","percentage":50.0}]}	blissey
+charcadet	True	gen9	Charcadet	fire		{"amount":4,"entries":[{"item":"minecraft:charcoal","quantityRange":"0-2"},{"item":"cobblemon:charcoal_stick","percentage":2.5},{"item":"cobblemon:rawst_berry","percentage":2.5}]}	armarouge,ceruledge
+charizard	True	gen1	Charizard	fire	flying	{"amount":4,"entries":[{"item":"minecraft:blaze_powder","quantityRange":"0-3"},{"item":"cobblemon:charcoal_stick","percentage":25.0}]}	
+charjabug	True	gen7	Charjabug	bug	electric	{"amount":4,"entries":[{"item":"minecraft:string","quantityRange":"0-2"},{"item":"cobblemon:wepear_berry","percentage":5.0},{"item":"cobblemon:cell_battery","percentage":5.0}]}	vikavolt
+charmander	True	gen1,starter	Charmander	fire		{"amount":2,"entries":[{"item":"minecraft:blaze_powder","quantityRange":"0-1"},{"item":"cobblemon:charcoal_stick","percentage":5.0}]}	charmeleon
+charmeleon	True	gen1	Charmeleon	fire		{"amount":3,"entries":[{"item":"minecraft:blaze_powder","quantityRange":"0-2"},{"item":"cobblemon:charcoal_stick","percentage":10.0}]}	charizard
+chatot	True	gen4	Chatot	normal	flying	{"amount":5,"entries":[{"item":"minecraft:feather","quantityRange":"0-2"},{"item":"minecraft:chicken"},{"item":"cobblemon:metronome","percentage":5.0},{"item":"cobblemon:persim_berry","percentage":5.0}]}	
+cherrim	True	gen4	Cherrim	grass		{"amount":6,"entries":[{"item":"minecraft:sweet_berries","quantityRange":"2-4"},{"item":"cobblemon:miracle_seed","percentage":5.0},{"item":"cobblemon:cheri_berry","percentage":5.0}]}	
+cherubi	True	gen4	Cherubi	grass		{"amount":5,"entries":[{"item":"minecraft:sweet_berries","quantityRange":"1-3"},{"item":"cobblemon:miracle_seed","percentage":2.5},{"item":"cobblemon:cheri_berry","percentage":2.5}]}	cherrim
+chesnaught	True	gen6	Chesnaught	grass	fighting	{"amount":1,"entries":[{"item":"cobblemon:miracle_seed","percentage":25.0}]}	
+chespin	True	gen6,starter	Chespin	grass		{"amount":1,"entries":[{"item":"cobblemon:miracle_seed","percentage":5.0}]}	quilladin
+chewtle	True	gen8	Chewtle	water		{"amount":2,"entries":[{"item":"minecraft:turtle_scute","quantityRange":"0-1"},{"item":"cobblemon:rindo_berry","percentage":2.5}]}	drednaw
+chienpao	False	gen9,legendary	Chien-Pao	dark	ice	{}	
+chikorita	True	gen2,starter	Chikorita	grass		{"amount":1,"entries":[{"item":"cobblemon:miracle_seed","percentage":5.0}]}	bayleef
+chimchar	True	gen4,starter	Chimchar	fire		{"amount":1,"entries":[{"item":"cobblemon:charcoal_stick","percentage":5.0}]}	monferno
+chimecho	True	gen3	Chimecho	psychic		{"amount":3,"entries":[{"item":"cobblemon:colbur_berry","percentage":5.0},{"item":"cobblemon:cleanse_tag","percentage":5.0},{"item":"cobblemon:soothe_bell","percentage":5.0}]}	
+chinchou	True	gen2	Chinchou	water	electric	{"amount":3,"entries":[{"item":"minecraft:prismarine_crystals","quantityRange":"0-1"},{"item":"cobblemon:deep_sea_scale","percentage":2.5},{"item":"cobblemon:persim_berry","percentage":2.5}]}	lanturn
+chingling	True	gen4,baby	Chingling	psychic		{"amount":3,"entries":[{"item":"cobblemon:colbur_berry","percentage":2.5},{"item":"cobblemon:soothe_bell","percentage":2.5},{"item":"cobblemon:cleanse_tag","percentage":2.5}]}	chimecho
+chiyu	False	gen9,legendary	Chi-Yu	dark	fire	{}	
+chiyu	True	gen9,legendary	Chi-Yu	dark	fire	{}	
+cinccino	True	gen5	Cinccino	normal		{"amount":2,"entries":[{"item":"cobblemon:silk_scarf","percentage":5.0},{"item":"cobblemon:chesto_berry","percentage":5.0}]}	
+cinderace	True	gen8	Cinderace	fire		{"amount":6,"entries":[{"item":"minecraft:rabbit_hide","quantityRange":"0-3"},{"item":"minecraft:rabbit"},{"item":"minecraft:rabbit_foot","percentage":25.0},{"item":"cobblemon:charcoal_stick","percentage":25.0}]}	
+clamperl	True	gen3	Clamperl	water		{"amount":1,"entries":[{"item":"cobblemon:shell_bell","percentage":2.5}]}	huntail,gorebyss
+clauncher	True	gen6	Clauncher	water		{}	clawitzer
+clawitzer	True	gen6	Clawitzer	water		{}	
+claydol	True	gen3	Claydol	ground	psychic	{"amount":4,"entries":[{"item":"minecraft:clay_ball","quantityRange":"0-2"},{"item":"cobblemon:light_clay","percentage":5.0},{"item":"cobblemon:colbur_berry","percentage":5.0}]}	
+clefable	True	gen1	Clefable	fairy		{"amount":3,"entries":[{"item":"cobblemon:moon_stone","percentage":10.0},{"item":"cobblemon:babiri_berry","percentage":10.0},{"item":"cobblemon:fairy_feather","percentage":10.0}]}	
+clefairy	True	gen1	Clefairy	fairy		{"amount":3,"entries":[{"item":"cobblemon:moon_stone","percentage":5.0},{"item":"cobblemon:babiri_berry","percentage":5.0},{"item":"cobblemon:fairy_feather","percentage":5.0}]}	clefable
+cleffa	True	gen2,baby	Cleffa	fairy		{"amount":3,"entries":[{"item":"cobblemon:moon_stone","percentage":2.5},{"item":"cobblemon:babiri_berry","percentage":2.5},{"item":"cobblemon:fairy_feather","percentage":2.5}]}	clefairy
+clobbopus	True	gen8	Clobbopus	fighting		{"amount":4,"entries":[{"item":"minecraft:ink_sac","quantityRange":"1-3"},{"item":"cobblemon:pinap_berry","percentage":2.5}]}	grapploct
+clodsire	True	gen9	Clodsire	poison	ground	{"amount":3,"entries":[{"item":"minecraft:clay_ball","quantityRange":"0-2"},{"item":"cobblemon:pecha_berry","percentage":5.0}]}	
+cloyster	True	gen1	Cloyster	water	ice	{"amount":2,"entries":[{"item":"cobblemon:aspear_berry","percentage":5.0},{"item":"cobblemon:shell_bell","percentage":5.0}]}	
+coalossal	True	gen8	Coalossal	rock	fire	{"amount":5,"entries":[{"item":"minecraft:coal","quantityRange":"0-3"},{"item":"cobblemon:black_augurite","percentage":10.0},{"item":"cobblemon:passho_berry","percentage":10.0}]}	
+cobalion	False	gen5,legendary	Cobalion	steel	fighting	{"amount":1,"entries":[{"item":"cobblemon:metal_coat"}]}	
+cofagrigus	True	gen5	Cofagrigus	ghost		{"amount":1,"entries":[{"item":"cobblemon:spell_tag","percentage":5.0}]}	
+combee	True	gen4	Combee	bug	flying	{"amount":4,"entries":[{"item":"minecraft:honey_bottle","quantityRange":"0-1"},{"item":"minecraft:honeycomb","quantityRange":"0-1"},{"item":"cobblemon:poison_barb","percentage":2.5},{"item":"cobblemon:charti_berry","percentage":2.5}]}	vespiquen
+combusken	True	gen3	Combusken	fire	fighting	{"amount":4,"entries":[{"item":"minecraft:feather","quantityRange":"0-2"},{"item":"minecraft:chicken"},{"item":"cobblemon:charcoal_stick","percentage":10.0}]}	blaziken
+comfey	True	gen7	Comfey	fairy		{"amount":2,"entries":[{"item":"cobblemon:misty_seed","percentage":5.0},{"item":"cobblemon:kebia_berry","percentage":5.0}]}	
+conkeldurr	True	gen5	Conkeldurr	fighting		{"amount":2,"entries":[{"item":"cobblemon:muscle_band","percentage":10.0},{"item":"cobblemon:razz_berry","percentage":10.0}]}	
+copperajah	True	gen8	Copperajah	steel		{"amount":4,"entries":[{"item":"minecraft:raw_copper","quantityRange":"0-2"},{"item":"cobblemon:lagging_tail","percentage":5.0},{"item":"cobblemon:nanab_berry","percentage":5.0}]}	
+corphish	True	gen3	Corphish	water		{}	crawdaunt
+corsola	True	gen2,johtonian_form	Corsola	water	rock	{"amount":2,"entries":[{"item":"cobblemon:luminous_moss","percentage":5.0},{"item":"cobblemon:rindo_berry","percentage":5.0}]}	
+corviknight	True	gen8	Corviknight	flying	steel	{"amount":6,"entries":[{"item":"minecraft:feather","quantityRange":"0-3"},{"item":"minecraft:chicken"},{"item":"cobblemon:metal_coat","percentage":10.0},{"item":"cobblemon:wacan_berry","percentage":10.0}]}	
+corvisquire	True	gen8	Corvisquire	flying		{"amount":5,"entries":[{"item":"minecraft:feather","quantityRange":"0-2"},{"item":"minecraft:chicken"},{"item":"cobblemon:sharp_beak","percentage":2.5},{"item":"cobblemon:wacan_berry","percentage":5.0}]}	corviknight
+cosmoem	False	gen7,legendary,restricted	Cosmoem	psychic		{}	solgaleo,lunala
+cosmog	False	gen7,legendary,restricted	Cosmog	psychic		{}	cosmoem
+cottonee	True	gen5	Cottonee	grass	fairy	{"amount":3,"entries":[{"item":"minecraft:white_wool"},{"item":"cobblemon:kebia_berry","percentage":2.5},{"item":"cobblemon:absorb_bulb","percentage":2.5}]}	whimsicott
+crabominable	True	gen7	Crabominable	fighting	ice	{"amount":1,"entries":[{"item":"cobblemon:aspear_berry","percentage":5.0}]}	
+crabrawler	True	gen7	Crabrawler	fighting		{"amount":1,"entries":[{"item":"cobblemon:aspear_berry","percentage":2.5}]}	crabominable
+cradily	True	gen3,fossil	Cradily	rock	grass	{"amount":1,"entries":[{"item":"cobblemon:big_root","percentage":10.0}]}	
+cramorant	True	gen8	Cramorant	flying	water	{"amount":6,"entries":[{"item":"minecraft:feather","quantityRange":"0-2"},{"item":"minecraft:chicken"},{"item":"minecraft:cod","quantityRange":"0-2"},{"item":"cobblemon:wacan_berry","percentage":5.0}]}	
+cranidos	True	gen4,fossil	Cranidos	rock		{"amount":1,"entries":[{"item":"minecraft:bone","quantityRange":"0-1"}]}	rampardos
+crawdaunt	True	gen3	Crawdaunt	water	dark	{}	
+cresselia	False	gen4,legendary	Cresselia	psychic		{}	
+croagunk	True	gen4	Croagunk	poison	fighting	{"amount":2,"entries":[{"item":"cobblemon:black_sludge","percentage":2.5},{"item":"cobblemon:payapa_berry","percentage":2.5}]}	toxicroak
+crobat	True	gen2	Crobat	poison	flying	{"amount":3,"entries":[{"item":"minecraft:phantom_membrane","percentage":10.0},{"item":"cobblemon:razor_fang","percentage":10.0},{"item":"cobblemon:persim_berry","percentage":10.0}]}	
+crocalor	True	gen9	Crocalor	fire		{"amount":1,"entries":[{"item":"cobblemon:charcoal_stick","percentage":10.0}]}	skeledirge
+croconaw	True	gen2	Croconaw	water		{"amount":1,"entries":[{"item":"cobblemon:mystic_water","percentage":10.0}]}	feraligatr
+crustle	True	gen5	Crustle	bug	rock	{"amount":3,"entries":[{"item":"minecraft:terracotta","quantityRange":"0-2"},{"item":"cobblemon:hard_stone","percentage":5.0}]}	
+cryogonal	True	gen5	Cryogonal	ice		{"amount":2,"entries":[{"item":"cobblemon:never_melt_ice","percentage":5.0},{"item":"cobblemon:aspear_berry","percentage":5.0}]}	
+cubchoo	True	gen5	Cubchoo	ice		{"amount":3,"entries":[{"item":"minecraft:snowball","quantityRange":"0-1"},{"item":"minecraft:cod","quantityRange":"0-1"},{"item":"cobblemon:aspear_berry","percentage":2.5}]}	beartic
+cubone	True	gen1,kantonian_form	Cubone	ground		{"amount":2,"entries":[{"item":"minecraft:bone","quantityRange":"0-1"},{"item":"cobblemon:nanab_berry","percentage":2.5}]}	marowak,marowak,marowak
+cufant	True	gen8	Cufant	steel		{"amount":3,"entries":[{"item":"minecraft:raw_copper","quantityRange":"0-1"},{"item":"cobblemon:lagging_tail","percentage":2.5},{"item":"cobblemon:nanab_berry","percentage":2.5}]}	copperajah
+cursola	True	gen8	Cursola	ghost		{"amount":1,"entries":[{"item":"cobblemon:kasib_berry","percentage":5.0}]}	
+cutiefly	True	gen7	Cutiefly	bug	fairy	{"amount":2,"entries":[{"item":"minecraft:honey_bottle","quantityRange":"0-1"},{"item":"cobblemon:cheri_berry","percentage":2.5}]}	ribombee
+cyclizar	True	gen9	Cyclizar	dragon	normal	{"amount":1,"entries":[{"item":"cobblemon:haban_berry","percentage":5.0}]}	
+cyndaquil	True	gen2,starter,johtonian_form	Cyndaquil	fire		{"amount":1,"entries":[{"item":"cobblemon:charcoal_stick","percentage":5.0}]}	quilava
+dachsbun	True	gen9	Dachsbun	fairy		{"amount":3,"entries":[{"item":"minecraft:bread","quantityRange":"0-2"},{"item":"cobblemon:nanab_berry","percentage":5.0}]}	
+darkrai	False	gen4,mythical	Darkrai	dark		{"amount":5,"entries":[{"item":"minecraft:phantom_membrane","quantityRange":"2-4"},{"item":"cobblemon:reaper_cloth"}]}	
+darmanitan	True	gen5,unovan_form	Darmanitan	fire		{"amount":1,"entries":[{"item":"cobblemon:rawst_berry","percentage":5.0}]}	
+dartrix	True	gen7,alolan_form	Dartrix	grass	flying	{"amount":4,"entries":[{"item":"minecraft:feather","quantityRange":"0-2"},{"item":"minecraft:chicken"},{"item":"cobblemon:miracle_seed","percentage":10.0}]}	decidueye,decidueye
+darumaka	True	gen5,unovan_form	Darumaka	fire		{"amount":1,"entries":[{"item":"cobblemon:rawst_berry","percentage":2.5}]}	darmanitan
+decidueye	True	gen7,alolan_form	Decidueye	grass	ghost	{"amount":5,"entries":[{"item":"minecraft:feather","quantityRange":"0-3"},{"item":"minecraft:chicken"},{"item":"cobblemon:miracle_seed","percentage":25.0}]}	
+dedenne	True	gen6	Dedenne	electric	fairy	{"amount":1,"entries":[{"item":"cobblemon:cheri_berry","percentage":5.0}]}	
+deerling	True	gen5	Deerling	normal	grass	{"amount":2,"entries":[{"item":"minecraft:leather","quantityRange":"0-1"},{"item":"cobblemon:yache_berry","percentage":2.5}]}	sawsbuck
+deino	True	gen5	Deino	dark	dragon	{"amount":2,"entries":[{"item":"minecraft:dragon_breath","quantityRange":"0-1"},{"item":"cobblemon:roseli_berry","percentage":2.5}]}	zweilous
+delcatty	True	gen3	Delcatty	normal		{"amount":2,"entries":[{"item":"cobblemon:silk_scarf","percentage":5.0},{"item":"cobblemon:pecha_berry","percentage":5.0}]}	
+delibird	True	gen2	Delibird	ice	flying	{"amount":4,"entries":[{"item":"minecraft:feather","quantityRange":"0-2"},{"item":"minecraft:chicken"},{"item":"cobblemon:charti_berry","percentage":5.0}]}	
+delphox	True	gen6	Delphox	fire	psychic	{"amount":5,"entries":[{"item":"minecraft:stick"},{"item":"minecraft:blaze_powder","quantityRange":"0-3"},{"item":"cobblemon:charcoal_stick","percentage":25.0}]}	
+deoxys	False	gen3,mythical	Deoxys	psychic		{"amount":5,"entries":[{"item":"minecraft:eye_of_ender","quantityRange":"3-5"}]}	
+dewgong	True	gen1	Dewgong	water	ice	{"amount":4,"entries":[{"item":"minecraft:cod","quantityRange":"0-2"},{"item":"cobblemon:never_melt_ice","percentage":5.0},{"item":"cobblemon:aspear_berry","percentage":5.0}]}	
+dewott	True	gen5,unovan_form	Dewott	water		{"amount":2,"entries":[{"item":"cobblemon:mystic_water","percentage":10.0},{"item":"cobblemon:shell_bell","percentage":10.0}]}	samurott,samurott
+dewpider	True	gen7	Dewpider	water	bug	{"amount":2,"entries":[{"item":"cobblemon:mystic_water","percentage":2.5},{"item":"cobblemon:wepear_berry","percentage":2.5}]}	araquanid
+dhelmise	True	gen7	Dhelmise	ghost	grass	{"amount":4,"entries":[{"item":"minecraft:kelp","quantityRange":"0-2"},{"item":"minecraft:raw_iron","quantityRange":"0-2"}]}	
+dialga	False	gen4,legendary,restricted	Dialga	steel	dragon	{}	
+diancie	False	gen6,mythical	Diancie	rock	fairy	{}	
+diggersby	True	gen6	Diggersby	normal	ground	{"amount":6,"entries":[{"item":"minecraft:rabbit"},{"item":"minecraft:rabbit_hide","quantityRange":"0-2"},{"item":"minecraft:rabbit_foot","percentage":5.0},{"item":"minecraft:carrot","percentage":5.0},{"item":"cobblemon:chilan_berry","percentage":5.0}]}	
+diglett	True	gen1,kantonian_form	Diglett	ground		{"amount":4,"entries":[{"item":"minecraft:dirt","quantityRange":"0-1"},{"item":"minecraft:potato","percentage":2.5},{"item":"cobblemon:big_root","percentage":2.5},{"item":"cobblemon:soft_sand","percentage":2.5}]}	dugtrio
+dipplin	True	gen9	Dipplin	grass	dragon	{}	hydrapple
+ditto	True	gen1	Ditto	normal		{"amount":2,"entries":[{"item":"cobblemon:quick_powder","quantityRange":"0-1"},{"item":"cobblemon:metal_powder","percentage":5.0}]}	
+dodrio	True	gen1	Dodrio	normal	flying	{"amount":5,"entries":[{"item":"minecraft:feather","quantityRange":"0-2"},{"item":"minecraft:chicken"},{"item":"cobblemon:sharp_beak","percentage":5.0},{"item":"cobblemon:wacan_berry","percentage":5.0}]}	
+doduo	True	gen1	Doduo	normal	flying	{"amount":4,"entries":[{"item":"minecraft:feather","quantityRange":"0-1"},{"item":"minecraft:chicken"},{"item":"cobblemon:sharp_beak","percentage":2.5},{"item":"cobblemon:wacan_berry","percentage":2.5}]}	dodrio
+dolliv	True	gen9	Dolliv	grass	normal	{"amount":2,"entries":[{"item":"cobblemon:big_root","percentage":5.0},{"item":"cobblemon:kebia_berry","percentage":5.0}]}	arboliva
+dondozo	True	gen9	Dondozo	water		{"amount":2,"entries":[{"item":"minecraft:salmon"},{"item":"minecraft:bone_meal","percentage":5.0}]}	
+donphan	True	gen2	Donphan	ground		{"amount":4,"entries":[{"item":"minecraft:clay_ball","quantityRange":"0-2"},{"item":"cobblemon:protector","percentage":5.0},{"item":"cobblemon:passho_berry","percentage":5.0}]}	
+dottler	False	gen8	Dottler	bug	psychic	{"amount":2,"entries":[{"item":"cobblemon:psychic_seed","percentage":5.0},{"item":"cobblemon:razz_berry","percentage":5.0}]}	orbeetle
+doublade	True	gen6	Doublade	steel	ghost	{"amount":4,"entries":[{"item":"minecraft:iron_nugget","quantityRange":"0-2"},{"item":"minecraft:iron_sword","percentage":5.0},{"item":"cobblemon:dusk_stone","percentage":5.0}]}	aegislash
+dracovish	True	gen8	Dracovish	water	dragon	{"amount":3,"entries":[{"item":"minecraft:bone","quantityRange":"0-2"},{"item":"minecraft:cod"}]}	
+dracozolt	True	gen8	Dracozolt	electric	dragon	{"amount":4,"entries":[{"item":"minecraft:bone","quantityRange":"0-2"},{"item":"minecraft:feather","quantityRange":"0-2"}]}	
+dragalge	True	gen6	Dragalge	poison	dragon	{"amount":3,"entries":[{"item":"minecraft:kelp","quantityRange":"0-2"},{"item":"cobblemon:pecha_berry","percentage":5.0}]}	
+dragapult	True	gen8,powerhouse	Dragapult	dragon	ghost	{"amount":2,"entries":[{"item":"minecraft:phantom_membrane","percentage":10.0},{"item":"cobblemon:haban_berry","percentage":10.0}]}	
+dragonair	True	gen1	Dragonair	dragon		{"amount":5,"entries":[{"item":"minecraft:dragon_breath","quantityRange":"0-2"},{"item":"cobblemon:dragon_fang","percentage":5.0},{"item":"cobblemon:dragon_scale","percentage":5.0},{"item":"cobblemon:yache_berry","percentage":5.0}]}	dragonite
+dragonite	True	gen1,powerhouse	Dragonite	dragon	flying	{"amount":6,"entries":[{"item":"minecraft:dragon_breath","quantityRange":"0-3"},{"item":"cobblemon:dragon_fang","percentage":10.0},{"item":"cobblemon:dragon_scale","percentage":10.0},{"item":"cobblemon:yache_berry","percentage":10.0}]}	
+drakloak	True	gen8	Drakloak	dragon	ghost	{"amount":2,"entries":[{"item":"minecraft:phantom_membrane","percentage":5.0},{"item":"cobblemon:haban_berry","percentage":5.0}]}	dragapult
+drampa	True	gen7	Drampa	normal	dragon	{"amount":2,"entries":[{"item":"minecraft:dragon_breath","percentage":5.0},{"item":"cobblemon:persim_berry","percentage":5.0}]}	
+drapion	True	gen4	Drapion	poison	dark	{"amount":2,"entries":[{"item":"cobblemon:poison_barb","percentage":5.0},{"item":"cobblemon:bluk_berry","percentage":5.0}]}	
+dratini	True	gen1	Dratini	dragon		{"amount":4,"entries":[{"item":"minecraft:dragon_breath","quantityRange":"0-1"},{"item":"cobblemon:dragon_fang","percentage":2.5},{"item":"cobblemon:dragon_scale","percentage":2.5},{"item":"cobblemon:yache_berry","percentage":2.5}]}	dragonair
+drednaw	True	gen8	Drednaw	water	rock	{"amount":3,"entries":[{"item":"minecraft:turtle_scute","quantityRange":"0-2"},{"item":"cobblemon:rindo_berry","percentage":5.0}]}	
+dreepy	True	gen8	Dreepy	dragon	ghost	{"amount":2,"entries":[{"item":"minecraft:phantom_membrane","percentage":2.5},{"item":"cobblemon:haban_berry","percentage":2.5}]}	drakloak
+drifblim	True	gen4	Drifblim	ghost	flying	{"amount":3,"entries":[{"item":"minecraft:phantom_membrane","percentage":5.0},{"item":"cobblemon:kasib_berry","percentage":5.0},{"item":"cobblemon:air_balloon","percentage":5.0}]}	
+drifloon	True	gen4	Drifloon	ghost	flying	{"amount":3,"entries":[{"item":"minecraft:phantom_membrane","percentage":2.5},{"item":"cobblemon:kasib_berry","percentage":2.5},{"item":"cobblemon:air_balloon","percentage":2.5}]}	drifblim
+drilbur	True	gen5	Drilbur	ground		{"amount":3,"entries":[{"item":"minecraft:dirt","quantityRange":"0-1"},{"item":"cobblemon:soft_sand","percentage":2.5},{"item":"cobblemon:pinap_berry","percentage":2.5}]}	excadrill
+drizzile	True	gen8	Drizzile	water		{"amount":1,"entries":[{"item":"cobblemon:mystic_water","percentage":10.0}]}	inteleon
+drowzee	True	gen1	Drowzee	psychic		{"amount":1,"entries":[{"item":"cobblemon:chesto_berry","percentage":2.5}]}	hypno
+druddigon	True	gen5	Druddigon	dragon		{"amount":2,"entries":[{"item":"cobblemon:dragon_fang","percentage":5.0},{"item":"cobblemon:haban_berry","percentage":5.0}]}	
+dubwool	True	gen8	Dubwool	normal		{"amount":5,"entries":[{"item":"minecraft:mutton","quantityRange":"1-3"},{"item":"minecraft:white_wool","quantityRange":"1-2"}]}	
+ducklett	True	gen5	Ducklett	water	flying	{"amount":3,"entries":[{"item":"minecraft:feather","quantityRange":"0-1"},{"item":"minecraft:chicken"},{"item":"cobblemon:wacan_berry","percentage":2.5}]}	swanna
+dudunsparce	True	gen9	Dudunsparce	normal		{"amount":2,"entries":[{"item":"cobblemon:rocky_helmet","percentage":5.0},{"item":"cobblemon:cheri_berry","percentage":5.0}]}	
+dugtrio	True	gen1,kantonian_form	Dugtrio	ground		{"amount":5,"entries":[{"item":"minecraft:dirt","quantityRange":"0-2"},{"item":"minecraft:potato","percentage":5.0},{"item":"cobblemon:big_root","percentage":5.0},{"item":"cobblemon:soft_sand","percentage":5.0}]}	
+dunsparce	True	gen2	Dunsparce	normal		{"amount":2,"entries":[{"item":"cobblemon:rocky_helmet","percentage":2.5},{"item":"cobblemon:cheri_berry","percentage":2.5}]}	dudunsparce
+duosion	True	gen5	Duosion	psychic		{"amount":3,"entries":[{"item":"minecraft:slime_ball","quantityRange":"0-2"},{"item":"cobblemon:persim_berry","percentage":5.0}]}	reuniclus
+duraludon	True	gen8	Duraludon	steel	dragon	{"amount":1,"entries":[{"item":"minecraft:iron_ingot","quantityRange":"0-1"}]}	archaludon
+durant	True	gen5	Durant	bug	steel	{"amount":2,"entries":[{"item":"minecraft:raw_iron","quantityRange":"0-1"},{"item":"cobblemon:occa_berry","percentage":2.5}]}	
+dusclops	True	gen3	Dusclops	ghost		{"amount":3,"entries":[{"item":"minecraft:phantom_membrane","percentage":5.0},{"item":"cobblemon:reaper_cloth","percentage":5.0},{"item":"cobblemon:kasib_berry","percentage":5.0}]}	dusknoir
+dusknoir	True	gen4	Dusknoir	ghost		{"amount":3,"entries":[{"item":"minecraft:phantom_membrane","percentage":10.0},{"item":"cobblemon:reaper_cloth","percentage":10.0},{"item":"cobblemon:kasib_berry","percentage":10.0}]}	
+duskull	True	gen3	Duskull	ghost		{"amount":3,"entries":[{"item":"minecraft:phantom_membrane","percentage":2.5},{"item":"cobblemon:reaper_cloth","percentage":2.5},{"item":"cobblemon:kasib_berry","percentage":2.5}]}	dusclops
+dustox	True	gen3	Dustox	bug	poison	{"amount":3,"entries":[{"item":"cobblemon:silver_powder","percentage":5.0},{"item":"cobblemon:shed_shell","percentage":5.0},{"item":"cobblemon:pecha_berry","percentage":5.0}]}	
+dwebble	True	gen5	Dwebble	bug	rock	{"amount":2,"entries":[{"item":"minecraft:terracotta","quantityRange":"0-1"},{"item":"cobblemon:hard_stone","percentage":2.5}]}	crustle
+eelektrik	True	gen5	Eelektrik	electric		{"amount":2,"entries":[{"item":"minecraft:slime_ball","quantityRange":"0-2"}]}	eelektross
+eelektross	True	gen5	Eelektross	electric		{"amount":3,"entries":[{"item":"minecraft:slime_ball","quantityRange":"0-3"}]}	
+eevee	True	gen1	Eevee	normal		{"amount":2,"entries":[{"item":"cobblemon:silk_scarf","percentage":5.0},{"item":"cobblemon:eviolite","percentage":5.0}]}	jolteon,vaporeon,flareon,espeon,umbreon,sylveon,leafeon,glaceon
+eevee	True	gen1	Eevee	normal		{"amount":2,"entries":[{"item":"cobblemon:silk_scarf","percentage":5.0},{"item":"cobblemon:eviolite","percentage":5.0}]}	vaporeon,jolteon,flareon,espeon,umbreon,leafeon,glaceon,sylveon
+eiscue	True	gen8	Eiscue	ice		{"amount":5,"entries":[{"item":"minecraft:feather","quantityRange":"0-1"},{"item":"minecraft:chicken"},{"item":"minecraft:cod","quantityRange":"0-1"},{"item":"minecraft:blue_ice"},{"item":"cobblemon:aspear_berry","percentage":5.0}]}	
+ekans	True	gen1	Ekans	poison		{"amount":1,"entries":[{"item":"cobblemon:razor_fang","percentage":2.5}]}	arbok
+eldegoss	True	gen8	Eldegoss	grass		{"amount":3,"entries":[{"item":"minecraft:white_wool","quantityRange":"1-2"},{"item":"cobblemon:coba_berry","percentage":5.0}]}	
+electabuzz	True	gen1	Electabuzz	electric		{"amount":4,"entries":[{"item":"minecraft:redstone","quantityRange":"0-2"},{"item":"cobblemon:electirizer","percentage":5.0},{"item":"cobblemon:cheri_berry","percentage":5.0}]}	electivire
+electivire	True	gen4	Electivire	electric		{"amount":5,"entries":[{"item":"minecraft:redstone","quantityRange":"0-3"},{"item":"cobblemon:electirizer","percentage":10.0},{"item":"cobblemon:cheri_berry","percentage":10.0}]}	
+electrike	True	gen3	Electrike	electric		{"amount":3,"entries":[{"item":"minecraft:bone","quantityRange":"0-1"},{"item":"minecraft:rotten_flesh","quantityRange":"0-1"},{"item":"cobblemon:cheri_berry","percentage":2.5}]}	manectric
+electrode	True	gen1,kantonian_form	Electrode	electric		{"amount":2,"entries":[{"item":"minecraft:gunpowder","quantityRange":"0-2"}]}	
+elekid	True	gen2,baby	Elekid	electric		{"amount":3,"entries":[{"item":"minecraft:redstone","quantityRange":"0-1"},{"item":"cobblemon:electirizer","percentage":2.5},{"item":"cobblemon:cheri_berry","percentage":2.5}]}	electabuzz
+elgyem	True	gen5	Elgyem	psychic		{"amount":3,"entries":[{"item":"minecraft:ender_pearl","quantityRange":"0-1"},{"item":"cobblemon:light_clay","percentage":2.5},{"item":"cobblemon:colbur_berry","percentage":2.5}]}	beheeyem
+emboar	True	gen5	Emboar	fire	fighting	{"amount":5,"entries":[{"item":"minecraft:porkchop","quantityRange":"2-4"},{"item":"cobblemon:charcoal_stick","percentage":25.0}]}	
+emolga	True	gen5	Emolga	electric	flying	{"amount":1,"entries":[{"item":"cobblemon:yache_berry","percentage":5.0}]}	
+empoleon	True	gen4	Empoleon	water	steel	{"amount":5,"entries":[{"item":"minecraft:feather","quantityRange":"0-3"},{"item":"minecraft:chicken"},{"item":"cobblemon:mystic_water","percentage":25.0}]}	
+enamorus	False	gen8a,legendary	Enamorus	fairy	flying	{}	
+enamorus	True	gen8a,legendary	Enamorus	fairy	flying	{}	
+entei	False	gen2,legendary	Entei	fire		{"amount":2,"entries":[{"item":"cobblemon:charcoal_stick"},{"item":"cobblemon:sacred_ash"}]}	
+escavalier	True	gen5	Escavalier	bug	steel	{"amount":2,"entries":[{"item":"minecraft:iron_helmet","percentage":5.0},{"item":"cobblemon:occa_berry","percentage":5.0}]}	
+espathra	True	gen9	Espathra	psychic		{"amount":2,"entries":[{"item":"minecraft:chicken"},{"item":"cobblemon:tanga_berry","percentage":5.0}]}	
+espeon	True	gen2	Espeon	psychic		{"amount":2,"entries":[{"item":"cobblemon:sun_stone","percentage":25.0},{"item":"cobblemon:twisted_spoon","percentage":10.0}]}	
+espurr	True	gen6	Espurr	psychic		{"amount":1,"entries":[{"item":"cobblemon:colbur_berry","percentage":2.5}]}	meowstic,meowstic
+eternatus	True	gen8,legendary,restricted	Eternatus	poison	dragon	{}	
+excadrill	True	gen5	Excadrill	ground	steel	{"amount":4,"entries":[{"item":"minecraft:dirt","quantityRange":"0-2"},{"item":"cobblemon:soft_sand","percentage":5.0},{"item":"cobblemon:pinap_berry","percentage":5.0}]}	
+exeggcute	True	gen1,kantonian_form	Exeggcute	grass	psychic	{"amount":6,"entries":[{"item":"minecraft:egg","quantityRange":"0-3"},{"item":"cobblemon:oval_stone","percentage":2.5},{"item":"cobblemon:psychic_seed","percentage":2.5},{"item":"cobblemon:tanga_berry","percentage":2.5}]}	exeggutor,exeggutor
+exeggutor	True	gen1,kantonian_form	Exeggutor	grass	psychic	{"amount":6,"entries":[{"item":"minecraft:egg","quantityRange":"0-3"},{"item":"cobblemon:oval_stone","percentage":5.0},{"item":"cobblemon:psychic_seed","percentage":5.0},{"item":"cobblemon:tanga_berry","percentage":5.0}]}	
+exploud	True	gen3	Exploud	normal		{"amount":2,"entries":[{"item":"cobblemon:throat_spray","percentage":10.0},{"item":"cobblemon:chesto_berry","percentage":10.0}]}	
+falinks	True	gen8	Falinks	fighting		{"amount":2,"entries":[{"item":"minecraft:golden_helmet","percentage":5.0},{"item":"cobblemon:nanab_berry","percentage":5.0}]}	
+farfetchd	True	gen1,kantonian_form	Farfetch’d	normal	flying	{"amount":4,"entries":[{"item":"minecraft:feather","quantityRange":"0-1"},{"item":"minecraft:chicken"},{"item":"cobblemon:medicinal_leek","quantityRange":"0-1"},{"item":"cobblemon:chilan_berry","percentage":5.0}]}	
+farigiraf	True	gen9	Farigiraf	normal	psychic	{"amount":4,"entries":[{"item":"minecraft:leather","quantityRange":"0-2"},{"item":"cobblemon:razor_fang","percentage":5.0},{"item":"cobblemon:persim_berry","percentage":5.0}]}	
+fearow	True	gen1	Fearow	normal	flying	{"amount":5,"entries":[{"item":"minecraft:feather","quantityRange":"0-2"},{"item":"minecraft:chicken"},{"item":"cobblemon:sharp_beak","percentage":5.0},{"item":"cobblemon:charti_berry","percentage":5.0}]}	
+feebas	True	gen3	Feebas	water		{"amount":3,"entries":[{"item":"minecraft:salmon"},{"item":"minecraft:bone_meal","percentage":5.0},{"item":"cobblemon:prism_scale","percentage":2.5}]}	milotic
+fennekin	True	gen6,starter	Fennekin	fire		{"amount":2,"entries":[{"item":"minecraft:blaze_powder","quantityRange":"0-1"},{"item":"cobblemon:charcoal_stick","percentage":5.0}]}	braixen
+feraligatr	True	gen2	Feraligatr	water		{"amount":1,"entries":[{"item":"cobblemon:mystic_water","percentage":25.0}]}	
+ferroseed	True	gen5	Ferroseed	grass	steel	{"amount":3,"entries":[{"item":"minecraft:raw_iron","quantityRange":"0-1"},{"item":"cobblemon:occa_berry","percentage":2.5},{"item":"cobblemon:sticky_barb","percentage":2.5}]}	ferrothorn
+ferrothorn	True	gen5	Ferrothorn	grass	steel	{"amount":4,"entries":[{"item":"minecraft:raw_iron","quantityRange":"0-2"},{"item":"cobblemon:occa_berry","percentage":5.0},{"item":"cobblemon:sticky_barb","percentage":5.0}]}	
+fezandipiti	False	gen9,legendary	Fezandipiti	poison	fairy	{"amount":1,"entries":[{"item":"cobblemon:fairy_feather"}]}	
+fidough	True	gen9	Fidough	fairy		{"amount":2,"entries":[{"item":"minecraft:bread","quantityRange":"0-1"},{"item":"cobblemon:nanab_berry","percentage":2.5}]}	dachsbun
+finizen	True	gen9	Finizen	water		{"amount":1,"entries":[{"item":"minecraft:cod","quantityRange":"0-1"}]}	palafin
+finneon	True	gen4	Finneon	water		{"amount":4,"entries":[{"item":"minecraft:cod"},{"item":"minecraft:bone_meal","percentage":5.0},{"item":"cobblemon:rindo_berry","percentage":2.5},{"item":"cobblemon:prism_scale","percentage":2.5}]}	lumineon
+flaaffy	True	gen2	Flaaffy	electric		{"amount":5,"entries":[{"item":"minecraft:mutton","quantityRange":"1-3"},{"item":"minecraft:white_wool"},{"item":"cobblemon:cheri_berry","percentage":5.0}]}	ampharos
+flabebe	True	gen6	Flabebe	fairy		{"amount":2,"entries":[{"item":"minecraft:poppy"},{"item":"cobblemon:kebia_berry","percentage":2.5}]}	floette
+flamigo	True	gen9	Flamigo	flying	fighting	{"amount":5,"entries":[{"item":"minecraft:feather","quantityRange":"0-2"},{"item":"minecraft:chicken"},{"item":"cobblemon:payapa_berry","percentage":5.0},{"item":"cobblemon:fairy_feather","percentage":5.0}]}	
+flapple	True	gen8	Flapple	grass	dragon	{"amount":2,"entries":[{"item":"minecraft:apple"},{"item":"cobblemon:yache_berry","percentage":5.0}]}	
+flareon	True	gen1	Flareon	fire		{"amount":2,"entries":[{"item":"cobblemon:fire_stone","percentage":25.0},{"item":"cobblemon:charcoal_stick","percentage":10.0}]}	
+fletchinder	True	gen6	Fletchinder	fire	flying	{"amount":5,"entries":[{"item":"minecraft:feather","quantityRange":"0-2"},{"item":"minecraft:chicken"},{"item":"cobblemon:sharp_beak","percentage":2.5},{"item":"cobblemon:rawst_berry","percentage":5.0}]}	talonflame
+fletchling	True	gen6	Fletchling	normal	flying	{"amount":3,"entries":[{"item":"minecraft:feather","quantityRange":"0-1"},{"item":"minecraft:chicken"},{"item":"cobblemon:rawst_berry","percentage":2.5}]}	fletchinder
+flittle	True	gen9	Flittle	psychic		{"amount":2,"entries":[{"item":"minecraft:chicken"},{"item":"cobblemon:tanga_berry","percentage":2.5}]}	espathra
+floatzel	True	gen4	Floatzel	water		{"amount":3,"entries":[{"item":"minecraft:salmon","quantityRange":"0-2"},{"item":"cobblemon:wacan_berry","percentage":5.0}]}	
+floette	True	gen6	Floette	fairy		{"amount":2,"entries":[{"item":"minecraft:poppy"},{"item":"cobblemon:kebia_berry","percentage":5.0}]}	florges
+floragato	True	gen9	Floragato	grass		{"amount":1,"entries":[{"item":"cobblemon:miracle_seed","percentage":10.0}]}	meowscarada
+florges	True	gen6	Florges	fairy		{"amount":4,"entries":[{"item":"minecraft:poppy","quantityRange":"0-3"},{"item":"cobblemon:kebia_berry","percentage":10.0}]}	
+fluttermane	False	gen9,paradox	Flutter Mane	ghost	fairy	{"amount":4,"entries":[{"item":"minecraft:phantom_membrane","quantityRange":"0-3"},{"item":"cobblemon:fairy_feather"}]}	
+flygon	True	gen3	Flygon	ground	dragon	{"amount":2,"entries":[{"item":"cobblemon:soft_sand","percentage":10.0},{"item":"cobblemon:yache_berry","percentage":10.0}]}	
+fomantis	True	gen7	Fomantis	grass		{"amount":2,"entries":[{"item":"cobblemon:miracle_seed","percentage":2.5},{"item":"cobblemon:tanga_berry","percentage":2.5}]}	lurantis
+foongus	True	gen5	Foongus	grass	poison	{"amount":2,"entries":[{"item":"minecraft:red_mushroom","quantityRange":"0-1"},{"item":"cobblemon:cheri_berry","percentage":2.5}]}	amoonguss
+forretress	True	gen2	Forretress	bug	steel	{"amount":4,"entries":[{"item":"minecraft:string","quantityRange":"0-2"},{"item":"cobblemon:occa_berry","percentage":5.0},{"item":"cobblemon:iron_ball","percentage":5.0}]}	
+fraxure	True	gen5	Fraxure	dragon		{"amount":2,"entries":[{"item":"cobblemon:dragon_fang","percentage":5.0},{"item":"cobblemon:haban_berry","percentage":5.0}]}	haxorus
+frigibax	False	gen9	Frigibax	dragon	ice	{"amount":1,"entries":[{"item":"cobblemon:haban_berry","percentage":2.5}]}	arctibax
+frillish	True	gen5	Frillish	water	ghost	{"amount":2,"entries":[{"item":"minecraft:glow_ink_sac","quantityRange":"0-1"},{"item":"cobblemon:kasib_berry","percentage":2.5}]}	jellicent
+froakie	True	gen6,starter	Froakie	water		{"amount":2,"entries":[{"item":"minecraft:pearlescent_froglight","quantityRange":"0-1"},{"item":"cobblemon:mystic_water","percentage":5.0}]}	frogadier
+frogadier	True	gen6	Frogadier	water		{"amount":3,"entries":[{"item":"minecraft:pearlescent_froglight","quantityRange":"0-2"},{"item":"cobblemon:mystic_water","percentage":10.0}]}	greninja
+froslass	True	gen4	Froslass	ice	ghost	{"amount":5,"entries":[{"item":"minecraft:snowball","quantityRange":"0-2"},{"item":"cobblemon:dawn_stone","percentage":5.0},{"item":"cobblemon:never_melt_ice","percentage":5.0},{"item":"cobblemon:babiri_berry","percentage":5.0}]}	
+frosmoth	True	gen8	Frosmoth	ice	bug	{"amount":4,"entries":[{"item":"minecraft:snowball","quantityRange":"0-2"},{"item":"cobblemon:silver_powder","percentage":5.0},{"item":"cobblemon:charti_berry","percentage":5.0}]}	
+fuecoco	True	gen9,starter	Fuecoco	fire		{"amount":1,"entries":[{"item":"cobblemon:charcoal_stick","percentage":5.0}]}	crocalor
+furfrou	True	gen6	Furfrou	normal		{"amount":5,"entries":[{"item":"minecraft:bone","quantityRange":"0-2"},{"item":"minecraft:white_wool","quantityRange":"1-2"},{"item":"cobblemon:silk_scarf","percentage":5.0}]}	
+furret	True	gen2	Furret	normal		{"amount":2,"entries":[{"item":"cobblemon:silk_scarf","percentage":5.0},{"item":"cobblemon:oran_berry","percentage":5.0}]}	
+gabite	True	gen4	Gabite	dragon	ground	{"amount":2,"entries":[{"item":"cobblemon:dragon_fang","percentage":5.0},{"item":"cobblemon:haban_berry","percentage":5.0}]}	garchomp
+gallade	True	gen4	Gallade	psychic	fighting	{"amount":6,"entries":[{"item":"minecraft:ender_pearl","quantityRange":"0-3"},{"item":"cobblemon:dawn_stone","percentage":10.0},{"item":"cobblemon:twisted_spoon","percentage":10.0},{"item":"cobblemon:kasib_berry","percentage":10.0}]}	
+galvantula	True	gen5	Galvantula	bug	electric	{"amount":7,"entries":[{"item":"minecraft:string","quantityRange":"0-2"},{"item":"minecraft:spider_eye","quantityRange":"0-2"},{"item":"minecraft:rotten_flesh","quantityRange":"0-2"},{"item":"cobblemon:nanab_berry","percentage":5.0}]}	
+garbodor	True	gen5	Garbodor	poison		{"amount":4,"entries":[{"item":"cobblemon:black_sludge","percentage":5.0},{"item":"cobblemon:leftovers","percentage":5.0},{"item":"cobblemon:silk_scarf","percentage":5.0},{"item":"cobblemon:pecha_berry","percentage":5.0}]}	
+garchomp	True	gen4,powerhouse	Garchomp	dragon	ground	{"amount":2,"entries":[{"item":"cobblemon:dragon_fang","percentage":10.0},{"item":"cobblemon:haban_berry","percentage":10.0}]}	
+gardevoir	True	gen3	Gardevoir	psychic	fairy	{"amount":6,"entries":[{"item":"minecraft:ender_pearl","quantityRange":"0-3"},{"item":"cobblemon:dawn_stone","percentage":10.0},{"item":"cobblemon:twisted_spoon","percentage":10.0},{"item":"cobblemon:kasib_berry","percentage":10.0}]}	
+garganacl	True	gen9	Garganacl	rock		{"amount":4,"entries":[{"item":"minecraft:calcite","quantityRange":"0-3"},{"item":"cobblemon:passho_berry","percentage":10.0}]}	
+gastly	True	gen1	Gastly	ghost	poison	{"amount":2,"entries":[{"item":"cobblemon:spell_tag","percentage":2.5},{"item":"cobblemon:payapa_berry","percentage":2.5}]}	haunter
+gastrodon	True	gen4	Gastrodon	water	ground	{"amount":3,"entries":[{"item":"minecraft:clay_ball","quantityRange":"0-2"},{"item":"cobblemon:rindo_berry","percentage":5.0}]}	
+genesect	False	gen5,mythical	Genesect	bug	steel	{"amount":1,"entries":[{"item":"cobblemon:metal_coat"}]}	
+gengar	True	gen1	Gengar	ghost	poison	{"amount":2,"entries":[{"item":"cobblemon:spell_tag","percentage":10.0},{"item":"cobblemon:payapa_berry","percentage":10.0}]}	
+geodude	True	gen1,kantonian_form	Geodude	rock	ground	{"amount":4,"entries":[{"item":"minecraft:gravel","quantityRange":"0-1"},{"item":"cobblemon:everstone","percentage":2.5},{"item":"cobblemon:black_augurite","percentage":2.5},{"item":"cobblemon:rindo_berry","percentage":2.5}]}	graveler
+gholdengo	True	gen9	Gholdengo	steel	ghost	{"amount":48,"entries":[{"item":"cobblemon:relic_coin","quantityRange":"24-48"}]}	
+gible	True	gen4	Gible	dragon	ground	{"amount":2,"entries":[{"item":"cobblemon:dragon_fang","percentage":2.5},{"item":"cobblemon:haban_berry","percentage":2.5}]}	gabite
+gigalith	True	gen5	Gigalith	rock		{"amount":6,"entries":[{"item":"minecraft:raw_copper","quantityRange":"0-3"},{"item":"cobblemon:hard_stone","percentage":10.0},{"item":"cobblemon:everstone","percentage":10.0},{"item":"cobblemon:black_augurite","percentage":10.0}]}	
+gimmighoul	True	gen9	Gimmighoul	ghost		{"amount":48,"entries":[{"item":"cobblemon:relic_coin","quantityRange":"24-48"}]}	gholdengo,gholdengo,gholdengo,gholdengo,gholdengo,gholdengo,gholdengo,gholdengo,gholdengo
+girafarig	True	gen2	Girafarig	normal	psychic	{"amount":3,"entries":[{"item":"minecraft:leather","quantityRange":"0-1"},{"item":"cobblemon:razor_fang","percentage":2.5},{"item":"cobblemon:persim_berry","percentage":2.5}]}	farigiraf
+giratina	False	gen4,legendary,restricted	Giratina	ghost	dragon	{}	
+glaceon	True	gen4	Glaceon	ice		{"amount":2,"entries":[{"item":"cobblemon:ice_stone","percentage":25.0},{"item":"cobblemon:never_melt_ice","percentage":10.0}]}	
+glalie	True	gen3	Glalie	ice		{"amount":5,"entries":[{"item":"minecraft:snowball","quantityRange":"0-2"},{"item":"cobblemon:dawn_stone","percentage":5.0},{"item":"cobblemon:never_melt_ice","percentage":5.0},{"item":"cobblemon:babiri_berry","percentage":5.0}]}	
+glameow	True	gen4	Glameow	normal		{"amount":1,"entries":[{"item":"cobblemon:cheri_berry","percentage":2.5}]}	purugly
+glastrier	False	gen8,legendary	Glastrier	ice		{}	
+gligar	True	gen2	Gligar	ground	flying	{"amount":4,"entries":[{"item":"minecraft:phantom_membrane","percentage":2.5},{"item":"cobblemon:razor_fang","percentage":2.5},{"item":"cobblemon:poison_barb","percentage":2.5},{"item":"cobblemon:yache_berry","percentage":2.5}]}	gliscor
+glimmet	True	gen9	Glimmet	rock	poison	{"amount":3,"entries":[{"item":"minecraft:amethyst_shard","quantityRange":"0-1"},{"item":"cobblemon:shuca_berry","percentage":2.5},{"item":"cobblemon:float_stone","percentage":2.5}]}	glimmora
+glimmora	True	gen9	Glimmora	rock	poison	{"amount":4,"entries":[{"item":"minecraft:amethyst_shard","quantityRange":"0-2"},{"item":"cobblemon:shuca_berry","percentage":5.0},{"item":"cobblemon:float_stone","percentage":5.0}]}	
+gliscor	True	gen4	Gliscor	ground	flying	{"amount":4,"entries":[{"item":"minecraft:phantom_membrane","percentage":5.0},{"item":"cobblemon:razor_fang","percentage":5.0},{"item":"cobblemon:poison_barb","percentage":5.0},{"item":"cobblemon:yache_berry","percentage":5.0}]}	
+gloom	True	gen1	Gloom	grass	poison	{"amount":4,"entries":[{"item":"minecraft:honey_bottle","quantityRange":"0-2"},{"item":"cobblemon:absorb_bulb","percentage":5.0},{"item":"cobblemon:pecha_berry","percentage":5.0}]}	vileplume,bellossom
+gogoat	True	gen6	Gogoat	grass		{"amount":4,"entries":[{"item":"minecraft:mutton","quantityRange":"1-3"},{"item":"cobblemon:oran_berry","percentage":5.0}]}	
+golbat	True	gen1	Golbat	poison	flying	{"amount":3,"entries":[{"item":"minecraft:phantom_membrane","percentage":5.0},{"item":"cobblemon:razor_fang","percentage":5.0},{"item":"cobblemon:persim_berry","percentage":5.0}]}	crobat
+goldeen	True	gen1	Goldeen	water		{"amount":4,"entries":[{"item":"minecraft:salmon"},{"item":"minecraft:bone_meal","percentage":5.0},{"item":"cobblemon:mystic_water","percentage":2.5},{"item":"cobblemon:wacan_berry","percentage":2.5}]}	seaking
+golduck	True	gen1	Golduck	water		{"amount":4,"entries":[{"item":"minecraft:feather","quantityRange":"0-2"},{"item":"minecraft:chicken"},{"item":"cobblemon:mystic_water","percentage":5.0}]}	
+golem	True	gen1,kantonian_form	Golem	rock	ground	{"amount":6,"entries":[{"item":"minecraft:gravel","quantityRange":"0-3"},{"item":"cobblemon:everstone","percentage":10.0},{"item":"cobblemon:black_augurite","percentage":10.0},{"item":"cobblemon:rindo_berry","percentage":10.0}]}	
+golett	True	gen5	Golett	ground	ghost	{"amount":3,"entries":[{"item":"minecraft:clay_ball","quantityRange":"0-1"},{"item":"cobblemon:light_clay","percentage":2.5},{"item":"cobblemon:colbur_berry","percentage":2.5}]}	golurk
+golisopod	True	gen7	Golisopod	bug	water	{"amount":1,"entries":[{"item":"cobblemon:bluk_berry","percentage":5.0}]}	
+golurk	True	gen5	Golurk	ground	ghost	{"amount":4,"entries":[{"item":"minecraft:clay_ball","quantityRange":"0-2"},{"item":"cobblemon:light_clay","percentage":5.0},{"item":"cobblemon:colbur_berry","percentage":5.0}]}	
+goodra	True	gen6,powerhouse,kalosian_form	Goodra	dragon		{"amount":5,"entries":[{"item":"minecraft:slime_ball","quantityRange":"0-3"},{"item":"cobblemon:shed_shell","percentage":10.0},{"item":"cobblemon:haban_berry","percentage":10.0}]}	
+goomy	True	gen6,kalosian_form	Goomy	dragon		{"amount":3,"entries":[{"item":"minecraft:slime_ball","quantityRange":"0-1"},{"item":"cobblemon:shed_shell","percentage":2.5},{"item":"cobblemon:haban_berry","percentage":2.5}]}	sliggoo,sliggoo
+gorebyss	True	gen3	Gorebyss	water		{"amount":1,"entries":[{"item":"cobblemon:deep_sea_scale","percentage":5.0}]}	
+gossifleur	True	gen8	Gossifleur	grass		{"amount":1,"entries":[{"item":"cobblemon:coba_berry","percentage":2.5}]}	eldegoss
+gothita	True	gen5	Gothita	psychic		{"amount":3,"entries":[{"item":"minecraft:ender_pearl","quantityRange":"0-1"},{"item":"cobblemon:twisted_spoon","percentage":2.5},{"item":"cobblemon:persim_berry","percentage":2.5}]}	gothorita
+gothitelle	True	gen5	Gothitelle	psychic		{"amount":5,"entries":[{"item":"minecraft:ender_pearl","quantityRange":"0-3"},{"item":"cobblemon:twisted_spoon","percentage":10.0},{"item":"cobblemon:persim_berry","percentage":10.0}]}	
+gothorita	True	gen5	Gothorita	psychic		{"amount":4,"entries":[{"item":"minecraft:ender_pearl","quantityRange":"0-2"},{"item":"cobblemon:twisted_spoon","percentage":5.0},{"item":"cobblemon:persim_berry","percentage":5.0}]}	gothitelle
+gougingfire	False	gen9,paradox	Gouging Fire	fire	dragon	{}	
+gourgeist	True	gen6	Gourgeist	ghost	grass	{"amount":4,"entries":[{"item":"minecraft:pumpkin_seeds","quantityRange":"0-2"},{"item":"cobblemon:miracle_seed","percentage":5.0},{"item":"cobblemon:kasib_berry","percentage":5.0}]}	
+grafaiai	True	gen9	Grafaiai	poison	normal	{"amount":1,"entries":[{"item":"cobblemon:nanab_berry","percentage":5.0}]}	
+granbull	True	gen2	Granbull	fairy		{"amount":3,"entries":[{"item":"minecraft:bone","quantityRange":"0-2"},{"item":"cobblemon:babiri_berry","percentage":5.0}]}	
+grapploct	True	gen8	Grapploct	fighting		{"amount":5,"entries":[{"item":"minecraft:ink_sac","quantityRange":"2-4"},{"item":"cobblemon:pinap_berry","percentage":5.0}]}	
+graveler	True	gen1,kantonian_form	Graveler	rock	ground	{"amount":5,"entries":[{"item":"minecraft:gravel","quantityRange":"0-2"},{"item":"cobblemon:everstone","percentage":5.0},{"item":"cobblemon:black_augurite","percentage":5.0},{"item":"cobblemon:rindo_berry","percentage":5.0}]}	golem
+greattusk	False	gen9,paradox	Great Tusk	ground	fighting	{}	
+greavard	True	gen9	Greavard	ghost		{"amount":5,"entries":[{"item":"minecraft:bone","quantityRange":"1-2"},{"item":"minecraft:rotten_flesh","quantityRange":"0-1"},{"item":"minecraft:candle","percentage":2.5},{"item":"cobblemon:kasib_berry","percentage":2.5}]}	houndstone
+greedent	True	gen8	Greedent	normal		{"amount":2,"entries":[{"item":"cobblemon:oran_berry","quantityRange":"0-2"}]}	
+greninja	True	gen6	Greninja	water	dark	{"amount":4,"entries":[{"item":"minecraft:pearlescent_froglight","quantityRange":"0-3"},{"item":"cobblemon:mystic_water","percentage":25.0}]}	
+grimer	True	gen1,kantonian_form	Grimer	poison		{"amount":3,"entries":[{"item":"minecraft:slime_ball","quantityRange":"0-1"},{"item":"cobblemon:black_sludge","percentage":2.5},{"item":"cobblemon:toxic_orb","percentage":2.5}]}	muk
+grimmsnarl	True	gen8	Grimmsnarl	dark	fairy	{"amount":1,"entries":[{"item":"cobblemon:roseli_berry","percentage":10.0}]}	
+grookey	True	gen8,starter	Grookey	grass		{"amount":2,"entries":[{"item":"minecraft:stick","quantityRange":"0-1"},{"item":"cobblemon:miracle_seed","percentage":5.0}]}	thwackey
+grotle	True	gen4	Grotle	grass		{"amount":5,"entries":[{"item":"minecraft:sweet_berries","quantityRange":"2-4"},{"item":"cobblemon:miracle_seed","percentage":10.0}]}	torterra,torterra,torterra,torterra,torterra,torterra,torterra,torterra,torterra,torterra,torterra
+groudon	False	gen3,legendary,restricted	Groudon	ground		{"amount":1,"entries":[{"item":"minecraft:nether_star"}]}	
+grovyle	True	gen3	Grovyle	grass		{"amount":3,"entries":[{"item":"minecraft:stick","quantityRange":"0-2"},{"item":"cobblemon:miracle_seed","percentage":10.0}]}	sceptile
+growlithe	True	gen1,kantonian_form	Growlithe	fire		{"amount":2,"entries":[{"item":"minecraft:bone","quantityRange":"0-1"},{"item":"cobblemon:rawst_berry","percentage":2.5}]}	arcanine
+grubbin	True	gen7	Grubbin	bug		{"amount":3,"entries":[{"item":"minecraft:string","quantityRange":"0-1"},{"item":"cobblemon:wepear_berry","percentage":2.5},{"item":"cobblemon:cell_battery","percentage":2.5}]}	charjabug
+grumpig	True	gen3	Grumpig	psychic		{"amount":6,"entries":[{"item":"minecraft:porkchop","quantityRange":"1-3"},{"item":"minecraft:ender_pearl","quantityRange":"0-2"},{"item":"cobblemon:tanga_berry","percentage":5.0}]}	
+gulpin	False	gen3	Gulpin	poison		{"amount":2,"entries":[{"item":"cobblemon:black_sludge","percentage":2.5},{"item":"cobblemon:oran_berry","percentage":2.5}]}	swalot
+gumshoos	True	gen7	Gumshoos	normal		{"amount":1,"entries":[{"item":"cobblemon:pecha_berry","percentage":5.0}]}	
+gurdurr	True	gen5	Gurdurr	fighting		{"amount":2,"entries":[{"item":"cobblemon:muscle_band","percentage":5.0},{"item":"cobblemon:razz_berry","percentage":5.0}]}	conkeldurr
+guzzlord	False	gen7,ultra_beast	Guzzlord	dark	dragon	{"amount":3,"entries":[{"item":"minecraft:echo_shard","quantityRange":"1-3"}]}	
+gyarados	True	gen1	Gyarados	water	flying	{"amount":3,"entries":[{"item":"minecraft:salmon"},{"item":"minecraft:bone_meal","percentage":10.0},{"item":"cobblemon:wacan_berry","percentage":5.0}]}	
+hakamoo	True	gen7	Hakamo-o	dragon	fighting	{"amount":4,"entries":[{"item":"cobblemon:dragon_scale","quantityRange":"0-2"},{"item":"cobblemon:razor_claw","percentage":5.0},{"item":"cobblemon:roseli_berry","percentage":2.5}]}	kommoo
+happiny	True	gen4,baby	Happiny	normal		{"amount":1,"entries":[{"item":"cobblemon:oval_stone","percentage":25.0}]}	chansey
+hariyama	True	gen3	Hariyama	fighting		{"amount":3,"entries":[{"item":"cobblemon:black_belt","percentage":5.0},{"item":"cobblemon:kings_rock","percentage":5.0},{"item":"cobblemon:payapa_berry","percentage":5.0}]}	
+hatenna	True	gen8	Hatenna	psychic		{"amount":1,"entries":[{"item":"cobblemon:babiri_berry","percentage":2.5}]}	hattrem
+hatterene	True	gen8	Hatterene	psychic	fairy	{"amount":1,"entries":[{"item":"cobblemon:babiri_berry","percentage":10.0}]}	
+hattrem	True	gen8	Hattrem	psychic		{"amount":1,"entries":[{"item":"cobblemon:babiri_berry","percentage":5.0}]}	hatterene
+haunter	True	gen1	Haunter	ghost	poison	{"amount":2,"entries":[{"item":"cobblemon:spell_tag","percentage":5.0},{"item":"cobblemon:payapa_berry","percentage":5.0}]}	gengar
+hawlucha	True	gen6	Hawlucha	fighting	flying	{"amount":3,"entries":[{"item":"cobblemon:kings_rock","percentage":5.0},{"item":"cobblemon:coba_berry","percentage":5.0},{"item":"cobblemon:expert_belt","percentage":5.0}]}	
+haxorus	True	gen5	Haxorus	dragon		{"amount":2,"entries":[{"item":"cobblemon:dragon_fang","percentage":10.0},{"item":"cobblemon:haban_berry","percentage":10.0}]}	
+heatmor	True	gen5	Heatmor	fire		{"amount":3,"entries":[{"item":"cobblemon:flame_orb","percentage":5.0},{"item":"minecraft:blaze_powder","percentage":5.0},{"item":"cobblemon:rawst_berry","percentage":5.0}]}	
+heatran	False	gen4,legendary	Heatran	fire	steel	{"amount":8,"entries":[{"item":"minecraft:magma_cream","quantityRange":"2-4"},{"item":"minecraft:blaze_powder","quantityRange":"2-4"}]}	
+heliolisk	True	gen6	Heliolisk	electric	normal	{}	
+helioptile	True	gen6	Helioptile	electric	normal	{}	heliolisk
+heracross	True	gen2	Heracross	bug	fighting	{"amount":1,"entries":[{"item":"cobblemon:coba_berry","percentage":5.0}]}	
+herdier	True	gen5	Herdier	normal		{"amount":5,"entries":[{"item":"minecraft:bone","quantityRange":"0-2"},{"item":"minecraft:blue_wool","quantityRange":"1-2"},{"item":"cobblemon:chilan_berry","percentage":5.0}]}	stoutland
+hippopotas	True	gen4	Hippopotas	ground		{"amount":3,"entries":[{"item":"minecraft:sand","quantityRange":"0-1"},{"item":"cobblemon:soft_sand","percentage":2.5},{"item":"cobblemon:chesto_berry","percentage":2.5}]}	hippowdon
+hippowdon	True	gen4	Hippowdon	ground		{"amount":4,"entries":[{"item":"minecraft:sand","quantityRange":"0-2"},{"item":"cobblemon:soft_sand","percentage":5.0},{"item":"cobblemon:chesto_berry","percentage":5.0}]}	
+hitmonchan	True	gen1	Hitmonchan	fighting		{"amount":2,"entries":[{"item":"cobblemon:black_belt","percentage":5.0},{"item":"cobblemon:payapa_berry","percentage":5.0}]}	
+hitmonlee	True	gen1	Hitmonlee	fighting		{"amount":2,"entries":[{"item":"cobblemon:black_belt","percentage":5.0},{"item":"cobblemon:payapa_berry","percentage":5.0}]}	
+hitmontop	True	gen2	Hitmontop	fighting		{"amount":2,"entries":[{"item":"cobblemon:black_belt","percentage":5.0},{"item":"cobblemon:payapa_berry","percentage":5.0}]}	
+honchkrow	True	gen4	Honchkrow	dark	flying	{"amount":5,"entries":[{"item":"minecraft:feather","quantityRange":"0-3"},{"item":"minecraft:chicken"},{"item":"cobblemon:bluk_berry","percentage":5.0}]}	
+honedge	True	gen6	Honedge	steel	ghost	{"amount":3,"entries":[{"item":"minecraft:iron_nugget","quantityRange":"0-1"},{"item":"minecraft:iron_sword","percentage":2.5},{"item":"cobblemon:dusk_stone","percentage":2.5}]}	doublade
+hooh	True	gen2,legendary,restricted	Ho-Oh	fire	flying	{"amount":5,"entries":[{"item":"minecraft:feather","quantityRange":"2-4"},{"item":"cobblemon:sacred_ash"}]}	
+hoopa	False	gen6,mythical	Hoopa	psychic	ghost	{}	
+hoopa	True	gen6,mythical	Hoopa	psychic	ghost	{}	
+hoothoot	True	gen2	Hoothoot	normal	flying	{"amount":4,"entries":[{"item":"minecraft:feather","quantityRange":"0-1"},{"item":"minecraft:chicken"},{"item":"cobblemon:wise_glasses","percentage":2.5},{"item":"cobblemon:chilan_berry","percentage":2.5}]}	noctowl
+hoppip	True	gen2	Hoppip	grass	flying	{"amount":1,"entries":[{"item":"cobblemon:yache_berry","percentage":2.5}]}	skiploom
+horsea	True	gen1	Horsea	water		{"amount":3,"entries":[{"item":"minecraft:ink_sac","quantityRange":"0-1"},{"item":"minecraft:prismarine_shard","quantityRange":"0-1"},{"item":"cobblemon:dragon_scale","percentage":2.5}]}	seadra
+houndoom	True	gen2	Houndoom	dark	fire	{"amount":6,"entries":[{"item":"minecraft:bone","quantityRange":"0-2"},{"item":"minecraft:rotten_flesh","quantityRange":"0-2"},{"item":"minecraft:blaze_powder","percentage":5.0},{"item":"cobblemon:rawst_berry","percentage":5.0}]}	
+houndour	True	gen2	Houndour	dark	fire	{"amount":4,"entries":[{"item":"minecraft:bone","quantityRange":"0-1"},{"item":"minecraft:rotten_flesh","quantityRange":"0-1"},{"item":"minecraft:blaze_powder","percentage":2.5},{"item":"cobblemon:rawst_berry","percentage":2.5}]}	houndoom
+houndstone	True	gen9	Houndstone	ghost		{"amount":6,"entries":[{"item":"minecraft:bone","quantityRange":"1-3"},{"item":"minecraft:rotten_flesh","quantityRange":"0-2"},{"item":"cobblemon:kasib_berry","percentage":5.0}]}	
+huntail	True	gen3	Huntail	water		{"amount":1,"entries":[{"item":"cobblemon:deep_sea_tooth","percentage":5.0}]}	
+hydrapple	True	gen9	Hydrapple	grass	dragon	{}	
+hydreigon	True	gen5,powerhouse	Hydreigon	dark	dragon	{"amount":4,"entries":[{"item":"minecraft:dragon_breath","quantityRange":"0-3"},{"item":"cobblemon:roseli_berry","percentage":10.0}]}	
+hypno	True	gen1	Hypno	psychic		{"amount":1,"entries":[{"item":"cobblemon:chesto_berry","percentage":5.0}]}	
+igglybuff	True	gen2,baby	Igglybuff	normal	fairy	{"amount":3,"entries":[{"item":"cobblemon:moon_stone","percentage":2.5},{"item":"cobblemon:air_balloon","percentage":2.5},{"item":"cobblemon:oran_berry","percentage":2.5}]}	jigglypuff
+illumise	True	gen3	Illumise	bug		{"amount":2,"entries":[{"item":"cobblemon:bright_powder","percentage":5.0},{"item":"cobblemon:bluk_berry","percentage":5.0}]}	
+impidimp	True	gen8	Impidimp	dark	fairy	{"amount":1,"entries":[{"item":"cobblemon:roseli_berry","percentage":2.5}]}	morgrem
+incineroar	True	gen7	Incineroar	fire	dark	{"amount":2,"entries":[{"item":"cobblemon:charcoal_stick","percentage":25.0},{"item":"cobblemon:expert_belt","percentage":25.0}]}	
+indeedee	True	gen8	Indeedee	psychic	normal	{"amount":2,"entries":[{"item":"cobblemon:room_service","percentage":5.0},{"item":"cobblemon:bluk_berry","percentage":5.0}]}	
+infernape	True	gen4	Infernape	fire	fighting	{"amount":1,"entries":[{"item":"cobblemon:charcoal_stick","percentage":25.0}]}	
+inkay	True	gen6	Inkay	dark	psychic	{"amount":2,"entries":[{"item":"minecraft:ink_sac","quantityRange":"0-1"},{"item":"cobblemon:tanga_berry","percentage":2.5}]}	malamar,malamar,malamar
+inteleon	True	gen8	Inteleon	water		{"amount":1,"entries":[{"item":"cobblemon:mystic_water","percentage":25.0}]}	
+ironboulder	False	gen9,paradox	Iron Boulder	rock	psychic	{}	
+ironbundle	False	gen9,paradox	Iron Bundle	ice	water	{}	
+ironcrown	False	gen9,paradox	Iron Crown	steel	psychic	{}	
+ironhands	False	gen9,paradox	Iron Hands	fighting	electric	{}	
+ironjugulis	False	gen9,paradox	Iron Jugulis	dark	flying	{}	
+ironleaves	True	gen9,paradox	Iron Leaves	grass	psychic	{}	
+ironmoth	False	gen9,paradox	Iron Moth	fire	poison	{}	
+ironthorns	False	gen9,paradox	Iron Thorns	rock	electric	{}	
+irontreads	False	gen9,paradox	Iron Treads	ground	steel	{}	
+ironvaliant	False	gen9,paradox	Iron Valiant	fairy	fighting	{}	
+ivysaur	True	gen1	Ivysaur	grass	poison	{"amount":3,"entries":[{"item":"minecraft:melon_seeds","quantityRange":"0-2"},{"item":"cobblemon:miracle_seed","percentage":10.0}]}	venusaur
+jangmoo	True	gen7	Jangmo-o	dragon		{"amount":3,"entries":[{"item":"cobblemon:dragon_scale","quantityRange":"0-1"},{"item":"cobblemon:razor_claw","percentage":2.5},{"item":"cobblemon:roseli_berry","percentage":2.5}]}	hakamoo
+jellicent	True	gen5	Jellicent	water	ghost	{"amount":3,"entries":[{"item":"minecraft:glow_ink_sac","quantityRange":"0-2"},{"item":"cobblemon:kasib_berry","percentage":5.0}]}	
+jigglypuff	True	gen1	Jigglypuff	normal	fairy	{"amount":3,"entries":[{"item":"cobblemon:moon_stone","percentage":5.0},{"item":"cobblemon:air_balloon","percentage":5.0},{"item":"cobblemon:oran_berry","percentage":5.0}]}	wigglytuff
+jirachi	False	gen3,mythical	Jirachi	steel	psychic	{}	
+jolteon	True	gen1	Jolteon	electric		{"amount":2,"entries":[{"item":"cobblemon:thunder_stone","percentage":25.0},{"item":"cobblemon:magnet","percentage":10.0}]}	
+joltik	True	gen5	Joltik	bug	electric	{"amount":4,"entries":[{"item":"minecraft:string","quantityRange":"0-1"},{"item":"minecraft:spider_eye","quantityRange":"0-1"},{"item":"minecraft:rotten_flesh","quantityRange":"0-1"},{"item":"cobblemon:nanab_berry","percentage":2.5}]}	galvantula
+jumpluff	True	gen2	Jumpluff	grass	flying	{"amount":4,"entries":[{"item":"minecraft:white_wool","quantityRange":"1-3"},{"item":"cobblemon:yache_berry","percentage":10.0}]}	
+jynx	True	gen1	Jynx	ice	psychic	{"amount":1,"entries":[{"item":"cobblemon:aspear_berry","percentage":5.0}]}	
+kabuto	True	gen1,fossil	Kabuto	rock	water	{"amount":2,"entries":[{"item":"cobblemon:razor_claw","percentage":5.0},{"item":"minecraft:bone_meal","percentage":5.0}]}	kabutops
+kabutops	True	gen1,fossil	Kabutops	rock	water	{"amount":2,"entries":[{"item":"cobblemon:razor_claw","percentage":10.0},{"item":"minecraft:bone_meal","percentage":10.0}]}	
+kadabra	True	gen1	Kadabra	psychic		{"amount":4,"entries":[{"item":"minecraft:ender_pearl","quantityRange":"0-2"},{"item":"cobblemon:twisted_spoon","percentage":5.0},{"item":"cobblemon:kasib_berry","percentage":5.0}]}	alakazam
+kakuna	True	gen1	Kakuna	bug	poison	{"amount":3,"entries":[{"item":"minecraft:string","quantityRange":"0-2"},{"item":"cobblemon:pinap_berry","percentage":2.5}]}	beedrill
+kangaskhan	True	gen1	Kangaskhan	normal		{"amount":1,"entries":[{"item":"cobblemon:chilan_berry","percentage":5.0}]}	
+karrablast	True	gen5	Karrablast	bug		{"amount":1,"entries":[{"item":"cobblemon:occa_berry","percentage":2.5}]}	escavalier,escavalier
+kartana	False	gen7,ultra_beast	Kartana	grass	steel	{"amount":3,"entries":[{"item":"minecraft:echo_shard","quantityRange":"1-3"}]}	
+kecleon	True	gen3	Kecleon	normal		{"amount":1,"entries":[{"item":"cobblemon:persim_berry","percentage":5.0}]}	
+keldeo	False	gen5,mythical	Keldeo	water	fighting	{}	
+kilowattrel	True	gen9	Kilowattrel	electric	flying	{"amount":5,"entries":[{"item":"minecraft:feather","quantityRange":"0-2"},{"item":"minecraft:chicken"},{"item":"cobblemon:sharp_beak","percentage":2.5},{"item":"cobblemon:razz_berry","percentage":5.0}]}	
+kingambit	True	gen9	Kingambit	dark	steel	{"amount":2,"entries":[{"item":"cobblemon:rocky_helmet","percentage":5.0},{"item":"cobblemon:cheri_berry","percentage":5.0}]}	
+kingdra	True	gen2	Kingdra	water	dragon	{"amount":7,"entries":[{"item":"minecraft:ink_sac","quantityRange":"0-3"},{"item":"minecraft:prismarine_shard","quantityRange":"0-3"},{"item":"cobblemon:dragon_scale","percentage":10.0}]}	
+kingler	True	gen1	Kingler	water		{"amount":2,"entries":[{"item":"cobblemon:kings_rock","percentage":5.0},{"item":"cobblemon:pinap_berry","percentage":5.0}]}	
+kirlia	True	gen3	Kirlia	psychic	fairy	{"amount":5,"entries":[{"item":"minecraft:ender_pearl","quantityRange":"0-2"},{"item":"cobblemon:dawn_stone","percentage":5.0},{"item":"cobblemon:twisted_spoon","percentage":5.0},{"item":"cobblemon:kasib_berry","percentage":5.0}]}	gardevoir,gallade
+klang	True	gen5	Klang	steel		{"amount":2,"entries":[{"item":"minecraft:raw_iron","quantityRange":"0-2"}]}	klinklang
+klawf	True	gen9	Klawf	rock		{"amount":1,"entries":[{"item":"cobblemon:pinap_berry","percentage":5.0}]}	
+kleavor	True	gen8a	Kleavor	bug	rock	{"amount":3,"entries":[{"item":"minecraft:stone_axe","quantityRange":"0-2"},{"item":"cobblemon:wepear_berry","percentage":5.0}]}	
+klefki	True	gen6	Klefki	steel	fairy	{"amount":1,"entries":[{"item":"minecraft:name_tag","percentage":5.0}]}	
+klink	True	gen5	Klink	steel		{"amount":1,"entries":[{"item":"minecraft:raw_iron","quantityRange":"0-1"}]}	klang
+klinklang	True	gen5	Klinklang	steel		{"amount":3,"entries":[{"item":"minecraft:raw_iron","quantityRange":"0-3"}]}	
+koffing	True	gen1,kantonian_form	Koffing	poison		{"amount":2,"entries":[{"item":"cobblemon:black_sludge","percentage":2.5},{"item":"cobblemon:smoke_ball","percentage":2.5}]}	weezing,weezing
+komala	True	gen7	Komala	normal		{"amount":2,"entries":[{"item":"minecraft:acacia_log"},{"item":"cobblemon:chesto_berry","percentage":5.0}]}	
+kommoo	True	gen7,powerhouse	Kommo-o	dragon	fighting	{"amount":5,"entries":[{"item":"cobblemon:dragon_scale","quantityRange":"0-3"},{"item":"cobblemon:razor_claw","percentage":10.0},{"item":"cobblemon:roseli_berry","percentage":2.5}]}	
+koraidon	False	gen9,legendary,restricted	Koraidon	fighting	dragon	{}	
+krabby	True	gen1	Krabby	water		{"amount":2,"entries":[{"item":"cobblemon:kings_rock","percentage":2.5},{"item":"cobblemon:pinap_berry","percentage":2.5}]}	kingler
+kricketot	True	gen4	Kricketot	bug		{"amount":2,"entries":[{"item":"cobblemon:metronome","percentage":2.5},{"item":"cobblemon:coba_berry","percentage":2.5}]}	kricketune
+kricketune	True	gen4	Kricketune	bug		{"amount":2,"entries":[{"item":"cobblemon:metronome","percentage":5.0},{"item":"cobblemon:coba_berry","percentage":5.0}]}	
+krokorok	True	gen5	Krokorok	ground	dark	{"amount":2,"entries":[{"item":"cobblemon:black_glasses","percentage":5.0},{"item":"cobblemon:tanga_berry","percentage":5.0}]}	krookodile
+krookodile	True	gen5	Krookodile	ground	dark	{"amount":2,"entries":[{"item":"cobblemon:black_glasses","percentage":10.0},{"item":"cobblemon:tanga_berry","percentage":10.0}]}	
+kubfu	False	gen8,legendary	Kubfu	fighting		{}	urshifu,urshifu
+kubfu	True	gen8,legendary	Kubfu	fighting		{}	urshifu,urshifu
+kyogre	False	gen3,legendary,restricted	Kyogre	water		{"amount":1,"entries":[{"item":"minecraft:heart_of_the_sea"}]}	
+kyogre	True	gen3,legendary,restricted	Kyogre	water		{"amount":1,"entries":[{"item":"minecraft:heart_of_the_sea"}]}	
+kyurem	False	gen5,legendary,restricted	Kyurem	dragon	ice	{"amount":3,"entries":[{"item":"minecraft:dragon_breath","quantityRange":"2-3"}]}	
+kyurem	True	gen5,legendary,restricted	Kyurem	dragon	ice	{}	
+lairon	True	gen3	Lairon	steel	rock	{"amount":4,"entries":[{"item":"minecraft:raw_iron","quantityRange":"0-2"},{"item":"cobblemon:hard_stone","percentage":5.0},{"item":"cobblemon:chople_berry","percentage":5.0}]}	aggron
+lampent	True	gen5	Lampent	ghost	fire	{"amount":3,"entries":[{"item":"minecraft:candle"},{"item":"cobblemon:dusk_stone","percentage":5.0},{"item":"cobblemon:rawst_berry","percentage":5.0}]}	chandelure
+landorus	False	gen5,legendary	Landorus	ground	flying	{}	
+landorus	True	gen5,legendary	Landorus	ground	flying	{}	
+lanturn	True	gen2	Lanturn	water	electric	{"amount":4,"entries":[{"item":"minecraft:prismarine_crystals","quantityRange":"0-2"},{"item":"cobblemon:deep_sea_scale","percentage":5.0},{"item":"cobblemon:persim_berry","percentage":5.0}]}	
+lapras	True	gen1	Lapras	water	ice	{"amount":4,"entries":[{"item":"cobblemon:mystic_water","percentage":5.0},{"item":"cobblemon:never_melt_ice","percentage":5.0},{"item":"minecraft:heart_of_the_sea","percentage":5.0},{"item":"cobblemon:aspear_berry","percentage":5.0}]}	
+larvesta	True	gen5	Larvesta	bug	fire	{"amount":4,"entries":[{"item":"minecraft:string","quantityRange":"0-1"},{"item":"minecraft:blaze_powder","percentage":2.5},{"item":"cobblemon:silver_powder","percentage":2.5},{"item":"cobblemon:charti_berry","percentage":2.5}]}	volcarona
+larvitar	True	gen2	Larvitar	rock	ground	{"amount":2,"entries":[{"item":"cobblemon:hard_stone","percentage":2.5},{"item":"cobblemon:chople_berry","percentage":2.5}]}	pupitar
+latias	True	gen3,legendary	Latias	dragon	psychic	{"amount":4,"entries":[{"item":"minecraft:feather","quantityRange":"2-4"}]}	
+latios	True	gen3,legendary	Latios	dragon	psychic	{"amount":4,"entries":[{"item":"minecraft:feather","quantityRange":"2-4"}]}	
+leafeon	True	gen4	Leafeon	grass		{"amount":2,"entries":[{"item":"cobblemon:leaf_stone","percentage":25.0},{"item":"cobblemon:miracle_seed","percentage":10.0}]}	
+leavanny	True	gen5	Leavanny	bug	grass	{"amount":6,"entries":[{"item":"minecraft:string","quantityRange":"0-3"},{"item":"cobblemon:mental_herb","percentage":10.0},{"item":"cobblemon:revival_herb","percentage":10.0},{"item":"cobblemon:coba_berry","percentage":10.0}]}	
+lechonk	True	gen9	Lechonk	normal		{"amount":3,"entries":[{"item":"minecraft:porkchop","quantityRange":"1-2"},{"item":"cobblemon:oran_berry","percentage":2.5}]}	oinkologne,oinkologne
+ledian	True	gen2	Ledian	bug	flying	{"amount":1,"entries":[{"item":"cobblemon:charti_berry","percentage":5.0}]}	
+ledyba	True	gen2	Ledyba	bug	flying	{"amount":1,"entries":[{"item":"cobblemon:charti_berry","percentage":2.5}]}	ledian
+lickilicky	True	gen4	Lickilicky	normal		{"amount":4,"entries":[{"item":"minecraft:slime_ball","quantityRange":"0-2"},{"item":"cobblemon:lagging_tail","percentage":5.0},{"item":"cobblemon:oran_berry","percentage":5.0}]}	
+lickitung	True	gen1	Lickitung	normal		{"amount":3,"entries":[{"item":"minecraft:slime_ball","quantityRange":"0-1"},{"item":"cobblemon:lagging_tail","percentage":2.5},{"item":"cobblemon:oran_berry","percentage":2.5}]}	lickilicky
+liepard	True	gen5	Liepard	dark		{"amount":3,"entries":[{"item":"minecraft:rotten_flesh","quantityRange":"0-2"},{"item":"cobblemon:bluk_berry","percentage":5.0}]}	
+lileep	True	gen3,fossil	Lileep	rock	grass	{"amount":1,"entries":[{"item":"cobblemon:big_root","percentage":5.0}]}	cradily
+lilligant	True	gen5,unovan_form	Lilligant	grass		{"amount":3,"entries":[{"item":"cobblemon:revival_herb","percentage":5.0},{"item":"cobblemon:persim_berry","percentage":5.0},{"item":"cobblemon:absorb_bulb","percentage":5.0}]}	
+lillipup	True	gen5	Lillipup	normal		{"amount":3,"entries":[{"item":"minecraft:bone","quantityRange":"0-1"},{"item":"minecraft:blue_wool"},{"item":"cobblemon:chilan_berry","percentage":2.5}]}	herdier
+linoone	True	gen3,hoennian_form	Linoone	normal		{"amount":1,"entries":[{"item":"cobblemon:oran_berry","percentage":5.0}]}	
+litleo	True	gen6	Litleo	fire	normal	{"amount":3,"entries":[{"item":"minecraft:rotten_flesh","quantityRange":"0-1"},{"item":"minecraft:blaze_powder","percentage":2.5},{"item":"cobblemon:rawst_berry","percentage":2.5}]}	pyroar
+litten	True	gen7,starter	Litten	fire		{"amount":2,"entries":[{"item":"cobblemon:charcoal_stick","percentage":5.0},{"item":"cobblemon:expert_belt","percentage":5.0}]}	torracat
+litwick	True	gen5	Litwick	ghost	fire	{"amount":3,"entries":[{"item":"minecraft:candle","quantityRange":"0-1"},{"item":"cobblemon:dusk_stone","percentage":2.5},{"item":"cobblemon:rawst_berry","percentage":2.5}]}	lampent
+lokix	True	gen9	Lokix	bug	dark	{"amount":1,"entries":[{"item":"cobblemon:coba_berry","percentage":5.0}]}	
+lombre	True	gen3	Lombre	water	grass	{"amount":4,"entries":[{"item":"minecraft:lily_pad","quantityRange":"0-2"},{"item":"cobblemon:mental_herb","percentage":5.0},{"item":"cobblemon:kebia_berry","percentage":5.0}]}	ludicolo
+lopunny	True	gen4	Lopunny	normal		{"amount":6,"entries":[{"item":"minecraft:rabbit"},{"item":"minecraft:rabbit_hide","quantityRange":"0-2"},{"item":"minecraft:rabbit_foot","percentage":5.0},{"item":"minecraft:carrot","percentage":5.0},{"item":"cobblemon:chople_berry","percentage":5.0}]}	
+lotad	True	gen3	Lotad	water	grass	{"amount":3,"entries":[{"item":"minecraft:lily_pad","quantityRange":"0-1"},{"item":"cobblemon:mental_herb","percentage":2.5},{"item":"cobblemon:kebia_berry","percentage":2.5}]}	lombre
+loudred	True	gen3	Loudred	normal		{"amount":2,"entries":[{"item":"cobblemon:throat_spray","percentage":5.0},{"item":"cobblemon:chesto_berry","percentage":5.0}]}	exploud
+lucario	True	gen4	Lucario	fighting	steel	{"amount":2,"entries":[{"item":"cobblemon:chople_berry","percentage":5.0},{"item":"cobblemon:expert_belt","percentage":5.0}]}	
+ludicolo	True	gen3	Ludicolo	water	grass	{"amount":5,"entries":[{"item":"minecraft:lily_pad","quantityRange":"0-3"},{"item":"cobblemon:mental_herb","percentage":10.0},{"item":"cobblemon:kebia_berry","percentage":10.0}]}	
+lugia	True	gen2,legendary,restricted	Lugia	psychic	flying	{"amount":4,"entries":[{"item":"minecraft:feather","quantityRange":"2-4"}]}	
+lumineon	True	gen4	Lumineon	water		{"amount":4,"entries":[{"item":"minecraft:cod"},{"item":"minecraft:bone_meal","percentage":10.0},{"item":"cobblemon:rindo_berry","percentage":5.0},{"item":"cobblemon:prism_scale","percentage":5.0}]}	
+lunala	False	gen7,legendary,restricted	Lunala	psychic	ghost	{"amount":5,"entries":[{"item":"minecraft:phantom_membrane","quantityRange":"3-5"}]}	
+lunatone	True	gen3	Lunatone	rock	psychic	{"amount":2,"entries":[{"item":"cobblemon:moon_stone","percentage":5.0},{"item":"cobblemon:colbur_berry","percentage":5.0}]}	
+lurantis	True	gen7	Lurantis	grass		{"amount":2,"entries":[{"item":"cobblemon:miracle_seed","percentage":5.0},{"item":"cobblemon:tanga_berry","percentage":5.0}]}	
+luvdisc	True	gen3	Luvdisc	water		{"amount":1,"entries":[{"item":"cobblemon:deep_sea_scale","percentage":2.5}]}	
+luxio	True	gen4	Luxio	electric		{"amount":2,"entries":[{"item":"cobblemon:quick_claw","percentage":5.0},{"item":"cobblemon:shuca_berry","percentage":5.0}]}	luxray
+luxray	True	gen4	Luxray	electric		{"amount":2,"entries":[{"item":"cobblemon:quick_claw","percentage":10.0},{"item":"cobblemon:shuca_berry","percentage":10.0}]}	
+lycanroc	True	gen7	Lycanroc	rock		{"amount":6,"entries":[{"item":"minecraft:bone","quantityRange":"0-2"},{"item":"minecraft:rotten_flesh","quantityRange":"0-2"},{"item":"cobblemon:hard_stone","percentage":5.0},{"item":"cobblemon:babiri_berry","percentage":5.0}]}	
+mabosstiff	True	gen9	Mabosstiff	dark		{"amount":5,"entries":[{"item":"minecraft:bone","quantityRange":"0-2"},{"item":"minecraft:rotten_flesh","quantityRange":"0-2"},{"item":"cobblemon:tanga_berry","percentage":5.0}]}	
+machamp	True	gen1	Machamp	fighting		{"amount":3,"entries":[{"item":"cobblemon:focus_band","percentage":10.0},{"item":"cobblemon:muscle_band","percentage":10.0},{"item":"cobblemon:wepear_berry","percentage":10.0}]}	
+machoke	True	gen1	Machoke	fighting		{"amount":3,"entries":[{"item":"cobblemon:focus_band","percentage":5.0},{"item":"cobblemon:muscle_band","percentage":5.0},{"item":"cobblemon:wepear_berry","percentage":5.0}]}	machamp
+machop	True	gen1	Machop	fighting		{"amount":3,"entries":[{"item":"cobblemon:focus_band","percentage":2.5},{"item":"cobblemon:muscle_band","percentage":2.5},{"item":"cobblemon:wepear_berry","percentage":2.5}]}	machoke
+magby	True	gen2,baby	Magby	fire		{"amount":3,"entries":[{"item":"minecraft:blaze_powder","percentage":2.5},{"item":"cobblemon:magmarizer","percentage":2.5},{"item":"cobblemon:rawst_berry","percentage":2.5}]}	magmar
+magcargo	True	gen2	Magcargo	fire	rock	{"amount":4,"entries":[{"item":"minecraft:magma_cream","quantityRange":"0-2"},{"item":"minecraft:basalt"},{"item":"cobblemon:passho_berry","percentage":5.0}]}	
+magearna	False	gen7,mythical	Magearna	steel	fairy	{}	
+magikarp	True	gen1	Magikarp	water		{"amount":3,"entries":[{"item":"minecraft:salmon"},{"item":"minecraft:bone_meal","percentage":5.0},{"item":"cobblemon:wacan_berry","percentage":2.5}]}	gyarados
+magmar	True	gen1	Magmar	fire		{"amount":3,"entries":[{"item":"minecraft:blaze_powder","percentage":5.0},{"item":"cobblemon:magmarizer","percentage":5.0},{"item":"cobblemon:rawst_berry","percentage":5.0}]}	magmortar
+magmortar	True	gen4	Magmortar	fire		{"amount":3,"entries":[{"item":"minecraft:blaze_powder","percentage":10.0},{"item":"cobblemon:magmarizer","percentage":10.0},{"item":"cobblemon:rawst_berry","percentage":10.0}]}	
+magnemite	True	gen1	Magnemite	electric	steel	{"amount":4,"entries":[{"item":"minecraft:raw_iron","quantityRange":"0-1"},{"item":"cobblemon:magnet","percentage":2.5},{"item":"cobblemon:metal_coat","percentage":2.5},{"item":"cobblemon:shuca_berry","percentage":2.5}]}	magneton
+magneton	True	gen1	Magneton	electric	steel	{"amount":5,"entries":[{"item":"minecraft:raw_iron","quantityRange":"0-2"},{"item":"cobblemon:magnet","percentage":5.0},{"item":"cobblemon:metal_coat","percentage":5.0},{"item":"cobblemon:shuca_berry","percentage":5.0}]}	magnezone
+magnezone	True	gen4	Magnezone	electric	steel	{"amount":6,"entries":[{"item":"minecraft:raw_iron","quantityRange":"0-3"},{"item":"cobblemon:magnet","percentage":10.0},{"item":"cobblemon:metal_coat","percentage":10.0},{"item":"cobblemon:shuca_berry","percentage":10.0}]}	
+makuhita	True	gen3	Makuhita	fighting		{"amount":3,"entries":[{"item":"cobblemon:black_belt","percentage":2.5},{"item":"cobblemon:kings_rock","percentage":2.5},{"item":"cobblemon:payapa_berry","percentage":2.5}]}	hariyama
+malamar	True	gen6	Malamar	dark	psychic	{"amount":3,"entries":[{"item":"minecraft:ink_sac","quantityRange":"0-2"},{"item":"cobblemon:tanga_berry","percentage":5.0}]}	
+mamoswine	True	gen4	Mamoswine	ice	ground	{"amount":8,"entries":[{"item":"minecraft:porkchop","quantityRange":"2-3"},{"item":"minecraft:brown_wool","quantityRange":"2-3"},{"item":"cobblemon:never_melt_ice","percentage":10.0},{"item":"cobblemon:aspear_berry","percentage":10.0}]}	
+manaphy	False	gen4,mythical	Manaphy	water		{"amount":1,"entries":[{"item":"minecraft:heart_of_the_sea"}]}	
+mandibuzz	False	gen5	Mandibuzz	dark	flying	{"amount":7,"entries":[{"item":"minecraft:feather","quantityRange":"0-2"},{"item":"minecraft:rotten_flesh","quantityRange":"0-2"},{"item":"minecraft:chicken"},{"item":"cobblemon:sharp_beak","percentage":2.5},{"item":"cobblemon:bluk_berry","percentage":5.0}]}	
+manectric	True	gen3	Manectric	electric		{"amount":5,"entries":[{"item":"minecraft:bone","quantityRange":"0-2"},{"item":"minecraft:rotten_flesh","quantityRange":"0-2"},{"item":"cobblemon:cheri_berry","percentage":5.0}]}	
+mankey	True	gen1	Mankey	fighting		{"amount":2,"entries":[{"item":"cobblemon:muscle_band","percentage":2.5},{"item":"cobblemon:payapa_berry","percentage":2.5}]}	primeape
+mantine	True	gen2	Mantine	water	flying	{"amount":3,"entries":[{"item":"minecraft:cod","quantityRange":"0-2"},{"item":"cobblemon:wacan_berry","percentage":5.0}]}	
+mantyke	True	gen4,baby	Mantyke	water	flying	{"amount":2,"entries":[{"item":"minecraft:cod","quantityRange":"0-1"},{"item":"cobblemon:wacan_berry","percentage":2.5}]}	mantine
+maractus	True	gen5	Maractus	grass		{"amount":5,"entries":[{"item":"minecraft:cactus","quantityRange":"0-2"},{"item":"cobblemon:grassy_seed","percentage":5.0},{"item":"cobblemon:miracle_seed","percentage":5.0},{"item":"cobblemon:sticky_barb","percentage":5.0}]}	
+mareanie	True	gen7	Mareanie	poison	water	{"amount":3,"entries":[{"item":"minecraft:slime_ball","quantityRange":"0-1"},{"item":"cobblemon:poison_barb","percentage":2.5},{"item":"cobblemon:pecha_berry","percentage":2.5}]}	toxapex
+mareep	True	gen2	Mareep	electric		{"amount":5,"entries":[{"item":"minecraft:mutton","quantityRange":"1-2"},{"item":"minecraft:white_wool","quantityRange":"1-2"},{"item":"cobblemon:cheri_berry","percentage":2.5}]}	flaaffy
+marill	True	gen2	Marill	water	fairy	{"amount":1,"entries":[{"item":"cobblemon:kebia_berry","percentage":5.0}]}	azumarill
+marowak	True	gen1,kantonian_form	Marowak	ground		{"amount":2,"entries":[{"item":"minecraft:bone"},{"item":"cobblemon:nanab_berry","percentage":5.0}]}	
+marshadow	False	gen7,mythical	Marshadow	fighting	ghost	{}	
+marshtomp	True	gen3	Marshtomp	water	ground	{"amount":3,"entries":[{"item":"minecraft:clay_ball","quantityRange":"0-2"},{"item":"cobblemon:mystic_water","percentage":10.0}]}	swampert
+maschiff	True	gen9	Maschiff	dark		{"amount":3,"entries":[{"item":"minecraft:bone","quantityRange":"0-1"},{"item":"minecraft:rotten_flesh","quantityRange":"0-1"},{"item":"cobblemon:tanga_berry","percentage":2.5}]}	mabosstiff
+masquerain	True	gen3	Masquerain	bug	flying	{"amount":2,"entries":[{"item":"cobblemon:silver_powder","percentage":5.0},{"item":"cobblemon:wacan_berry","percentage":5.0}]}	
+maushold	True	gen9	Maushold	normal		{"amount":3,"entries":[{"item":"minecraft:wheat_seeds","quantityRange":"0-2"},{"item":"cobblemon:chilan_berry","percentage":5.0}]}	
+mawile	True	gen3	Mawile	steel	fairy	{"amount":3,"entries":[{"item":"cobblemon:razor_fang","percentage":5.0},{"item":"cobblemon:occa_berry","percentage":5.0},{"item":"cobblemon:iron_ball","percentage":5.0}]}	
+medicham	True	gen3	Medicham	fighting	psychic	{"amount":3,"entries":[{"item":"cobblemon:wise_glasses","percentage":5.0},{"item":"cobblemon:black_belt","percentage":5.0},{"item":"cobblemon:nanab_berry","percentage":5.0}]}	
+meditite	True	gen3	Meditite	fighting	psychic	{"amount":3,"entries":[{"item":"cobblemon:wise_glasses","percentage":2.5},{"item":"cobblemon:black_belt","percentage":2.5},{"item":"cobblemon:nanab_berry","percentage":2.5}]}	medicham
+meganium	True	gen2	Meganium	grass		{"amount":1,"entries":[{"item":"cobblemon:miracle_seed","percentage":25.0}]}	
+melmetal	False	gen7b,mythical	Melmetal	steel		{}	
+meloetta	False	gen5,mythical	Meloetta	normal	psychic	{}	
+meltan	False	gen7b,mythical	Meltan	steel		{}	
+meowscarada	True	gen9	Meowscarada	grass	dark	{"amount":1,"entries":[{"item":"cobblemon:miracle_seed","percentage":25.0}]}	
+meowstic	True	gen6	Meowstic	psychic		{"amount":1,"entries":[{"item":"cobblemon:colbur_berry","percentage":5.0}]}	
+meowth	True	gen1,kantonian_form	Meowth	normal		{"amount":3,"entries":[{"item":"minecraft:gold_nugget","quantityRange":"0-1"},{"item":"cobblemon:quick_claw","percentage":2.5},{"item":"cobblemon:pinap_berry","percentage":2.5}]}	persian
+mesprit	False	gen4,legendary	Mesprit	psychic		{}	
+metagross	True	gen3,powerhouse	Metagross	steel	psychic	{"amount":4,"entries":[{"item":"minecraft:ender_pearl","quantityRange":"0-3"},{"item":"cobblemon:metal_coat","percentage":10.0}]}	
+metang	True	gen3	Metang	steel	psychic	{"amount":3,"entries":[{"item":"minecraft:ender_pearl","quantityRange":"0-2"},{"item":"cobblemon:metal_coat","percentage":5.0}]}	metagross
+metapod	True	gen1	Metapod	bug		{"amount":3,"entries":[{"item":"minecraft:string","quantityRange":"0-2"},{"item":"cobblemon:wepear_berry","percentage":2.5}]}	butterfree
+mew	True	gen1,mythical	Mew	psychic		{}	
+mewtwo	True	gen1,legendary,restricted	Mewtwo	psychic		{"amount":1,"entries":[{"item":"cobblemon:twisted_spoon"}]}	
+mienfoo	True	gen5	Mienfoo	fighting		{"amount":2,"entries":[{"item":"cobblemon:payapa_berry","percentage":2.5},{"item":"cobblemon:expert_belt","percentage":2.5}]}	mienshao
+mienshao	True	gen5	Mienshao	fighting		{"amount":2,"entries":[{"item":"cobblemon:payapa_berry","percentage":5.0},{"item":"cobblemon:expert_belt","percentage":5.0}]}	
+mightyena	True	gen3	Mightyena	dark		{"amount":5,"entries":[{"item":"minecraft:bone","quantityRange":"0-2"},{"item":"minecraft:rotten_flesh","quantityRange":"0-2"},{"item":"cobblemon:pecha_berry","percentage":5.0}]}	
+milcery	True	gen8	Milcery	fairy		{"amount":1,"entries":[{"item":"minecraft:sugar","quantityRange":"0-1"}]}	alcremie,alcremie,alcremie,alcremie,alcremie,alcremie,alcremie,alcremie,alcremie,alcremie,alcremie,alcremie,alcremie,alcremie,alcremie,alcremie,alcremie,alcremie,alcremie,alcremie,alcremie,alcremie,alcremie,alcremie,alcremie,alcremie,alcremie,alcremie,alcremie,alcremie,alcremie,alcremie,alcremie,alcremie,alcremie,alcremie,alcremie,alcremie,alcremie,alcremie,alcremie,alcremie,alcremie,alcremie,alcremie,alcremie,alcremie,alcremie,alcremie,alcremie,alcremie,alcremie,alcremie,alcremie,alcremie,alcremie,alcremie,alcremie,alcremie,alcremie,alcremie,alcremie,alcremie
+milotic	True	gen3	Milotic	water		{"amount":2,"entries":[{"item":"minecraft:bone_meal","percentage":10.0},{"item":"cobblemon:prism_scale","percentage":5.0}]}	
+miltank	True	gen2	Miltank	normal		{"amount":6,"entries":[{"item":"minecraft:leather","quantityRange":"0-2"},{"item":"minecraft:beef","quantityRange":"1-3"},{"item":"cobblemon:oran_berry","percentage":5.0}]}	
+mimejr	True	gen4,baby,sinnohan_form	Mime Jr.	psychic	fairy	{"amount":2,"entries":[{"item":"cobblemon:light_clay","percentage":2.5},{"item":"cobblemon:babiri_berry","percentage":2.5}]}	mrmime,mrmime
+mimikyu	True	gen7	Mimikyu	ghost	fairy	{"amount":2,"entries":[{"item":"cobblemon:spell_tag","percentage":5.0},{"item":"cobblemon:chesto_berry","percentage":5.0}]}	
+minccino	True	gen5	Minccino	normal		{"amount":2,"entries":[{"item":"cobblemon:silk_scarf","percentage":2.5},{"item":"cobblemon:chesto_berry","percentage":2.5}]}	cinccino
+minior	True	gen7	Minior	rock	flying	{"amount":1,"entries":[{"item":"cobblemon:float_stone","percentage":5.0}]}	
+minun	True	gen3	Minun	electric		{"amount":3,"entries":[{"item":"cobblemon:magnet","percentage":5.0},{"item":"cobblemon:cell_battery","percentage":5.0},{"item":"cobblemon:cheri_berry","percentage":5.0}]}	
+miraidon	False	gen9,legendary,restricted	Miraidon	electric	dragon	{}	
+misdreavus	True	gen2	Misdreavus	ghost		{"amount":3,"entries":[{"item":"minecraft:phantom_membrane","percentage":2.5},{"item":"cobblemon:spell_tag","percentage":2.5},{"item":"cobblemon:kasib_berry","percentage":2.5}]}	mismagius
+mismagius	True	gen4	Mismagius	ghost		{"amount":3,"entries":[{"item":"minecraft:phantom_membrane","percentage":5.0},{"item":"cobblemon:spell_tag","percentage":5.0},{"item":"cobblemon:kasib_berry","percentage":5.0}]}	
+moltres	True	gen1,legendary,kantonian_form	Moltres	fire	flying	{"amount":6,"entries":[{"item":"minecraft:feather","quantityRange":"2-4"},{"item":"minecraft:cooked_chicken"},{"item":"cobblemon:charcoal_stick"}]}	
+monferno	True	gen4	Monferno	fire	fighting	{"amount":1,"entries":[{"item":"cobblemon:charcoal_stick","percentage":10.0}]}	infernape
+morelull	True	gen7	Morelull	grass	fairy	{"amount":4,"entries":[{"item":"minecraft:brown_mushroom","quantityRange":"0-1"},{"item":"cobblemon:luminous_moss","percentage":2.5},{"item":"cobblemon:bright_powder","percentage":2.5},{"item":"cobblemon:kebia_berry","percentage":2.5}]}	shiinotic
+morgrem	True	gen8	Morgrem	dark	fairy	{"amount":1,"entries":[{"item":"cobblemon:roseli_berry","percentage":5.0}]}	grimmsnarl
+morpeko	True	gen8	Morpeko	electric	dark	{"amount":1,"entries":[{"item":"cobblemon:roseli_berry","percentage":5.0}]}	
+mothim	True	gen4	Mothim	bug	flying	{"amount":2,"entries":[{"item":"cobblemon:silver_powder","percentage":5.0},{"item":"cobblemon:occa_berry","percentage":5.0}]}	
+mrmime	True	gen1,kantonian_form	Mr. Mime	psychic	fairy	{"amount":2,"entries":[{"item":"cobblemon:light_clay","percentage":5.0},{"item":"cobblemon:babiri_berry","percentage":5.0}]}	
+mrrime	True	gen8	Mr. Rime	ice	psychic	{"amount":1,"entries":[{"item":"cobblemon:aspear_berry","percentage":10.0}]}	
+mudbray	True	gen7	Mudbray	ground		{"amount":4,"entries":[{"item":"minecraft:leather","quantityRange":"0-1"},{"item":"minecraft:clay_ball","quantityRange":"0-1"},{"item":"cobblemon:light_clay","percentage":2.5},{"item":"cobblemon:passho_berry","percentage":2.5}]}	mudsdale
+mudkip	True	gen3,starter	Mudkip	water		{"amount":2,"entries":[{"item":"minecraft:clay_ball","quantityRange":"0-1"},{"item":"cobblemon:mystic_water","percentage":5.0}]}	marshtomp
+mudsdale	True	gen7	Mudsdale	ground		{"amount":6,"entries":[{"item":"minecraft:leather","quantityRange":"0-2"},{"item":"minecraft:clay_ball","quantityRange":"0-2"},{"item":"cobblemon:light_clay","percentage":5.0},{"item":"cobblemon:passho_berry","percentage":5.0}]}	
+muk	True	gen1,kantonian_form	Muk	poison		{"amount":4,"entries":[{"item":"minecraft:slime_ball","quantityRange":"0-2"},{"item":"cobblemon:black_sludge","percentage":5.0},{"item":"cobblemon:toxic_orb","percentage":5.0}]}	
+munchlax	True	gen4,baby	Munchlax	normal		{"amount":5,"entries":[{"item":"minecraft:apple","quantityRange":"0-3"},{"item":"cobblemon:leftovers","percentage":2.5},{"item":"cobblemon:chesto_berry","percentage":2.5}]}	snorlax
+munkidori	False	gen9,legendary	Munkidori	poison	psychic	{}	
+munna	True	gen5	Munna	psychic		{"amount":1,"entries":[{"item":"cobblemon:chesto_berry","percentage":2.5}]}	musharna
+murkrow	True	gen2	Murkrow	dark	flying	{"amount":3,"entries":[{"item":"minecraft:feather","quantityRange":"0-1"},{"item":"minecraft:chicken"},{"item":"cobblemon:bluk_berry","percentage":2.5}]}	honchkrow
+musharna	True	gen5	Musharna	psychic		{"amount":1,"entries":[{"item":"cobblemon:chesto_berry","percentage":5.0}]}	
+nacli	True	gen9	Nacli	rock		{"amount":2,"entries":[{"item":"minecraft:calcite","quantityRange":"0-1"},{"item":"cobblemon:passho_berry","percentage":2.5}]}	naclstack
+naclstack	True	gen9	Naclstack	rock		{"amount":3,"entries":[{"item":"minecraft:calcite","quantityRange":"0-2"},{"item":"cobblemon:passho_berry","percentage":5.0}]}	garganacl
+naganadel	True	gen7,ultra_beast	Naganadel	poison	dragon	{"amount":3,"entries":[{"item":"minecraft:echo_shard","quantityRange":"1-3"}]}	
+natu	True	gen2	Natu	psychic	flying	{"amount":4,"entries":[{"item":"minecraft:feather","quantityRange":"0-1"},{"item":"minecraft:chicken"},{"item":"cobblemon:wise_glasses","percentage":2.5},{"item":"cobblemon:persim_berry","percentage":2.5}]}	xatu
+necrozma	False	gen7,legendary,restricted	Necrozma	psychic		{}	
+necrozma	True	gen7,legendary,restricted	Necrozma	psychic		{}	
+nickit	True	gen8	Nickit	dark		{"amount":5,"entries":[{"item":"minecraft:sweet_berries","quantityRange":"1-3"},{"item":"minecraft:emerald","percentage":2.5},{"item":"cobblemon:roseli_berry","percentage":2.5}]}	thievul
+nidoking	True	gen1	Nidoking	poison	ground	{"amount":2,"entries":[{"item":"cobblemon:poison_barb","percentage":10.0},{"item":"cobblemon:pecha_berry","percentage":10.0}]}	
+nidoqueen	True	gen1	Nidoqueen	poison	ground	{"amount":2,"entries":[{"item":"cobblemon:poison_barb","percentage":10.0},{"item":"cobblemon:pecha_berry","percentage":10.0}]}	
+nidoranf	True	gen1	Nidoran-F	poison		{"amount":2,"entries":[{"item":"cobblemon:poison_barb","percentage":2.5},{"item":"cobblemon:pecha_berry","percentage":2.5}]}	nidorina
+nidoranm	True	gen1	Nidoran-M	poison		{"amount":2,"entries":[{"item":"cobblemon:poison_barb","percentage":2.5},{"item":"cobblemon:pecha_berry","percentage":2.5}]}	nidorino
+nidorina	True	gen1	Nidorina	poison		{"amount":2,"entries":[{"item":"cobblemon:poison_barb","percentage":5.0},{"item":"cobblemon:pecha_berry","percentage":5.0}]}	nidoqueen
+nidorino	True	gen1	Nidorino	poison		{"amount":2,"entries":[{"item":"cobblemon:poison_barb","percentage":5.0},{"item":"cobblemon:pecha_berry","percentage":5.0}]}	nidoking
+nihilego	False	gen7,ultra_beast	Nihilego	rock	poison	{"amount":3,"entries":[{"item":"minecraft:echo_shard","quantityRange":"1-3"}]}	
+nincada	True	gen3	Nincada	bug	ground	{"amount":1,"entries":[{"item":"cobblemon:soft_sand","percentage":2.5}]}	ninjask
+ninetales	True	gen1,kantonian_form	Ninetales	fire		{"amount":6,"entries":[{"item":"minecraft:sweet_berries","quantityRange":"2-4"},{"item":"minecraft:charcoal","percentage":5.0},{"item":"cobblemon:rawst_berry","percentage":5.0}]}	
+ninjask	True	gen3	Ninjask	bug	flying	{"amount":1,"entries":[{"item":"cobblemon:shed_shell","percentage":5.0}]}	
+noctowl	True	gen2	Noctowl	normal	flying	{"amount":5,"entries":[{"item":"minecraft:feather","quantityRange":"0-2"},{"item":"minecraft:chicken"},{"item":"cobblemon:wise_glasses","percentage":5.0},{"item":"cobblemon:chilan_berry","percentage":5.0}]}	
+noibat	True	gen6	Noibat	flying	dragon	{"amount":2,"entries":[{"item":"minecraft:phantom_membrane","percentage":2.5},{"item":"cobblemon:yache_berry","percentage":2.5}]}	noivern
+noivern	True	gen6	Noivern	flying	dragon	{"amount":2,"entries":[{"item":"minecraft:phantom_membrane","percentage":5.0},{"item":"cobblemon:yache_berry","percentage":5.0}]}	
+nosepass	True	gen3	Nosepass	rock		{"amount":4,"entries":[{"item":"minecraft:flint","quantityRange":"0-1"},{"item":"cobblemon:hard_stone","percentage":2.5},{"item":"cobblemon:magnet","percentage":2.5},{"item":"cobblemon:chople_berry","percentage":2.5}]}	probopass
+numel	True	gen3	Numel	fire	ground	{"amount":2,"entries":[{"item":"minecraft:magma_cream","percentage":2.5},{"item":"cobblemon:rawst_berry","percentage":2.5}]}	camerupt
+nuzleaf	True	gen3	Nuzleaf	grass	dark	{"amount":3,"entries":[{"item":"minecraft:dark_oak_sapling","quantityRange":"0-2"},{"item":"cobblemon:tanga_berry","percentage":5.0}]}	shiftry
+nymble	True	gen9	Nymble	bug		{"amount":1,"entries":[{"item":"cobblemon:coba_berry","percentage":2.5}]}	lokix
+obstagoon	True	gen8	Obstagoon	dark	normal	{"amount":1,"entries":[{"item":"cobblemon:chople_berry","percentage":10.0}]}	
+octillery	True	gen2	Octillery	water		{"amount":4,"entries":[{"item":"minecraft:ink_sac","quantityRange":"1-3"},{"item":"cobblemon:aspear_berry","percentage":5.0}]}	
+oddish	True	gen1	Oddish	grass	poison	{"amount":2,"entries":[{"item":"cobblemon:absorb_bulb","percentage":2.5},{"item":"cobblemon:pecha_berry","percentage":2.5}]}	gloom
+ogerpon	False	gen9,legendary	Ogerpon	grass		{}	
+oinkologne	True	gen9	Oinkologne	normal		{"amount":4,"entries":[{"item":"minecraft:porkchop","quantityRange":"1-3"},{"item":"cobblemon:oran_berry","percentage":5.0}]}	
+okidogi	False	gen9,legendary	Okidogi	poison	fighting	{}	
+omanyte	True	gen1,fossil	Omanyte	rock	water	{"amount":2,"entries":[{"item":"minecraft:nautilus_shell"},{"item":"minecraft:bone_meal","percentage":5.0}]}	omastar
+omastar	True	gen1,fossil	Omastar	rock	water	{"amount":2,"entries":[{"item":"minecraft:nautilus_shell"},{"item":"minecraft:bone_meal","percentage":10.0}]}	
+onix	True	gen1	Onix	rock	ground	{"amount":6,"entries":[{"item":"minecraft:stone","quantityRange":"1-3"},{"item":"cobblemon:hard_stone","percentage":2.5},{"item":"cobblemon:lagging_tail","percentage":2.5},{"item":"cobblemon:passho_berry","percentage":2.5}]}	steelix
+oranguru	False	gen7	Oranguru	normal	psychic	{"amount":2,"entries":[{"item":"cobblemon:wise_glasses","percentage":5.0},{"item":"cobblemon:nanab_berry","percentage":5.0}]}	
+orbeetle	False	gen8	Orbeetle	bug	psychic	{"amount":2,"entries":[{"item":"cobblemon:psychic_seed","percentage":10.0},{"item":"cobblemon:razz_berry","percentage":10.0}]}	
+oricorio	False	gen7	Oricorio	fire	flying	{"amount":5,"entries":[{"item":"minecraft:feather","quantityRange":"0-2"},{"item":"minecraft:chicken"},{"item":"minecraft:honey_bottle","percentage":5.0},{"item":"cobblemon:pinap_berry","percentage":5.0}]}	
+oricorio	True	gen7	Oricorio	fire	flying	{"amount":5,"entries":[{"item":"minecraft:feather","quantityRange":"0-2"},{"item":"minecraft:chicken"},{"item":"minecraft:honey_bottle","percentage":5.0},{"item":"cobblemon:pinap_berry","percentage":5.0}]}	
+orthworm	True	gen9	Orthworm	steel		{"amount":3,"entries":[{"item":"minecraft:iron_nugget","quantityRange":"0-2"},{"item":"cobblemon:shuca_berry","percentage":5.0}]}	
+oshawott	True	gen5,starter,unovan_form	Oshawott	water		{"amount":2,"entries":[{"item":"cobblemon:mystic_water","percentage":5.0},{"item":"cobblemon:shell_bell","percentage":5.0}]}	dewott
+overqwil	True	gen8a	Overqwil	dark	poison	{"amount":4,"entries":[{"item":"minecraft:pufferfish"},{"item":"minecraft:prismarine_shard","quantityRange":"0-2"},{"item":"cobblemon:poison_barb","percentage":5.0}]}	
+pachirisu	True	gen4	Pachirisu	electric		{"amount":1,"entries":[{"item":"cobblemon:cheri_berry","percentage":5.0}]}	
+palafin	True	gen9	Palafin	water		{"amount":2,"entries":[{"item":"minecraft:cod","quantityRange":"0-2"}]}	
+palkia	False	gen4,legendary,restricted	Palkia	water	dragon	{}	
+palossand	True	gen7	Palossand	ghost	ground	{"amount":4,"entries":[{"item":"minecraft:sand","quantityRange":"0-2"},{"item":"cobblemon:soft_sand","percentage":5.0},{"item":"cobblemon:passho_berry","percentage":5.0}]}	
+palpitoad	True	gen5	Palpitoad	water	ground	{"amount":3,"entries":[{"item":"minecraft:clay_ball","quantityRange":"0-2"},{"item":"cobblemon:persim_berry","percentage":5.0}]}	seismitoad
+pancham	True	gen6	Pancham	fighting		{"amount":3,"entries":[{"item":"minecraft:bamboo","quantityRange":"0-1"},{"item":"cobblemon:mental_herb","percentage":2.5},{"item":"cobblemon:roseli_berry","percentage":2.5}]}	pangoro
+pangoro	True	gen6	Pangoro	fighting	dark	{"amount":4,"entries":[{"item":"minecraft:bamboo","quantityRange":"0-2"},{"item":"cobblemon:mental_herb","percentage":5.0},{"item":"cobblemon:roseli_berry","percentage":5.0}]}	
+panpour	True	gen5	Panpour	water		{"amount":3,"entries":[{"item":"cobblemon:water_stone","percentage":2.5},{"item":"cobblemon:mystic_water","percentage":2.5},{"item":"cobblemon:rindo_berry","percentage":2.5}]}	simipour
+pansage	True	gen5	Pansage	grass		{"amount":3,"entries":[{"item":"cobblemon:leaf_stone","percentage":2.5},{"item":"cobblemon:miracle_seed","percentage":2.5},{"item":"cobblemon:occa_berry","percentage":2.5}]}	simisage
+pansear	True	gen5	Pansear	fire		{"amount":3,"entries":[{"item":"cobblemon:fire_stone","percentage":2.5},{"item":"cobblemon:charcoal_stick","percentage":2.5},{"item":"cobblemon:passho_berry","percentage":2.5}]}	simisear
+paras	True	gen1	Paras	bug	grass	{"amount":3,"entries":[{"item":"minecraft:red_mushroom","quantityRange":"0-2"},{"item":"cobblemon:coba_berry","percentage":2.5}]}	parasect
+parasect	True	gen1	Parasect	bug	grass	{"amount":2,"entries":[{"item":"minecraft:red_mushroom"},{"item":"cobblemon:coba_berry","percentage":5.0}]}	
+passimian	False	gen7	Passimian	fighting		{"amount":2,"entries":[{"item":"cobblemon:muscle_band","percentage":5.0},{"item":"cobblemon:payapa_berry","percentage":5.0}]}	
+patrat	True	gen5	Patrat	normal		{"amount":1,"entries":[{"item":"cobblemon:babiri_berry","percentage":2.5}]}	watchog
+pawmi	False	gen9	Pawmi	electric		{"amount":1,"entries":[{"item":"cobblemon:cheri_berry","percentage":2.5}]}	pawmo
+pawmo	False	gen9	Pawmo	electric	fighting	{"amount":1,"entries":[{"item":"cobblemon:cheri_berry","percentage":5.0}]}	pawmot
+pawmot	False	gen9	Pawmot	electric	fighting	{"amount":1,"entries":[{"item":"cobblemon:cheri_berry","percentage":10.0}]}	
+pawniard	True	gen5	Pawniard	dark	steel	{"amount":2,"entries":[{"item":"minecraft:iron_helmet","percentage":2.5},{"item":"cobblemon:chople_berry","percentage":2.5}]}	bisharp
+pecharunt	False	gen9,mythical	Pecharunt	poison	ghost	{}	
+pelipper	True	gen3	Pelipper	water	flying	{"amount":4,"entries":[{"item":"minecraft:feather","quantityRange":"0-2"},{"item":"minecraft:chicken"},{"item":"cobblemon:wacan_berry","percentage":5.0}]}	
+perrserker	True	gen8	Perrserker	steel		{"amount":2,"entries":[{"item":"cobblemon:razor_claw","percentage":5.0},{"item":"cobblemon:wepear_berry","percentage":5.0}]}	
+persian	True	gen1,kantonian_form	Persian	normal		{"amount":4,"entries":[{"item":"minecraft:gold_nugget","quantityRange":"0-2"},{"item":"cobblemon:quick_claw","percentage":5.0},{"item":"cobblemon:pinap_berry","percentage":5.0}]}	
+petilil	True	gen5,unovan_form	Petilil	grass		{"amount":3,"entries":[{"item":"cobblemon:revival_herb","percentage":2.5},{"item":"cobblemon:persim_berry","percentage":2.5},{"item":"cobblemon:absorb_bulb","percentage":2.5}]}	lilligant,lilligant
+phanpy	True	gen2	Phanpy	ground		{"amount":2,"entries":[{"item":"minecraft:clay_ball","quantityRange":"0-1"},{"item":"cobblemon:passho_berry","percentage":2.5}]}	donphan
+phantump	True	gen6	Phantump	ghost	grass	{"amount":3,"entries":[{"item":"minecraft:jack_o_lantern","quantityRange":"0-1"},{"item":"cobblemon:spell_tag","percentage":2.5},{"item":"cobblemon:rawst_berry","percentage":2.5}]}	trevenant
+pheromosa	False	gen7,ultra_beast	Pheromosa	bug	fighting	{"amount":3,"entries":[{"item":"minecraft:echo_shard","quantityRange":"1-3"}]}	
+phione	False	gen4,mythical	Phione	water		{"amount":1,"entries":[{"item":"cobblemon:mystic_water"}]}	
+pichu	True	gen2,baby,johtonian_form	Pichu	electric		{"amount":3,"entries":[{"item":"cobblemon:light_ball","percentage":2.5},{"item":"cobblemon:thunder_stone","percentage":2.5},{"item":"cobblemon:oran_berry","percentage":2.5}]}	pikachu
+pidgeot	True	gen1	Pidgeot	normal	flying	{"amount":6,"entries":[{"item":"minecraft:feather","quantityRange":"0-3"},{"item":"minecraft:chicken"},{"item":"cobblemon:sharp_beak","percentage":5.0},{"item":"cobblemon:chilan_berry","percentage":10.0}]}	
+pidgeotto	True	gen1	Pidgeotto	normal	flying	{"amount":5,"entries":[{"item":"minecraft:feather","quantityRange":"0-2"},{"item":"minecraft:chicken"},{"item":"cobblemon:sharp_beak","percentage":2.5},{"item":"cobblemon:chilan_berry","percentage":5.0}]}	pidgeot
+pidgey	True	gen1	Pidgey	normal	flying	{"amount":3,"entries":[{"item":"minecraft:feather","quantityRange":"0-1"},{"item":"minecraft:chicken"},{"item":"cobblemon:chilan_berry","percentage":2.5}]}	pidgeotto
+pidove	True	gen5	Pidove	normal	flying	{"amount":3,"entries":[{"item":"minecraft:feather","quantityRange":"0-1"},{"item":"minecraft:chicken"},{"item":"cobblemon:razz_berry","percentage":2.5}]}	tranquill
+pignite	True	gen5	Pignite	fire	fighting	{"amount":4,"entries":[{"item":"minecraft:porkchop","quantityRange":"1-3"},{"item":"cobblemon:charcoal_stick","percentage":10.0}]}	emboar
+pikachu	True	gen1,kantonian_form	Pikachu	electric		{"amount":3,"entries":[{"item":"cobblemon:light_ball","percentage":5.0},{"item":"cobblemon:thunder_stone","percentage":5.0},{"item":"cobblemon:oran_berry","percentage":5.0}]}	raichu,raichu
+pikipek	True	gen7	Pikipek	normal	flying	{"amount":2,"entries":[{"item":"minecraft:feather","quantityRange":"0-1"},{"item":"minecraft:chicken"}]}	trumbeak
+piloswine	True	gen2	Piloswine	ice	ground	{"amount":6,"entries":[{"item":"minecraft:porkchop","quantityRange":"1-2"},{"item":"minecraft:brown_wool","quantityRange":"1-2"},{"item":"cobblemon:never_melt_ice","percentage":5.0},{"item":"cobblemon:aspear_berry","percentage":5.0}]}	mamoswine
+pincurchin	True	gen8	Pincurchin	electric		{}	
+pineco	True	gen2	Pineco	bug		{"amount":3,"entries":[{"item":"minecraft:string","quantityRange":"0-1"},{"item":"cobblemon:occa_berry","percentage":2.5},{"item":"cobblemon:iron_ball","percentage":2.5}]}	forretress
+pinsir	True	gen1	Pinsir	bug		{"amount":1,"entries":[{"item":"cobblemon:pinap_berry","percentage":5.0}]}	
+piplup	True	gen4,starter	Piplup	water		{"amount":3,"entries":[{"item":"minecraft:feather","quantityRange":"0-1"},{"item":"minecraft:chicken"},{"item":"cobblemon:mystic_water","percentage":5.0}]}	prinplup
+plusle	True	gen3	Plusle	electric		{"amount":3,"entries":[{"item":"cobblemon:magnet","percentage":5.0},{"item":"cobblemon:cell_battery","percentage":5.0},{"item":"cobblemon:cheri_berry","percentage":5.0}]}	
+poipole	True	gen7,ultra_beast	Poipole	poison		{"amount":2,"entries":[{"item":"minecraft:echo_shard","quantityRange":"1-2"}]}	naganadel
+politoed	True	gen2	Politoed	water		{"amount":3,"entries":[{"item":"minecraft:verdant_froglight"},{"item":"cobblemon:kings_rock","percentage":10.0},{"item":"cobblemon:chesto_berry","percentage":10.0}]}	
+poliwag	True	gen1	Poliwag	water		{"amount":2,"entries":[{"item":"cobblemon:kings_rock","percentage":2.5},{"item":"cobblemon:chesto_berry","percentage":2.5}]}	poliwhirl
+poliwhirl	True	gen1	Poliwhirl	water		{"amount":2,"entries":[{"item":"cobblemon:kings_rock","percentage":5.0},{"item":"cobblemon:chesto_berry","percentage":5.0}]}	poliwrath,politoed
+poliwrath	True	gen1	Poliwrath	water	fighting	{"amount":2,"entries":[{"item":"cobblemon:kings_rock","percentage":10.0},{"item":"cobblemon:chesto_berry","percentage":10.0}]}	
+poltchageist	True	gen9	Poltchageist	grass	ghost	{"amount":1,"entries":[{"item":"cobblemon:rawst_berry","percentage":2.5}]}	sinistcha
+polteageist	True	gen8	Polteageist	ghost		{"amount":1,"entries":[{"item":"cobblemon:spell_tag","percentage":5.0}]}	
+ponyta	True	gen1,kantonian_form	Ponyta	fire		{"amount":3,"entries":[{"item":"minecraft:leather","quantityRange":"0-1"},{"item":"minecraft:blaze_powder","percentage":2.5},{"item":"cobblemon:shuca_berry","percentage":2.5}]}	rapidash
+poochyena	True	gen3	Poochyena	dark		{"amount":3,"entries":[{"item":"minecraft:bone","quantityRange":"0-1"},{"item":"minecraft:rotten_flesh","quantityRange":"0-1"},{"item":"cobblemon:pecha_berry","percentage":2.5}]}	mightyena
+popplio	True	gen7,starter	Popplio	water		{"amount":2,"entries":[{"item":"cobblemon:mystic_water","percentage":5.0},{"item":"cobblemon:throat_spray","percentage":5.0}]}	brionne
+porygon	True	gen1	Porygon	normal		{}	porygon2
+porygon2	True	gen2	Porygon2	normal		{"amount":1,"entries":[{"item":"cobblemon:upgrade","percentage":25.0}]}	porygonz
+porygonz	True	gen4	Porygon-Z	normal		{"amount":1,"entries":[{"item":"cobblemon:dubious_disc","percentage":25.0}]}	
+primarina	True	gen7	Primarina	water	fairy	{"amount":2,"entries":[{"item":"cobblemon:mystic_water","percentage":25.0},{"item":"cobblemon:throat_spray","percentage":25.0}]}	
+primeape	True	gen1	Primeape	fighting		{"amount":2,"entries":[{"item":"cobblemon:muscle_band","percentage":5.0},{"item":"cobblemon:payapa_berry","percentage":5.0}]}	annihilape
+prinplup	True	gen4	Prinplup	water		{"amount":4,"entries":[{"item":"minecraft:feather","quantityRange":"0-2"},{"item":"minecraft:chicken"},{"item":"cobblemon:mystic_water","percentage":10.0}]}	empoleon
+probopass	True	gen4	Probopass	rock	steel	{"amount":6,"entries":[{"item":"minecraft:flint","quantityRange":"0-3"},{"item":"cobblemon:hard_stone","percentage":5.0},{"item":"cobblemon:magnet","percentage":5.0},{"item":"cobblemon:chople_berry","percentage":5.0}]}	
+psyduck	True	gen1	Psyduck	water		{"amount":3,"entries":[{"item":"minecraft:feather","quantityRange":"0-1"},{"item":"minecraft:chicken"},{"item":"cobblemon:mystic_water","percentage":2.5}]}	golduck
+pumpkaboo	True	gen6	Pumpkaboo	ghost	grass	{"amount":3,"entries":[{"item":"minecraft:pumpkin_seeds","quantityRange":"0-1"},{"item":"cobblemon:miracle_seed","percentage":2.5},{"item":"cobblemon:kasib_berry","percentage":2.5}]}	gourgeist
+pupitar	True	gen2	Pupitar	rock	ground	{"amount":2,"entries":[{"item":"cobblemon:hard_stone","percentage":5.0},{"item":"cobblemon:chople_berry","percentage":5.0}]}	tyranitar
+purrloin	True	gen5	Purrloin	dark		{"amount":2,"entries":[{"item":"minecraft:rotten_flesh","quantityRange":"0-1"},{"item":"cobblemon:bluk_berry","percentage":2.5}]}	liepard
+purugly	True	gen4	Purugly	normal		{"amount":1,"entries":[{"item":"cobblemon:cheri_berry","percentage":5.0}]}	
+pyroar	True	gen6	Pyroar	fire	normal	{"amount":4,"entries":[{"item":"minecraft:rotten_flesh","quantityRange":"0-2"},{"item":"minecraft:blaze_powder","percentage":5.0},{"item":"cobblemon:rawst_berry","percentage":5.0}]}	
+pyukumuku	True	gen7	Pyukumuku	water		{"amount":2,"entries":[{"item":"minecraft:slime_ball","quantityRange":"0-2"}]}	
+quagsire	True	gen2	Quagsire	water	ground	{"amount":3,"entries":[{"item":"minecraft:clay_ball","quantityRange":"0-2"},{"item":"cobblemon:rindo_berry","percentage":5.0}]}	
+quaquaval	True	gen9	Quaquaval	water	fighting	{"amount":1,"entries":[{"item":"cobblemon:mystic_water","percentage":25.0}]}	
+quaxly	True	gen9,starter	Quaxly	water		{"amount":1,"entries":[{"item":"cobblemon:mystic_water","percentage":5.0}]}	quaxwell
+quaxwell	True	gen9	Quaxwell	water		{"amount":1,"entries":[{"item":"cobblemon:mystic_water","percentage":10.0}]}	quaquaval
+quilava	True	gen2,johtonian_form	Quilava	fire		{"amount":1,"entries":[{"item":"cobblemon:charcoal_stick","percentage":10.0}]}	typhlosion,typhlosion
+quilladin	True	gen6	Quilladin	grass		{"amount":1,"entries":[{"item":"cobblemon:miracle_seed","percentage":10.0}]}	chesnaught
+qwilfish	True	gen2,johtonian_form	Qwilfish	water	poison	{"amount":3,"entries":[{"item":"minecraft:pufferfish"},{"item":"minecraft:prismarine_shard","quantityRange":"0-1"},{"item":"cobblemon:poison_barb","percentage":2.5}]}	
+raboot	True	gen8	Raboot	fire		{"amount":5,"entries":[{"item":"minecraft:rabbit_hide","quantityRange":"0-2"},{"item":"minecraft:rabbit"},{"item":"minecraft:rabbit_foot","percentage":10.0},{"item":"cobblemon:charcoal_stick","percentage":10.0}]}	cinderace
+rabsca	True	gen9	Rabsca	bug	psychic	{"amount":1,"entries":[{"item":"minecraft:ender_pearl"}]}	
+ragingbolt	False	gen9,paradox	Raging Bolt	electric	dragon	{}	
+raichu	True	gen1,kantonian_form	Raichu	electric		{"amount":3,"entries":[{"item":"cobblemon:light_ball","percentage":10.0},{"item":"cobblemon:thunder_stone","percentage":10.0},{"item":"cobblemon:oran_berry","percentage":10.0}]}	
+raikou	False	gen2,legendary	Raikou	electric		{"amount":1,"entries":[{"item":"cobblemon:magnet"}]}	
+ralts	True	gen3	Ralts	psychic	fairy	{"amount":4,"entries":[{"item":"minecraft:ender_pearl","quantityRange":"0-1"},{"item":"cobblemon:dawn_stone","percentage":2.5},{"item":"cobblemon:twisted_spoon","percentage":2.5},{"item":"cobblemon:kasib_berry","percentage":2.5}]}	kirlia
+rampardos	True	gen4,fossil	Rampardos	rock		{"amount":2,"entries":[{"item":"minecraft:bone","quantityRange":"0-2"}]}	
+rapidash	True	gen1,kantonian_form	Rapidash	fire		{"amount":4,"entries":[{"item":"minecraft:leather","quantityRange":"0-2"},{"item":"minecraft:blaze_powder","percentage":5.0},{"item":"cobblemon:shuca_berry","percentage":5.0}]}	
+raticate	True	gen1,kantonian_form	Raticate	normal		{"amount":3,"entries":[{"item":"minecraft:rotten_flesh","quantityRange":"0-2"},{"item":"cobblemon:chilan_berry","percentage":5.0}]}	
+rattata	True	gen1,kantonian_form	Rattata	normal		{"amount":2,"entries":[{"item":"minecraft:rotten_flesh","quantityRange":"0-1"},{"item":"cobblemon:chilan_berry","percentage":2.5}]}	raticate
+rayquaza	True	gen3,legendary,restricted	Rayquaza	dragon	flying	{"amount":5,"entries":[{"item":"minecraft:dragon_breath","quantityRange":"3-5"}]}	
+regice	True	gen3,legendary	Regice	ice		{"amount":1,"entries":[{"item":"cobblemon:never_melt_ice"}]}	
+regidrago	True	gen8,legendary	Regidrago	dragon		{}	
+regieleki	True	gen8,legendary	Regieleki	electric		{}	
+regigigas	True	gen4,legendary	Regigigas	normal		{}	
+regirock	True	gen3,legendary	Regirock	rock		{"amount":1,"entries":[{"item":"cobblemon:hard_stone"}]}	
+registeel	True	gen3,legendary	Registeel	steel		{"amount":1,"entries":[{"item":"cobblemon:metal_coat"}]}	
+relicanth	True	gen3	Relicanth	water	rock	{"amount":2,"entries":[{"item":"cobblemon:deep_sea_scale","percentage":5.0},{"item":"cobblemon:rindo_berry","percentage":5.0}]}	
+rellor	True	gen9	Rellor	bug		{"amount":1,"entries":[{"item":"minecraft:mud"}]}	rabsca
+remoraid	True	gen2	Remoraid	water		{"amount":3,"entries":[{"item":"minecraft:cod"},{"item":"minecraft:bone_meal","percentage":5.0},{"item":"cobblemon:aspear_berry","percentage":2.5}]}	octillery
+reshiram	False	gen5,legendary,restricted	Reshiram	dragon	fire	{"amount":3,"entries":[{"item":"minecraft:dragon_breath","quantityRange":"2-3"}]}	
+reuniclus	True	gen5	Reuniclus	psychic		{"amount":4,"entries":[{"item":"minecraft:slime_ball","quantityRange":"0-3"},{"item":"cobblemon:persim_berry","percentage":10.0}]}	
+revavroom	True	gen9	Revavroom	steel	poison	{"amount":4,"entries":[{"item":"minecraft:iron_nugget","quantityRange":"0-2"},{"item":"cobblemon:black_sludge","percentage":5.0},{"item":"cobblemon:shuca_berry","percentage":5.0}]}	
+rhydon	True	gen1	Rhydon	ground	rock	{"amount":2,"entries":[{"item":"cobblemon:protector","percentage":5.0},{"item":"cobblemon:passho_berry","percentage":5.0}]}	rhyperior
+rhyhorn	True	gen1	Rhyhorn	ground	rock	{"amount":2,"entries":[{"item":"cobblemon:protector","percentage":2.5},{"item":"cobblemon:passho_berry","percentage":2.5}]}	rhydon
+rhyperior	True	gen4	Rhyperior	ground	rock	{"amount":2,"entries":[{"item":"cobblemon:protector","percentage":10.0},{"item":"cobblemon:passho_berry","percentage":10.0}]}	
+ribombee	True	gen7	Ribombee	bug	fairy	{"amount":3,"entries":[{"item":"minecraft:honey_bottle","quantityRange":"0-2"},{"item":"cobblemon:cheri_berry","percentage":5.0}]}	
+rillaboom	True	gen8	Rillaboom	grass		{"amount":3,"entries":[{"item":"minecraft:stick","quantityRange":"1-2"},{"item":"cobblemon:miracle_seed","percentage":25.0}]}	
+riolu	True	gen4,baby	Riolu	fighting		{"amount":2,"entries":[{"item":"cobblemon:chople_berry","percentage":2.5},{"item":"cobblemon:expert_belt","percentage":2.5}]}	lucario
+roaringmoon	False	gen9,paradox	Roaring Moon	dragon	dark	{}	
+rockruff	True	gen7	Rockruff	rock		{"amount":4,"entries":[{"item":"minecraft:bone","quantityRange":"0-1"},{"item":"minecraft:rotten_flesh","quantityRange":"0-1"},{"item":"cobblemon:hard_stone","percentage":2.5},{"item":"cobblemon:babiri_berry","percentage":2.5}]}	lycanroc,lycanroc
+roggenrola	True	gen5	Roggenrola	rock		{"amount":4,"entries":[{"item":"minecraft:raw_copper","quantityRange":"0-1"},{"item":"cobblemon:hard_stone","percentage":2.5},{"item":"cobblemon:everstone","percentage":2.5},{"item":"cobblemon:black_augurite","percentage":2.5}]}	boldore
+rolycoly	True	gen8	Rolycoly	rock		{"amount":3,"entries":[{"item":"minecraft:coal","quantityRange":"0-1"},{"item":"cobblemon:black_augurite","percentage":2.5},{"item":"cobblemon:passho_berry","percentage":2.5}]}	carkol
+rookidee	True	gen8	Rookidee	flying		{"amount":3,"entries":[{"item":"minecraft:feather","quantityRange":"0-1"},{"item":"minecraft:chicken"},{"item":"cobblemon:wacan_berry","percentage":2.5}]}	corvisquire
+roselia	True	gen3	Roselia	grass	poison	{"amount":4,"entries":[{"item":"minecraft:rose_bush","quantityRange":"0-1"},{"item":"cobblemon:poison_barb","percentage":5.0},{"item":"cobblemon:absorb_bulb","percentage":5.0},{"item":"cobblemon:pecha_berry","percentage":5.0}]}	roserade
+roserade	True	gen4	Roserade	grass	poison	{"amount":5,"entries":[{"item":"minecraft:rose_bush","quantityRange":"1-2"},{"item":"cobblemon:poison_barb","percentage":10.0},{"item":"cobblemon:absorb_bulb","percentage":10.0},{"item":"cobblemon:pecha_berry","percentage":10.0}]}	
+rotom	True	gen4	Rotom	electric	ghost	{}	
+rowlet	True	gen7,starter,alolan_form	Rowlet	grass	flying	{"amount":3,"entries":[{"item":"minecraft:feather","quantityRange":"0-1"},{"item":"minecraft:chicken"},{"item":"cobblemon:miracle_seed","percentage":5.0}]}	dartrix
+rufflet	True	gen5,unovan_form	Rufflet	normal	flying	{"amount":3,"entries":[{"item":"minecraft:feather","quantityRange":"0-1"},{"item":"minecraft:chicken"},{"item":"cobblemon:razz_berry","percentage":2.5}]}	braviary,braviary
+runerigus	True	gen8	Runerigus	ground	ghost	{"amount":1,"entries":[{"item":"cobblemon:kasib_berry","percentage":5.0}]}	
+sableye	True	gen3	Sableye	dark	ghost	{"amount":6,"entries":[{"item":"minecraft:amethyst_shard","quantityRange":"0-2"},{"item":"cobblemon:wide_lens","percentage":5.0},{"item":"minecraft:diamond","percentage":5.0},{"item":"minecraft:emerald","percentage":5.0},{"item":"cobblemon:roseli_berry","percentage":5.0}]}	
+salamence	True	gen3,powerhouse	Salamence	dragon	flying	{"amount":3,"entries":[{"item":"cobblemon:dragon_fang","percentage":10.0},{"item":"cobblemon:dragon_scale","percentage":10.0},{"item":"cobblemon:yache_berry","percentage":10.0}]}	
+salandit	True	gen7	Salandit	poison	fire	{"amount":3,"entries":[{"item":"minecraft:rotten_flesh","quantityRange":"0-1"},{"item":"cobblemon:shuca_berry","percentage":2.5},{"item":"cobblemon:smoke_ball","percentage":2.5}]}	salazzle
+salazzle	True	gen7	Salazzle	poison	fire	{"amount":4,"entries":[{"item":"minecraft:rotten_flesh","quantityRange":"0-2"},{"item":"cobblemon:shuca_berry","percentage":5.0},{"item":"cobblemon:smoke_ball","percentage":5.0}]}	
+samurott	True	gen5,unovan_form	Samurott	water		{"amount":2,"entries":[{"item":"cobblemon:mystic_water","percentage":25.0},{"item":"cobblemon:shell_bell","percentage":25.0}]}	
+sandaconda	True	gen8	Sandaconda	ground		{"amount":1,"entries":[{"item":"cobblemon:soft_sand","percentage":5.0}]}	
+sandile	True	gen5	Sandile	ground	dark	{"amount":2,"entries":[{"item":"cobblemon:black_glasses","percentage":2.5},{"item":"cobblemon:tanga_berry","percentage":2.5}]}	krokorok
+sandshrew	True	gen1,kantonian_form	Sandshrew	ground		{"amount":4,"entries":[{"item":"minecraft:armadillo_scute","quantityRange":"0-1"},{"item":"cobblemon:grip_claw","percentage":2.5},{"item":"cobblemon:quick_claw","percentage":2.5},{"item":"cobblemon:soft_sand","percentage":2.5}]}	sandslash
+sandslash	True	gen1,kantonian_form	Sandslash	ground		{"amount":5,"entries":[{"item":"minecraft:armadillo_scute","quantityRange":"0-2"},{"item":"cobblemon:grip_claw","percentage":5.0},{"item":"cobblemon:quick_claw","percentage":5.0},{"item":"cobblemon:soft_sand","percentage":5.0}]}	
+sandygast	True	gen7	Sandygast	ghost	ground	{"amount":3,"entries":[{"item":"minecraft:sand","quantityRange":"0-1"},{"item":"cobblemon:soft_sand","percentage":2.5},{"item":"cobblemon:passho_berry","percentage":2.5}]}	palossand
+sandyshocks	False	gen9,paradox	Sandy Shocks	electric	ground	{}	
+sawk	True	gen5	Sawk	fighting		{"amount":3,"entries":[{"item":"cobblemon:black_belt","percentage":5.0},{"item":"cobblemon:bluk_berry","percentage":5.0},{"item":"cobblemon:expert_belt","percentage":5.0}]}	
+sawsbuck	True	gen5	Sawsbuck	normal	grass	{"amount":3,"entries":[{"item":"minecraft:leather","quantityRange":"0-2"},{"item":"cobblemon:yache_berry","percentage":5.0}]}	
+scatterbug	True	gen6	Scatterbug	bug		{"amount":3,"entries":[{"item":"minecraft:string","quantityRange":"0-1"},{"item":"cobblemon:bright_powder","percentage":2.5},{"item":"cobblemon:cheri_berry","percentage":2.5}]}	spewpa
+sceptile	True	gen3	Sceptile	grass		{"amount":4,"entries":[{"item":"minecraft:stick","quantityRange":"0-3"},{"item":"cobblemon:miracle_seed","percentage":25.0}]}	
+scizor	True	gen2	Scizor	bug	steel	{"amount":1,"entries":[{"item":"cobblemon:wepear_berry","percentage":5.0}]}	
+scolipede	True	gen5	Scolipede	bug	poison	{"amount":2,"entries":[{"item":"cobblemon:poison_barb","percentage":10.0},{"item":"cobblemon:pecha_berry","percentage":10.0}]}	
+scorbunny	True	gen8,starter	Scorbunny	fire		{"amount":4,"entries":[{"item":"minecraft:rabbit_hide","quantityRange":"0-1"},{"item":"minecraft:rabbit"},{"item":"minecraft:rabbit_foot","percentage":5.0},{"item":"cobblemon:charcoal_stick","percentage":5.0}]}	raboot
+scovillain	True	gen9	Scovillain	grass	fire	{"amount":3,"entries":[{"item":"cobblemon:roasted_leek","quantityRange":"0-2"},{"item":"cobblemon:rawst_berry","percentage":5.0}]}	
+scrafty	True	gen5	Scrafty	dark	fighting	{"amount":3,"entries":[{"item":"cobblemon:black_belt","percentage":5.0},{"item":"cobblemon:shed_shell","percentage":5.0},{"item":"cobblemon:roseli_berry","percentage":5.0}]}	
+scraggy	True	gen5	Scraggy	dark	fighting	{"amount":3,"entries":[{"item":"cobblemon:black_belt","percentage":2.5},{"item":"cobblemon:shed_shell","percentage":2.5},{"item":"cobblemon:roseli_berry","percentage":2.5}]}	scrafty
+screamtail	False	gen9,paradox	Scream Tail	fairy	psychic	{}	
+scyther	True	gen1	Scyther	bug	flying	{"amount":1,"entries":[{"item":"cobblemon:wepear_berry","percentage":2.5}]}	scizor,kleavor
+seadra	True	gen1	Seadra	water		{"amount":5,"entries":[{"item":"minecraft:ink_sac","quantityRange":"0-2"},{"item":"minecraft:prismarine_shard","quantityRange":"0-2"},{"item":"cobblemon:dragon_scale","percentage":5.0}]}	kingdra
+seaking	True	gen1	Seaking	water		{"amount":4,"entries":[{"item":"minecraft:salmon"},{"item":"minecraft:bone_meal","percentage":10.0},{"item":"cobblemon:mystic_water","percentage":5.0},{"item":"cobblemon:wacan_berry","percentage":5.0}]}	
+sealeo	True	gen3	Sealeo	ice	water	{"amount":3,"entries":[{"item":"minecraft:cod","quantityRange":"0-2"},{"item":"cobblemon:chesto_berry","percentage":5.0}]}	walrein
+seedot	True	gen3	Seedot	grass		{"amount":2,"entries":[{"item":"minecraft:dark_oak_sapling","quantityRange":"0-1"},{"item":"cobblemon:tanga_berry","percentage":2.5}]}	nuzleaf
+seel	True	gen1	Seel	water		{"amount":3,"entries":[{"item":"minecraft:cod","quantityRange":"0-1"},{"item":"cobblemon:never_melt_ice","percentage":2.5},{"item":"cobblemon:aspear_berry","percentage":2.5}]}	dewgong
+seismitoad	True	gen5	Seismitoad	water	ground	{"amount":4,"entries":[{"item":"minecraft:clay_ball","quantityRange":"0-3"},{"item":"cobblemon:persim_berry","percentage":10.0}]}	
+sentret	True	gen2	Sentret	normal		{"amount":2,"entries":[{"item":"cobblemon:silk_scarf","percentage":2.5},{"item":"cobblemon:oran_berry","percentage":2.5}]}	furret
+serperior	True	gen5	Serperior	grass		{"amount":1,"entries":[{"item":"cobblemon:miracle_seed","percentage":25.0}]}	
+servine	True	gen5	Servine	grass		{"amount":1,"entries":[{"item":"cobblemon:miracle_seed","percentage":10.0}]}	serperior
+seviper	True	gen3	Seviper	poison		{"amount":4,"entries":[{"item":"cobblemon:razor_fang","percentage":5.0},{"item":"cobblemon:poison_barb","percentage":5.0},{"item":"cobblemon:shed_shell","percentage":5.0},{"item":"cobblemon:persim_berry","percentage":5.0}]}	
+sewaddle	True	gen5	Sewaddle	bug	grass	{"amount":4,"entries":[{"item":"minecraft:string","quantityRange":"0-1"},{"item":"cobblemon:mental_herb","percentage":2.5},{"item":"cobblemon:revival_herb","percentage":2.5},{"item":"cobblemon:coba_berry","percentage":2.5}]}	swadloon
+sharpedo	True	gen3	Sharpedo	water	dark	{"amount":2,"entries":[{"item":"cobblemon:deep_sea_tooth","percentage":5.0},{"item":"cobblemon:aspear_berry","percentage":5.0}]}	
+shaymin	False	gen4,mythical	Shaymin	grass		{}	
+shedinja	True	gen3	Shedinja	bug	ghost	{"amount":1,"entries":[{"item":"cobblemon:shed_shell","percentage":5.0}]}	
+shelgon	True	gen3	Shelgon	dragon		{"amount":3,"entries":[{"item":"cobblemon:dragon_fang","percentage":5.0},{"item":"cobblemon:dragon_scale","percentage":5.0},{"item":"cobblemon:yache_berry","percentage":5.0}]}	salamence
+shellder	True	gen1	Shellder	water		{"amount":2,"entries":[{"item":"cobblemon:aspear_berry","percentage":2.5},{"item":"cobblemon:shell_bell","percentage":2.5}]}	cloyster
+shellos	True	gen4	Shellos	water		{"amount":2,"entries":[{"item":"minecraft:clay_ball","quantityRange":"0-1"},{"item":"cobblemon:rindo_berry","percentage":2.5}]}	gastrodon
+shelmet	True	gen5	Shelmet	bug		{"amount":1,"entries":[{"item":"minecraft:iron_helmet","percentage":2.5}]}	accelgor,accelgor
+shieldon	True	gen4,fossil	Shieldon	rock	steel	{"amount":1,"entries":[{"item":"minecraft:bone","quantityRange":"0-1"}]}	bastiodon
+shiftry	True	gen3	Shiftry	grass	dark	{"amount":4,"entries":[{"item":"minecraft:dark_oak_sapling","quantityRange":"0-3"},{"item":"cobblemon:tanga_berry","percentage":10.0}]}	
+shiinotic	True	gen7	Shiinotic	grass	fairy	{"amount":5,"entries":[{"item":"minecraft:brown_mushroom","quantityRange":"0-2"},{"item":"cobblemon:luminous_moss","percentage":5.0},{"item":"cobblemon:bright_powder","percentage":5.0},{"item":"cobblemon:kebia_berry","percentage":5.0}]}	
+shinx	True	gen4	Shinx	electric		{"amount":2,"entries":[{"item":"cobblemon:quick_claw","percentage":2.5},{"item":"cobblemon:shuca_berry","percentage":2.5}]}	luxio
+shroodle	True	gen9	Shroodle	poison	normal	{"amount":1,"entries":[{"item":"cobblemon:nanab_berry","percentage":2.5}]}	grafaiai
+shroomish	True	gen3	Shroomish	grass		{"amount":2,"entries":[{"item":"minecraft:brown_mushroom","quantityRange":"0-1"},{"item":"cobblemon:kebia_berry","percentage":2.5}]}	breloom
+shuckle	True	gen2	Shuckle	bug	rock	{"amount":2,"entries":[{"item":"cobblemon:berry_juice"},{"item":"cobblemon:luminous_moss","percentage":5.0}]}	
+shuppet	True	gen3	Shuppet	ghost		{"amount":2,"entries":[{"item":"minecraft:phantom_membrane","percentage":2.5},{"item":"cobblemon:spell_tag","percentage":2.5}]}	banette
+sigilyph	True	gen5	Sigilyph	psychic	flying	{"amount":3,"entries":[{"item":"minecraft:ender_pearl","quantityRange":"0-1"},{"item":"cobblemon:light_clay","percentage":5.0},{"item":"cobblemon:colbur_berry","percentage":5.0}]}	
+silcoon	True	gen3	Silcoon	bug		{"amount":3,"entries":[{"item":"minecraft:string","quantityRange":"0-2"},{"item":"cobblemon:pecha_berry","percentage":2.5}]}	beautifly
+silicobra	True	gen8	Silicobra	ground		{"amount":1,"entries":[{"item":"cobblemon:soft_sand","percentage":2.5}]}	sandaconda
+silvally	False	gen7,legendary	Silvally	normal		{}	
+simipour	True	gen5	Simipour	water		{"amount":3,"entries":[{"item":"cobblemon:water_stone","percentage":5.0},{"item":"cobblemon:mystic_water","percentage":5.0},{"item":"cobblemon:rindo_berry","percentage":5.0}]}	
+simisage	True	gen5	Simisage	grass		{"amount":3,"entries":[{"item":"cobblemon:leaf_stone","percentage":5.0},{"item":"cobblemon:miracle_seed","percentage":5.0},{"item":"cobblemon:occa_berry","percentage":5.0}]}	
+simisear	True	gen5	Simisear	fire		{"amount":3,"entries":[{"item":"cobblemon:fire_stone","percentage":5.0},{"item":"cobblemon:charcoal_stick","percentage":5.0},{"item":"cobblemon:passho_berry","percentage":5.0}]}	
+sinistcha	True	gen9	Sinistcha	grass	ghost	{"amount":1,"entries":[{"item":"cobblemon:rawst_berry","percentage":5.0}]}	
+sinistea	True	gen8	Sinistea	ghost		{"amount":1,"entries":[{"item":"cobblemon:spell_tag","percentage":2.5}]}	polteageist
+sirfetchd	True	gen8	Sirfetch’d	fighting		{"amount":5,"entries":[{"item":"minecraft:feather","quantityRange":"0-2"},{"item":"minecraft:chicken"},{"item":"cobblemon:medicinal_leek"},{"item":"cobblemon:coba_berry","percentage":5.0}]}	
+sizzlipede	True	gen8	Sizzlipede	fire	bug	{"amount":2,"entries":[{"item":"minecraft:blaze_powder","percentage":2.5},{"item":"cobblemon:charti_berry","percentage":2.5}]}	centiskorch
+skarmory	True	gen2	Skarmory	steel	flying	{"amount":3,"entries":[{"item":"cobblemon:sharp_beak","percentage":5.0},{"item":"cobblemon:metal_coat","percentage":5.0},{"item":"cobblemon:pinap_berry","percentage":5.0}]}	
+skeledirge	True	gen9	Skeledirge	fire	ghost	{"amount":1,"entries":[{"item":"cobblemon:charcoal_stick","percentage":25.0}]}	
+skiddo	True	gen6	Skiddo	grass		{"amount":3,"entries":[{"item":"minecraft:mutton","quantityRange":"1-2"},{"item":"cobblemon:oran_berry","percentage":2.5}]}	gogoat
+skiploom	True	gen2	Skiploom	grass	flying	{"amount":2,"entries":[{"item":"minecraft:dandelion"},{"item":"cobblemon:yache_berry","percentage":5.0}]}	jumpluff
+skitty	True	gen3	Skitty	normal		{"amount":2,"entries":[{"item":"cobblemon:silk_scarf","percentage":2.5},{"item":"cobblemon:pecha_berry","percentage":2.5}]}	delcatty
+skorupi	True	gen4	Skorupi	poison	bug	{"amount":2,"entries":[{"item":"cobblemon:poison_barb","percentage":2.5},{"item":"cobblemon:bluk_berry","percentage":2.5}]}	drapion
+skrelp	True	gen6	Skrelp	poison	water	{"amount":2,"entries":[{"item":"minecraft:kelp","quantityRange":"0-1"},{"item":"cobblemon:pecha_berry","percentage":2.5}]}	dragalge
+skuntank	True	gen4	Skuntank	poison	dark	{"amount":1,"entries":[{"item":"cobblemon:pecha_berry","percentage":5.0}]}	
+skwovet	True	gen8	Skwovet	normal		{"amount":1,"entries":[{"item":"cobblemon:oran_berry","quantityRange":"0-1"}]}	greedent
+slaking	True	gen3	Slaking	normal		{"amount":1,"entries":[{"item":"cobblemon:chesto_berry","percentage":10.0}]}	
+slakoth	True	gen3	Slakoth	normal		{"amount":1,"entries":[{"item":"cobblemon:chesto_berry","percentage":2.5}]}	vigoroth
+sliggoo	True	gen6,kalosian_form	Sliggoo	dragon		{"amount":4,"entries":[{"item":"minecraft:slime_ball","quantityRange":"0-2"},{"item":"cobblemon:shed_shell","percentage":5.0},{"item":"cobblemon:haban_berry","percentage":5.0}]}	goodra
+slitherwing	False	gen9,paradox	Slither Wing	bug	fighting	{}	
+slowbro	True	gen1,kantonian_form	Slowbro	water	psychic	{"amount":3,"entries":[{"item":"cobblemon:kings_rock","percentage":5.0},{"item":"cobblemon:lagging_tail","percentage":5.0},{"item":"cobblemon:chesto_berry","percentage":5.0}]}	
+slowking	True	gen2,johtonian_form	Slowking	water	psychic	{"amount":3,"entries":[{"item":"cobblemon:kings_rock","percentage":10.0},{"item":"cobblemon:lagging_tail","percentage":10.0},{"item":"cobblemon:chesto_berry","percentage":10.0}]}	
+slowpoke	True	gen1,kantonian_form	Slowpoke	water	psychic	{"amount":3,"entries":[{"item":"cobblemon:kings_rock","percentage":2.5},{"item":"cobblemon:lagging_tail","percentage":2.5},{"item":"cobblemon:chesto_berry","percentage":2.5}]}	slowbro,slowking
+slugma	True	gen2	Slugma	fire		{"amount":2,"entries":[{"item":"minecraft:magma_cream","quantityRange":"0-1"},{"item":"cobblemon:passho_berry","percentage":2.5}]}	magcargo
+slurpuff	True	gen6	Slurpuff	fairy		{"amount":4,"entries":[{"item":"minecraft:sugar","quantityRange":"0-2"},{"item":"minecraft:cake","percentage":5.0},{"item":"cobblemon:babiri_berry","percentage":5.0}]}	
+smeargle	True	gen2	Smeargle	normal		{}	
+smoliv	True	gen9	Smoliv	grass	normal	{"amount":2,"entries":[{"item":"cobblemon:big_root","percentage":2.5},{"item":"cobblemon:kebia_berry","percentage":2.5}]}	dolliv
+smoochum	True	gen2,baby	Smoochum	ice	psychic	{"amount":1,"entries":[{"item":"cobblemon:aspear_berry","percentage":2.5}]}	jynx
+sneasel	True	gen2,johtonian_form	Sneasel	dark	ice	{"amount":4,"entries":[{"item":"cobblemon:razor_claw","percentage":2.5},{"item":"cobblemon:grip_claw","percentage":2.5},{"item":"cobblemon:quick_claw","percentage":2.5},{"item":"cobblemon:chople_berry","percentage":2.5}]}	weavile
+sneasler	True	gen8a	Sneasler	fighting	poison	{"amount":3,"entries":[{"item":"cobblemon:razor_claw","percentage":5.0},{"item":"cobblemon:poison_barb","percentage":5.0},{"item":"cobblemon:payapa_berry","percentage":5.0}]}	
+snivy	True	gen5,starter	Snivy	grass		{"amount":1,"entries":[{"item":"cobblemon:miracle_seed","percentage":5.0}]}	servine
+snom	True	gen8	Snom	ice	bug	{"amount":3,"entries":[{"item":"minecraft:snowball","quantityRange":"0-1"},{"item":"cobblemon:silver_powder","percentage":2.5},{"item":"cobblemon:charti_berry","percentage":2.5}]}	frosmoth
+snorlax	True	gen1	Snorlax	normal		{"amount":8,"entries":[{"item":"minecraft:apple","quantityRange":"0-3"},{"item":"minecraft:apple","quantityRange":"0-3"},{"item":"cobblemon:chesto_berry","percentage":5.0},{"item":"cobblemon:leftovers","percentage":5.0}]}	
+snorunt	True	gen3	Snorunt	ice		{"amount":4,"entries":[{"item":"minecraft:snowball","quantityRange":"0-1"},{"item":"cobblemon:dawn_stone","percentage":2.5},{"item":"cobblemon:never_melt_ice","percentage":2.5},{"item":"cobblemon:babiri_berry","percentage":2.5}]}	glalie,froslass
+snover	True	gen4	Snover	grass	ice	{"amount":6,"entries":[{"item":"minecraft:snowball","quantityRange":"0-1"},{"item":"minecraft:sweet_berries","quantityRange":"1-3"},{"item":"cobblemon:never_melt_ice","percentage":2.5},{"item":"cobblemon:occa_berry","percentage":2.5}]}	abomasnow
+snubbull	True	gen2	Snubbull	fairy		{"amount":2,"entries":[{"item":"minecraft:bone","quantityRange":"0-1"},{"item":"cobblemon:babiri_berry","percentage":2.5}]}	granbull
+sobble	True	gen8,starter	Sobble	water		{"amount":1,"entries":[{"item":"cobblemon:mystic_water","percentage":5.0}]}	drizzile
+solgaleo	False	gen7,legendary,restricted	Solgaleo	psychic	steel	{}	
+solosis	True	gen5	Solosis	psychic		{"amount":2,"entries":[{"item":"minecraft:slime_ball","quantityRange":"0-1"},{"item":"cobblemon:persim_berry","percentage":2.5}]}	duosion
+solrock	True	gen3	Solrock	rock	psychic	{"amount":2,"entries":[{"item":"cobblemon:sun_stone","percentage":5.0},{"item":"cobblemon:colbur_berry","percentage":5.0}]}	
+spearow	True	gen1	Spearow	normal	flying	{"amount":4,"entries":[{"item":"minecraft:feather","quantityRange":"0-1"},{"item":"minecraft:chicken"},{"item":"cobblemon:sharp_beak","percentage":2.5},{"item":"cobblemon:charti_berry","percentage":2.5}]}	fearow
+spectrier	False	gen8,legendary	Spectrier	ghost		{}	
+spewpa	True	gen6	Spewpa	bug		{"amount":4,"entries":[{"item":"minecraft:string","quantityRange":"0-2"},{"item":"cobblemon:bright_powder","percentage":2.5},{"item":"cobblemon:cheri_berry","percentage":2.5}]}	vivillon,vivillon,vivillon,vivillon,vivillon,vivillon,vivillon,vivillon,vivillon,vivillon,vivillon,vivillon,vivillon,vivillon,vivillon,vivillon,vivillon,vivillon,vivillon,vivillon,vivillon,vivillon,vivillon
+spheal	True	gen3	Spheal	ice	water	{"amount":2,"entries":[{"item":"minecraft:cod","quantityRange":"0-1"},{"item":"cobblemon:chesto_berry","percentage":2.5}]}	sealeo
+spidops	True	gen9	Spidops	bug		{"amount":4,"entries":[{"item":"minecraft:string","quantityRange":"0-2"},{"item":"minecraft:spider_eye","quantityRange":"0-2"}]}	
+spinarak	True	gen2	Spinarak	bug	poison	{"amount":4,"entries":[{"item":"minecraft:string","quantityRange":"0-1"},{"item":"minecraft:spider_eye","quantityRange":"0-1"},{"item":"minecraft:rotten_flesh","quantityRange":"0-1"},{"item":"cobblemon:poison_barb","percentage":2.5}]}	ariados
+spinda	True	gen3	Spinda	normal		{"amount":3,"entries":[{"item":"minecraft:bamboo","quantityRange":"0-2"},{"item":"cobblemon:chesto_berry","percentage":5.0}]}	
+spiritomb	True	gen4	Spiritomb	ghost	dark	{"amount":2,"entries":[{"item":"cobblemon:spell_tag","percentage":5.0},{"item":"cobblemon:smoke_ball","percentage":5.0}]}	
+spoink	True	gen3	Spoink	psychic		{"amount":4,"entries":[{"item":"minecraft:porkchop","quantityRange":"1-2"},{"item":"minecraft:ender_pearl","quantityRange":"0-1"},{"item":"cobblemon:tanga_berry","percentage":2.5}]}	grumpig
+sprigatito	True	gen9,starter	Sprigatito	grass		{"amount":1,"entries":[{"item":"cobblemon:miracle_seed","percentage":5.0}]}	floragato
+spritzee	True	gen6	Spritzee	fairy		{"amount":2,"entries":[{"item":"cobblemon:kebia_berry","percentage":2.5},{"item":"cobblemon:fairy_feather","percentage":2.5}]}	aromatisse
+squawkabilly	True	gen9	Squawkabilly	normal	flying	{"amount":4,"entries":[{"item":"minecraft:feather","quantityRange":"0-2"},{"item":"minecraft:chicken"},{"item":"cobblemon:chilan_berry","percentage":5.0}]}	
+squirtle	True	gen1,starter	Squirtle	water		{"amount":2,"entries":[{"item":"minecraft:turtle_scute","quantityRange":"0-1"},{"item":"cobblemon:mystic_water","percentage":5.0}]}	wartortle
+stakataka	False	gen7,ultra_beast	Stakataka	rock	steel	{"amount":3,"entries":[{"item":"minecraft:echo_shard","quantityRange":"1-3"}]}	
+stantler	True	gen2	Stantler	normal		{"amount":2,"entries":[{"item":"minecraft:leather","quantityRange":"0-1"},{"item":"cobblemon:persim_berry","percentage":2.5}]}	wyrdeer
+staraptor	True	gen4	Staraptor	normal	flying	{"amount":6,"entries":[{"item":"minecraft:feather","quantityRange":"0-3"},{"item":"minecraft:chicken"},{"item":"cobblemon:sharp_beak","percentage":5.0},{"item":"cobblemon:yache_berry","percentage":10.0}]}	
+staravia	True	gen4	Staravia	normal	flying	{"amount":5,"entries":[{"item":"minecraft:feather","quantityRange":"0-2"},{"item":"minecraft:chicken"},{"item":"cobblemon:sharp_beak","percentage":2.5},{"item":"cobblemon:yache_berry","percentage":5.0}]}	staraptor
+starly	True	gen4	Starly	normal	flying	{"amount":3,"entries":[{"item":"minecraft:feather","quantityRange":"0-1"},{"item":"minecraft:chicken"},{"item":"cobblemon:yache_berry","percentage":2.5}]}	staravia
+starmie	True	gen1	Starmie	water	psychic	{}	
+staryu	True	gen1	Staryu	water		{}	starmie
+steelix	True	gen2	Steelix	steel	ground	{"amount":7,"entries":[{"item":"minecraft:raw_iron","quantityRange":"2-4"},{"item":"cobblemon:lagging_tail","percentage":5.0},{"item":"cobblemon:metal_coat","percentage":5.0},{"item":"cobblemon:passho_berry","percentage":5.0}]}	
+steenee	True	gen7	Steenee	grass		{"amount":2,"entries":[{"item":"cobblemon:grassy_seed","percentage":5.0},{"item":"cobblemon:persim_berry","percentage":5.0}]}	tsareena
+stonjourner	True	gen8	Stonjourner	rock		{"amount":3,"entries":[{"item":"minecraft:stone","quantityRange":"2"},{"item":"cobblemon:luminous_moss","percentage":5.0}]}	
+stoutland	True	gen5	Stoutland	normal		{"amount":7,"entries":[{"item":"minecraft:bone","quantityRange":"0-3"},{"item":"minecraft:blue_wool","quantityRange":"2-3"},{"item":"cobblemon:chilan_berry","percentage":10.0}]}	
+stufful	True	gen7	Stufful	normal	fighting	{"amount":1,"entries":[{"item":"cobblemon:chople_berry","percentage":2.5}]}	bewear
+stunfisk	True	gen5,unovan_form	Stunfisk	ground	electric	{"amount":3,"entries":[{"item":"minecraft:mud","quantityRange":"0-2"},{"item":"cobblemon:passho_berry","percentage":5.0}]}	
+stunky	True	gen4	Stunky	poison	dark	{"amount":1,"entries":[{"item":"cobblemon:pecha_berry","percentage":2.5}]}	skuntank
+sudowoodo	True	gen2	Sudowoodo	rock		{"amount":2,"entries":[{"item":"cobblemon:hard_stone","percentage":5.0},{"item":"cobblemon:passho_berry","percentage":5.0}]}	
+suicune	False	gen2,legendary	Suicune	water		{"amount":1,"entries":[{"item":"cobblemon:mystic_water"}]}	
+sunflora	True	gen2	Sunflora	grass		{"amount":2,"entries":[{"item":"minecraft:sunflower"},{"item":"cobblemon:coba_berry","percentage":5.0}]}	
+sunkern	True	gen2	Sunkern	grass		{"amount":2,"entries":[{"item":"minecraft:wheat_seeds"},{"item":"cobblemon:coba_berry","percentage":2.5}]}	sunflora
+surskit	True	gen3	Surskit	bug	water	{"amount":2,"entries":[{"item":"minecraft:honey_bottle","quantityRange":"0-1"},{"item":"cobblemon:wacan_berry","percentage":2.5}]}	masquerain
+swablu	True	gen3	Swablu	normal	flying	{"amount":3,"entries":[{"item":"minecraft:white_wool","quantityRange":"0-1"},{"item":"minecraft:chicken"},{"item":"cobblemon:yache_berry","percentage":2.5}]}	altaria
+swadloon	True	gen5	Swadloon	bug	grass	{"amount":5,"entries":[{"item":"minecraft:string","quantityRange":"0-2"},{"item":"cobblemon:mental_herb","percentage":5.0},{"item":"cobblemon:revival_herb","percentage":5.0},{"item":"cobblemon:coba_berry","percentage":5.0}]}	leavanny
+swalot	False	gen3	Swalot	poison		{"amount":2,"entries":[{"item":"cobblemon:black_sludge","percentage":5.0},{"item":"cobblemon:oran_berry","percentage":5.0}]}	
+swampert	True	gen3	Swampert	water	ground	{"amount":4,"entries":[{"item":"minecraft:clay_ball","quantityRange":"0-3"},{"item":"cobblemon:mystic_water","percentage":25.0}]}	
+swanna	True	gen5	Swanna	water	flying	{"amount":5,"entries":[{"item":"minecraft:feather","quantityRange":"0-2"},{"item":"minecraft:chicken"},{"item":"cobblemon:sharp_beak","percentage":2.5},{"item":"cobblemon:wacan_berry","percentage":5.0}]}	
+swellow	True	gen3	Swellow	normal	flying	{"amount":5,"entries":[{"item":"minecraft:feather","quantityRange":"0-2"},{"item":"minecraft:chicken"},{"item":"cobblemon:sharp_beak","percentage":2.5},{"item":"cobblemon:charti_berry","percentage":5.0}]}	
+swinub	True	gen2	Swinub	ice	ground	{"amount":4,"entries":[{"item":"minecraft:porkchop"},{"item":"minecraft:brown_wool"},{"item":"cobblemon:never_melt_ice","percentage":2.5},{"item":"cobblemon:aspear_berry","percentage":2.5}]}	piloswine
+swirlix	True	gen6	Swirlix	fairy		{"amount":3,"entries":[{"item":"minecraft:sugar","quantityRange":"0-1"},{"item":"minecraft:cake","percentage":2.5},{"item":"cobblemon:babiri_berry","percentage":2.5}]}	slurpuff
+swoobat	True	gen5	Swoobat	psychic	flying	{"amount":3,"entries":[{"item":"minecraft:light_blue_wool","quantityRange":"1-2"},{"item":"cobblemon:colbur_berry","percentage":5.0}]}	
+sylveon	True	gen6	Sylveon	fairy		{"amount":2,"entries":[{"item":"cobblemon:shiny_stone","percentage":25.0},{"item":"cobblemon:fairy_feather","percentage":10.0}]}	
+tadbulb	True	gen9	Tadbulb	electric		{"amount":2,"entries":[{"item":"minecraft:ochre_froglight","percentage":2.5},{"item":"cobblemon:wepear_berry","percentage":2.5}]}	bellibolt
+taillow	True	gen3	Taillow	normal	flying	{"amount":3,"entries":[{"item":"minecraft:feather","quantityRange":"0-1"},{"item":"minecraft:chicken"},{"item":"cobblemon:charti_berry","percentage":2.5}]}	swellow
+talonflame	True	gen6	Talonflame	fire	flying	{"amount":6,"entries":[{"item":"minecraft:feather","quantityRange":"0-3"},{"item":"minecraft:chicken"},{"item":"cobblemon:sharp_beak","percentage":5.0},{"item":"cobblemon:rawst_berry","percentage":10.0}]}	
+tandemaus	True	gen9	Tandemaus	normal		{"amount":2,"entries":[{"item":"minecraft:wheat_seeds","quantityRange":"0-1"},{"item":"cobblemon:chilan_berry","percentage":2.5}]}	maushold
+tangela	True	gen1	Tangela	grass		{"amount":2,"entries":[{"item":"minecraft:vine","quantityRange":"0-1"},{"item":"cobblemon:big_root","percentage":2.5}]}	tangrowth
+tangrowth	True	gen4	Tangrowth	grass		{"amount":3,"entries":[{"item":"minecraft:vine","quantityRange":"0-2"},{"item":"cobblemon:big_root","percentage":5.0}]}	
+tapubulu	False	gen7,legendary	Tapu Bulu	grass	fairy	{}	
+tapufini	False	gen7,legendary	Tapu Fini	water	fairy	{}	
+tapukoko	False	gen7,legendary	Tapu Koko	electric	fairy	{}	
+tapulele	False	gen7,legendary	Tapu Lele	psychic	fairy	{}	
+tarountula	True	gen9	Tarountula	bug		{"amount":2,"entries":[{"item":"minecraft:string","quantityRange":"0-1"},{"item":"minecraft:spider_eye","quantityRange":"0-1"}]}	spidops
+tatsugiri	True	gen9	Tatsugiri	dragon	water	{"amount":3,"entries":[{"item":"minecraft:salmon"},{"item":"minecraft:bone_meal","percentage":5.0},{"item":"cobblemon:haban_berry","percentage":5.0}]}	
+tauros	True	gen1,kantonian_form	Tauros	normal		{"amount":5,"entries":[{"item":"minecraft:leather","quantityRange":"0-2"},{"item":"minecraft:beef","quantityRange":"1-3"}]}	
+teddiursa	True	gen2	Teddiursa	normal		{"amount":6,"entries":[{"item":"minecraft:sweet_berries","quantityRange":"1-3"},{"item":"minecraft:honey_bottle","percentage":2.5},{"item":"cobblemon:peat_block","percentage":2.5},{"item":"cobblemon:oran_berry","percentage":2.5}]}	ursaring
+tentacool	True	gen1	Tentacool	water	poison	{"amount":7,"entries":[{"item":"minecraft:ink_sac","quantityRange":"1-3"},{"item":"minecraft:glow_ink_sac","percentage":10.0,"quantityRange":"1-3"},{"item":"cobblemon:poison_barb","percentage":2.5}]}	tentacruel
+tentacruel	True	gen1	Tentacruel	water	poison	{"amount":9,"entries":[{"item":"minecraft:ink_sac","quantityRange":"2-4"},{"item":"minecraft:glow_ink_sac","percentage":10.0,"quantityRange":"2-4"},{"item":"cobblemon:poison_barb","percentage":5.0}]}	
+tepig	True	gen5,starter	Tepig	fire		{"amount":3,"entries":[{"item":"minecraft:porkchop","quantityRange":"1-2"},{"item":"cobblemon:charcoal_stick","percentage":5.0}]}	pignite
+terapagos	False	gen9,legendary,restricted	Terapagos	normal		{}	
+terapagos	True	gen9,legendary,restricted	Terapagos	normal		{}	
+terrakion	False	gen5,legendary	Terrakion	rock	fighting	{"amount":1,"entries":[{"item":"cobblemon:hard_stone"}]}	
+thievul	True	gen8	Thievul	dark		{"amount":6,"entries":[{"item":"minecraft:sweet_berries","quantityRange":"2-4"},{"item":"minecraft:emerald","percentage":5.0},{"item":"cobblemon:roseli_berry","percentage":5.0}]}	
+throh	True	gen5	Throh	fighting		{"amount":3,"entries":[{"item":"cobblemon:black_belt","percentage":5.0},{"item":"cobblemon:razz_berry","percentage":5.0},{"item":"cobblemon:expert_belt","percentage":5.0}]}	
+thundurus	False	gen5,legendary	Thundurus	electric	flying	{}	
+thundurus	True	gen5,legendary	Thundurus	electric	flying	{}	
+thwackey	True	gen8	Thwackey	grass		{"amount":3,"entries":[{"item":"minecraft:stick","quantityRange":"0-2"},{"item":"cobblemon:miracle_seed","percentage":10.0}]}	rillaboom
+timburr	True	gen5	Timburr	fighting		{"amount":2,"entries":[{"item":"cobblemon:muscle_band","percentage":2.5},{"item":"cobblemon:razz_berry","percentage":2.5}]}	gurdurr
+tinglu	False	gen9,legendary	Ting-Lu	dark	ground	{}	
+tinkatink	True	gen9	Tinkatink	fairy	steel	{"amount":2,"entries":[{"item":"minecraft:raw_iron","quantityRange":"0-1"},{"item":"cobblemon:razz_berry","percentage":2.5}]}	tinkatuff
+tinkaton	True	gen9	Tinkaton	fairy	steel	{"amount":4,"entries":[{"item":"minecraft:raw_iron","quantityRange":"0-3"},{"item":"cobblemon:razz_berry","percentage":10.0}]}	
+tinkatuff	True	gen9	Tinkatuff	fairy	steel	{"amount":3,"entries":[{"item":"minecraft:raw_iron","quantityRange":"0-2"},{"item":"cobblemon:razz_berry","percentage":5.0}]}	tinkaton
+tirtouga	True	gen5,fossil	Tirtouga	water	rock	{"amount":2,"entries":[{"item":"minecraft:turtle_scute","quantityRange":"0-2"}]}	carracosta
+toedscool	True	gen9	Toedscool	ground	grass	{"amount":2,"entries":[{"item":"minecraft:brown_mushroom","quantityRange":"0-1"},{"item":"cobblemon:yache_berry","percentage":2.5}]}	toedscruel
+toedscruel	True	gen9	Toedscruel	ground	grass	{"amount":3,"entries":[{"item":"minecraft:brown_mushroom","quantityRange":"0-2"},{"item":"cobblemon:yache_berry","percentage":5.0}]}	
+togedemaru	True	gen7	Togedemaru	electric	steel	{"amount":2,"entries":[{"item":"cobblemon:electric_seed","percentage":5.0},{"item":"cobblemon:shuca_berry","percentage":5.0}]}	
+togekiss	True	gen4	Togekiss	fairy	flying	{"amount":3,"entries":[{"item":"cobblemon:lucky_egg","percentage":10.0},{"item":"cobblemon:shiny_stone","percentage":10.0},{"item":"cobblemon:fairy_feather","percentage":10.0}]}	
+togepi	True	gen2,baby	Togepi	fairy		{"amount":3,"entries":[{"item":"cobblemon:lucky_egg","percentage":2.5},{"item":"cobblemon:shiny_stone","percentage":2.5},{"item":"cobblemon:fairy_feather","percentage":2.5}]}	togetic
+togetic	True	gen2	Togetic	fairy	flying	{"amount":3,"entries":[{"item":"cobblemon:lucky_egg","percentage":5.0},{"item":"cobblemon:shiny_stone","percentage":5.0},{"item":"cobblemon:fairy_feather","percentage":5.0}]}	togekiss
+torchic	True	gen3,starter	Torchic	fire		{"amount":3,"entries":[{"item":"minecraft:feather","quantityRange":"0-1"},{"item":"minecraft:chicken"},{"item":"cobblemon:charcoal_stick","percentage":5.0}]}	combusken
+torkoal	True	gen3	Torkoal	fire		{"amount":5,"entries":[{"item":"minecraft:coal","quantityRange":"0-2"},{"item":"cobblemon:charcoal_stick","percentage":5.0},{"item":"cobblemon:smoke_ball","percentage":5.0},{"item":"cobblemon:charti_berry","percentage":5.0}]}	
+tornadus	False	gen5,legendary	Tornadus	flying		{}	
+tornadus	True	gen5,legendary	Tornadus	flying		{}	
+torracat	True	gen7	Torracat	fire		{"amount":2,"entries":[{"item":"cobblemon:charcoal_stick","percentage":10.0},{"item":"cobblemon:expert_belt","percentage":10.0}]}	incineroar
+torterra	True	gen4	Torterra	grass	ground	{"amount":4,"entries":[{"item":"minecraft:apple","quantityRange":"0-3"},{"item":"cobblemon:miracle_seed","percentage":25.0}]}	
+totodile	True	gen2,starter	Totodile	water		{"amount":1,"entries":[{"item":"cobblemon:mystic_water","percentage":5.0}]}	croconaw
+toucannon	True	gen7	Toucannon	normal	flying	{"amount":5,"entries":[{"item":"minecraft:feather","quantityRange":"0-3"},{"item":"minecraft:chicken"},{"item":"cobblemon:sharp_beak","percentage":5.0}]}	
+toxapex	True	gen7	Toxapex	poison	water	{"amount":4,"entries":[{"item":"minecraft:slime_ball","quantityRange":"0-2"},{"item":"cobblemon:poison_barb","percentage":5.0},{"item":"cobblemon:pecha_berry","percentage":5.0}]}	
+toxel	True	gen8,baby	Toxel	electric	poison	{"amount":1,"entries":[{"item":"cobblemon:shuca_berry","percentage":2.5}]}	toxtricity,toxtricity,toxtricity,toxtricity,toxtricity,toxtricity,toxtricity,toxtricity,toxtricity,toxtricity,toxtricity,toxtricity,toxtricity,toxtricity,toxtricity,toxtricity,toxtricity,toxtricity,toxtricity,toxtricity,toxtricity,toxtricity,toxtricity,toxtricity,toxtricity
+toxicroak	True	gen4	Toxicroak	poison	fighting	{"amount":2,"entries":[{"item":"cobblemon:black_sludge","percentage":5.0},{"item":"cobblemon:payapa_berry","percentage":5.0}]}	
+toxtricity	True	gen8	Toxtricity	electric	poison	{"amount":1,"entries":[{"item":"cobblemon:shuca_berry","percentage":5.0}]}	
+tranquill	True	gen5	Tranquill	normal	flying	{"amount":5,"entries":[{"item":"minecraft:feather","quantityRange":"0-2"},{"item":"minecraft:chicken"},{"item":"cobblemon:sharp_beak","percentage":2.5},{"item":"cobblemon:razz_berry","percentage":5.0}]}	unfezant
+trapinch	True	gen3	Trapinch	ground		{"amount":2,"entries":[{"item":"cobblemon:soft_sand","percentage":2.5},{"item":"cobblemon:yache_berry","percentage":2.5}]}	vibrava
+treecko	True	gen3,starter	Treecko	grass		{"amount":2,"entries":[{"item":"minecraft:stick","quantityRange":"0-1"},{"item":"cobblemon:miracle_seed","percentage":5.0}]}	grovyle
+trevenant	True	gen6	Trevenant	ghost	grass	{"amount":3,"entries":[{"item":"minecraft:jack_o_lantern"},{"item":"cobblemon:spell_tag","percentage":5.0},{"item":"cobblemon:rawst_berry","percentage":5.0}]}	
+tropius	True	gen3	Tropius	grass	flying	{"amount":2,"entries":[{"item":"cobblemon:nanab_berry","quantityRange":"0-2"}]}	
+trubbish	True	gen5	Trubbish	poison		{"amount":4,"entries":[{"item":"cobblemon:black_sludge","percentage":2.5},{"item":"cobblemon:leftovers","percentage":2.5},{"item":"cobblemon:silk_scarf","percentage":2.5},{"item":"cobblemon:pecha_berry","percentage":2.5}]}	garbodor
+trumbeak	True	gen7	Trumbeak	normal	flying	{"amount":4,"entries":[{"item":"minecraft:feather","quantityRange":"0-2"},{"item":"minecraft:chicken"},{"item":"cobblemon:sharp_beak","percentage":2.5}]}	toucannon
+tsareena	True	gen7	Tsareena	grass		{"amount":2,"entries":[{"item":"cobblemon:grassy_seed","percentage":10.0},{"item":"cobblemon:persim_berry","percentage":10.0}]}	
+turtonator	True	gen7	Turtonator	fire	dragon	{"amount":4,"entries":[{"item":"minecraft:turtle_scute","quantityRange":"0-2"},{"item":"minecraft:charcoal","percentage":5.0},{"item":"cobblemon:haban_berry","percentage":5.0}]}	
+turtwig	True	gen4,starter	Turtwig	grass		{"amount":2,"entries":[{"item":"minecraft:oak_sapling"},{"item":"cobblemon:miracle_seed","percentage":5.0}]}	grotle
+tympole	True	gen5	Tympole	water		{"amount":2,"entries":[{"item":"minecraft:clay_ball","quantityRange":"0-1"},{"item":"cobblemon:persim_berry","percentage":2.5}]}	palpitoad
+tynamo	True	gen5	Tynamo	electric		{"amount":1,"entries":[{"item":"minecraft:slime_ball","quantityRange":"0-1"}]}	eelektrik
+typenull	False	gen7,legendary	Type: Null	normal		{}	silvally
+typhlosion	True	gen2,johtonian_form	Typhlosion	fire		{"amount":1,"entries":[{"item":"cobblemon:charcoal_stick","percentage":25.0}]}	
+tyranitar	True	gen2,powerhouse	Tyranitar	rock	dark	{"amount":2,"entries":[{"item":"cobblemon:hard_stone","percentage":10.0},{"item":"cobblemon:chople_berry","percentage":10.0}]}	
+tyrantrum	True	gen6,fossil	Tyrantrum	rock	dragon	{"amount":1,"entries":[{"item":"cobblemon:razor_fang","percentage":10.0}]}	
+tyrogue	True	gen2,baby	Tyrogue	fighting		{"amount":2,"entries":[{"item":"cobblemon:black_belt","percentage":2.5},{"item":"cobblemon:payapa_berry","percentage":2.5}]}	hitmonchan,hitmonlee,hitmontop
+tyrunt	True	gen6,fossil	Tyrunt	rock	dragon	{"amount":1,"entries":[{"item":"cobblemon:razor_fang","percentage":5.0}]}	tyrantrum
+umbreon	True	gen2	Umbreon	dark		{"amount":2,"entries":[{"item":"cobblemon:moon_stone","percentage":25.0},{"item":"cobblemon:black_glasses","percentage":10.0}]}	
+unfezant	True	gen5	Unfezant	normal	flying	{"amount":6,"entries":[{"item":"minecraft:feather","quantityRange":"0-3"},{"item":"minecraft:chicken"},{"item":"cobblemon:sharp_beak","percentage":5.0},{"item":"cobblemon:razz_berry","percentage":10.0}]}	
+unown	True	gen2	Unown	psychic		{"amount":1,"entries":[{"item":"minecraft:ender_pearl","quantityRange":"0-1"}]}	
+ursaluna	True	gen8a	Ursaluna	ground	normal	{"amount":8,"entries":[{"item":"minecraft:sweet_berries","quantityRange":"3-5"},{"item":"minecraft:honey_bottle","percentage":10.0},{"item":"cobblemon:peat_block","percentage":10.0},{"item":"cobblemon:oran_berry","percentage":10.0}]}	
+ursaring	True	gen2	Ursaring	normal		{"amount":7,"entries":[{"item":"minecraft:sweet_berries","quantityRange":"2-4"},{"item":"minecraft:honey_bottle","percentage":5.0},{"item":"cobblemon:peat_block","percentage":5.0},{"item":"cobblemon:oran_berry","percentage":5.0}]}	ursaluna
+urshifu	False	gen8,legendary	Urshifu	fighting	dark	{}	
+uxie	False	gen4,legendary	Uxie	psychic		{}	
+vanillish	True	gen5	Vanillish	ice		{"amount":4,"entries":[{"item":"minecraft:snowball","quantityRange":"0-2"},{"item":"cobblemon:never_melt_ice","percentage":5.0},{"item":"cobblemon:aspear_berry","percentage":5.0}]}	vanilluxe
+vanillite	True	gen5	Vanillite	ice		{"amount":3,"entries":[{"item":"minecraft:snowball","quantityRange":"0-1"},{"item":"cobblemon:never_melt_ice","percentage":2.5},{"item":"cobblemon:aspear_berry","percentage":2.5}]}	vanillish
+vanilluxe	True	gen5	Vanilluxe	ice		{"amount":5,"entries":[{"item":"minecraft:snowball","quantityRange":"0-3"},{"item":"cobblemon:never_melt_ice","percentage":10.0},{"item":"cobblemon:aspear_berry","percentage":10.0}]}	
+vaporeon	True	gen1	Vaporeon	water		{"amount":2,"entries":[{"item":"cobblemon:water_stone","percentage":25.0},{"item":"cobblemon:mystic_water","percentage":10.0}]}	
+varoom	True	gen9	Varoom	steel	poison	{"amount":3,"entries":[{"item":"minecraft:iron_nugget","quantityRange":"0-1"},{"item":"cobblemon:black_sludge","percentage":2.5},{"item":"cobblemon:shuca_berry","percentage":2.5}]}	revavroom
+veluza	True	gen9	Veluza	water	psychic	{"amount":4,"entries":[{"item":"minecraft:cod","quantityRange":"1-3"},{"item":"minecraft:bone_meal","percentage":5.0}]}	
+venipede	True	gen5	Venipede	bug	poison	{"amount":2,"entries":[{"item":"cobblemon:poison_barb","percentage":2.5},{"item":"cobblemon:pecha_berry","percentage":2.5}]}	whirlipede
+venomoth	True	gen1	Venomoth	bug	poison	{"amount":5,"entries":[{"item":"minecraft:string","quantityRange":"0-2"},{"item":"cobblemon:silver_powder","percentage":5.0},{"item":"cobblemon:shed_shell","percentage":5.0},{"item":"cobblemon:persim_berry","percentage":5.0}]}	
+venonat	True	gen1	Venonat	bug	poison	{"amount":2,"entries":[{"item":"minecraft:string","quantityRange":"0-1"},{"item":"cobblemon:persim_berry","percentage":2.5}]}	venomoth
+venusaur	True	gen1	Venusaur	grass	poison	{"amount":4,"entries":[{"item":"minecraft:melon_seeds","quantityRange":"0-3"},{"item":"cobblemon:miracle_seed","percentage":25.0}]}	
+vespiquen	True	gen4	Vespiquen	bug	flying	{"amount":8,"entries":[{"item":"minecraft:honey_bottle","quantityRange":"0-3"},{"item":"minecraft:honeycomb","quantityRange":"0-3"},{"item":"cobblemon:poison_barb","percentage":10.0},{"item":"cobblemon:charti_berry","percentage":10.0}]}	
+vibrava	True	gen3	Vibrava	ground	dragon	{"amount":2,"entries":[{"item":"cobblemon:soft_sand","percentage":5.0},{"item":"cobblemon:yache_berry","percentage":5.0}]}	flygon
+victini	False	gen5,mythical	Victini	psychic	fire	{}	
+victreebel	True	gen1	Victreebel	grass	poison	{"amount":2,"entries":[{"item":"cobblemon:big_root","percentage":10.0},{"item":"cobblemon:pinap_berry","percentage":10.0}]}	
+vigoroth	True	gen3	Vigoroth	normal		{"amount":1,"entries":[{"item":"cobblemon:chesto_berry","percentage":5.0}]}	slaking
+vikavolt	True	gen7	Vikavolt	bug	electric	{"amount":2,"entries":[{"item":"cobblemon:wepear_berry","percentage":10.0},{"item":"cobblemon:cell_battery","percentage":10.0}]}	
+vileplume	True	gen1	Vileplume	grass	poison	{"amount":2,"entries":[{"item":"cobblemon:absorb_bulb","percentage":10.0},{"item":"cobblemon:pecha_berry","percentage":10.0}]}	
+virizion	False	gen5,legendary	Virizion	grass	fighting	{"amount":1,"entries":[{"item":"cobblemon:miracle_seed"}]}	
+vivillon	True	gen6	Vivillon	bug	flying	{"amount":3,"entries":[{"item":"cobblemon:bright_powder","percentage":5.0},{"item":"cobblemon:shed_shell","percentage":5.0},{"item":"cobblemon:cheri_berry","percentage":5.0}]}	
+volbeat	True	gen3	Volbeat	bug		{"amount":2,"entries":[{"item":"cobblemon:bright_powder","percentage":5.0},{"item":"cobblemon:razz_berry","percentage":5.0}]}	
+volcanion	False	gen6,mythical	Volcanion	fire	water	{}	
+volcarona	True	gen5	Volcarona	bug	fire	{"amount":3,"entries":[{"item":"minecraft:blaze_powder","percentage":5.0},{"item":"cobblemon:silver_powder","percentage":5.0},{"item":"cobblemon:charti_berry","percentage":5.0}]}	
+voltorb	True	gen1,kantonian_form	Voltorb	electric		{"amount":1,"entries":[{"item":"minecraft:gunpowder","quantityRange":"0-1"}]}	electrode
+vullaby	False	gen5	Vullaby	dark	flying	{"amount":4,"entries":[{"item":"minecraft:feather","quantityRange":"0-1"},{"item":"minecraft:rotten_flesh","quantityRange":"0-1"},{"item":"minecraft:chicken"},{"item":"cobblemon:bluk_berry","percentage":2.5}]}	mandibuzz
+vulpix	True	gen1,kantonian_form	Vulpix	fire		{"amount":5,"entries":[{"item":"minecraft:sweet_berries","quantityRange":"1-3"},{"item":"minecraft:charcoal","percentage":2.5},{"item":"cobblemon:rawst_berry","percentage":2.5}]}	ninetales
+wailmer	True	gen3	Wailmer	water		{"amount":2,"entries":[{"item":"minecraft:bone_block","quantityRange":"0-1"},{"item":"cobblemon:chesto_berry","percentage":2.5}]}	wailord
+wailord	True	gen3	Wailord	water		{"amount":3,"entries":[{"item":"minecraft:bone_block","quantityRange":"0-2"},{"item":"cobblemon:chesto_berry","percentage":5.0}]}	
+walkingwake	True	gen9,paradox	Walking Wake	water	dragon	{}	
+walrein	True	gen3	Walrein	ice	water	{"amount":4,"entries":[{"item":"minecraft:cod","quantityRange":"0-3"},{"item":"cobblemon:chesto_berry","percentage":10.0}]}	
+wartortle	True	gen1	Wartortle	water		{"amount":3,"entries":[{"item":"minecraft:turtle_scute","quantityRange":"0-2"},{"item":"cobblemon:mystic_water","percentage":10.0}]}	blastoise
+watchog	True	gen5	Watchog	normal		{"amount":1,"entries":[{"item":"cobblemon:babiri_berry","percentage":5.0}]}	
+wattrel	True	gen9	Wattrel	electric	flying	{"amount":3,"entries":[{"item":"minecraft:feather","quantityRange":"0-1"},{"item":"minecraft:chicken"},{"item":"cobblemon:razz_berry","percentage":2.5}]}	kilowattrel
+weavile	True	gen4	Weavile	dark	ice	{"amount":4,"entries":[{"item":"cobblemon:razor_claw","percentage":5.0},{"item":"cobblemon:grip_claw","percentage":5.0},{"item":"cobblemon:quick_claw","percentage":5.0},{"item":"cobblemon:chople_berry","percentage":5.0}]}	
+weedle	True	gen1	Weedle	bug	poison	{"amount":2,"entries":[{"item":"minecraft:string","quantityRange":"0-1"},{"item":"cobblemon:pinap_berry","percentage":2.5}]}	kakuna
+weepinbell	True	gen1	Weepinbell	grass	poison	{"amount":2,"entries":[{"item":"cobblemon:big_root","percentage":5.0},{"item":"cobblemon:pinap_berry","percentage":5.0}]}	victreebel
+weezing	True	gen1,kantonian_form	Weezing	poison		{"amount":2,"entries":[{"item":"cobblemon:black_sludge","percentage":5.0},{"item":"cobblemon:smoke_ball","percentage":5.0}]}	
+whimsicott	True	gen5	Whimsicott	grass	fairy	{"amount":4,"entries":[{"item":"minecraft:white_wool","quantityRange":"1-2"},{"item":"cobblemon:kebia_berry","percentage":5.0},{"item":"cobblemon:absorb_bulb","percentage":5.0}]}	
+whirlipede	True	gen5	Whirlipede	bug	poison	{"amount":2,"entries":[{"item":"cobblemon:poison_barb","percentage":5.0},{"item":"cobblemon:pecha_berry","percentage":5.0}]}	scolipede
+whiscash	True	gen3	Whiscash	water	ground	{"amount":3,"entries":[{"item":"minecraft:clay_ball","quantityRange":"0-2"},{"item":"cobblemon:rindo_berry","percentage":5.0}]}	
+whismur	True	gen3	Whismur	normal		{"amount":2,"entries":[{"item":"cobblemon:throat_spray","percentage":2.5},{"item":"cobblemon:chesto_berry","percentage":2.5}]}	loudred
+wigglytuff	True	gen1	Wigglytuff	normal	fairy	{"amount":3,"entries":[{"item":"cobblemon:moon_stone","percentage":10.0},{"item":"cobblemon:air_balloon","percentage":10.0},{"item":"cobblemon:oran_berry","percentage":10.0}]}	
+wiglett	True	gen9	Wiglett	water		{}	wugtrio
+wimpod	True	gen7	Wimpod	bug	water	{"amount":1,"entries":[{"item":"cobblemon:bluk_berry","percentage":2.5}]}	golisopod
+wingull	True	gen3	Wingull	water	flying	{"amount":3,"entries":[{"item":"minecraft:feather","quantityRange":"0-1"},{"item":"minecraft:chicken"},{"item":"cobblemon:wacan_berry","percentage":2.5}]}	pelipper
+wishiwashi	True	gen7	Wishiwashi	water		{"amount":2,"entries":[{"item":"minecraft:cod"},{"item":"minecraft:bone_meal","percentage":5.0}]}	
+wobbuffet	True	gen2	Wobbuffet	psychic		{"amount":1,"entries":[{"item":"cobblemon:colbur_berry","percentage":5.0}]}	
+wochien	False	gen9,legendary	Wo-Chien	dark	grass	{}	
+woobat	True	gen5	Woobat	psychic	flying	{"amount":2,"entries":[{"item":"minecraft:light_blue_wool"},{"item":"cobblemon:colbur_berry","percentage":2.5}]}	swoobat
+wooloo	True	gen8	Wooloo	normal		{"amount":3,"entries":[{"item":"minecraft:mutton","quantityRange":"1-2"},{"item":"minecraft:white_wool"}]}	dubwool
+wooper	True	gen2,johtonian_form	Wooper	water	ground	{"amount":2,"entries":[{"item":"minecraft:clay_ball","quantityRange":"0-1"},{"item":"cobblemon:rindo_berry","percentage":2.5}]}	quagsire
+wormadam	True	gen4	Wormadam	bug	grass	{"amount":3,"entries":[{"item":"minecraft:string","quantityRange":"0-2"},{"item":"cobblemon:occa_berry","percentage":5.0}]}	
+wugtrio	True	gen9	Wugtrio	water		{}	
+wurmple	True	gen3	Wurmple	bug		{"amount":2,"entries":[{"item":"minecraft:string","quantityRange":"0-1"},{"item":"cobblemon:pecha_berry","percentage":2.5}]}	silcoon,cascoon
+wynaut	True	gen3,baby	Wynaut	psychic		{"amount":1,"entries":[{"item":"cobblemon:colbur_berry","percentage":2.5}]}	wobbuffet
+wyrdeer	True	gen8a	Wyrdeer	normal	psychic	{"amount":3,"entries":[{"item":"minecraft:leather","quantityRange":"0-2"},{"item":"cobblemon:persim_berry","percentage":5.0}]}	
+xatu	True	gen2	Xatu	psychic	flying	{"amount":5,"entries":[{"item":"minecraft:feather","quantityRange":"0-2"},{"item":"minecraft:chicken"},{"item":"cobblemon:wise_glasses","percentage":5.0},{"item":"cobblemon:persim_berry","percentage":5.0}]}	
+xerneas	True	gen6,legendary,restricted	Xerneas	fairy		{}	
+xurkitree	False	gen7,ultra_beast	Xurkitree	electric		{"amount":3,"entries":[{"item":"minecraft:echo_shard","quantityRange":"1-3"}]}	
+yamask	True	gen5,unovan_form	Yamask	ghost		{"amount":1,"entries":[{"item":"cobblemon:spell_tag","percentage":2.5}]}	cofagrigus
+yamper	True	gen8	Yamper	electric		{"amount":2,"entries":[{"item":"minecraft:bone","quantityRange":"0-1"},{"item":"cobblemon:wepear_berry","percentage":2.5}]}	boltund
+yanma	True	gen2	Yanma	bug	flying	{"amount":2,"entries":[{"item":"cobblemon:wide_lens","percentage":2.5},{"item":"cobblemon:charti_berry","percentage":2.5}]}	yanmega
+yanmega	True	gen4	Yanmega	bug	flying	{"amount":2,"entries":[{"item":"cobblemon:wide_lens","percentage":5.0},{"item":"cobblemon:charti_berry","percentage":5.0}]}	
+yungoos	True	gen7	Yungoos	normal		{"amount":1,"entries":[{"item":"cobblemon:pecha_berry","percentage":2.5}]}	gumshoos
+yveltal	False	gen6,legendary,restricted	Yveltal	dark	flying	{}	
+zacian	False	gen8,legendary,restricted	Zacian	fairy		{"amount":1,"entries":[{"item":"minecraft:diamond_sword"}]}	
+zacian	True	gen8,legendary,restricted	Zacian	fairy		{"amount":1,"entries":[{"item":"minecraft:diamond_sword"}]}	
+zamazenta	False	gen8,legendary,restricted	Zamazenta	fighting		{"amount":1,"entries":[{"item":"cobblemon:ability_shield"}]}	
+zamazenta	True	gen8,legendary,restricted	Zamazenta	fighting		{"amount":1,"entries":[{"item":"cobblemon:ability_shield"}]}	
+zangoose	True	gen3	Zangoose	normal		{"amount":3,"entries":[{"item":"cobblemon:razor_claw","percentage":5.0},{"item":"cobblemon:quick_claw","percentage":5.0},{"item":"cobblemon:pecha_berry","percentage":5.0}]}	
+zapdos	True	gen1,legendary,kantonian_form	Zapdos	electric	flying	{"amount":6,"entries":[{"item":"minecraft:feather","quantityRange":"2-4"},{"item":"minecraft:chicken"},{"item":"cobblemon:magnet"}]}	
+zarude	True	gen8,mythical	Zarude	dark	grass	{}	
+zebstrika	True	gen5	Zebstrika	electric		{"amount":3,"entries":[{"item":"minecraft:leather","quantityRange":"0-2"},{"item":"cobblemon:cheri_berry","percentage":5.0}]}	
+zekrom	False	gen5,legendary,restricted	Zekrom	dragon	electric	{"amount":3,"entries":[{"item":"minecraft:dragon_breath","quantityRange":"2-3"}]}	
+zeraora	False	gen7,mythical	Zeraora	electric		{}	
+zigzagoon	True	gen3,hoennian_form	Zigzagoon	normal		{"amount":1,"entries":[{"item":"cobblemon:oran_berry","percentage":2.5}]}	linoone
+zoroark	True	gen5,unovan_form	Zoroark	dark		{"amount":5,"entries":[{"item":"minecraft:sweet_berries","quantityRange":"2-4"},{"item":"cobblemon:roseli_berry","percentage":5.0}]}	
+zorua	True	gen5,unovan_form	Zorua	dark		{"amount":4,"entries":[{"item":"minecraft:sweet_berries","quantityRange":"1-3"},{"item":"cobblemon:colbur_berry","percentage":2.5}]}	zoroark
+zubat	True	gen1	Zubat	poison	flying	{"amount":3,"entries":[{"item":"minecraft:phantom_membrane","percentage":2.5},{"item":"cobblemon:razor_fang","percentage":2.5},{"item":"cobblemon:persim_berry","percentage":2.5}]}	golbat
+zweilous	True	gen5	Zweilous	dark	dragon	{"amount":3,"entries":[{"item":"minecraft:dragon_breath","quantityRange":"0-2"},{"item":"cobblemon:roseli_berry","percentage":5.0}]}	hydreigon
+zygarde	False	gen6,legendary,restricted	Zygarde	dragon	ground	{}	
+zygarde	True	gen6,legendary,restricted	Zygarde	dragon	ground	{}	

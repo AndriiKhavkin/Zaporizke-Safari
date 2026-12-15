@@ -1,0 +1,72 @@
+{
+  "initializationAction": [
+    "v.bank = '';",
+    "q.dialogue.set_page('shop_1');"
+  ],
+  "speakers": {
+    "npc": {
+      "name": {
+        "type": "expression",
+        "expression": "q.npc.name"
+      },
+      "face": "q.npc.face();"
+    }
+  },
+  "pages": [
+    {
+      "id": "line_1",
+      "speaker": "npc",
+      "lines": [
+        "Hello! This is the Celadon flower shop."
+      ],
+      "input": [
+        "q.dialogue.set_page('shop');"
+      ]
+    },
+    {
+      "id": "shop_1",
+      "speaker": "npc",
+      "lines": [
+        "Spreading flowers throughout the world!"
+      ],
+      "input": {
+        "type": "option",
+        "vertical": true,
+        "options": [
+          {
+            "text": "Buy",
+            "value": "buy",
+            "action": [
+              "q.run_command('/execute as ' + q.player.username() + ' run cobblemerchant open shop ccs:celadon/flower');"
+            ]
+          },
+          {
+            "text": "Sell",
+            "value": "sell",
+            "isVisible": "!q.is_blank(v.bank)",
+            "action": [
+              "q.run_command('/execute as ' + q.player.username() + ' run cobblemerchant open bank ccs:');"
+            ]
+          },
+          {
+            "text": "See ya!",
+            "value": "bye",
+            "action": [
+              "q.dialogue.set_page('bye');"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "bye",
+      "speaker": "npc",
+      "lines": [
+        "Please come again!"
+      ],
+      "input": [
+        "q.dialogue.close();"
+      ]
+    }
+  ]
+}

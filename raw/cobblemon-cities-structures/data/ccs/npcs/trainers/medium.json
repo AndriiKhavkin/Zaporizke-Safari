@@ -1,0 +1,30 @@
+{
+  "resourceIdentifier": "ccs:npcs/medium",
+  "presets": [
+    "ccs:trainer"
+  ],
+  "names": [
+    "Medium"
+  ],
+  "ai": [
+    {
+      "type": "apply_behaviours",
+      "behaviours": [
+        "cobblemon:npc_scale_configuration"
+      ]
+    },
+    {
+      "type": "set_variables",
+      "variableValues": {
+        "npc_render_scale": "0.9"
+      }
+    }
+  ],
+  "config": [
+    {
+      "variableName": "trainer_id",
+      "type": "TEXT",
+      "defaultValue": "medium"
+    }
+  ]
+}

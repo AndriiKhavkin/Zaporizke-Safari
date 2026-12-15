@@ -1,0 +1,23 @@
+{
+  "initializationAction": [
+    "t.dialogue = q.run_script('ccs:route__oak');",
+    "q.dialogue.close();",
+    "q.npc.run_dialogue(q.player, 'ccs:' + t.dialogue);"
+  ],
+  "speakers": {
+    "npc": {
+      "name": {
+        "type": "expression",
+        "expression": "q.npc.name"
+      },
+      "face": "q.npc.face();"
+    }
+  },
+  "pages": [
+    {
+      "lines": [
+        "-"
+      ]
+    }
+  ]
+}

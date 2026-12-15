@@ -1,0 +1,30 @@
+{
+  "resourceIdentifier": "ccs:youngster",
+  "presets": [
+    "ccs:trainer"
+  ],
+  "names": [
+    "Youngster"
+  ],
+  "ai": [
+    {
+      "type": "apply_behaviours",
+      "behaviours": [
+        "cobblemon:npc_scale_configuration"
+      ]
+    },
+    {
+      "type": "set_variables",
+      "variableValues": {
+        "npc_render_scale": "0.9"
+      }
+    }
+  ],
+  "config": [
+    {
+      "variableName": "trainer_id",
+      "type": "TEXT",
+      "defaultValue": "youngster"
+    }
+  ]
+}

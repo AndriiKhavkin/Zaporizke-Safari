@@ -1,0 +1,31 @@
+{
+  "hitbox": "player",
+  "hideNameTag": true,
+  "isMovable": false,
+  "canDespawn": false,
+  "isInvulnerable": true,
+  "allowProjectileHits": false,
+  "names": [
+    "Slot Machine"
+  ],
+  "ai": [
+    {
+      "type": "apply_behaviours",
+      "behaviours": [
+        "cobblemon:core",
+        "cobblemon:resource_identifier",
+        "cobblemon:stationary"
+      ]
+    },
+    {
+      "type": "set_variables",
+      "variableValues": {
+        "resource_identifier": "ccs:pc"
+      }
+    }
+  ],
+  "interaction": {
+    "type": "dialogue",
+    "dialogue": "ccs:slot_machine"
+  }
+}

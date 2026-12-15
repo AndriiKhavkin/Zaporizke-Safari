@@ -1,0 +1,477 @@
+betterdungeons:all_dungeons	betterdungeons:root	minecraft:diamond_sword	task	False	Professional Dungeoneer	Данджен мастєр	Explore all of the Better Dungeons!
+betterdungeons:root		minecraft:mossy_stone_bricks	task	True	YUNG's Better Dungeons	YUNG's Кращі підземелля	Adventure awaits...
+betterdungeons:skeleton_dungeon	betterdungeons:root	minecraft:skeleton_skull	task	False	A Bone to Pick	Пограємо в кості?	Enter a Fortress of the Undead
+betterdungeons:small_dungeon	betterdungeons:root	minecraft:spawner	task	False	Quite the Renovation	Євроремонт	Find an upgraded Monster Room
+betterdungeons:small_nether_dungeon	betterdungeons:root	minecraft:red_nether_bricks	task	True	A Special Addition		Find a Small Nether Dungeon
+betterdungeons:spider_dungeon	betterdungeons:root	minecraft:string	task	False	Cobweb Entanglement	Заплутатись у павутині	Discover a Spider Cave
+betterdungeons:zombie_dungeon	betterdungeons:root	minecraft:rotten_flesh	task	False	When in Rome	Скільки ще до Риму	Set foot in a Catacomb
+ccs:kanto/celadon/erika	ccs:kanto/celadon/root	cobblemon:miracle_seed	goal	False	The Nature-Loving Princess!		Defeat Gym Leader Erika
+ccs:kanto/celadon/giovanni	ccs:kanto/celadon/root	cobblemon:relic_coin	goal	False	The Playground For Grown-ups!		Defeat Giovanni in Game Corner
+ccs:kanto/celadon/root	ccs:kanto/root	minecraft:cherry_leaves	task	False	The City of Rainbow Dreams		Enter Celadon City
+ccs:kanto/cerulean/ariana_archer	ccs:kanto/cerulean/misty	minecraft:tuff	goal	False	Orders Are Orders		Defeat Ariana and Archer in Cerulean Cave
+ccs:kanto/cerulean/gary	ccs:kanto/cerulean/root	cobblemon:black_glasses	goal	False	Smell Ya!		Defeat rival Gary in Cerulean City
+ccs:kanto/cerulean/giovanni	ccs:kanto/cerulean/ariana_archer	minecraft:glow_berries	goal	False	You Are Not Worthy!		Stop Giovanni world domination
+ccs:kanto/cerulean/misty	ccs:kanto/cerulean/gary	cobblemon:mystic_water	goal	False	The Tomboyish Mermaid!		Defeat Gym Leader Misty
+ccs:kanto/cerulean/root	ccs:kanto/root	cobblemon:casteliacone	task	False	A Mysterious Blue Aura Surrounds It		Enter Cerulean City
+ccs:kanto/cinnabar/blaine	ccs:kanto/cinnabar/root	cobblemon:charcoal_stick	goal	False	The Hotheaded Quiz Master!		Defeat Gym Leader Blaine
+ccs:kanto/cinnabar/may	ccs:kanto/cinnabar/root	cobblemon:fire_stone	goal	False	Big Motivator!		Defeat May
+ccs:kanto/cinnabar/root	ccs:kanto/root	cobblemon:lava_cookie	task	False	The Fiery Town of Burning Desire		Enter Cinnabar City
+ccs:kanto/fuchsia/brendan	ccs:kanto/fuchsia/root	cobblemon:lucky_egg	goal	False	You Can Do It!		Defeat Brendan in Fuchsia City
+ccs:kanto/fuchsia/koga	ccs:kanto/fuchsia/root	cobblemon:poison_barb	goal	False	The Poisonous Ninja Master		Defeat Gym Leader Koga
+ccs:kanto/fuchsia/root	ccs:kanto/root	cobblemon:ponigiri	task	False	A Historic Village		Enter Fuchsia City
+ccs:kanto/indigo_plateau/badges_collected	ccs:kanto/root	cobblemon:black_belt	task	True	All Kanto Badges		Collect all Kanto Badges
+ccs:kanto/indigo_plateau/champion	ccs:kanto/indigo_plateau/root	minecraft:nether_star	goal	True	Kanto Champion		Defeat Kanto Elite Four and Champion
+ccs:kanto/indigo_plateau/root	ccs:kanto/indigo_plateau/badges_collected	cobblemon:max_revive	task	True	The Ultimate Goal for Trainers!		Enter Indigo Plateau
+ccs:kanto/pewter/archer	ccs:kanto/pewter/brock	cobblemon:old_amber_fossil	goal	False	Team Rocket Will Blacklist You!		Defeat Archer in Pewter Museum
+ccs:kanto/pewter/brock	ccs:kanto/pewter/root	cobblemon:hard_stone	goal	False	The Rock Solid Pokémon Trainer!		Defeat Gym Leader Brock
+ccs:kanto/pewter/root	ccs:kanto/root	cobblemon:pewter_crunchies	task	False	A Stone Gray City		Enter Pewter City
+ccs:kanto/root	ccs:root	cobblemon:heavy_duty_boots	task	False	Kanto Explorer		Discover any city in Kanto
+ccs:kanto/saffron/ariana_archer	ccs:kanto/saffron/gary	cobblefurnies:cyan_sofa	goal	False	Boss Won't Be Happy About This		Defeat Ariana and Archer in Silph Co.
+ccs:kanto/saffron/gary	ccs:kanto/saffron/root	cobblemon:black_glasses	goal	False	What Kept You?		Defeat rival Gary
+ccs:kanto/saffron/giovanni	ccs:kanto/saffron/ariana_archer	cobblemon:master_ball	goal	False	A Vital Business Proposition		Defeat Giovanni and save Silph Co.
+ccs:kanto/saffron/root	ccs:kanto/root	minecraft:yellow_wool	task	False	Golden Land of Commerce		Enter Saffron City
+ccs:kanto/saffron/sabrina	ccs:kanto/saffron/giovanni	cobblemon:twisted_spoon	goal	False	The Master of Psychic Pokémon		Defeat Gym Leader Sabrina
+ccs:kanto/vermilion/brendan	ccs:kanto/vermilion/root	cobblemon:lucky_egg	goal	False	Back to Training!		Defeat Brendan in Vermilion City
+ccs:kanto/vermilion/lt_surge	ccs:kanto/vermilion/root	cobblemon:magnet	goal	False	The Lightning American		Defeat Gym Leader Lt. Surge
+ccs:kanto/vermilion/root	ccs:kanto/root	minecraft:chiseled_copper	task	False	The Port of Exquisite Sunsets		Enter Vermilion City
+ccs:kanto/viridian/clair	ccs:kanto/viridian/root	cobblemon:dragon_fang	goal	False	World's Second Dragon Master		Defeat Gym Leader Clair
+ccs:kanto/viridian/root	ccs:kanto/root	minecraft:dark_oak_fence	task	False	The Eternally Green Paradise		Enter Viridian City
+ccs:root		cobblemon:red_plaque	task	False	Cities & Structures		World of dreams and adventures awaits!
+cobblemon:agriculture/brew_all_potions	cobblemon:agriculture/brew_full_restore	cobblemon:full_heal	challenge	False	Double Double Toil & Trouble		Create every possible item using Medicinal Brew
+cobblemon:agriculture/brew_full_restore	cobblemon:agriculture/brew_potion	cobblemon:full_restore	task	False	Champion's Choice	Чемпіонський вибір	Follow the brewing tree and create a Full Restore with a Lum Berry and Max Potion
+cobblemon:agriculture/brew_medicinal_brew	cobblemon:agriculture/place_campfire_pot	cobblemon:medicinal_brew	task	False	Local Apothecary		Brew a Medicinal Leek to create the basis for your pharmaceutical needs
+cobblemon:agriculture/brew_potion	cobblemon:agriculture/brew_medicinal_brew	cobblemon:potion	task	False	You Cannot Handle My Potions	Ягідні зілля	Brew an Oran Berry into Medicinal Brew to create a Potion
+cobblemon:agriculture/cook_all_ev_mochi	cobblemon:agriculture/place_campfire_pot	cobblemon:resist_mochi	task	False	Mochi Mochi!	Мочі Мочі!	Cook every flavor of mochi, a tasty snack that can manipulate a Pokémon's Effort Values
+cobblemon:agriculture/cook_all_regional_delicacies	cobblemon:agriculture/cook_all_ev_mochi	cobblemon:smoked_tail_curry	task	False	Culinary World Tour	Світова кухня	Cook up every Regional Delicacy
+cobblemon:agriculture/cook_poke_snack	cobblemon:agriculture/place_campfire_pot	cobblemon:poke_snack	task	False	A Luring Aroma		Bake a Poké Snack, a delicious cake that can attract certain Pokémon based on the berries used
+cobblemon:agriculture/harvest_apricorn	cobblemon:agriculture/root_agriculture	cobblemon:white_apricorn	task	False	Is it a Fruit or is it a Nut?	Чи то фрукт чи то горіх?	Right-click to harvest a fully-grown Apricorn
+cobblemon:agriculture/obtain_all_berries	cobblemon:agriculture/obtain_mutated_berry	cobblemon:enigma_berry	challenge	False	Oops, all Berries!	Ягідний рай	Obtain one of every Berry in Cobblemon
+cobblemon:agriculture/obtain_berry	cobblemon:agriculture/root_agriculture	cobblemon:oran_berry	task	False	Very Berry	Солодка Насолода	Obtain any Berry, wild crops that grow on the surface and have many uses
+cobblemon:agriculture/obtain_mutated_berry	cobblemon:agriculture/obtain_berry	cobblemon:surprise_mulch	goal	False	An Unexpected Result	Несподіваний врожай	Plant Berry Trees of different types next to each other and witness Mutation in action
+cobblemon:agriculture/obtain_revival_herb	cobblemon:agriculture/root_agriculture	cobblemon:revival_herb	task	False	Herb your Enthusiasm	Жива сила природи	Obtain a Revival Herb, a wild crop that grows in lush caves
+cobblemon:agriculture/place_campfire_pot	cobblemon:agriculture/harvest_apricorn	cobblemon:campfire_pot_black	task	False	We Need To Cook	Час куховарства	Place down a Campfire Pot on a lit Campfire
+cobblemon:agriculture/plant_all_apricorn_sprouts	cobblemon:agriculture/harvest_apricorn	cobblemon:green_apricorn_seed	goal	False	Reapriforestation		Plant an Apricorn Sprout of every color
+cobblemon:agriculture/root_agriculture	cobblemon:root	cobblemon:miracle_seed	task	False	Mother Nature's Bounty		Hope you've got a green thumb!
+cobblemon:agriculture/use_exp_candy	cobblemon:agriculture/place_campfire_pot	cobblemon:exp_candy_xl	task	False	Sweet Tooth		Use any XP Candy on a Pokémon
+cobblemon:agriculture/use_healing_machine	cobblemon:agriculture/use_revive	cobblemon:healing_machine	task	False	Healing Power		Wait long enough for a Healing Machine to charge, and then heal your party
+cobblemon:agriculture/use_iv_candy	cobblemon:agriculture/use_exp_candy	cobblemon:health_candy	task	False	Souped-Up Stats	Максимальний потенціал	Use any candy that alters the potential of Individual Values on a Pokémon
+cobblemon:agriculture/use_mint	cobblemon:agriculture/root_agriculture	cobblemon:serious_mint	goal	False	Not a big Commit-mint		Change a Pokémon's stat alignment with a nature mint
+cobblemon:agriculture/use_revive	cobblemon:agriculture/obtain_revival_herb	cobblemon:revive	task	False	Live to fight another day!	Я не здамся без бою!	Use a Revive, Max Revive, or Revival Herb to revive a fainted Pokémon
+cobblemon:battle/root_battle	cobblemon:root	cobblemon:black_belt	task	False	Where's my Victory Music?		Go head-to-head against another trainer and come out on top
+cobblemon:catching/catch_alpha_wailord	cobblemon:catching/first_alpha_catch	cobblemon:pokemon_model	challenge	True	Call me Ishmael!		Reel in an Alpha Wailord
+cobblemon:catching/collect_all_vivillon	cobblemon:catching/craft_pokedex	cobblemon:pokemon_model	challenge	False	Aspiring Vivillionaire		Obtain all patterns of Vivillon...
+cobblemon:catching/collect_all_vivillon_full	cobblemon:catching/collect_all_vivillon	cobblemon:pokemon_model	challenge	True	True Vivillionaire		...and obtain the rest
+cobblemon:catching/craft_all_balls	cobblemon:catching/craft_ancient_balls	cobblemon:master_ball	challenge	False	Poké Ball Maniac	Колекціонер кульок	Craft one of every Poké Ball in the game
+cobblemon:catching/craft_ancient_balls	cobblemon:catching/craft_apricorn_balls	cobblemon:ancient_poke_ball	task	False	A True Antiquarian	Справжній антиквар	Utilize Tumblestones to craft all fifteen Ancient Balls
+cobblemon:catching/craft_apricorn_balls	cobblemon:catching/craft_basic_balls	cobblemon:heavy_ball	task	False	Kurt would be Proud	Коваль Покеболів	Craft all seven of the original Apricorn Balls
+cobblemon:catching/craft_basic_balls	cobblemon:catching/root_catching	cobblemon:premier_ball	task	False	A Full Palette		Craft all seven of the basic colored Poké Balls
+cobblemon:catching/craft_master_rod	cobblemon:catching/craft_rod	cobblemon:master_rod	challenge	True	This will affect the Whiscash Population	Майстер-Риболов	Craft a Poké Rod using a Master Ball
+cobblemon:catching/craft_pokedex	cobblemon:catching/root_catching	cobblemon:pokedex_yellow	task	False	Researcher Recruit	Новобранець-Дослідник	Craft a Pokédex out of Apricorns, Iron, Copper, and any glowing powder
+cobblemon:catching/craft_rod	cobblemon:catching/root_catching	cobblemon:lure_rod	task	False	New Angles for Angling	Риболовля по новому	Unlock new ways to fish by creating a Poké Rod at a Smithing Table
+cobblemon:catching/evolve_gholdengo_netherite	cobblemon:catching/first_evolution	cobblemon:pokemon_model	challenge	True	Cover thee in Debris	Укрий його уламками	Evolve a Gimmighoul into a fully netherite-coated Gholdengo
+cobblemon:catching/evolve_shedinja	cobblemon:catching/first_evolution	cobblemon:pokemon_model	task	False	Ghost in the Shell	Привид в коконі	Have an extra Poké Ball in your inventory and obtain a Shedinja
+cobblemon:catching/first_alpha_catch	cobblemon:catching/first_catch	cobblemon:link_cable	task	False	Follow the Leader		Catch an Alpha Pokémon
+cobblemon:catching/first_catch	cobblemon:catching/root_catching	cobblemon:pokemon_model	task	False	A New Friend!	Поповнення в родині!	Use a Poké Ball and catch your first Pokémon
+cobblemon:catching/first_evolution	cobblemon:catching/first_catch	cobblemon:rare_candy	task	False	Hard Work and Dedication	Теорія Дарвіна	Meet a Pokémon's evolution requirements and evolve them from the party menu
+cobblemon:catching/first_shiny_catch	cobblemon:catching/first_catch	cobblemon:link_cable	challenge	False	Lucky Color	Сяючі Барви	Catch your first Shiny Pokémon
+cobblemon:catching/full_party	cobblemon:catching/first_catch	cobblemon:pc	task	False	Full House	Покевечірка	Catch more Pokémon and make a full party of 6
+cobblemon:catching/interact_with_pokemon	cobblemon:catching/use_pasture	minecraft:shears	task	False	Home on the Range		Use one of your many tools to procure resources from your Pokémon
+cobblemon:catching/max_level_baby	cobblemon:catching/first_evolution	cobblemon:pokemon_model	challenge	False	Darwin? Who's That?	Хто такий Дарвін?	Take a first-stage Pokémon capable of evolution up to level 100
+cobblemon:catching/max_ride_stats	cobblemon:catching/ride_pokemon	cobblemon:aprijuice_white	challenge	False	Star Pokéathlete		Max out all five of a Pokémon's ride stats by feeding it flavored Aprijuice Different flavor profiles raise different stats
+cobblemon:catching/ride_pokemon	cobblemon:catching/first_catch	cobblemon:pokemon_model	task	False	Pokémon Jockey!		Ride a Pokémon for the first time
+cobblemon:catching/root_catching	cobblemon:root	cobblemon:poke_ball	task	False	The First of Many		Using four of the same Apricorn and a Copper Ingot, craft your first Poké Ball
+cobblemon:catching/slather_saccharine	cobblemon:catching/first_catch	cobblemon:saccharine_sapling	task	False	Just a Smackerel	Лише крапельку	Smear a bottle of honey on the log of a Saccharine tree and entice certain Pokémon to appear
+cobblemon:catching/trade_pokemon	cobblemon:catching/first_catch	cobblemon:link_cable	task	False	Take Good Care!	Прикра угода	Trade a Pokémon with another Trainer
+cobblemon:catching/trade_shelmet_karrablast	cobblemon:catching/trade_pokemon	cobblemon:shell_helmet	task	False	I'd like to report a theft!	Здається мене обікрали	Trade a Shelmet and Karrablast
+cobblemon:catching/use_pasture	cobblemon:catching/full_party	cobblemon:pasture	task	False	Free Roam: Enabled	Вільний випас	Craft a Pasture Block and allow your friends to wander
+cobblemon:catching/use_poke_bait	cobblemon:catching/craft_rod	cobblemon:poke_bait	task	False	That's Bait		Prepare a custom Poké Bait in a Campfire Pot and use it to reel in a Pokémon
+cobblemon:geological/construct_note_block_sequencer	cobblemon:geological/obtain_tm	minecraft:note_block	task	False	The Power of Science is Amazing		Create an audio sequencer out of a Note Block and a Disc Shelf
+cobblemon:geological/download_porygon	cobblemon:geological/obtain_tm	cobblemon:upgrade	task	True	Technical Difficulties		You wouldn't download a Porygon
+cobblemon:geological/obtain_ancient_tm	cobblemon:geological/obtain_tm	cobblemon:blank_tm	task	False	Records of the Past		Collect a powerful, ancient technique, either from ruins or an alpha
+cobblemon:geological/obtain_fossil	cobblemon:geological/root_geological	cobblemon:helix_fossil	task	False	Consult the Fossil	Заглянь у минуле	Discover a fossil buried deep in the time-worn ground
+cobblemon:geological/obtain_tm	cobblemon:geological/plant_type_gem	cobblemon:tm_machine	task	False	Show Me Your Moves		Find or print a TM
+cobblemon:geological/obtain_tumblestone	cobblemon:geological/root_geological	cobblemon:tumblestone	task	False	The Rolling Stone	Закатився камінь	Safely extract a Tumblestone from suspicious sand or gravel
+cobblemon:geological/plant_tumblestone	cobblemon:geological/obtain_tumblestone	cobblemon:tumblestone_cluster	task	False	Tumbling Down		Place a Tumblestone near Lava or Magma to grow it over time
+cobblemon:geological/plant_type_gem	cobblemon:geological/root_geological	cobblemon:deepslate_crystal_core	task	False	They're Minerals!		Use a Deepslate Crystal Core's energy to grow a Type Gem
+cobblemon:geological/register_all_tms	cobblemon:geological/obtain_ancient_tm	cobblemon:disc_shelf	challenge	False	Collector's Discography		Register all possible moves to the TM Machine
+cobblemon:geological/resurrect_galar_fossil	cobblemon:geological/resurrect_pokemon	cobblemon:fossilized_fish	task	False	Didn't Stop to Think		Resurrect a Fossil Pokémon made from a Fossilized Bird or Fish and Fossilized Drake or Dino
+cobblemon:geological/resurrect_pokemon	cobblemon:geological/obtain_fossil	cobblemon:restoration_tank	task	False	Life Finds a Way	Життя знаходить шлях	Obtain a Fossil Pokémon from a Resurrection Machine
+cobblemon:geological/root_geological	cobblemon:root	cobblemon:dawn_stone	task	False	Interesting Stones		You can find all sorts of things buried in the underground
+cobblemon:root		cobblemon:link_cable	task	False	The World of Cobblemon!	Покемонівські пригоди!	Choose a starter Pokémon and set out on a new adventure
+cobblemonextrastructures:ancient_tomb	cobblemonextrastructures:golems	minecraft:iron_block	task	False	§cIron age		Find the Ancient tomb.
+cobblemonextrastructures:bell_tower	cobblemonextrastructures:cobblemonextrastructures	minecraft:bell	task	False	§eBell Tower		Find the Bell Tower.
+cobblemonextrastructures:berry_house	cobblemonextrastructures:cobblemonextrastructures	cobblemon:watmel_berry	task	False	§2The berry masters		Find the Berry House.
+cobblemonextrastructures:burned_tower	cobblemonextrastructures:bell_tower	minecraft:charcoal	task	False	§8A second awakening		Find the Burned Tower.
+cobblemonextrastructures:cobblemonextrastructures		minecraft:spyglass	task	False	§cCobblemon: Extra Structures		Explore the world with Cobblemon: Extra Structures!
+cobblemonextrastructures:desert_ruins	cobblemonextrastructures:golems	minecraft:stone	task	False	§6Stone age		Find the Desert ruins.
+cobblemonextrastructures:dragons_den	cobblemonextrastructures:cobblemonextrastructures	cobblemon:dragon_fang	task	False	§4Dragon's den		Find the Dragon's den.
+cobblemonextrastructures:fishing_hut	cobblemonextrastructures:cobblemonextrastructures	cobblemon:poke_rod	task	False	§2Out in the swamps		Find the fishing hut.
+cobblemonextrastructures:golems	cobblemonextrastructures:cobblemonextrastructures	minecraft:dripstone_block	task	False	§8Awakening of the Golems		Step in one of the tombs of the Golems.
+cobblemonextrastructures:island_cave	cobblemonextrastructures:golems	minecraft:packed_ice	task	False	§eIce age		Find the Island cave.
+cobblemonextrastructures:kurt_house	cobblemonextrastructures:cobblemonextrastructures	cobblemon:fast_ball	task	False	§6Pokeball factory		Find kurt's house.
+cobblemonextrastructures:origin_cave	cobblemonextrastructures:sky_pillar	cobblemon:blue_plaque	task	False	§9The ocean		Find the Origin cave.
+cobblemonextrastructures:origin_tomb	cobblemonextrastructures:sky_pillar	cobblemon:red_plaque	task	False	§4The earth		Find the Origin tomb.
+cobblemonextrastructures:outskirt_stand	cobblemonextrastructures:cobblemonextrastructures	cobblemon:safety_goggles	task	False	§eThe uncrossable desert		Find the Outskirt stand.
+cobblemonextrastructures:pharmacy	cobblemonextrastructures:cobblemonextrastructures	cobblemon:full_restore	task	False	§bThe remedy		Find the pharmacy.
+cobblemonextrastructures:sea_mauville	cobblemonextrastructures:cobblemonextrastructures	cobblemon:fossilized_fish	task	False	§3Sea Mauville		Find the shipwreck of Sea Mauville
+cobblemonextrastructures:sky_pillar	cobblemonextrastructures:cobblemonextrastructures	cobblemon:dragon_gem	task	False	§aSky Pillar		Find the Sky Pillar
+cobblemonextrastructures:snowpoint_temple	cobblemonextrastructures:ancient_tomb	minecraft:snowball	task	False	§fThe formation		Find the Snowpoint Temple.
+cobblemonextrastructures:sprout_tower	cobblemonextrastructures:cobblemonextrastructures	cobblemonextrastructures:bellsprout_statue	task	False	§2The challenge		Find the Sprout Tower.
+cobblemonextrastructures:the_under	cobblemonextrastructures:cobblemonextrastructures	minecraft:ochre_froglight	task	False	§5The Under		Find the city of thieves.
+create:andesite_alloy	create:root	create:andesite_alloy	task	False	Sturdier Rocks	Міцніше каміння	Obtain some Andesite Alloy, Create's most important resource
+create:andesite_casing	create:andesite_alloy	create:andesite_casing	task	False	The Andesite Age	Андезитова доба	Apply Andesite Alloy to stripped wood, creating a basic casing for your machines
+create:anvil_plough	create:cart_pickup	minecraft:chipped_anvil	goal	False	Blacksmith Artillery	Ковальська гармата	Launch an Anvil with Mechanical Ploughs
+create:arm_blaze_burner	create:linked_controller	create:blaze_burner	task	False	Combust-o-Tron	Спалювальник	Instruct a Mechanical Arm to feed your Blaze Burner
+create:arm_many_targets	create:crusher_maxed_0000	create:mechanical_arm	goal	False	Organize-o-Tron	Порядкувальник	Program a Mechanical Arm with 10 or more output locations
+create:backtank	create:steam_whistle	create:copper_backtank	task	False	Pressure to Go	Тиск навинос	Create a Copper Backtank and make it accumulate air pressure
+create:belt	create:compacting	create:belt_connector	task	False	Kelp Drive	Ламінарієва поїздка	Connect two Shafts with a Mechanical Belt
+create:belt_funnel_kiss	create:mechanical_mixer	create:brass_funnel	goal	True	The Parrots and the Flaps	Кохаються у передаванні	Make two Belt-mounted Funnels kiss §7(Hidden Advancement)
+create:brass	create:diving_suit	create:brass_ingot	task	False	Real Alloys	Справжні стопи	Create Brass Ingots by alloying Copper and Zinc Ingots in your Blaze-heated Mechanical Mixer
+create:brass_casing	create:brass	create:brass_casing	task	False	The Brass Age	Латунна доба	Apply Brass Ingots to stripped wood, creating a casing for more sophisticated machines
+create:burner	create:mechanical_mixer	create:blaze_burner	task	False	Sentient Fireplace	Свідоме горно	Obtain a Blaze Burner
+create:cardboard	create:mechanical_mixer	create:cardboard	task	False	Part and Parcel	Невіддільна частина	Produce or obtain your first Cardboard
+create:cardboard_armor	create:factory_gauge	create:cardboard_chestplate	task	False	Full Stealth	Повна непомітність	Sneak around in full Cardboard Armor
+create:cardboard_armor_trim	create:cardboard_armor	create:cardboard_chestplate	goal	True	Arts and Crafts	Мистецтва та ремесла	Decorate your cardboard equipment with armor trims §7(Hidden Advancement)
+create:cart_pickup	create:pulley_maxed	create:chest_minecart_contraption	goal	False	Strong Arms	Потужні руки	Pick up a Minecart Contraption with at least 200 attached blocks
+create:chained_drain	create:backtank	create:item_drain	goal	True	On a Roll	Перекотистік	Watch an item move across a row of Item Drains §7(Hidden Advancement)
+create:chocolate_bucket	create:hose_pulley	create:chocolate_bucket	task	False	A World of Imagination	Світ уяви	Obtain a bucket of molten chocolate
+create:chute	create:funnel	create:chute	task	False	Vertical Logistics	Простопадна логістика	Transport some items by Chute
+create:clockwork_bearing	create:haunted_bell	create:clockwork_bearing	task	False	Contraption o'Clock	Годинникове пристосування	Assemble a structure mounted on a Clockwork Bearing
+create:compacting	create:saw_processing	minecraft:iron_block	task	False	Compactification	Ущільнення	Use a Mechanical Press and a Basin to create fewer items from more
+create:conductor	create:train	create:schedule	task	False	Conductor Instructor	Направник машиніста	Instruct a Train driver with a Train Schedule
+create:contraption_actors	create:super_glue	create:mechanical_harvester	task	False	Moving with Purpose	Рух із задумом	Create a Contraption with drills, saws, or harvesters on board
+create:copper	create:burner	minecraft:copper_ingot	task	False	Cuprum Bokum	Купрум бокум	Amass some Copper Ingots for your exploits in fluid manipulation
+create:copper_casing	create:copper	create:copper_casing	task	False	The Copper Age	Мідна доба	Apply Copper Ingots to stripped wood, creating a waterproof casing for your machines
+create:crafter_lazy_000	create:mechanical_crafter	create:mechanical_crafter	goal	True	Desperate Measures	Відчайдушні заходи	Drastically slow down a Mechanical Crafter to procrastinate on proper infrastructure §7(Hidden Advancement)
+create:cross_streams	create:backtank	minecraft:cobblestone	goal	True	Don't Cross the Streams!	Не схрещуйте потоки!	Watch two fluids meet in your pipe network §7(Hidden Advancement)
+create:crusher_maxed_0000	create:brass	create:crushing_wheel	goal	False	Crushing It	Цілковите подрібнення	Operate a pair of Crushing Wheels at maximum speed
+create:crushing_wheel	create:mechanical_crafter	create:crushing_wheel	task	False	Wheels of Destruction	Колеса нищення	Place and power a set of Crushing Wheels
+create:cuckoo_clock	create:stressometer	create:cuckoo_clock	task	False	Is it Time?	Вже час?	Witness your Cuckoo Clock announce bedtime
+create:deployer	create:rose_quartz	create:deployer	task	False	Artificial Intelligence	Штучний інтелект	Place and power a Deployer, the perfect reflection of yourself
+create:display_board_0	create:track_signal	create:display_board	task	False	Dynamic Timetables	Рухливі розклади	Forecast a Train's arrival on your Display Board with the help of Display Links
+create:display_link	create:clockwork_bearing	create:display_link	task	False	Big Data	Великі дані	Use a Display Link to visualise information
+create:diving_suit	create:backtank	create:copper_diving_helmet	task	False	Ready for the Depths	Готовий до глибин	Equip a Diving Helmet and a Copper Backtank, then jump into water
+create:diving_suit_lava	create:foods	create:netherite_diving_helmet	goal	False	Swimming with the Striders	Плавання з блукачами	Attempt to take a dive in lava with your netherite diving gear
+create:drain	create:spout	create:item_drain	task	False	Tumble Draining	Перекидний рідинний стік	Watch a fluid-containing item be emptied by an Item Drain
+create:ejector_maxed	create:windmill_maxed	create:weighted_ejector	goal	False	Springboard Champion	Стрибковий переможець	Get launched more than 30 blocks by a Weighted Ejector
+create:encased_fan	create:mechanical_press	create:encased_fan	task	False	Wind Maker	Женивітер	Place and power an Encased Fan
+create:extendo_grip	create:potato_cannon	create:extendo_grip	task	False	Boioioing!	Бойойоїн!	Get hold of an Extendo Grip
+create:extendo_grip_dual	create:mechanical_crafter	create:extendo_grip	goal	True	To Full Extent	Повною мірою	Dual-wield Extendo Grips for superhuman reach §7(Hidden Advancement)
+create:factory_gauge	create:table_cloth_shop	create:factory_gauge	task	False	High Logistics	Передова логістика	Trigger an automatic package request using Factory Gauges
+create:fan_processing	create:encased_fan	create:propeller	task	False	Processing by Particle	Оброблення частинками	Use an Encased Fan to process materials
+create:fist_bump	create:mechanical_crafter	create:deployer	goal	True	Pound It, Bro!	Дай п’ять, брате!	Make two Deployers fist-bump §7(Hidden Advancement)
+create:foods	create:steam_engine_maxed	create:chocolate_glazed_berries	goal	False	Balanced Diet	Збалансована дієта	Create Chocolate Glazed Berries, a Honeyed Apple, and a Sweet Roll all from the same Spout
+create:frogport	create:stock_ticker	create:package_frogport	task	False	Hungry hoppers	Це ж вам не ква-нтова механіка	Catch packages from your Chain Conveyor using a Frogport
+create:funnel	create:belt	create:andesite_funnel	task	False	Airport Aesthetic	Естетика летовища	Extract or insert items into a container using a Funnel
+create:glass_pipe	create:mechanical_pump_0	create:fluid_pipe	task	False	Flow Discovery	Виявлення потоку	Use your Wrench on a pipe that contains a fluid
+create:hand_crank_000	create:mechanical_mixer	create:hand_crank	goal	True	Workout Session	Сеанс тренування	Use a Hand Crank until fully exhausted §7(Hidden Advancement)
+create:haunted_bell	create:brass	create:haunted_bell	task	False	Shadow Sense	Примарне відчуття	Toll a Haunted Bell
+create:honey_drain	create:chocolate_bucket	minecraft:beehive	task	False	Autonomous Bee-Keeping	Автономне бджільництво	Use pipes to pull honey from a Bee Nest or Beehive
+create:hose_pulley	create:water_supply	create:hose_pulley	task	False	Industrial Spillage	Промисловий витік	Lower a Hose Pulley and watch it drain or fill a body of fluid
+create:hose_pulley_lava	create:copper	create:hose_pulley	goal	False	Tapping the Mantle	Налив із мантії	Pump from a body of lava large enough to be considered infinite
+create:lava_wheel_00000	create:mechanical_mixer	create:water_wheel	goal	True	Magma Wheel	Магмове колесо	This shouldn't have worked §7(Hidden Advancement)
+create:linked_controller	create:extendo_grip	create:linked_controller	task	False	Remote Activation	Віддалена активація	Activate a Redstone Link using a Linked Controller
+create:long_train	create:track_crafting_factory	minecraft:minecart	goal	False	Ambitious Endeavours	Далекосяжні намагання	Create a Train with at least 6 carriages
+create:long_travel	create:long_train	create:green_seat	goal	False	Field Trip	Польова подорож	Leave a Train Seat over 5000 blocks away from where you started travelling
+create:mechanical_arm	create:speed_controller	create:mechanical_arm	task	False	Busy Hands	Зайняті руки	Watch your Mechanical Arm transport its first item
+create:mechanical_crafter	create:mechanical_arm	create:mechanical_crafter	task	False	Automated Assembly	Автоматизоване збирання	Place and power some Mechanical Crafters
+create:mechanical_mixer	create:chute	create:mechanical_mixer	task	False	Mixing It Up	Змішуємо	Combine ingredients in a Mechanical Mixer
+create:mechanical_press	create:andesite_casing	create:mechanical_press	task	False	Bonk!	Бах!	Create some sheets in a Mechanical Press
+create:mechanical_pump_0	create:copper	create:mechanical_pump	task	False	Under Pressure	Під тиском	Place and power a Mechanical Pump
+create:millstone	create:shifting_gears	create:millstone	task	False	Embrace the Grind	Осягнення подрібнення	Use a Millstone to pulverise materials
+create:musical_arm	create:mechanical_crafter	minecraft:jukebox	goal	True	DJ Mechanico	Діджей Механіко	Watch a Mechanical Arm operate your Jukebox §7(Hidden Advancement)
+create:package_chute_throw	create:cardboard_armor	create:cardboard_package_12x12	goal	True	Nothing but net	Прямо в ціль	Land your cardboard package throw in an item chute §7(Hidden Advancement)
+create:packager	create:cardboard	create:packager	task	False	Post Production	Нова пошта	Package items from an inventory using the Packager
+create:pipe_organ	create:backtank	create:steam_whistle	goal	True	The Pipe Organ	Трубковий орган	Attach 12 uniquely pitched Steam Whistles to a single Fluid Tank §7(Hidden Advancement)
+create:portable_storage_interface	create:contraption_actors	create:portable_storage_interface	task	False	Drive-by Exchange	Обмін мимохідь	Use a Portable Storage Interface to take or insert items into a Contraption
+create:potato_cannon	create:display_link	create:potato_cannon	task	False	Fwoomp!	Свомп!	Defeat an enemy with your Potato Cannon
+create:potato_cannon_collide	create:arm_many_targets	minecraft:carrot	goal	False	Veggie Fireworks	Овочевий феєрверк	Cause Potato Cannon projectiles of different types to collide with each other
+create:precision_mechanism	create:deployer	create:precision_mechanism	task	False	Complex Curiosities	Хитромудра дивина	Assemble a Precision Mechanism
+create:pulley_maxed	create:ejector_maxed	create:rope_pulley	goal	False	Rope to Nowhere	Мотузка в нікуди	Extend a Rope Pulley over 200 blocks deep
+create:red_signal	create:track_signal	create:track_signal	goal	True	Expert Driver	Досвідний водій	Run a red Train Signal §7(Hidden Advancement)
+create:root		create:brass_hand	task	False	Welcome to Create	Вітаємо в Create	Here Be Contraptions
+create:rose_quartz	create:brass_casing	create:polished_rose_quartz	task	False	Supercharged	Надзарядження	Polish some Rose Quartz
+create:saw_processing	create:fan_processing	create:mechanical_saw	task	False	Workshop's Most Feared	Найбільший страх теслярні	Use an upright Mechanical Saw to process materials
+create:self_deploying	create:potato_cannon_collide	minecraft:rail	goal	False	Self-Driving Cart	Самокерована вагонетка	Create a Minecart Contraption that places tracks in front of itself
+create:shifting_gears	create:windmill	create:cogwheel	task	False	Shifting Gears	Перемикання передач	Connect a Large Cogwheel to a Small Cogwheel, allowing you to change the speed of your Contraption
+create:speed_controller	create:precision_mechanism	create:rotation_speed_controller	task	False	Engineers hate this simple trick!	Інженери ненавидять цей простий трюк!	Fine-tune your Contraption with a Rotation Speed Controller
+create:spout	create:copper_casing	create:spout	task	False	Sploosh	Хлюп	Watch a fluid-containing item be filled by a Spout
+create:steam_engine	create:drain	create:steam_engine	task	False	The Powerhouse	Електростанція	Use a Steam Engine to generate torque
+create:steam_engine_maxed	create:hose_pulley_lava	create:steam_engine	goal	False	Full Steam	На всіх парах	Run a boiler at the maximum level of power
+create:steam_whistle	create:steam_engine	create:steam_whistle	task	False	Voice of an Angel	Голос янгола	Activate a Steam Whistle
+create:stock_ticker	create:packager	create:stock_ticker	task	False	Order Up!	Час замовлень!	Employ a mob at your stock ticker and make your first requests
+create:stressometer	create:wrench_goggles	create:stressometer	task	False	Stress for Nerds	Навантаження для ботаніків	Get an exact readout with the help of Engineer's Goggles and a Stressometer
+create:stressometer_maxed	create:mechanical_mixer	create:stressometer	goal	True	Perfectly Stressed	Бездоганне навантаження	Get a 100% readout from a Stressometer §7(Hidden Advancement)
+create:sturdy_sheet	create:crushing_wheel	create:sturdy_sheet	task	False	The Sturdiest Rocks	Найміцніше каміння	Assemble a Sturdy Sheet by refining Powdered Obsidian
+create:super_glue	create:millstone	create:super_glue	task	False	Area of Connect	Простір сполучення	Super Glue some blocks into a group
+create:table_cloth_shop	create:frogport	create:red_table_cloth	task	False	Open for business	Готовий до бізнесу	Put items up for sale using a Table Cloth
+create:track_0	create:sturdy_sheet	create:track	task	False	A New Gauge	Нова колія	Obtain some Train Tracks
+create:track_crafting_factory	create:sturdy_sheet	create:mechanical_press	goal	False	Track Factory	Коліярня	Produce more than 1000 Train Tracks with the same Mechanical Press
+create:track_signal	create:conductor	create:track_signal	task	False	Traffic Control	Керування залізничним рухом	Place a Train Signal
+create:train	create:train_casing_00	create:track_station	task	False	All Aboard!	Усі на борт!	Assemble your first Train
+create:train_casing_00	create:sturdy_sheet	create:railway_casing	task	False	The Locomotive Age	Доба локомотивів	Use Sturdy Sheets to create a casing for railway components
+create:train_crash	create:track_signal	create:incomplete_track	goal	True	Terrible Service	Жахливе обслуговування	Witness a Train crash as a passenger §7(Hidden Advancement)
+create:train_crash_backwards	create:track_signal	create:incomplete_track	goal	True	Blind Spot	Сліпа зона	Crash into another Train while driving backwards §7(Hidden Advancement)
+create:train_portal	create:train_whistle	minecraft:amethyst_block	task	False	Dimensional Commuter	Міжвимірна мандрівка	Ride a Train through a portal
+create:train_roadkill	create:track_signal	minecraft:diamond_sword	goal	True	Road Kill	Дорожнє вбивство	Run over an enemy with your Train §7(Hidden Advancement)
+create:train_whistle	create:track_0	create:steam_whistle	task	False	Choo Choo!	Чух-чух!	Assemble a Steam Whistle to your Train and activate it while driving
+create:water_supply	create:glass_pipe	minecraft:water_bucket	task	False	Puddle Collector	Осушувач калюж	Use the pulling end of a Fluid Pipe or Mechanical Pump to collect water
+create:water_wheel	create:andesite_alloy	create:water_wheel	task	False	Harnessed Hydraulics	Приборкана гідравліка	Place a Water Wheel and use it to generate torque
+create:windmill	create:water_wheel	create:sail_frame	task	False	A mild Breeze	Вітерець	Assemble a windmill and use it to generate torque
+create:windmill_maxed	create:andesite_alloy	create:white_sail	goal	False	A strong Breeze	Буревій	Assemble a windmill of maximum strength
+create:wrench_goggles	create:portable_storage_interface	create:wrench	task	False	Kitted Out	Спорядження	Equip Engineer's Goggles and a Wrench
+farmersdelight:main/craft_knife	farmersdelight:main/root	farmersdelight:flint_knife	task	False	Hunt and Gather	Полювання і збирання	Craft a Knife to scavenge extra goods from plants and animals
+farmersdelight:main/eat_nourishing_food	farmersdelight:main/place_cooking_pot	farmersdelight:steak_and_potatoes	task	False	Nourishing!	Ситно!	A balanced and diverse meal will keep you fed and healthy for a long time!
+farmersdelight:main/get_fd_seed	farmersdelight:main/root	farmersdelight:wild_onions	task	False	Crops of the Wild	Дикі культури	Four new crops may be found in the wild, across many climates... or maybe in a chest somewhere.
+farmersdelight:main/get_ham	farmersdelight:main/craft_knife	farmersdelight:ham	task	False	Wild Butcher	Дикий м'ясник	Use a Knife to extract Ham from Pigs or Hoglins
+farmersdelight:main/get_mushroom_colony	farmersdelight:main/get_fd_seed	farmersdelight:red_mushroom_colony	task	False	Fungus Among Us	Підозрілий гриб	Shear a fully mature Mushroom Colony. To grow them like this, you'll need a very rich soil...
+farmersdelight:main/get_rich_soil	farmersdelight:main/place_organic_compost	farmersdelight:rich_soil	goal	False	Plant Food	Вирощування їжі	Organic Compost slowly decays into Rich Soil, an upgrade for your farms!
+farmersdelight:main/harvest_ropelogged_tomato	farmersdelight:main/get_fd_seed	farmersdelight:tomato	task	False	Tall-mato	Помідорище	Hang some rope above a tomato crop to make it grow taller
+farmersdelight:main/harvest_straw	farmersdelight:main/craft_knife	farmersdelight:straw	task	False	Grasping at Straws	Хапаючись за соломинку	Harvest grass, wheat or rice with a Knife to collect Straw
+farmersdelight:main/hit_raider_with_rotten_tomato	farmersdelight:main/harvest_ropelogged_tomato	farmersdelight:rotten_tomato	task	False	Boo! Hiss!	Вийди звідси, розбійник!	Throw a Rotten Tomato at one of these pesky raiders!
+farmersdelight:main/master_chef	farmersdelight:main/place_feast	farmersdelight:honey_glazed_ham	challenge	False	Master Chef	МастерШеф	Eat a course of every meal available!
+farmersdelight:main/obtain_netherite_knife	farmersdelight:main/use_cutting_board	farmersdelight:netherite_knife	challenge	False	If You Can't Take the Heat...	Якщо ви не можете винести спеку...	Spend a whole Netherite Ingot to upgrade your knife! Or get out of the kitchen.
+farmersdelight:main/place_campfire	farmersdelight:main/root	minecraft:campfire	task	False	Bonfire Lit	Розпалили багаття	Place down a Campfire to cook some food
+farmersdelight:main/place_cooking_pot	farmersdelight:main/place_campfire	farmersdelight:cooking_pot	goal	False	Dinner's Served!	Вечерю подано!	Put down a Cooking Pot and start preparing meals!
+farmersdelight:main/place_feast	farmersdelight:main/eat_nourishing_food	farmersdelight:roast_chicken_block	task	False	A Glorious Feast	Славний бенкет	Some meals are big enough to be placed down and shared with friends!
+farmersdelight:main/place_organic_compost	farmersdelight:main/harvest_straw	farmersdelight:organic_compost	task	False	Advanced Composting	Просунуте компостування	Place down some Organic Compost. It composts better with sun, water and mushrooms!
+farmersdelight:main/place_skillet	farmersdelight:main/use_skillet	farmersdelight:skillet	task	False	Sizzling Hot!	Гаряча штучка!	Sneak to place your Skillet down as a block
+farmersdelight:main/plant_all_crops	farmersdelight:main/plant_rice	farmersdelight:cabbage	challenge	False	Crop Rotation	Сівозміна	Cultivate every food-related plant you can find, such as vegetables, fruits, fungi or roots!
+farmersdelight:main/plant_rice	farmersdelight:main/get_fd_seed	farmersdelight:rice	task	False	Dipping Your Roots	Занурюючи своє коріння	Plant grains of Rice in a shallow water puddle
+farmersdelight:main/root		farmersdelight:cooking_pot	task	False	Farmer's Delight	Farmer's Delight	A world of flavor awaits you!
+farmersdelight:main/use_cutting_board	farmersdelight:main/craft_knife	farmersdelight:cutting_board	task	False	Watch Your Fingers	Слідкуй за пальцями	With a tool in hand, use a Cutting Board to break down an item
+farmersdelight:main/use_skillet	farmersdelight:main/place_campfire	farmersdelight:skillet	task	False	Portable Cooking	Портативна кулінарія	Skillets let you cook on the go. Stand near heat, then hold food in your other hand!
+legendarymonuments:a_cold_empty_husk	legendarymonuments:traces_of_truth_and_ideals	legendarymonuments:idealsbottle	task	False	A Cold Empty Husk		Summon Kyurem
+legendarymonuments:a_super_hot_cave	legendarymonuments:root	legendarymonuments:magma_stone	task	False	A Super Hot Cave		Summon Heatran with a Magma Stone
+legendarymonuments:a_world_of_nothingness	legendarymonuments:red_means_go	legendarymonuments:distortion_stone	task	False	A World of Nothingness		Enter the Distortion World
+legendarymonuments:all_the_bells_and_whistles	legendarymonuments:upgrades_people_upgrades	legendarymonuments:arc_phone	challenge	False	All the bells and whistles!		Buy all Arc Phone system upgrades
+legendarymonuments:anyone_got_a_lint_roller	legendarymonuments:root	legendarymonuments:tuft_of_mew_hair	task	False	Anyone got a Lint Roller?		Summon Mew
+legendarymonuments:blue_eyes_white_dragon	legendarymonuments:traces_of_truth_and_ideals	legendarymonuments:lightstone	task	False	Blue Eyes White Dragon		Summon the Dragon of Truths Reshiram
+legendarymonuments:brilliant_diamond	legendarymonuments:red_means_go	legendarymonuments:time_globe	task	False	Brilliant Diamond		Summon Dialga
+legendarymonuments:calyrex	legendarymonuments:glastrier	legendarymonuments:steed_pedestal	challenge	False	The King of Bountiful Harvests		Earn Calyrex
+legendarymonuments:cosmic_potential_detected	legendarymonuments:step_by_step	legendarymonuments:cosmic_dust_block	task	False	Cosmic Potential Detected		Collect Cosmic Dust
+legendarymonuments:dark_side_of_the_moon	legendarymonuments:monster_under_the_bed	legendarymonuments:newmoon_whistle	task	False	Dark Side of the Moon		Summon Darkrai
+legendarymonuments:dead_heroes	legendarymonuments:root	minecraft:totem_of_undying	task	False	Dead Heroes		Obtain a Totem of Undying
+legendarymonuments:fantastic_beasts_and_you_found_them	legendarymonuments:so_many_choices	legendarymonuments:raikou_treat	task	False	Fantastic Beasts, And You Found Them!		Summon a Legendary Beast
+legendarymonuments:glastrier	legendarymonuments:root	legendarymonuments:iceroot_carrot	task	False	Summon a Legendary Steed		Summon Glastrier or Spectrier
+legendarymonuments:gotta_fix_that	legendarymonuments:i_see_red	legendarymonuments:fragmented_red_chain	task	False	Gotta Fix that		Obtain a Fragmented Red Chain
+legendarymonuments:gotta_save_em_all	legendarymonuments:not_forgotten	legendarymonuments:ilex_shrine	task	False	Gotta Save Em' All!		Summon Celebi
+legendarymonuments:heart_of_gold	legendarymonuments:the_beast_master	legendarymonuments:ho_oh_pedestal	task	False	Heart of Gold		Summon Ho-Oh
+legendarymonuments:i_see_red	legendarymonuments:a_world_of_nothingness	legendarymonuments:origin_ingot	task	False	I See Red		Obtain an Origin Ingot
+legendarymonuments:justice_is_served	legendarymonuments:step_by_step	legendarymonuments:cobalion_footprints	task	False	Justice is Served		Summon a Sword of Justice
+legendarymonuments:lake_security	legendarymonuments:root	legendarymonuments:proof_of_conquest_u	task	False	Lake Security		Complete a Lake Guardian Trial
+legendarymonuments:light_side_of_the_moon	legendarymonuments:suspisciously_sweet_dreams	legendarymonuments:fullmoon_whistle	task	False	Light Side of the Moon		Summon Cresselia
+legendarymonuments:lil_fighter	legendarymonuments:root	cobblemon:black_belt	task	False	Lil Fighter		Have Kubfu in your party or PC
+legendarymonuments:love_is_in_the_air	legendarymonuments:root	legendarymonuments:love_letter	task	False	Love is in the Air		Summon Enamorus
+legendarymonuments:magic_flute	legendarymonuments:red_means_go	legendarymonuments:celestica_flute	task	False	Magic Flute		Obtain the Celestica Flute
+legendarymonuments:marshadow	legendarymonuments:root	legendarymonuments:shadowy_cowl	task	False	Marshadow		Summon Marshadow
+legendarymonuments:meloetta	legendarymonuments:root	legendarymonuments:disc_of_the_first_song	task	False	Meloetta		Summon Meloetta
+legendarymonuments:monster_under_the_bed	legendarymonuments:sweet_dreams_are_made_of_this	legendarymonuments:nightmare_essence	task	False	Monster under the bed		Have a nightmare
+legendarymonuments:not_forgotten	legendarymonuments:root	legendarymonuments:gs_ball	task	False	Not Forgotten!		Craft a GS Ball
+legendarymonuments:pre_packaged	legendarymonuments:root	legendarymonuments:meltan_box	task	False	Pre-Packaged		Craft a Meltan Box
+legendarymonuments:problem_prevention_device	legendarymonuments:dead_heroes	legendarymonuments:zamazenta_pedestal	task	False	Problem Prevention Device		Summon Zamazenta
+legendarymonuments:problem_solving_device	legendarymonuments:dead_heroes	legendarymonuments:zacian_pedestal	task	False	Problem Solving Device		Summon Zacian
+legendarymonuments:red_eyes_black_dragon	legendarymonuments:traces_of_truth_and_ideals	legendarymonuments:darkstone	task	False	Red Eyes Black Dragon		Summon the Dragon of Ideals Zekrom
+legendarymonuments:red_means_go	legendarymonuments:lake_security	legendarymonuments:red_chain	task	False	Red means go		Craft a Red Chain
+legendarymonuments:renegade_platinum	legendarymonuments:a_world_of_nothingness	legendarymonuments:antimatter_globe	task	False	Renegade Platinum		Summon Giratina
+legendarymonuments:ring_delivery_service	legendarymonuments:root	legendarymonuments:hoopa_pedestal	task	False	Ring Delivery Service		Summon Hoopa
+legendarymonuments:root		legendarymonuments:arc_phone	task	False	A Legendary Call		Craft the Arc Phone
+legendarymonuments:shining_pearl	legendarymonuments:red_means_go	legendarymonuments:space_globe	task	False	Shining Pearl		Summon Palkia
+legendarymonuments:small_victory	legendarymonuments:someone_lost_their_wallet	legendarymonuments:victini_lock	task	False	Small Victory		Summon Victini
+legendarymonuments:so_many_choices	legendarymonuments:root	legendarymonuments:poketreat_box	task	False	So Many Choices		Obtain a PokéTreat Box
+legendarymonuments:someone_cooked_here	legendarymonuments:justice_is_served	legendarymonuments:special_spices	task	False	Someone Cooked Here		Cook the Curry of Justice
+legendarymonuments:someone_lost_their_wallet	legendarymonuments:root	legendarymonuments:liberty_pass	task	False	Someone Lost Their Wallet		Find a Liberty Pass
+legendarymonuments:soul_dew_o	legendarymonuments:so_many_choices	legendarymonuments:latios_treat	task	False	Soul Dew-o		Summon Latias or Latios
+legendarymonuments:step_by_step	legendarymonuments:root	legendarymonuments:terrakion_footprints	task	False	Step by Step		Find the footprints of a Sword of Justice
+legendarymonuments:suspisciously_sweet_dreams	legendarymonuments:sweet_dreams_are_made_of_this	legendarymonuments:lunar_feather	task	False	Suspiciously Sweet Dreams		Have a sweet dream
+legendarymonuments:sweet_dreams_are_made_of_this	legendarymonuments:root	legendarymonuments:dream_catcher	task	False	Sweet Dreams are made of this		Craft a Dream Catcher
+legendarymonuments:the_beads_of_ruin	legendarymonuments:unsealing_a_great_evil	legendarymonuments:firescourge_shrine	task	False	The Beads of Ruin		Summon Chi-Yu
+legendarymonuments:the_beast_master	legendarymonuments:fantastic_beasts_and_you_found_them	legendarymonuments:rainbow_feather	task	False	The Beast Master		Obtain a Rainbow Feather
+legendarymonuments:the_cat_is_out_of_the_bag	legendarymonuments:cosmic_potential_detected	legendarymonuments:cosmic_bag	task	False	The Cat Is Out Of The Bag		Summon Cosmog
+legendarymonuments:the_darkest_day	legendarymonuments:root	legendarymonuments:eternatus_cocoon	task	False	The Darkest Day		Summon Eternatus
+legendarymonuments:the_original_master_ball	legendarymonuments:i_see_red	cobblemon:ancient_origin_ball	task	False	The Original Master Ball		Obtain an Ancient Origin Ball
+legendarymonuments:the_sword_of_ruin	legendarymonuments:unsealing_a_great_evil	legendarymonuments:icerend_shrine	task	False	The Sword of Ruin		Summon Chien-Pao
+legendarymonuments:the_tablet_of_ruin	legendarymonuments:unsealing_a_great_evil	legendarymonuments:grasswither_shrine	task	False	The Tablet of Ruin		Summon Wo-Chien
+legendarymonuments:the_unicorns_out_of_the_bag	legendarymonuments:someone_cooked_here	legendarymonuments:curry_of_justice	task	False	The Unicorn's out of the bag		Summon Keldeo
+legendarymonuments:the_vessel_of_ruin	legendarymonuments:unsealing_a_great_evil	legendarymonuments:groundblight_shrine	task	False	The Vessel of Ruin		Summon Ting-Lu
+legendarymonuments:traces_of_truth_and_ideals	legendarymonuments:root	legendarymonuments:lightstone_shard	task	False	Traces of Truth and Ideals		Get a Lightstone or Darkstone Shard
+legendarymonuments:unpackaged	legendarymonuments:pre_packaged	legendarymonuments:meltan_box	task	False	Unpackaged		Summon Meltan
+legendarymonuments:unsealing_a_great_evil	legendarymonuments:root	legendarymonuments:groundblight_stake	task	False	Unsealing a Great Evil		Find an Ominous Stake
+legendarymonuments:upgrades_people_upgrades	legendarymonuments:root	legendarymonuments:arc_phone	task	False	Upgrades, People, Upgrades		Buy a system upgrade for the Arc Phone
+legendarymonuments:where_it_all_began	legendarymonuments:magic_flute	legendarymonuments:azure_flute	challenge	False	Where it all began		Enter the Hall of Origin
+legendarymonuments:xerneas	legendarymonuments:root	legendarymonuments:aurora_essence_jar	task	False	Xerneas		Summon Xerneas
+legendarymonuments:yveltal	legendarymonuments:root	legendarymonuments:soul_jar	task	False	The Dark Wings Descend		Summon Yveltal
+mega_showdown:mega_showdown/bond/ash_battle_bond	mega_showdown:mega_showdown/bond/ash_cap_bond	cobblemon:water_gem	task	False	Bonded for Life!		Battle Bond Stats up
+mega_showdown:mega_showdown/bond/ash_cap_bond	mega_showdown:mega_showdown/root	mega_showdown:ash_cap	task	False	Ashes to Awesome		Bond with any pokemon
+mega_showdown:mega_showdown/bond/ash_greninja	mega_showdown:mega_showdown/bond/ash_battle_bond	cobblemon:pokemon_model	goal	False	Robbed in Kalos League		Ash Greninja Transformation
+mega_showdown:mega_showdown/dynamax/dynamax	mega_showdown:mega_showdown/dynamax/get_dynamax_band	mega_showdown:max_mushroom	task	False	Tiny dude is big now		Dynamax any Pokémon
+mega_showdown:mega_showdown/dynamax/dynamax_candy_max	mega_showdown:mega_showdown/dynamax/get_dynamax_band	mega_showdown:dynamax_candy	goal	False	Now That’s Maxed Out		Get a Pokémon to Dynamax Level 10
+mega_showdown:mega_showdown/dynamax/find_dynamax_structure	mega_showdown:mega_showdown/root	minecraft:glowstone_dust	task	False	Fairy-tale Forest, Here I Come!		Find Wishing Weald
+mega_showdown:mega_showdown/dynamax/find_wishing_star	mega_showdown:mega_showdown/dynamax/find_dynamax_structure	mega_showdown:wishing_star	task	False	Falling Rocks? Nah, Free Power!		Find a Wishing Star
+mega_showdown:mega_showdown/dynamax/get_dynamax_band	mega_showdown:mega_showdown/dynamax/find_wishing_star	mega_showdown:dynamax_band	task	False	Go Big or Go Home!		Craft a Dynamax Band
+mega_showdown:mega_showdown/dynamax/get_power_spot	mega_showdown:mega_showdown/dynamax/find_wishing_star	mega_showdown:power_spot	task	False	Free Wi-Fi? No, Just Dynamax		Craft a Power Spot
+mega_showdown:mega_showdown/dynamax/gigantamax	mega_showdown:mega_showdown/dynamax/get_dynamax_band	mega_showdown:max_soup	task	False	Honey, I Blew Up the Pikachu!		Gigantamax any Pokémon
+mega_showdown:mega_showdown/hidden/all_gimmick	mega_showdown:mega_showdown/root	cobblemon:master_ball	challenge	True	More Gimmicks Than a Circus!		Obtain all 4 type Gimmicks
+mega_showdown:mega_showdown/mega/craft_mega_accessories	mega_showdown:mega_showdown/mega/craft_mega_bracelets	mega_showdown:archie_anchor	challenge	False	Mega Accessory Overload!		Collect every variant of Mega Accessories
+mega_showdown:mega_showdown/mega/craft_mega_bracelets	mega_showdown:mega_showdown/mega/mega_evolve	mega_showdown:maxie_glasses	challenge	False	Rainbow of Power, Ready to Mega!		Collect every variant of Mega Accessories
+mega_showdown:mega_showdown/mega/craft_mega_stones	mega_showdown:mega_showdown/mega/get_any_mega_stone	mega_showdown:lucarionite_z	challenge	False	Gotta Collect 'Em All... Mega Style!		Collect all types of Mega Stones
+mega_showdown:mega_showdown/mega/find_keystone	mega_showdown:mega_showdown/mega/find_mega_structure	mega_showdown:keystone	task	False	Finally, Some Plot Armor!		Find a Keystone
+mega_showdown:mega_showdown/mega/find_mega_structure	mega_showdown:mega_showdown/root	minecraft:iron_pickaxe	task	False	Mega Treasure Hunt: Unlocked!		Find Megaroid or Mega Site
+mega_showdown:mega_showdown/mega/find_raw_megastone	mega_showdown:mega_showdown/mega/find_mega_structure	mega_showdown:mega_stone	task	False	It’s Just a Shiny Rock... Right?		Find a Raw Mega Stone
+mega_showdown:mega_showdown/mega/get_any_mega_bracelet	mega_showdown:mega_showdown/mega/find_keystone	mega_showdown:mega_bracelet	task	False	Brace Yourself for Mega!		Get any mega bracelet
+mega_showdown:mega_showdown/mega/get_any_mega_stone	mega_showdown:mega_showdown/mega/find_raw_megastone	mega_showdown:charizardite_x	task	False	Cooking with Extra Evolution!		Craft any mega stone
+mega_showdown:mega_showdown/mega/mega_evolve	mega_showdown:mega_showdown/mega/get_any_mega_bracelet	mega_showdown:brendan_mega_cuff	task	False	Mega Mode: Activated!		Mega evolve any Pokémon
+mega_showdown:mega_showdown/root		mega_showdown:omni_ring	task	False	Showdown Time!		Let the showdown begin!
+mega_showdown:mega_showdown/rotom/rotom_appliance	mega_showdown:mega_showdown/root	mega_showdown:rotom_washing_machine	task	False	Just Plug It In and Hope for the Best!		Rotom, Meet Your New Job!
+mega_showdown:mega_showdown/rotom/rotom_form_change	mega_showdown:mega_showdown/rotom/rotom_appliance	mega_showdown:rotom_catalogue	task	False	Rotom, Meet Your New Job!		Using any Rotom Appliance on Rotom
+mega_showdown:mega_showdown/tera/change_tera	mega_showdown:mega_showdown/tera/get_tera_orb	mega_showdown:ghost_tera_shard	task	False	Tera-sform!		Change Tera Type of any Pokémon
+mega_showdown:mega_showdown/tera/change_tera_stellar	mega_showdown:mega_showdown/tera/change_tera	mega_showdown:stellar_tera_shard	goal	False	Stellar Stellar		Change Tera Type of any Pokémon to the Stellar Tera Type
+mega_showdown:mega_showdown/tera/get_tera_orb	mega_showdown:mega_showdown/root	mega_showdown:tera_orb	task	False	Tera-iffic Creation!		Craft a Tera Orb
+mega_showdown:mega_showdown/tera/terastallized	mega_showdown:mega_showdown/tera/get_tera_orb	mega_showdown:normal_tera_shard	task	False	Twinkle Twinkle Little Star		Terastallize any Pokémon
+mega_showdown:mega_showdown/z/find_z_structure	mega_showdown:mega_showdown/root	minecraft:spyglass	task	False	Indiana Jones Would Be Jealous!		Find Observatory or Archaeological Site
+mega_showdown:mega_showdown/z/get_all_z_move	mega_showdown:mega_showdown/z/z_moves	mega_showdown:ultranecrozium_z	challenge	False	Crystal Collector Extraordinaire!		Collect all types of Z-Crystals
+mega_showdown:mega_showdown/z/get_blank_move	mega_showdown:mega_showdown/z/find_z_structure	mega_showdown:blank_z	task	False	Crystal Clear Confusion!		Obtain the blank-z
+mega_showdown:mega_showdown/z/get_sparkling_stone	mega_showdown:mega_showdown/z/find_z_structure	mega_showdown:sparkling_stone_light	task	False	Shiny and Mysterious, Just Like Me!		Obtain the sparkling stone
+mega_showdown:mega_showdown/z/get_z_move	mega_showdown:mega_showdown/z/get_blank_move	mega_showdown:normalium_z	task	False	Shiny Rock, Big Boom!		Obtain any z move
+mega_showdown:mega_showdown/z/get_z_ring	mega_showdown:mega_showdown/z/get_sparkling_stone	mega_showdown:z_ring	task	False	The Z-Factor is Strong with This One!		Craft a Z-Ring
+mega_showdown:mega_showdown/z/z_moves	mega_showdown:mega_showdown/z/get_z_move	mega_showdown:pikanium_z	task	False	Dance First, Obliterate Later!		Power up any Pokémon with a Z-Move
+minecraft:story/follow_ender_eye	minecraft:story/enter_the_nether	minecraft:ender_eye	task	False	advancements.story.follow_ender_eye.title		
+rctmod:trainers/defeat_all_battleground	rctmod:trainers/defeat_battleground_borrius	cobblemon:poke_ball	challenge	True	My turf		Defeat all Battleground trainers
+rctmod:trainers/defeat_all_champion	rctmod:trainers/defeat_title_defense_borrius	cobblemon:poke_ball	challenge	True	True Champ		Defeat all Champions
+rctmod:trainers/defeat_all_elite_four	rctmod:trainers/defeat_elite_four_lucian_3	cobblemon:poke_ball	challenge	True	Elite Trainer		Defeat all Elite 4 Trainers
+rctmod:trainers/defeat_all_light_of_ruin	rctmod:trainers/defeat_light_of_ruin_aklove_3	cobblemon:poke_ball	challenge	True	Ruined (sry)		Defeat all members from Light of Ruin
+rctmod:trainers/defeat_all_normal	rctmod:trainers/defeat_any	cobblemon:poke_ball	challenge	True	Peasants		Defeat all Normal trainers
+rctmod:trainers/defeat_all_rival	rctmod:trainers/defeat_trainer_red	cobblemon:poke_ball	challenge	True	There can only be one		Defeat all Rivals
+rctmod:trainers/defeat_all_team_galactic	rctmod:trainers/defeat_team_galactic_boss_cyrus_2	cobblemon:poke_ball	challenge	True	Supernova		Defeat all members of Team Galactic
+rctmod:trainers/defeat_all_team_rocket	rctmod:trainers/defeat_boss_giovanni_3	cobblemon:poke_ball	challenge	True	Wrong side of the tracks		Defeat all members of Team Rocket
+rctmod:trainers/defeat_all_team_shadow	rctmod:trainers/defeat_boss_zeph_2	cobblemon:poke_ball	challenge	True	Lights off		Defeat all members of The Shadows
+rctmod:trainers/defeat_any		rctmod:trainer_card	task	False	Radical Trainers		Defeat any Trainer
+rctmod:trainers/defeat_battleground_alice	rctmod:trainers/defeat_title_defense_borrius	cobblemon:poke_ball	goal	True	Battleground Alice		Defeat Battleground Alice
+rctmod:trainers/defeat_battleground_benjamin	rctmod:trainers/defeat_title_defense_borrius	cobblemon:poke_ball	goal	True	Battleground Benjamin		Defeat Battleground Benjamin
+rctmod:trainers/defeat_battleground_big_mo	rctmod:trainers/defeat_title_defense_borrius	cobblemon:poke_ball	goal	True	Battleground Big Mo		Defeat Battleground Big Mo
+rctmod:trainers/defeat_battleground_borrius	rctmod:trainers/defeat_title_defense_borrius	cobblemon:poke_ball	goal	True	Borrius Battleground		Defeat all Borrius Battleground Trainers
+rctmod:trainers/defeat_battleground_mel	rctmod:trainers/defeat_title_defense_borrius	cobblemon:poke_ball	goal	True	Battleground Mel		Defeat Battleground Mel
+rctmod:trainers/defeat_battleground_mirskle	rctmod:trainers/defeat_title_defense_borrius	cobblemon:poke_ball	goal	True	Battleground Mirskle		Defeat Battleground Mirskle
+rctmod:trainers/defeat_battleground_tessy	rctmod:trainers/defeat_title_defense_borrius	cobblemon:poke_ball	goal	True	Battleground Tessy		Defeat Battleground Tessy
+rctmod:trainers/defeat_battleground_vega	rctmod:trainers/defeat_title_defense_borrius	cobblemon:poke_ball	goal	True	Battleground Vega		Defeat Battleground Vega
+rctmod:trainers/defeat_boss_giovanni_1	rctmod:trainers/defeat_leader_erika	cobblemon:poke_ball	task	False	Behind the scenes		Defeat Boss Giovanni for the first time
+rctmod:trainers/defeat_boss_giovanni_2	rctmod:trainers/defeat_rocket_admin_archer_and_ariana	cobblemon:poke_ball	task	False	Fateful encounter		Defeat Boss Giovanni (again)
+rctmod:trainers/defeat_boss_giovanni_3	rctmod:trainers/defeat_rocket_admin_ariana_2	cobblemon:poke_ball	challenge	False	Head of the snake		Defeat Boss Giovanni in the final encounter
+rctmod:trainers/defeat_boss_zeph_1	rctmod:trainers/defeat_shadow_admin_ivory_1	cobblemon:poke_ball	task	False	Dark Omen		Defeat Shadow Boss Zeph for the first time
+rctmod:trainers/defeat_boss_zeph_2	rctmod:trainers/defeat_light_of_ruin_vega	cobblemon:poke_ball	challenge	False	Shadows		Defeat Shadow Boss Zeph
+rctmod:trainers/defeat_champion_cynthia_1	rctmod:trainers/defeat_elite_four_lucian_1	cobblemon:poke_ball	challenge	False	Sinnoh Champion		Defeat Champion Cynthia
+rctmod:trainers/defeat_champion_cynthia_2	rctmod:trainers/defeat_elite_four_lucian_2	cobblemon:poke_ball	challenge	True	Cynthia Rematch 1		Defeat Cynthia in a rematch
+rctmod:trainers/defeat_champion_cynthia_3	rctmod:trainers/defeat_elite_four_lucian_3	cobblemon:poke_ball	challenge	True	Sinnoh Legend		Defeat Cynthia in the final rematch
+rctmod:trainers/defeat_champion_jax	rctmod:trainers/defeat_elite_four_borrius	cobblemon:poke_ball	challenge	False	Borrius Champion		Defeat Champion Jax
+rctmod:trainers/defeat_champion_terry	rctmod:trainers/defeat_elite_four_kanto	cobblemon:poke_ball	challenge	False	Kanto Champion		Defeat Champion Terry
+rctmod:trainers/defeat_commander_jupiter_1	rctmod:trainers/defeat_commander_mars_1	cobblemon:poke_ball	task	False	Jupiter		Defeat Commander Jupiter
+rctmod:trainers/defeat_commander_mars_1	rctmod:trainers/defeat_gym_leader_roark_1	cobblemon:poke_ball	task	False	Mars		Defeat Commander Mars
+rctmod:trainers/defeat_commander_mars_2	rctmod:trainers/defeat_commander_saturn_1	cobblemon:poke_ball	task	False	Martius		Defeat Commander Mars a second time
+rctmod:trainers/defeat_commander_mars_jupiter	rctmod:trainers/defeat_commander_saturn_2	cobblemon:poke_ball	task	False	In Orbit		Defeat Commander Mars & Jupiter
+rctmod:trainers/defeat_commander_saturn_1	rctmod:trainers/defeat_gym_leader_byron_1	cobblemon:poke_ball	task	False	Saturn		Defeat Commander Saturn
+rctmod:trainers/defeat_commander_saturn_2	rctmod:trainers/defeat_team_galactic_boss_cyrus_1	cobblemon:poke_ball	task	False	Saturnus		Defeat Commander Saturn a second time
+rctmod:trainers/defeat_elite_four_aaron_1	rctmod:trainers/defeat_pokemon_trainer_cedric_4	cobblemon:poke_ball	goal	False	Sinnoh Elite Aaron		Defeat Elite 4 Aaron
+rctmod:trainers/defeat_elite_four_aaron_2	rctmod:trainers/defeat_champion_cynthia_1	cobblemon:poke_ball	goal	True	Aaron Rematch 1		Defeat Aaron in a rematch
+rctmod:trainers/defeat_elite_four_aaron_3	rctmod:trainers/defeat_champion_cynthia_2	cobblemon:poke_ball	goal	True	Aaron Rematch 2		Defeat Aaron in the final rematch
+rctmod:trainers/defeat_elite_four_agatha	rctmod:trainers/defeat_trainer_brendan_3	cobblemon:poke_ball	goal	False	Kanto Elite Agatha		Defeat Elite 4 Agatha
+rctmod:trainers/defeat_elite_four_arabella	rctmod:trainers/defeat_leader_benjamin	cobblemon:poke_ball	goal	False	Borrius Elite Arabella		Defeat Elite 4 Arabella
+rctmod:trainers/defeat_elite_four_bertha_1	rctmod:trainers/defeat_elite_four_aaron_1	cobblemon:poke_ball	goal	False	Sinnoh Elite Bertha		Defeat Elite 4 Bertha
+rctmod:trainers/defeat_elite_four_bertha_2	rctmod:trainers/defeat_elite_four_aaron_2	cobblemon:poke_ball	goal	True	Bertha Rematch 1		Defeat Bertha in a rematch
+rctmod:trainers/defeat_elite_four_bertha_3	rctmod:trainers/defeat_elite_four_aaron_3	cobblemon:poke_ball	goal	True	Bertha Rematch 2		Defeat Bertha in the final rematch
+rctmod:trainers/defeat_elite_four_borrius	rctmod:trainers/defeat_leader_benjamin	cobblemon:poke_ball	goal	False	Borrius Elite		Defeat all members of the Borrius Elite 4
+rctmod:trainers/defeat_elite_four_bruno	rctmod:trainers/defeat_trainer_brendan_3	cobblemon:poke_ball	goal	False	Kanto Elite Bruno		Defeat Elite 4 Bruno
+rctmod:trainers/defeat_elite_four_elias	rctmod:trainers/defeat_leader_benjamin	cobblemon:poke_ball	goal	False	Borrius Elite Elias		Defeat Elite 4 Elias
+rctmod:trainers/defeat_elite_four_flint_1	rctmod:trainers/defeat_elite_four_bertha_1	cobblemon:poke_ball	goal	False	Sinnoh Elite Flint		Defeat Elite 4 Flint
+rctmod:trainers/defeat_elite_four_flint_2	rctmod:trainers/defeat_elite_four_bertha_2	cobblemon:poke_ball	goal	True	Flint Rematch 1		Defeat Fint in a rematch
+rctmod:trainers/defeat_elite_four_flint_3	rctmod:trainers/defeat_elite_four_bertha_3	cobblemon:poke_ball	goal	True	Flint Rematch 2		Defeat Fint in the final rematch
+rctmod:trainers/defeat_elite_four_kanto	rctmod:trainers/defeat_trainer_brendan_3	cobblemon:poke_ball	goal	False	Kanto Elite		Defeat all members of the Kanto Elite 4
+rctmod:trainers/defeat_elite_four_lance	rctmod:trainers/defeat_trainer_brendan_3	cobblemon:poke_ball	goal	False	Kanto Elite Lance		Defeat Elite 4 Lance
+rctmod:trainers/defeat_elite_four_lorelei	rctmod:trainers/defeat_trainer_brendan_3	cobblemon:poke_ball	goal	False	Kanto Elite Lorelei		Defeat Elite 4 Lorelei
+rctmod:trainers/defeat_elite_four_lucian_1	rctmod:trainers/defeat_elite_four_flint_1	cobblemon:poke_ball	goal	False	Sinnoh Elite Lucian		Defeat Elite 4 Lucian
+rctmod:trainers/defeat_elite_four_lucian_2	rctmod:trainers/defeat_elite_four_flint_2	cobblemon:poke_ball	goal	True	Lucian Rematch 1		Defeat Lucian in a rematch
+rctmod:trainers/defeat_elite_four_lucian_3	rctmod:trainers/defeat_elite_four_flint_3	cobblemon:poke_ball	goal	True	Lucian Rematch 2		Defeat Lucian in the final rematch
+rctmod:trainers/defeat_elite_four_moleman	rctmod:trainers/defeat_leader_benjamin	cobblemon:poke_ball	goal	False	Borrius Elite Moleman		Defeat Elite 4 Moleman
+rctmod:trainers/defeat_elite_four_penny	rctmod:trainers/defeat_leader_benjamin	cobblemon:poke_ball	goal	False	Borrius Elite Penny		Defeat Elite 4 Penny
+rctmod:trainers/defeat_gym_leader_byron_1	rctmod:trainers/defeat_pokemon_trainer_cedric_3	cobblemon:poke_ball	goal	False	Mine Badge		Defeat Gym Leader Byron
+rctmod:trainers/defeat_gym_leader_byron_2	rctmod:trainers/defeat_gym_leader_byron_1	cobblemon:poke_ball	challenge	True	Mine Rematch		Defeat Byron in a rematch
+rctmod:trainers/defeat_gym_leader_candice_1	rctmod:trainers/defeat_commander_mars_2	cobblemon:poke_ball	goal	False	Icicle Badge		Defeat Gym Leader Candice
+rctmod:trainers/defeat_gym_leader_candice_2	rctmod:trainers/defeat_gym_leader_candice_1	cobblemon:poke_ball	challenge	True	Icicle Rematch		Defeat Candice in a rematch
+rctmod:trainers/defeat_gym_leader_fantina_1	rctmod:trainers/defeat_pokemon_trainer_cedric_2	cobblemon:poke_ball	goal	False	Relic Badge		Defeat Gym Leader Fantina
+rctmod:trainers/defeat_gym_leader_fantina_2	rctmod:trainers/defeat_gym_leader_fantina_1	cobblemon:poke_ball	challenge	True	Relic Rematch		Defeat Fantina in a rematch
+rctmod:trainers/defeat_gym_leader_gardenia_1	rctmod:trainers/defeat_commander_jupiter_1	cobblemon:poke_ball	goal	False	Forest Badge		Defeat Gym Leader Gardenia
+rctmod:trainers/defeat_gym_leader_gardenia_2	rctmod:trainers/defeat_gym_leader_gardenia_1	cobblemon:poke_ball	challenge	True	Forest Rematch		Defeat Gardenia in a rematch
+rctmod:trainers/defeat_gym_leader_maylene_1	rctmod:trainers/defeat_pokemon_trainer_cedric_1	cobblemon:poke_ball	goal	False	Cobble Badge		Defeat Gym Leader Maylene
+rctmod:trainers/defeat_gym_leader_maylene_2	rctmod:trainers/defeat_gym_leader_maylene_1	cobblemon:poke_ball	challenge	True	Cobble Rematch		Defeat Maylene in a rematch
+rctmod:trainers/defeat_gym_leader_roark_1	rctmod:trainers/defeat_any	cobblemon:poke_ball	goal	False	Coal Badge		Defeat Gym Leader Roark
+rctmod:trainers/defeat_gym_leader_roark_2	rctmod:trainers/defeat_gym_leader_roark_1	cobblemon:poke_ball	challenge	True	Coal Rematch		Defeat Roark in a rematch
+rctmod:trainers/defeat_gym_leader_volkner_1	rctmod:trainers/defeat_team_galactic_boss_cyrus_2	cobblemon:poke_ball	goal	False	Beacon Badge		Defeat Gym Leader Volkner
+rctmod:trainers/defeat_gym_leader_volkner_2	rctmod:trainers/defeat_gym_leader_volkner_1	cobblemon:poke_ball	challenge	True	Beacon Rematch		Defeat Volkner in a rematch
+rctmod:trainers/defeat_gym_leader_wake_1	rctmod:trainers/defeat_gym_leader_maylene_1	cobblemon:poke_ball	goal	False	Fen Badge		Defeat Gym Leader Wake
+rctmod:trainers/defeat_gym_leader_wake_2	rctmod:trainers/defeat_gym_leader_wake_1	cobblemon:poke_ball	challenge	True	Fen Rematch		Defeat Wake in a rematch
+rctmod:trainers/defeat_leader_alice	rctmod:trainers/defeat_rival_wayne_2	cobblemon:poke_ball	goal	False	Wings Badge		Defeat Leader Alice
+rctmod:trainers/defeat_leader_benjamin	rctmod:trainers/defeat_shadow_admin_marlon_3	cobblemon:poke_ball	goal	False	Time Badge		Defeat Leader Benjamin
+rctmod:trainers/defeat_leader_big_mo	rctmod:trainers/defeat_light_of_ruin_aklove_1	cobblemon:poke_ball	goal	False	Ring Badge		Defeat Leader Big Mo
+rctmod:trainers/defeat_leader_blaine	rctmod:trainers/defeat_trainer_may	cobblemon:poke_ball	goal	False	Volcano Badge		Defeat Leader Blaine
+rctmod:trainers/defeat_leader_brock	rctmod:trainers/defeat_any	cobblemon:poke_ball	goal	False	Boulder Badge		Defeat Leader Brock
+rctmod:trainers/defeat_leader_clair	rctmod:trainers/defeat_boss_giovanni_3	cobblemon:poke_ball	goal	False	Rising Badge		Defeat Leader Clair
+rctmod:trainers/defeat_leader_erika	rctmod:trainers/defeat_leader_lt_surge	cobblemon:poke_ball	goal	False	Rainbow Badge		Defeat Leader Erika
+rctmod:trainers/defeat_leader_galavan	rctmod:trainers/defeat_rival_wayne_3	cobblemon:poke_ball	goal	False	Battery Badge		Defeat Leader Galavan
+rctmod:trainers/defeat_leader_giovanni	rctmod:trainers/defeat_leader_erika	cobblemon:poke_ball	task	True	A facade?		Defeat Leader Giovanni
+rctmod:trainers/defeat_leader_koga	rctmod:trainers/defeat_trainer_brendan_2	cobblemon:poke_ball	goal	False	Soul Badge		Defeat Leader Koga
+rctmod:trainers/defeat_leader_lt_surge	rctmod:trainers/defeat_trainer_brendan_1	cobblemon:poke_ball	goal	False	Thunder Badge		Defeat Leader Lt. Surge
+rctmod:trainers/defeat_leader_mel	rctmod:trainers/defeat_leader_alice	cobblemon:poke_ball	goal	False	Fall Badge		Defeat Leader Mel
+rctmod:trainers/defeat_leader_mirskle	rctmod:trainers/defeat_rival_wayne_1	cobblemon:poke_ball	goal	False	Leaf Badge		Defeat Leader Mirskle
+rctmod:trainers/defeat_leader_misty	rctmod:trainers/defeat_rival_terry_1	cobblemon:poke_ball	goal	False	Cascade Badge		Defeat Leader Misty
+rctmod:trainers/defeat_leader_sabrina	rctmod:trainers/defeat_boss_giovanni_2	cobblemon:poke_ball	goal	False	Marsh Badge		Defeat Leader Sabrina
+rctmod:trainers/defeat_leader_tessy	rctmod:trainers/defeat_leader_big_mo	cobblemon:poke_ball	goal	False	Swamp Badge		Defeat Leader Tessy
+rctmod:trainers/defeat_leader_vega	rctmod:trainers/defeat_shadow_admin_marlon_grunt	cobblemon:poke_ball	goal	False	Vision Badge		Defeat Leader Vega
+rctmod:trainers/defeat_light_of_ruin_admin_ivory_3	rctmod:trainers/defeat_rival_wayne_4	cobblemon:poke_ball	task	False	Double Agent		Defeat Light of Ruin Admin Ivory
+rctmod:trainers/defeat_light_of_ruin_aklove_1	rctmod:trainers/defeat_boss_zeph_2	cobblemon:poke_ball	challenge	False	Distortion		Defeat Ruin Leader Aklove for the first time
+rctmod:trainers/defeat_light_of_ruin_aklove_2	rctmod:trainers/defeat_light_of_ruin_admin_ivory_3	cobblemon:poke_ball	challenge	False	Unbound		Defeat Ruin Leader Aklove a second time
+rctmod:trainers/defeat_light_of_ruin_aklove_3	rctmod:trainers/defeat_champion_jax	cobblemon:poke_ball	challenge	False	Aklove		Defeat Ruin Leader Aklove
+rctmod:trainers/defeat_light_of_ruin_vega	rctmod:trainers/defeat_leader_galavan	cobblemon:poke_ball	task	False	Twist		Defeat Ruin Agent Vega
+rctmod:trainers/defeat_pokemon_trainer_cedric_1	rctmod:trainers/defeat_gym_leader_gardenia_1	cobblemon:poke_ball	task	False	Competition		Defeat Rival Cedrick for the first time
+rctmod:trainers/defeat_pokemon_trainer_cedric_2	rctmod:trainers/defeat_gym_leader_wake_1	cobblemon:poke_ball	task	False	Best of 3		Defeat Rival Cedrick a second time
+rctmod:trainers/defeat_pokemon_trainer_cedric_3	rctmod:trainers/defeat_gym_leader_fantina_1	cobblemon:poke_ball	task	False	First to 3		Defeat Rival Cedrick a third time
+rctmod:trainers/defeat_pokemon_trainer_cedric_4	rctmod:trainers/defeat_gym_leader_volkner_1	cobblemon:poke_ball	task	False	Double or nothing		Defeat Rival Cedrick a forth time
+rctmod:trainers/defeat_rival_terry_1	rctmod:trainers/defeat_rocket_admin_archer_1	cobblemon:poke_ball	task	False	Rivalry		Defeat Rival Terry for the first time
+rctmod:trainers/defeat_rival_terry_2	rctmod:trainers/defeat_boss_giovanni_1	cobblemon:poke_ball	task	False	We are on good terms... right?		Defeat Rival Terry (again)
+rctmod:trainers/defeat_rival_terry_3	rctmod:trainers/defeat_trainer_may	cobblemon:poke_ball	task	True	Who's got the edge?		Defeat Rival Terrys alternative team
+rctmod:trainers/defeat_rival_terry_4	rctmod:trainers/defeat_leader_clair	cobblemon:poke_ball	task	False	One last time?		Defeat Rival Terrys final (?) team
+rctmod:trainers/defeat_rival_wayne_1	rctmod:trainers/defeat_any	cobblemon:poke_ball	task	False	Face-off		Defeat Rival Wayne for the first time
+rctmod:trainers/defeat_rival_wayne_2	rctmod:trainers/defeat_boss_zeph_1	cobblemon:poke_ball	task	False	Hi. Lets fight!		Defeat Rival Wayne a second time
+rctmod:trainers/defeat_rival_wayne_3	rctmod:trainers/defeat_shadow_admin_marlon_2	cobblemon:poke_ball	task	False	Are you prepared?		Defeat Rival Wayne a third time
+rctmod:trainers/defeat_rival_wayne_4	rctmod:trainers/defeat_leader_tessy	cobblemon:poke_ball	task	False	Skill check		Defeat Rival Wayne a forth time
+rctmod:trainers/defeat_rocket_admin_archer_1	rctmod:trainers/defeat_leader_brock	cobblemon:poke_ball	task	False	Shady organization		Defeat Rocket Admin Archer for the first time
+rctmod:trainers/defeat_rocket_admin_archer_2	rctmod:trainers/defeat_boss_giovanni_2	cobblemon:poke_ball	task	True	Left hand		Defeat Rocket Admin Archers single team
+rctmod:trainers/defeat_rocket_admin_archer_3	rctmod:trainers/defeat_leader_blaine	cobblemon:poke_ball	task	False	Beta		Defeat Rocket Admin Archer (again)
+rctmod:trainers/defeat_rocket_admin_archer_4	rctmod:trainers/defeat_trainer_brendan_3	cobblemon:poke_ball	task	True	Last Resort		Defeat Rocket Admin Archers final team
+rctmod:trainers/defeat_rocket_admin_archer_and_ariana	rctmod:trainers/defeat_rival_terry_2	cobblemon:poke_ball	task	False	Double trouble		Defeat Rocket Admin Archer & Ariana
+rctmod:trainers/defeat_rocket_admin_ariana_1	rctmod:trainers/defeat_boss_giovanni_2	cobblemon:poke_ball	task	True	Right hand		Defeat Rocket Admin Arianas single team
+rctmod:trainers/defeat_rocket_admin_ariana_2	rctmod:trainers/defeat_rocket_admin_archer_3	cobblemon:poke_ball	task	False	Alpha		Defeat Rocket Admin Ariana
+rctmod:trainers/defeat_rocket_admin_ariana_3	rctmod:trainers/defeat_trainer_brendan_3	cobblemon:poke_ball	task	True	Leftovers		Defeat Rocket Admin Arianas final team
+rctmod:trainers/defeat_shadow_admin_ivory_1	rctmod:trainers/defeat_leader_vega	cobblemon:poke_ball	task	False	Shadow Pawn		Defeat Shadow Admin Ivory for the first time
+rctmod:trainers/defeat_shadow_admin_ivory_2	rctmod:trainers/defeat_shadow_admin_ivory_grunt	cobblemon:poke_ball	task	True	Alone in the Dark		Defeat Shadow Admin Ivory in a 1v1
+rctmod:trainers/defeat_shadow_admin_ivory_grunt	rctmod:trainers/defeat_leader_mel	cobblemon:poke_ball	task	False	Dark Silhouettes		Defeat Shadow Admin Ivory & Grunt
+rctmod:trainers/defeat_shadow_admin_marlon_1	rctmod:trainers/defeat_shadow_admin_marlon_grunt	cobblemon:poke_ball	task	True	Single Shade		Defeat Shadow Admin Marlon in a 1v1
+rctmod:trainers/defeat_shadow_admin_marlon_2	rctmod:trainers/defeat_sucessor_maxima	cobblemon:poke_ball	task	False	Shadow Minion		Defeat Shadow Admin Marlon
+rctmod:trainers/defeat_shadow_admin_marlon_3	rctmod:trainers/defeat_light_of_ruin_aklove_2	cobblemon:poke_ball	task	False	Change of mind		Defeat Ex-Shadow Admin Marlon
+rctmod:trainers/defeat_shadow_admin_marlon_grunt	rctmod:trainers/defeat_leader_mirskle	cobblemon:poke_ball	task	False	Obscured Light		Defeat Shadow Admin Marlon & Grunt
+rctmod:trainers/defeat_sucessor_maxima	rctmod:trainers/defeat_shadow_admin_ivory_grunt	cobblemon:poke_ball	task	False	Proof of worth		Defeat Successor Maxima
+rctmod:trainers/defeat_team_galactic_boss_cyrus_1	rctmod:trainers/defeat_gym_leader_candice_1	cobblemon:poke_ball	task	False	Red Dwarf		Defeat Galactic Boss Cyrus for the first time
+rctmod:trainers/defeat_team_galactic_boss_cyrus_2	rctmod:trainers/defeat_commander_mars_jupiter	cobblemon:poke_ball	challenge	False	Newton's Laws		Defeat Galactic Boss Cyrus
+rctmod:trainers/defeat_title_defense_borrius	rctmod:trainers/defeat_light_of_ruin_aklove_3	cobblemon:poke_ball	goal	True	Borrius Title		Defeat all Borrius Title Defense Trainers
+rctmod:trainers/defeat_title_defense_jax	rctmod:trainers/defeat_light_of_ruin_aklove_3	cobblemon:poke_ball	goal	True	Title Defense Jax		Defeat Title Defense Jax
+rctmod:trainers/defeat_title_defense_marlon	rctmod:trainers/defeat_light_of_ruin_aklove_3	cobblemon:poke_ball	goal	True	Title Defense Marlon		Defeat Title Defense Marlon
+rctmod:trainers/defeat_title_defense_milo	rctmod:trainers/defeat_light_of_ruin_aklove_3	cobblemon:poke_ball	goal	True	Title Defense Milo		Defeat Title Defense Milo
+rctmod:trainers/defeat_title_defense_rival_wayne	rctmod:trainers/defeat_light_of_ruin_aklove_3	cobblemon:poke_ball	goal	True	Title Defense Wayne		Defeat Title Defense Wayne
+rctmod:trainers/defeat_title_defense_solenk	rctmod:trainers/defeat_light_of_ruin_aklove_3	cobblemon:poke_ball	goal	True	Title Defense Solenk		Defeat Title Defense Solenk
+rctmod:trainers/defeat_title_defense_zeph	rctmod:trainers/defeat_light_of_ruin_aklove_3	cobblemon:poke_ball	goal	True	Title Defense Zeph		Defeat Title Defense Zeph
+rctmod:trainers/defeat_trainer_blue	rctmod:trainers/defeat_battleground_borrius	cobblemon:poke_ball	challenge	True	Borrius Legend		Defeat Trainer Blue
+rctmod:trainers/defeat_trainer_brendan_1	rctmod:trainers/defeat_leader_misty	cobblemon:poke_ball	task	False	Another contender		Defeat Trainer Brendan for the first time
+rctmod:trainers/defeat_trainer_brendan_2	rctmod:trainers/defeat_leader_sabrina	cobblemon:poke_ball	task	False	Friendly competition		Defeat Trainer Brendan (again)
+rctmod:trainers/defeat_trainer_brendan_3	rctmod:trainers/defeat_rival_terry_4	cobblemon:poke_ball	task	False	Are you prepared?		Defeat Trainer Brendans final team
+rctmod:trainers/defeat_trainer_may	rctmod:trainers/defeat_leader_koga	cobblemon:poke_ball	task	False	A different path		Defeat Trainer May
+rctmod:trainers/defeat_trainer_red	rctmod:trainers/defeat_champion_terry	cobblemon:poke_ball	challenge	True	Kanto Legend		Defeat Trainer Red
+rctmod:trainers/kill_any	rctmod:trainers/defeat_any	minecraft:iron_sword	task	True	Wrong way to battle		'Defeat' any Trainer
+rctmod:trainers/zoom_graph	rctmod:trainers/defeat_any	cobblemon:zoom_lens	goal	True	Hope you didn't miss anything		Zoom 10000% into any Progress Graph

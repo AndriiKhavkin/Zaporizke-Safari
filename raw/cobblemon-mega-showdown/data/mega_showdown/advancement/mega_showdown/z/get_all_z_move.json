@@ -1,0 +1,402 @@
+{
+  "display": {
+    "icon": {
+      "id": "mega_showdown:ultranecrozium_z"
+    },
+    "title": {
+      "translate": "advancement.mega_showdown.get_all_z_move.title",
+      "fallback": "Crystal Collector Extraordinaire!"
+    },
+    "description": {
+      "translate": "advancement.mega_showdown.get_all_z_move.description",
+      "fallback": "Collect all types of Z-Crystals"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "mega_showdown:mega_showdown/z/z_moves",
+  "criteria": {
+    "aloraichium_z": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "mega_showdown:aloraichium_z"
+            ]
+          }
+        ]
+      }
+    },
+    "buginium_z": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "mega_showdown:buginium_z"
+            ]
+          }
+        ]
+      }
+    },
+    "darkinium_z": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "mega_showdown:darkinium_z"
+            ]
+          }
+        ]
+      }
+    },
+    "decidium_z": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "mega_showdown:decidium_z"
+            ]
+          }
+        ]
+      }
+    },
+    "dragonium_z": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "mega_showdown:dragonium_z"
+            ]
+          }
+        ]
+      }
+    },
+    "eevium_z": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "mega_showdown:eevium_z"
+            ]
+          }
+        ]
+      }
+    },
+    "electrium_z": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "mega_showdown:electrium_z"
+            ]
+          }
+        ]
+      }
+    },
+    "fairium_z": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "mega_showdown:fairium_z"
+            ]
+          }
+        ]
+      }
+    },
+    "fightinium_z": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "mega_showdown:fightinium_z"
+            ]
+          }
+        ]
+      }
+    },
+    "firium_z": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "mega_showdown:firium_z"
+            ]
+          }
+        ]
+      }
+    },
+    "flyinium_z": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "mega_showdown:flyinium_z"
+            ]
+          }
+        ]
+      }
+    },
+    "ghostium_z": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "mega_showdown:ghostium_z"
+            ]
+          }
+        ]
+      }
+    },
+    "grassium_z": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "mega_showdown:grassium_z"
+            ]
+          }
+        ]
+      }
+    },
+    "groundium_z": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "mega_showdown:groundium_z"
+            ]
+          }
+        ]
+      }
+    },
+    "icium_z": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "mega_showdown:icium_z"
+            ]
+          }
+        ]
+      }
+    },
+    "incinium_z": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "mega_showdown:incinium_z"
+            ]
+          }
+        ]
+      }
+    },
+    "kommonium_z": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "mega_showdown:kommonium_z"
+            ]
+          }
+        ]
+      }
+    },
+    "lycanium_z": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "mega_showdown:lycanium_z"
+            ]
+          }
+        ]
+      }
+    },
+    "mimikium_z": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "mega_showdown:mimikium_z"
+            ]
+          }
+        ]
+      }
+    },
+    "normalium_z": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "mega_showdown:normalium_z"
+            ]
+          }
+        ]
+      }
+    },
+    "pikanium_z": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "mega_showdown:pikanium_z"
+            ]
+          }
+        ]
+      }
+    },
+    "pikashunium_z": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "mega_showdown:pikashunium_z"
+            ]
+          }
+        ]
+      }
+    },
+    "poisonium_z": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "mega_showdown:poisonium_z"
+            ]
+          }
+        ]
+      }
+    },
+    "primarium_z": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "mega_showdown:primarium_z"
+            ]
+          }
+        ]
+      }
+    },
+    "psychium_z": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "mega_showdown:psychium_z"
+            ]
+          }
+        ]
+      }
+    },
+    "rockium_z": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "mega_showdown:rockium_z"
+            ]
+          }
+        ]
+      }
+    },
+    "snorlium_z": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "mega_showdown:snorlium_z"
+            ]
+          }
+        ]
+      }
+    },
+    "steelium_z": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "mega_showdown:steelium_z"
+            ]
+          }
+        ]
+      }
+    },
+    "waterium_z": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "mega_showdown:waterium_z"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    ["aloraichium_z"],
+    ["buginium_z"],
+    ["darkinium_z"],
+    ["decidium_z"],
+    ["dragonium_z"],
+    ["eevium_z"],
+    ["electrium_z"],
+    ["fairium_z"],
+    ["fightinium_z"],
+    ["firium_z"],
+    ["flyinium_z"],
+    ["ghostium_z"],
+    ["grassium_z"],
+    ["groundium_z"],
+    ["icium_z"],
+    ["incinium_z"],
+    ["kommonium_z"],
+    ["lycanium_z"],
+    ["mimikium_z"],
+    ["normalium_z"],
+    ["pikanium_z"],
+    ["pikashunium_z"],
+    ["poisonium_z"],
+    ["primarium_z"],
+    ["psychium_z"],
+    ["rockium_z"],
+    ["snorlium_z"],
+    ["steelium_z"],
+    ["waterium_z"]
+  ],
+  "sends_telemetry_event": false
+}

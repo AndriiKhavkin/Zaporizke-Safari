@@ -1,0 +1,9 @@
+{
+	"values": [
+		"#ccs:cities",
+		{
+			"id": "#bca:villages",
+			"required": false
+		}
+	]
+}
