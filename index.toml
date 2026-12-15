@@ -2973,7 +2973,7 @@ hash = "2da401bfb95dfec773774672a82760cd6456be6ca76f6c5732cb23b01daa42ac"
 
 [[files]]
 file = "kubejs/server_scripts/versiia.js"
-hash = "650a0eab66714aa8b668e07619220fd4caf2f1c90ff85923d6b9efc3edad4bcc"
+hash = "67d2a7069d4abd9cd6b2b7d4fa605b80c59f07543b06169a6c6645325aff3e8a"
 
 [[files]]
 file = "kubejs/server_scripts/zorepad.js"
@@ -3379,7 +3379,7 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "afd13918a7cbe546ded8b752af6a9ed5b36129b2e923b54fc32a7718c4454fc2"
+hash = "2050453c45eac3c2aad627957d05815c6d39d80c1a1dacfc0b2e1b67f178286a"
 preserve = true
 
 [[files]]
