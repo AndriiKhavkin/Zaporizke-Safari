@@ -2972,6 +2972,11 @@ hash = "3ebc3bbb9afa6e36133bcf267bebee195f308917a25835c321c0ace4b99021f9"
 metafile = true
 
 [[files]]
+file = "mods/chipped.pw.toml"
+hash = "d7d841ddf99ea0ac97b2af018f295df48ba42f0383b1e436a7cf8c64b707f98a"
+metafile = true
+
+[[files]]
 file = "mods/cloth-config.pw.toml"
 hash = "d2763e165640658b1da180782a5c31904a73f7dc1078fab6bb0fee9e3f45e56a"
 metafile = true
@@ -3032,6 +3037,11 @@ hash = "ae119bdb0f9b7ce1a6fc00696a971ee73f46c5ca52abc26b4b0169d14b26bab3"
 metafile = true
 
 [[files]]
+file = "mods/cobblemonextrastructures.pw.toml"
+hash = "44e28e6d3f25d9532e4042315fa39bb83a079de4794ecfb884fb95e64a786365"
+metafile = true
+
+[[files]]
 file = "mods/cobbreeding.pw.toml"
 hash = "d3b425f49e3fa78bf54152b42930930917dbe14e71ea223646cff75a59da7d4a"
 metafile = true
@@ -3052,6 +3062,21 @@ hash = "b947e27c845894664cc755d2c5ea6e2aefde98baddebf82d05c39218934f3c26"
 metafile = true
 
 [[files]]
+file = "mods/create-diesel-generators.pw.toml"
+hash = "d36d7345d0c99489fdc6b9e0b7711d7d24cf0ef301364afb6dc71d61f7a9e35d"
+metafile = true
+
+[[files]]
+file = "mods/create-new-age.pw.toml"
+hash = "83e2a9e74c59c734c942f62affb4be720edb011cdb596af0c71149e8d1430d21"
+metafile = true
+
+[[files]]
+file = "mods/create-pantographs-and-wires.pw.toml"
+hash = "d218b2dead1ee4a6774105cca4ef6e0ff916c3d19af36391b34339ce17f1eccd"
+metafile = true
+
+[[files]]
 file = "mods/create-steam-n-rails-1.21.1.pw.toml"
 hash = "8e85664efbf743e17d85d34bbcd0329864cf9544a39cd1cc07c44bdbf8c1bf8e"
 metafile = true
@@ -3064,6 +3089,11 @@ metafile = true
 [[files]]
 file = "mods/cristel-lib.pw.toml"
 hash = "f9b81bcdf0d141d3ed6f56d26954ded872e20108a003c40ef9b4e06b182ed62d"
+metafile = true
+
+[[files]]
+file = "mods/dragonlib.pw.toml"
+hash = "d19dc96eba62721f5e3b7974302a4bebb200f75dc4e773a4ce69799dad7d93e9"
 metafile = true
 
 [[files]]
@@ -3104,6 +3134,11 @@ metafile = true
 [[files]]
 file = "mods/ftb-teams-forge.pw.toml"
 hash = "2bec2e81553fb308b82b3ef4edb8bafab428fbd8048361a1977f99724253a233"
+metafile = true
+
+[[files]]
+file = "mods/geckolib.pw.toml"
+hash = "b27a23a622ddf0e6d8948f5e4db1cfdd9c18555414f38c45eafde15e704adcec"
 metafile = true
 
 [[files]]
@@ -3159,6 +3194,11 @@ metafile = true
 [[files]]
 file = "mods/kubejs.pw.toml"
 hash = "c2df9a059aa3a23e1da8ce6b25ae561c50449768e268e8f7012510112e14481a"
+metafile = true
+
+[[files]]
+file = "mods/legendary-monuments.pw.toml"
+hash = "e89483afe6187772e346fd1feb455de48171ef87de47781ddf267a8794fa7953"
 metafile = true
 
 [[files]]
