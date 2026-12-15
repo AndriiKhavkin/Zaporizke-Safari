@@ -50,6 +50,10 @@ DROP_TITLES = {'Будувати руками: Litematica', 'Інтерсіті 
 ITEM_SWAP = {'svitlo:palianytsia': 'minecraft:bread'}
 TEXT_SWAP = [('А потім — під\'єднай до них генератор з розділу «Свій ДТЕК».', 'Цього вистачить, щоб тягнути цілу покебольну фабрику.'), ('перший крок до Інтерсіті', 'перший крок до своєї фабрики'), ('Хлібозавод «Світло Дали»', 'Хлібозавод «Хортиця»'), ('«Світло Дали»', '«Запорізьке сафарі»'), ('Світло Дали', 'Запорізьке сафарі')]
 DESC_OVERRIDE = {
+    'Свій ДТЕК': ['Електричні покемони бігають і іскрять, а ти все ще на водяному колесі? Час на свою електростанцію.', '',
+                  'Збери генератор: обертання від водяного колеса чи вітряка + магніти + котушки + щітки. Чим швидше крутиться і чим більше магнітів — тим більше енергії. Окуляри інженера покажуть, скільки виробляєш. Коли запрацює — тисни галочку.'],
+    'Енергоострів': ['Двигун Стірлінга: маленький генератор у дворі, що працює від тепла. Гріє його хоч лава, хоч Чармандер, що задрімав поруч.'],
+    'Генератор у дворі': ['Дизель гуде під вікном. Дизельний двигун крутить вал, поки є пальне (подавай трубою). Відпрацьоване — у глушник, якщо сусіди-Снорлакси скаржаться на шум.'],
     'Відрядження закрите': ['Фортецю пройдено, бастіон пограбовано, незерит здобуто, пальник палає синім.', '',
                             'Бухгалтерія Січі задоволена. Добові нараховано.'],
     'Збери повну лінію': None,
@@ -115,6 +119,9 @@ for fn, ch, ids in ported:
                 if k.startswith((f'task.{part["id"]}.', f'reward.{part["id"]}.')): lang[k] = v
         t = dali_lang.get(f'quest.{qd["id"]}.title', '')
         if t in DESC_OVERRIDE and DESC_OVERRIDE[t]: lang[f'quest.{qd["id"]}.quest_desc'] = DESC_OVERRIDE[t]
+CHAPTER_SUB = {'Скоро зима. Графік відключень тепер пишеш ти.': 'Пікачу — це добре, але мідна котушка надійніша.'}
+for k, v in list(lang.items()):
+    if isinstance(v, list) and v and v[0] in CHAPTER_SUB: v = lang[k] = [CHAPTER_SUB[v[0]]]
 for k, v in list(lang.items()):
     lang[k] = [tr(x) for x in v] if isinstance(v, list) else tr(v)
 
@@ -335,6 +342,89 @@ fab = [
       [C], [XP(200), R('safari:kleinod_bunchuk')], deps=['f_ultra', 'f_potion', 'f_steam'], x=16, y=1.5, shape='gear', size=1.5),
 ]
 chapter('pokebolna_fabryka', 'Покебольна фабрика', 'Create × Cobblemon: кулі, ліки й цукерки з конвеєра.', 'cobblemon:great_ball', fab)
+
+# 4б. Скарбниця Коша — сховища: торби, Create-логістика, покемони-скарбники
+chapter('skarbnytsia', 'Скарбниця Коша', 'Січ трималася не лише на шаблі, а й на скарбниці. Твоя база — теж.', 'create:item_vault', [
+    Q('kosh', 'Військовий скарб', ['У Запорізькій Січі була військова скарбниця: гроші, порох, клейноди — усе під замком і на обліку.', '',
+      'У тебе буде так само, тільки замість пороху — ягоди, абрикорни, кістки й три сотні каменів еволюції.', '',
+      'Скрині — для джур. Цей розділ — про те, як зробити так, щоб речі самі знали, куди їм іти.'],
+      [C], [XP(10)], deps=['dzhura_done'], x=0, y=0, shape='gear', size=1.5, icon='create:item_vault'),
+    Q('torba', 'Торба чумака', ['Чумаки ходили з возами, ти ходиш з торбою. Рюкзак (Sophisticated Backpacks) носиться на спині й відкривається клавішею B.'],
+      [I('sophisticatedbackpacks:backpack')], [XP(20)], deps=['kosh'], x=2, y=-2),
+    Q('torba_pickup', 'Мяут на зарплаті', ['Мяут із здібністю «Підбирання» тягне все блискуче. Покращення-магніт робить те саме для твоєї торби: усе з землі саме летить у рюкзак.', '',
+      'Порада: підбирай Мяута в команду — і дивись, що він приносить після бою.'],
+      [I('sophisticatedbackpacks:magnet_upgrade')], [XP(40)], deps=['torba'], x=4, y=-2),
+    Q('torba_big', 'Залізна торба', ['Більше місця. Рюкзак покращується прямо на верстаті — речі всередині лишаються.'],
+      [I('sophisticatedbackpacks:iron_backpack')], [XP(40)], deps=['torba'], x=4, y=-3, optional=True),
+    Q('vault', 'Скарбниця', ['Сховище Create (item vault) — велика залізна скриня, що росте: постав кілька поруч — і вони зіллються в одну. До 3×3×9 блоків одним сховищем.', '',
+      'Лійками й жолобами речі туди заходять і звідти виходять самі.'],
+      [I('create:item_vault', 4)], [XP(50)], deps=['kosh'], x=2, y=0),
+    Q('funnel', 'Лійки', ['Андезитова лійка бере по одному предмету, латунна — скільки скажеш і з фільтром. Постав на сховище — і ось тобі вхід.'],
+      [I('create:andesite_funnel', 4), I('create:brass_funnel', 2)], [XP(30)], deps=['vault'], x=4, y=0),
+    Q('chute', 'Розумний жолоб', ['Розумний жолоб пропускає лише те, що в фільтрі. Ягоди — до кухні, кістки — до дробарки, покеболи — до тебе.'],
+      [I('create:smart_chute')], [XP(30)], deps=['funnel'], x=6, y=-1),
+    Q('arm', 'Механічна рука', ['Рука бере з одного місця й кладе в інше. Ідеальний писар: не п\'є, не бреше, не бере хабарів.'],
+      [I('create:mechanical_arm')], [XP(40)], deps=['funnel'], x=6, y=1),
+    Q('switch', 'Сторож скарбниці', ['Перемикач заповненості дає сигнал редстоуну, коли сховище майже повне чи майже порожнє. Можна зупинити ферму, коли ягід досить.', '',
+      'Дошка показу (display board) напише на стіні, скільки чого лежить.'],
+      [I('create:stockpile_switch'), I('create:display_board')], [XP(40)], deps=['chute'], x=8, y=-1),
+    Q('packager', 'Пакувальник', ['Create 6 уміє пакувати речі в коробки з адресою. Пакувальник бере вміст сховища і робить посилку.', '',
+      'Адресу пишеш на табличці (або в пакувальнику) — і коробка знає, куди їй.'],
+      [I('create:packager'), I('create:cardboard_block')], [XP(50)], deps=['funnel'], x=6, y=3),
+    Q('frogport', 'Жаба-листоноша', ['Жаб\'ячий порт ловить коробки язиком із ланцюгового конвеєра й відправляє далі. Фрогадієр дивиться на це з професійною заздрістю.', '',
+      'Ланцюговий конвеєр натягується між валами — і посилки їдуть над головою по всій базі.'],
+      [I('create:package_frogport'), I('create:chain_conveyor', 4)], [XP(60)], deps=['packager'], x=8, y=3),
+    Q('ticker', 'Писар Коша', ['Зв\'язок складу і табло складу: підходиш до табло — бачиш усе, що є в усіх сховищах мережі, замовляєш — і пакувальники складають посилку тобі під ноги.', '',
+      'Справжня козацька бюрократія, тільки працює.'],
+      [I('create:stock_link'), I('create:stock_ticker')], [XP(100)], deps=['frogport', 'switch'], x=10, y=1, shape='hexagon', size=1.2),
+    Q('requester', 'Замовлення без людей', ['Редстоун-замовник сам кидає заявку на склад за сигналом, а фабричний датчик стежить, щоб на виробництві всього вистачало. База, що годує себе сама.'],
+      [I('create:redstone_requester'), I('create:factory_gauge')], [XP(120), R('cobblemon:exp_candy_m', 2)], deps=['ticker'], x=12, y=1),
+    Q('gimmighoul', 'Скарбник', ['Гіммігул живе в скринях і стереже монети. Подейкують, що в старих скарбницях Коша досі сидить один такий.', '',
+      'Спіймай Гіммігула — нехай охороняє вже твою скарбницю.'],
+      [CT('catch', 1, pokemon=['gimmighoul'])], [XP(150), R('minecraft:gold_block', 2)], deps=['vault'], x=2, y=2, optional=True),
+    Q('gholdengo', 'Золотий гетьман', ['999 монет Гіммігула — і він стане Голденго. Золотий покемон для золотої скарбниці.'],
+      [CT('catch', 1, pokemon=['gholdengo'])], [XP(300), R('safari:kleinod_pechatka')], deps=['gimmighoul'], x=2, y=4, optional=True),
+    Q('kosh_done', 'Скарбник Коша', ['Речі знають свої місця, посилки літають, табло рахує. Тепер ти не накопичуєш — ти ведеш господарство.'],
+      [C], [XP(150), R('safari:kleinod_bunchuk')], deps=['requester'], x=14, y=1, shape='gear', size=1.5, icon='create:stock_ticker'),
+])
+
+# 4в. Щоденник пригод — дзеркало ачівок модів (назви й описи бере з самих ачівок)
+ADVTREE = {}
+for l in open(f'{IDS}/advtree.tsv', encoding='utf-8'):
+    c = l.rstrip('\n').split('\t')
+    if len(c) >= 8: ADVTREE[c[0]] = dict(parent=c[1], icon=c[2], frame=c[3], hidden=c[4] == 'True', en=c[5], uk=c[6], desc=c[7])
+
+
+def adv_chapter(fn, title, sub, icon, ns, intro):
+    nodes = {k: v for k, v in ADVTREE.items() if k.split(':')[0] == ns and k in ADVS}
+    kids = {}
+    for k, v in nodes.items(): kids.setdefault(v['parent'] if v['parent'] in nodes else '', []).append(k)
+    for v in kids.values(): v.sort()
+    pos, row = {}, [0]
+    def place(k, depth):
+        ch = kids.get(k, [])
+        if not ch: pos[k] = (depth, row[0]); row[0] += 1; return pos[k][1]
+        ys = [place(c, depth + 1) for c in ch]
+        pos[k] = (depth, (ys[0] + ys[-1]) / 2); return pos[k][1]
+    for r in kids.get('', []): place(r, 0); row[0] += 0.5
+    qs = []
+    for k, (dx, dy) in pos.items():
+        v = nodes[k]
+        ic = v['icon'] if v['icon'] and v['icon'] != 'cobblemon:pokemon_model' and item_ok(v['icon']) else 'cobblemon:poke_ball'
+        shape = {'challenge': 'octagon', 'goal': 'diamond'}.get(v['frame'])
+        root = v['parent'] not in nodes
+        qs.append(Q('adv_' + k.replace(':', '_').replace('/', '_'), v['uk'], (intro if root else []),
+                    [A(k)], [XP(15 if v['frame'] == 'task' else 60)], deps=(['adv_' + v['parent'].replace(':', '_').replace('/', '_')] if not root else []),
+                    x=dx * 1.6, y=dy * 1.2, shape='gear' if root else shape, size=1.4 if root else None, optional=v['hidden'], icon=ic))
+    chapter(fn, title, sub, icon, qs)
+
+
+adv_chapter('shchodennyk', 'Щоденник тренера', 'Усі досягнення Cobblemon — тепер і в книзі.', 'cobblemon:pokedex_red', 'cobblemon',
+            ['Досягнення самого Cobblemon: ловля, ягоди, зілля, скам\'янілості, ТМ. Виконуються самі, коли граєш, — тут лише видно, що лишилось.'])
+adv_chapter('svyatyni', 'Мапа святинь', 'Вежі, храми й руїни, де ховаються легенди.', 'minecraft:spyglass', 'cobblemonextrastructures',
+            ['Споруди Extra Structures: Дзвонова вежа, Небесний стовп, гробниці големів, дім майстра покеболів Курта. Знайди — і запис з\'явиться сам.'])
+adv_chapter('lehendarni_pamiatky', 'Легендарні пам\'ятки', 'Сліди, ключі й п\'єдестали Legendary Monuments.', 'legendarymonuments:arc_phone', 'legendarymonuments',
+            ['Legendary Monuments: свій шлях до кожної легенди — сліди, флейти, ланцюги, кокони й п\'єдестали. Телефон Arc Phone підкаже, що далі.'])
 
 # 5. Козацька кухня
 chapter('kozatska_kukhnia', 'Козацька кухня', 'Голодний козак — не козак. Голодний покемон — теж.', 'safari:kulish', [
@@ -617,7 +707,7 @@ def reward_obj(r, key=None):
 
 
 ORDER = ['pershyi_den', 'step_i_plavni', 'shliakh_do_lihy', 'ivi', 'yaitsia_i_kistky', 'andezytova_doba', 'kreslennia', 'ukrzaliznytsia',
-         'pokebolna_fabryka', 'svii_dtek', 'pekelne_vidriadzhennia', 'mandry', 'kozatska_kukhnia', 'lehendy', 'panteon', 'mega']
+         'pokebolna_fabryka', 'skarbnytsia', 'svii_dtek', 'pekelne_vidriadzhennia', 'mandry', 'kozatska_kukhnia', 'lehendy', 'panteon', 'svyatyni', 'lehendarni_pamiatky', 'shchodennyk', 'mega']
 chapters = {}
 for ch in CH:
     qs = []
@@ -638,8 +728,8 @@ for ch in CH:
             for t in d['tasks']:
                 if t.get('type') == 'cobblemon_tasks:cobblemon_task': t['icon'] = {'count': Raw('1'), 'id': q['icon']}
         qs.append(d)
-        lang[f'quest.{d["id"]}.title'] = q['title']
-        lang[f'quest.{d["id"]}.quest_desc'] = q['desc']
+        if q['title']: lang[f'quest.{d["id"]}.title'] = q['title']
+        if q['desc']: lang[f'quest.{d["id"]}.quest_desc'] = q['desc']
     chapters[ch['fn']] = {'default_hide_dependency_lines': Raw('false'), 'default_quest_shape': '', 'filename': ch['fn'], 'group': '',
                           'icon': {'count': Raw('1'), 'id': ch['icon']}, 'id': ch['id'], 'quest_links': [], 'quests': qs}
     lang[f'chapter.{ch["id"]}.title'] = ch['title']
@@ -659,7 +749,7 @@ for i, fn in enumerate(ORDER):
 
 data = snbt.parse(open(f'{DQ}/data.snbt', encoding='utf-8').read())
 data['id'] = nid() if not re.fullmatch(r'[0-7][0-9A-F]{15}', str(data.get('id', ''))) else data['id']
-lang[f'file.{data["id"]}.title'] = 'Запорізьке сафарі v0.5'
+lang[f'file.{data["id"]}.title'] = 'Запорізьке сафарі v0.6'
 open(f'{OUT}/data.snbt', 'w', encoding='utf-8', newline='\n').write(snbt.dump(data) + '\n')
 open(f'{OUT}/chapter_groups.snbt', 'w', encoding='utf-8', newline='\n').write('{\n\tchapter_groups: [ ]\n}\n')
 txt = snbt.dump(lang) + '\n'

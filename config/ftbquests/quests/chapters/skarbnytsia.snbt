@@ -1,0 +1,536 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "skarbnytsia"
+	group: ""
+	hide_quest_until_deps_complete: false
+	icon: {
+		count: 1
+		id: "create:item_vault"
+	}
+	id: "3978C6E15193C798"
+	order_index: 9
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"4DBA1A9FAA9AB33D"
+			]
+			icon: {
+				count: 1
+				id: "create:item_vault"
+			}
+			id: "3958703CEE8F1C45"
+			rewards: [
+				{
+					id: "4BAC22B196BE46F7"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "43F98EF73729A825"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"3958703CEE8F1C45"
+			]
+			id: "447E39AD8955D296"
+			rewards: [
+				{
+					id: "2750E8EB4269E6D0"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "1F07966A847A563B"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:backpack"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"447E39AD8955D296"
+			]
+			id: "598862E3CB708D9F"
+			rewards: [
+				{
+					id: "310026C4DC61E63A"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "4BE1BA0F4F431BF9"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:magnet_upgrade"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"447E39AD8955D296"
+			]
+			id: "12DD0E1FD7922215"
+			optional: true
+			rewards: [
+				{
+					id: "511298C9933FAB92"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "44D524368D4C4283"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:iron_backpack"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"3958703CEE8F1C45"
+			]
+			id: "2C049CA35866BDB2"
+			rewards: [
+				{
+					id: "38ACB40A7AD9C3C1"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "16922E04467FAFF1"
+					item: {
+						count: 1
+						id: "create:item_vault"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"2C049CA35866BDB2"
+			]
+			id: "3C631731F0F06646"
+			rewards: [
+				{
+					id: "13DD03AF99FB7DED"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "1E4BCE7CB08925DE"
+					item: {
+						count: 1
+						id: "create:andesite_funnel"
+					}
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "30EFF5C4F331BBB7"
+					item: {
+						count: 1
+						id: "create:brass_funnel"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"3C631731F0F06646"
+			]
+			id: "363A158F03F64A92"
+			rewards: [
+				{
+					id: "685E2FB6E6290144"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "06CECCA66359FE06"
+					item: {
+						count: 1
+						id: "create:smart_chute"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"3C631731F0F06646"
+			]
+			id: "6066C829FE953217"
+			rewards: [
+				{
+					id: "5865847AC18DEC8D"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "022D35FCC5047E80"
+					item: {
+						count: 1
+						id: "create:mechanical_arm"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"363A158F03F64A92"
+			]
+			id: "5C2721536E6E4442"
+			rewards: [
+				{
+					id: "66CF61FBF5DDA684"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "642FC1A5C41451AB"
+					item: {
+						count: 1
+						id: "create:stockpile_switch"
+					}
+					type: "item"
+				}
+				{
+					id: "7C134D502C589A80"
+					item: {
+						count: 1
+						id: "create:display_board"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"3C631731F0F06646"
+			]
+			id: "4B03DC344FF8F331"
+			rewards: [
+				{
+					id: "46EA1A0C0FCF2221"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "6A9C81DC2F4373C3"
+					item: {
+						count: 1
+						id: "create:packager"
+					}
+					type: "item"
+				}
+				{
+					id: "630E3B9201148584"
+					item: {
+						count: 1
+						id: "create:cardboard_block"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"4B03DC344FF8F331"
+			]
+			id: "174001BF5C49D24F"
+			rewards: [
+				{
+					id: "22868EC44064BE70"
+					type: "xp"
+					xp: 60
+				}
+			]
+			tasks: [
+				{
+					id: "40934832C6244452"
+					item: {
+						count: 1
+						id: "create:package_frogport"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "3F3CF5E659629FE6"
+					item: {
+						count: 1
+						id: "create:chain_conveyor"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"174001BF5C49D24F"
+				"5C2721536E6E4442"
+			]
+			id: "2FC1988370B695AF"
+			rewards: [
+				{
+					id: "708B3D55D4AF0806"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					id: "05E1D356E5FDF981"
+					item: {
+						count: 1
+						id: "create:stock_link"
+					}
+					type: "item"
+				}
+				{
+					id: "570A3B6D0F525AD8"
+					item: {
+						count: 1
+						id: "create:stock_ticker"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"2FC1988370B695AF"
+			]
+			id: "620C98E317C6332D"
+			rewards: [
+				{
+					id: "224BA69F40EBE51A"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "30FDD8AA978D36A5"
+					item: {
+						count: 2
+						id: "cobblemon:exp_candy_m"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "5BADD7B9C41A427E"
+					item: {
+						count: 1
+						id: "create:redstone_requester"
+					}
+					type: "item"
+				}
+				{
+					id: "53144803187E9F44"
+					item: {
+						count: 1
+						id: "create:factory_gauge"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"2C049CA35866BDB2"
+			]
+			id: "1FA51B0E18141A4C"
+			optional: true
+			rewards: [
+				{
+					id: "4ECC9A3FCF6DF1F8"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "509C0EF6FC96EB4E"
+					item: {
+						count: 2
+						id: "minecraft:gold_block"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					action: "catch"
+					amount: 1L
+					biome: ""
+					dex_progress: ""
+					dimension: ""
+					form: ""
+					gender: ""
+					id: "49BFAD20F27AA3EC"
+					max_level: 0
+					min_level: 0
+					natures: ""
+					poke_ball_used: ""
+					pokemon: "cobblemon:gimmighoul"
+					pokemon_type: ""
+					region: ""
+					shiny: false
+					time_max: 24000L
+					time_min: 0L
+					type: "cobblemon_tasks:cobblemon_task"
+				}
+			]
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"1FA51B0E18141A4C"
+			]
+			id: "6208ECEEA7537E56"
+			optional: true
+			rewards: [
+				{
+					id: "70D80D80BD4DD82B"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "274261C02377991F"
+					item: {
+						count: 1
+						id: "safari:kleinod_pechatka"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					action: "catch"
+					amount: 1L
+					biome: ""
+					dex_progress: ""
+					dimension: ""
+					form: ""
+					gender: ""
+					id: "2F8D2DA661AC744C"
+					max_level: 0
+					min_level: 0
+					natures: ""
+					poke_ball_used: ""
+					pokemon: "cobblemon:gholdengo"
+					pokemon_type: ""
+					region: ""
+					shiny: false
+					time_max: 24000L
+					time_min: 0L
+					type: "cobblemon_tasks:cobblemon_task"
+				}
+			]
+			x: 2.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"620C98E317C6332D"
+			]
+			icon: {
+				count: 1
+				id: "create:stock_ticker"
+			}
+			id: "6CF9959D9239547C"
+			rewards: [
+				{
+					id: "5A190C6CDBD320D9"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "7358DF7C9A15EBBF"
+					item: {
+						count: 1
+						id: "safari:kleinod_bunchuk"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "368A017C19EAC87D"
+					type: "checkmark"
+				}
+			]
+			x: 14.0d
+			y: 1.0d
+		}
+	]
+}

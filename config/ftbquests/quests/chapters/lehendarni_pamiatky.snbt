@@ -1,0 +1,1638 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "lehendarni_pamiatky"
+	group: ""
+	hide_quest_until_deps_complete: false
+	icon: {
+		count: 1
+		id: "legendarymonuments:arc_phone"
+	}
+	id: "6F0089DBC9A79576"
+	order_index: 17
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"21D53A76E9FAEC60"
+			]
+			icon: {
+				count: 1
+				id: "legendarymonuments:magma_stone"
+			}
+			id: "5CDDE6E4E1D573A4"
+			rewards: [
+				{
+					id: "312F2FD12F601A6D"
+					type: "xp"
+					xp: 15
+				}
+			]
+			tasks: [
+				{
+					advancement: "legendarymonuments:a_super_hot_cave"
+					criterion: ""
+					id: "49CB726B639CF2CA"
+					type: "advancement"
+				}
+			]
+			x: 1.6d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"21D53A76E9FAEC60"
+			]
+			icon: {
+				count: 1
+				id: "legendarymonuments:tuft_of_mew_hair"
+			}
+			id: "0E69F53432614975"
+			rewards: [
+				{
+					id: "0E24322F2C89B19F"
+					type: "xp"
+					xp: 15
+				}
+			]
+			tasks: [
+				{
+					advancement: "legendarymonuments:anyone_got_a_lint_roller"
+					criterion: ""
+					id: "1037B46D377E9C62"
+					type: "advancement"
+				}
+			]
+			x: 1.6d
+			y: 1.2d
+		}
+		{
+			dependencies: [
+				"3E93D1AE0C978B87"
+			]
+			icon: {
+				count: 1
+				id: "legendarymonuments:zamazenta_pedestal"
+			}
+			id: "0D407DC508BB4A95"
+			rewards: [
+				{
+					id: "425F320391A9917C"
+					type: "xp"
+					xp: 15
+				}
+			]
+			tasks: [
+				{
+					advancement: "legendarymonuments:problem_prevention_device"
+					criterion: ""
+					id: "39C0CC9F38FE51F5"
+					type: "advancement"
+				}
+			]
+			x: 3.2d
+			y: 2.4d
+		}
+		{
+			dependencies: [
+				"3E93D1AE0C978B87"
+			]
+			icon: {
+				count: 1
+				id: "legendarymonuments:zacian_pedestal"
+			}
+			id: "225749B2516A6971"
+			rewards: [
+				{
+					id: "33C89FDBA79A73F7"
+					type: "xp"
+					xp: 15
+				}
+			]
+			tasks: [
+				{
+					advancement: "legendarymonuments:problem_solving_device"
+					criterion: ""
+					id: "082FA7FC532B39E1"
+					type: "advancement"
+				}
+			]
+			x: 3.2d
+			y: 3.5999999999999996d
+		}
+		{
+			dependencies: [
+				"21D53A76E9FAEC60"
+			]
+			icon: {
+				count: 1
+				id: "minecraft:totem_of_undying"
+			}
+			id: "3E93D1AE0C978B87"
+			rewards: [
+				{
+					id: "27CB9C1046ED161B"
+					type: "xp"
+					xp: 15
+				}
+			]
+			tasks: [
+				{
+					advancement: "legendarymonuments:dead_heroes"
+					criterion: ""
+					id: "59F6F20AA662114F"
+					type: "advancement"
+				}
+			]
+			x: 1.6d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"21A2930A5B176750"
+			]
+			icon: {
+				count: 1
+				id: "legendarymonuments:steed_pedestal"
+			}
+			id: "72AEEBE96B4DAB1A"
+			rewards: [
+				{
+					id: "77308E756E669A60"
+					type: "xp"
+					xp: 60
+				}
+			]
+			shape: "octagon"
+			tasks: [
+				{
+					advancement: "legendarymonuments:calyrex"
+					criterion: ""
+					id: "2F98AD54ECED9F16"
+					type: "advancement"
+				}
+			]
+			x: 3.2d
+			y: 4.8d
+		}
+		{
+			dependencies: [
+				"21D53A76E9FAEC60"
+			]
+			icon: {
+				count: 1
+				id: "legendarymonuments:iceroot_carrot"
+			}
+			id: "21A2930A5B176750"
+			rewards: [
+				{
+					id: "048C1AF313762DB4"
+					type: "xp"
+					xp: 15
+				}
+			]
+			tasks: [
+				{
+					advancement: "legendarymonuments:glastrier"
+					criterion: ""
+					id: "195BC3E027439F33"
+					type: "advancement"
+				}
+			]
+			x: 1.6d
+			y: 4.8d
+		}
+		{
+			dependencies: [
+				"2EF8F380CC5E1355"
+			]
+			icon: {
+				count: 1
+				id: "legendarymonuments:fragmented_red_chain"
+			}
+			id: "3760E76442EF5A8B"
+			rewards: [
+				{
+					id: "74A72067831F19E3"
+					type: "xp"
+					xp: 15
+				}
+			]
+			tasks: [
+				{
+					advancement: "legendarymonuments:gotta_fix_that"
+					criterion: ""
+					id: "268C087AEBCDCE52"
+					type: "advancement"
+				}
+			]
+			x: 8.0d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"2EF8F380CC5E1355"
+			]
+			icon: {
+				count: 1
+				id: "cobblemon:ancient_origin_ball"
+			}
+			id: "183162213E9055E0"
+			rewards: [
+				{
+					id: "7AB9EA272864C408"
+					type: "xp"
+					xp: 15
+				}
+			]
+			tasks: [
+				{
+					advancement: "legendarymonuments:the_original_master_ball"
+					criterion: ""
+					id: "31F73FE8B0DC0D8E"
+					type: "advancement"
+				}
+			]
+			x: 8.0d
+			y: 7.199999999999999d
+		}
+		{
+			dependencies: [
+				"74B5CBD170B27A10"
+			]
+			icon: {
+				count: 1
+				id: "legendarymonuments:origin_ingot"
+			}
+			id: "2EF8F380CC5E1355"
+			rewards: [
+				{
+					id: "39DCF853F60478AE"
+					type: "xp"
+					xp: 15
+				}
+			]
+			tasks: [
+				{
+					advancement: "legendarymonuments:i_see_red"
+					criterion: ""
+					id: "6807B2EBD10E9681"
+					type: "advancement"
+				}
+			]
+			x: 6.4d
+			y: 6.6d
+		}
+		{
+			dependencies: [
+				"74B5CBD170B27A10"
+			]
+			icon: {
+				count: 1
+				id: "legendarymonuments:antimatter_globe"
+			}
+			id: "3AACB2015FCB393D"
+			rewards: [
+				{
+					id: "5B512336F8EC6C7B"
+					type: "xp"
+					xp: 15
+				}
+			]
+			tasks: [
+				{
+					advancement: "legendarymonuments:renegade_platinum"
+					criterion: ""
+					id: "27348C36B8AA39CA"
+					type: "advancement"
+				}
+			]
+			x: 6.4d
+			y: 8.4d
+		}
+		{
+			dependencies: [
+				"25DD3F66B8BA4CA7"
+			]
+			icon: {
+				count: 1
+				id: "legendarymonuments:distortion_stone"
+			}
+			id: "74B5CBD170B27A10"
+			rewards: [
+				{
+					id: "15633B0F045C716F"
+					type: "xp"
+					xp: 15
+				}
+			]
+			tasks: [
+				{
+					advancement: "legendarymonuments:a_world_of_nothingness"
+					criterion: ""
+					id: "355E91840E2F8207"
+					type: "advancement"
+				}
+			]
+			x: 4.800000000000001d
+			y: 7.5d
+		}
+		{
+			dependencies: [
+				"25DD3F66B8BA4CA7"
+			]
+			icon: {
+				count: 1
+				id: "legendarymonuments:time_globe"
+			}
+			id: "3BCBFEEBEB73D819"
+			rewards: [
+				{
+					id: "5BBFC4BCA465D33F"
+					type: "xp"
+					xp: 15
+				}
+			]
+			tasks: [
+				{
+					advancement: "legendarymonuments:brilliant_diamond"
+					criterion: ""
+					id: "091C41D1DB525AD4"
+					type: "advancement"
+				}
+			]
+			x: 4.800000000000001d
+			y: 9.6d
+		}
+		{
+			dependencies: [
+				"6C4778E42B95F74E"
+			]
+			icon: {
+				count: 1
+				id: "legendarymonuments:azure_flute"
+			}
+			id: "2EFE1EBFF838C4C6"
+			rewards: [
+				{
+					id: "424FC5B21A6ECEF9"
+					type: "xp"
+					xp: 60
+				}
+			]
+			shape: "octagon"
+			tasks: [
+				{
+					advancement: "legendarymonuments:where_it_all_began"
+					criterion: ""
+					id: "431C167FDE0352C9"
+					type: "advancement"
+				}
+			]
+			x: 6.4d
+			y: 10.799999999999999d
+		}
+		{
+			dependencies: [
+				"25DD3F66B8BA4CA7"
+			]
+			icon: {
+				count: 1
+				id: "legendarymonuments:celestica_flute"
+			}
+			id: "6C4778E42B95F74E"
+			rewards: [
+				{
+					id: "1FEA8C8A7B2E3BDA"
+					type: "xp"
+					xp: 15
+				}
+			]
+			tasks: [
+				{
+					advancement: "legendarymonuments:magic_flute"
+					criterion: ""
+					id: "418AEFCD9F1CE734"
+					type: "advancement"
+				}
+			]
+			x: 4.800000000000001d
+			y: 10.799999999999999d
+		}
+		{
+			dependencies: [
+				"25DD3F66B8BA4CA7"
+			]
+			icon: {
+				count: 1
+				id: "legendarymonuments:space_globe"
+			}
+			id: "1B10CE49165BAE46"
+			rewards: [
+				{
+					id: "4EE6853D4E9C09B6"
+					type: "xp"
+					xp: 15
+				}
+			]
+			tasks: [
+				{
+					advancement: "legendarymonuments:shining_pearl"
+					criterion: ""
+					id: "64E63F154EC179A6"
+					type: "advancement"
+				}
+			]
+			x: 4.800000000000001d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"1DA7D058D15B8D1F"
+			]
+			icon: {
+				count: 1
+				id: "legendarymonuments:red_chain"
+			}
+			id: "25DD3F66B8BA4CA7"
+			rewards: [
+				{
+					id: "5ECD62972829A6A6"
+					type: "xp"
+					xp: 15
+				}
+			]
+			tasks: [
+				{
+					advancement: "legendarymonuments:red_means_go"
+					criterion: ""
+					id: "60F27AAA212BE5E8"
+					type: "advancement"
+				}
+			]
+			x: 3.2d
+			y: 9.75d
+		}
+		{
+			dependencies: [
+				"21D53A76E9FAEC60"
+			]
+			icon: {
+				count: 1
+				id: "legendarymonuments:proof_of_conquest_u"
+			}
+			id: "1DA7D058D15B8D1F"
+			rewards: [
+				{
+					id: "121784B3B3168FB8"
+					type: "xp"
+					xp: 15
+				}
+			]
+			tasks: [
+				{
+					advancement: "legendarymonuments:lake_security"
+					criterion: ""
+					id: "4B81C36AEEDD9500"
+					type: "advancement"
+				}
+			]
+			x: 1.6d
+			y: 9.75d
+		}
+		{
+			dependencies: [
+				"21D53A76E9FAEC60"
+			]
+			icon: {
+				count: 1
+				id: "cobblemon:black_belt"
+			}
+			id: "0CB13D343E2B2CBC"
+			rewards: [
+				{
+					id: "40755DFDB8D00F12"
+					type: "xp"
+					xp: 15
+				}
+			]
+			tasks: [
+				{
+					advancement: "legendarymonuments:lil_fighter"
+					criterion: ""
+					id: "7C96405451FD8BFA"
+					type: "advancement"
+				}
+			]
+			x: 1.6d
+			y: 13.2d
+		}
+		{
+			dependencies: [
+				"21D53A76E9FAEC60"
+			]
+			icon: {
+				count: 1
+				id: "legendarymonuments:love_letter"
+			}
+			id: "26499B2E76C8AFBB"
+			rewards: [
+				{
+					id: "7571BAA923C3514A"
+					type: "xp"
+					xp: 15
+				}
+			]
+			tasks: [
+				{
+					advancement: "legendarymonuments:love_is_in_the_air"
+					criterion: ""
+					id: "00B60FEDD3EB876A"
+					type: "advancement"
+				}
+			]
+			x: 1.6d
+			y: 14.399999999999999d
+		}
+		{
+			dependencies: [
+				"21D53A76E9FAEC60"
+			]
+			icon: {
+				count: 1
+				id: "legendarymonuments:shadowy_cowl"
+			}
+			id: "3F160B9307D53201"
+			rewards: [
+				{
+					id: "6FA525CEBAFFCD09"
+					type: "xp"
+					xp: 15
+				}
+			]
+			tasks: [
+				{
+					advancement: "legendarymonuments:marshadow"
+					criterion: ""
+					id: "2BF7EC64BE06AB6D"
+					type: "advancement"
+				}
+			]
+			x: 1.6d
+			y: 15.6d
+		}
+		{
+			dependencies: [
+				"21D53A76E9FAEC60"
+			]
+			icon: {
+				count: 1
+				id: "legendarymonuments:disc_of_the_first_song"
+			}
+			id: "65DF95F8C8EC49C8"
+			rewards: [
+				{
+					id: "566B64BA45A711B7"
+					type: "xp"
+					xp: 15
+				}
+			]
+			tasks: [
+				{
+					advancement: "legendarymonuments:meloetta"
+					criterion: ""
+					id: "3DCA0B06B4A0CC49"
+					type: "advancement"
+				}
+			]
+			x: 1.6d
+			y: 16.8d
+		}
+		{
+			dependencies: [
+				"5444EDE7DA16CAA7"
+			]
+			icon: {
+				count: 1
+				id: "legendarymonuments:ilex_shrine"
+			}
+			id: "2F792F26BFDA6B64"
+			rewards: [
+				{
+					id: "35D50F425BD808DE"
+					type: "xp"
+					xp: 15
+				}
+			]
+			tasks: [
+				{
+					advancement: "legendarymonuments:gotta_save_em_all"
+					criterion: ""
+					id: "14A984A839C126C8"
+					type: "advancement"
+				}
+			]
+			x: 3.2d
+			y: 18.0d
+		}
+		{
+			dependencies: [
+				"21D53A76E9FAEC60"
+			]
+			icon: {
+				count: 1
+				id: "legendarymonuments:gs_ball"
+			}
+			id: "5444EDE7DA16CAA7"
+			rewards: [
+				{
+					id: "3BF05E1079F9C87B"
+					type: "xp"
+					xp: 15
+				}
+			]
+			tasks: [
+				{
+					advancement: "legendarymonuments:not_forgotten"
+					criterion: ""
+					id: "0AD44C1AD24BF8AF"
+					type: "advancement"
+				}
+			]
+			x: 1.6d
+			y: 18.0d
+		}
+		{
+			dependencies: [
+				"5A4F6B93A2DA9A26"
+			]
+			icon: {
+				count: 1
+				id: "legendarymonuments:meltan_box"
+			}
+			id: "148D505EB551070A"
+			rewards: [
+				{
+					id: "5ED6D4DC29F6D6EC"
+					type: "xp"
+					xp: 15
+				}
+			]
+			tasks: [
+				{
+					advancement: "legendarymonuments:unpackaged"
+					criterion: ""
+					id: "5E63944553CF755B"
+					type: "advancement"
+				}
+			]
+			x: 3.2d
+			y: 19.2d
+		}
+		{
+			dependencies: [
+				"21D53A76E9FAEC60"
+			]
+			icon: {
+				count: 1
+				id: "legendarymonuments:meltan_box"
+			}
+			id: "5A4F6B93A2DA9A26"
+			rewards: [
+				{
+					id: "10CBDC8046C213D4"
+					type: "xp"
+					xp: 15
+				}
+			]
+			tasks: [
+				{
+					advancement: "legendarymonuments:pre_packaged"
+					criterion: ""
+					id: "4527F09B5E508BEE"
+					type: "advancement"
+				}
+			]
+			x: 1.6d
+			y: 19.2d
+		}
+		{
+			dependencies: [
+				"21D53A76E9FAEC60"
+			]
+			icon: {
+				count: 1
+				id: "legendarymonuments:hoopa_pedestal"
+			}
+			id: "708565FD49E6EE71"
+			rewards: [
+				{
+					id: "34A6339D56A6A6D1"
+					type: "xp"
+					xp: 15
+				}
+			]
+			tasks: [
+				{
+					advancement: "legendarymonuments:ring_delivery_service"
+					criterion: ""
+					id: "5A361082A953ADA4"
+					type: "advancement"
+				}
+			]
+			x: 1.6d
+			y: 20.4d
+		}
+		{
+			dependencies: [
+				"70DC2A9D4687E96B"
+			]
+			icon: {
+				count: 1
+				id: "legendarymonuments:ho_oh_pedestal"
+			}
+			id: "7C04DC136B81BAAC"
+			rewards: [
+				{
+					id: "364B0D66E0350D40"
+					type: "xp"
+					xp: 15
+				}
+			]
+			tasks: [
+				{
+					advancement: "legendarymonuments:heart_of_gold"
+					criterion: ""
+					id: "3E4287D940C4FC28"
+					type: "advancement"
+				}
+			]
+			x: 6.4d
+			y: 21.599999999999998d
+		}
+		{
+			dependencies: [
+				"359A5D0F9FBC539E"
+			]
+			icon: {
+				count: 1
+				id: "legendarymonuments:rainbow_feather"
+			}
+			id: "70DC2A9D4687E96B"
+			rewards: [
+				{
+					id: "52F1D2041270B809"
+					type: "xp"
+					xp: 15
+				}
+			]
+			tasks: [
+				{
+					advancement: "legendarymonuments:the_beast_master"
+					criterion: ""
+					id: "78B4E10BA563137E"
+					type: "advancement"
+				}
+			]
+			x: 4.800000000000001d
+			y: 21.599999999999998d
+		}
+		{
+			dependencies: [
+				"23FE472B61730372"
+			]
+			icon: {
+				count: 1
+				id: "legendarymonuments:raikou_treat"
+			}
+			id: "359A5D0F9FBC539E"
+			rewards: [
+				{
+					id: "6F490019A3EB92C0"
+					type: "xp"
+					xp: 15
+				}
+			]
+			tasks: [
+				{
+					advancement: "legendarymonuments:fantastic_beasts_and_you_found_them"
+					criterion: ""
+					id: "0F11E4F67323EEB3"
+					type: "advancement"
+				}
+			]
+			x: 3.2d
+			y: 21.599999999999998d
+		}
+		{
+			dependencies: [
+				"23FE472B61730372"
+			]
+			icon: {
+				count: 1
+				id: "legendarymonuments:latios_treat"
+			}
+			id: "0988BE8B6FE7130F"
+			rewards: [
+				{
+					id: "0B8DD0285A9F64B3"
+					type: "xp"
+					xp: 15
+				}
+			]
+			tasks: [
+				{
+					advancement: "legendarymonuments:soul_dew_o"
+					criterion: ""
+					id: "3706B95F1F920547"
+					type: "advancement"
+				}
+			]
+			x: 3.2d
+			y: 22.8d
+		}
+		{
+			dependencies: [
+				"21D53A76E9FAEC60"
+			]
+			icon: {
+				count: 1
+				id: "legendarymonuments:poketreat_box"
+			}
+			id: "23FE472B61730372"
+			rewards: [
+				{
+					id: "437D11A81E33AED9"
+					type: "xp"
+					xp: 15
+				}
+			]
+			tasks: [
+				{
+					advancement: "legendarymonuments:so_many_choices"
+					criterion: ""
+					id: "01CF1E08DA656957"
+					type: "advancement"
+				}
+			]
+			x: 1.6d
+			y: 22.2d
+		}
+		{
+			dependencies: [
+				"08803F9BBE0AB90A"
+			]
+			icon: {
+				count: 1
+				id: "legendarymonuments:victini_lock"
+			}
+			id: "2E553A4B639E8A18"
+			rewards: [
+				{
+					id: "00F4708F364A6CAC"
+					type: "xp"
+					xp: 15
+				}
+			]
+			tasks: [
+				{
+					advancement: "legendarymonuments:small_victory"
+					criterion: ""
+					id: "5C457092A7CA10E3"
+					type: "advancement"
+				}
+			]
+			x: 3.2d
+			y: 24.0d
+		}
+		{
+			dependencies: [
+				"21D53A76E9FAEC60"
+			]
+			icon: {
+				count: 1
+				id: "legendarymonuments:liberty_pass"
+			}
+			id: "08803F9BBE0AB90A"
+			rewards: [
+				{
+					id: "520D6521530356B5"
+					type: "xp"
+					xp: 15
+				}
+			]
+			tasks: [
+				{
+					advancement: "legendarymonuments:someone_lost_their_wallet"
+					criterion: ""
+					id: "15D8EDD60BD34AC0"
+					type: "advancement"
+				}
+			]
+			x: 1.6d
+			y: 24.0d
+		}
+		{
+			dependencies: [
+				"42913A2C6032987A"
+			]
+			icon: {
+				count: 1
+				id: "legendarymonuments:cosmic_bag"
+			}
+			id: "2BC271ECBEA80064"
+			rewards: [
+				{
+					id: "6B259C1BD6F9156A"
+					type: "xp"
+					xp: 15
+				}
+			]
+			tasks: [
+				{
+					advancement: "legendarymonuments:the_cat_is_out_of_the_bag"
+					criterion: ""
+					id: "3E64063F2545861D"
+					type: "advancement"
+				}
+			]
+			x: 4.800000000000001d
+			y: 25.2d
+		}
+		{
+			dependencies: [
+				"3980752CED824560"
+			]
+			icon: {
+				count: 1
+				id: "legendarymonuments:cosmic_dust_block"
+			}
+			id: "42913A2C6032987A"
+			rewards: [
+				{
+					id: "7392803ED0CF6351"
+					type: "xp"
+					xp: 15
+				}
+			]
+			tasks: [
+				{
+					advancement: "legendarymonuments:cosmic_potential_detected"
+					criterion: ""
+					id: "03B6B8AF827F3B80"
+					type: "advancement"
+				}
+			]
+			x: 3.2d
+			y: 25.2d
+		}
+		{
+			dependencies: [
+				"5B0F62B88FFC71C0"
+			]
+			icon: {
+				count: 1
+				id: "legendarymonuments:curry_of_justice"
+			}
+			id: "30F0C5EA1CB5C4C0"
+			rewards: [
+				{
+					id: "4F68D5CFBA09FB86"
+					type: "xp"
+					xp: 15
+				}
+			]
+			tasks: [
+				{
+					advancement: "legendarymonuments:the_unicorns_out_of_the_bag"
+					criterion: ""
+					id: "5A46826093D2D4D2"
+					type: "advancement"
+				}
+			]
+			x: 6.4d
+			y: 26.4d
+		}
+		{
+			dependencies: [
+				"7425D393E99DB847"
+			]
+			icon: {
+				count: 1
+				id: "legendarymonuments:special_spices"
+			}
+			id: "5B0F62B88FFC71C0"
+			rewards: [
+				{
+					id: "2A1F585039F69A0A"
+					type: "xp"
+					xp: 15
+				}
+			]
+			tasks: [
+				{
+					advancement: "legendarymonuments:someone_cooked_here"
+					criterion: ""
+					id: "5D20B303BA06D2DD"
+					type: "advancement"
+				}
+			]
+			x: 4.800000000000001d
+			y: 26.4d
+		}
+		{
+			dependencies: [
+				"3980752CED824560"
+			]
+			icon: {
+				count: 1
+				id: "legendarymonuments:cobalion_footprints"
+			}
+			id: "7425D393E99DB847"
+			rewards: [
+				{
+					id: "7D755A7F2BCEAFDB"
+					type: "xp"
+					xp: 15
+				}
+			]
+			tasks: [
+				{
+					advancement: "legendarymonuments:justice_is_served"
+					criterion: ""
+					id: "0D6AA750CC2C90E5"
+					type: "advancement"
+				}
+			]
+			x: 3.2d
+			y: 26.4d
+		}
+		{
+			dependencies: [
+				"21D53A76E9FAEC60"
+			]
+			icon: {
+				count: 1
+				id: "legendarymonuments:terrakion_footprints"
+			}
+			id: "3980752CED824560"
+			rewards: [
+				{
+					id: "7F72E7032F51C7C4"
+					type: "xp"
+					xp: 15
+				}
+			]
+			tasks: [
+				{
+					advancement: "legendarymonuments:step_by_step"
+					criterion: ""
+					id: "7CACD2EADDE6B545"
+					type: "advancement"
+				}
+			]
+			x: 1.6d
+			y: 25.8d
+		}
+		{
+			dependencies: [
+				"78610186B9D080DF"
+			]
+			icon: {
+				count: 1
+				id: "legendarymonuments:newmoon_whistle"
+			}
+			id: "0DF8209577BE69EE"
+			rewards: [
+				{
+					id: "2D739D44B33C5F39"
+					type: "xp"
+					xp: 15
+				}
+			]
+			tasks: [
+				{
+					advancement: "legendarymonuments:dark_side_of_the_moon"
+					criterion: ""
+					id: "074450D43F4BC994"
+					type: "advancement"
+				}
+			]
+			x: 4.800000000000001d
+			y: 27.599999999999998d
+		}
+		{
+			dependencies: [
+				"03D293C165CCC92A"
+			]
+			icon: {
+				count: 1
+				id: "legendarymonuments:nightmare_essence"
+			}
+			id: "78610186B9D080DF"
+			rewards: [
+				{
+					id: "5080579AE9E030C0"
+					type: "xp"
+					xp: 15
+				}
+			]
+			tasks: [
+				{
+					advancement: "legendarymonuments:monster_under_the_bed"
+					criterion: ""
+					id: "0C824CEE87FC59C4"
+					type: "advancement"
+				}
+			]
+			x: 3.2d
+			y: 27.599999999999998d
+		}
+		{
+			dependencies: [
+				"79672DB879A3CE14"
+			]
+			icon: {
+				count: 1
+				id: "legendarymonuments:fullmoon_whistle"
+			}
+			id: "01217C3214771838"
+			rewards: [
+				{
+					id: "2377E242FF2D58EC"
+					type: "xp"
+					xp: 15
+				}
+			]
+			tasks: [
+				{
+					advancement: "legendarymonuments:light_side_of_the_moon"
+					criterion: ""
+					id: "6226E3AF73756323"
+					type: "advancement"
+				}
+			]
+			x: 4.800000000000001d
+			y: 28.799999999999997d
+		}
+		{
+			dependencies: [
+				"03D293C165CCC92A"
+			]
+			icon: {
+				count: 1
+				id: "legendarymonuments:lunar_feather"
+			}
+			id: "79672DB879A3CE14"
+			rewards: [
+				{
+					id: "3C90AE74C413971D"
+					type: "xp"
+					xp: 15
+				}
+			]
+			tasks: [
+				{
+					advancement: "legendarymonuments:suspisciously_sweet_dreams"
+					criterion: ""
+					id: "246CD91EDDB81BC9"
+					type: "advancement"
+				}
+			]
+			x: 3.2d
+			y: 28.799999999999997d
+		}
+		{
+			dependencies: [
+				"21D53A76E9FAEC60"
+			]
+			icon: {
+				count: 1
+				id: "legendarymonuments:dream_catcher"
+			}
+			id: "03D293C165CCC92A"
+			rewards: [
+				{
+					id: "2B14889ADF003E4E"
+					type: "xp"
+					xp: 15
+				}
+			]
+			tasks: [
+				{
+					advancement: "legendarymonuments:sweet_dreams_are_made_of_this"
+					criterion: ""
+					id: "6E881AEF2981481E"
+					type: "advancement"
+				}
+			]
+			x: 1.6d
+			y: 28.2d
+		}
+		{
+			dependencies: [
+				"21D53A76E9FAEC60"
+			]
+			icon: {
+				count: 1
+				id: "legendarymonuments:eternatus_cocoon"
+			}
+			id: "75EB6FAA28D18C4B"
+			rewards: [
+				{
+					id: "59C820C5980017CA"
+					type: "xp"
+					xp: 15
+				}
+			]
+			tasks: [
+				{
+					advancement: "legendarymonuments:the_darkest_day"
+					criterion: ""
+					id: "2ECCBE9852876620"
+					type: "advancement"
+				}
+			]
+			x: 1.6d
+			y: 30.0d
+		}
+		{
+			dependencies: [
+				"6EA7F5BFFC58989B"
+			]
+			icon: {
+				count: 1
+				id: "legendarymonuments:idealsbottle"
+			}
+			id: "34D2F8939612AE2E"
+			rewards: [
+				{
+					id: "14A55688069B7C84"
+					type: "xp"
+					xp: 15
+				}
+			]
+			tasks: [
+				{
+					advancement: "legendarymonuments:a_cold_empty_husk"
+					criterion: ""
+					id: "78C070B718152455"
+					type: "advancement"
+				}
+			]
+			x: 3.2d
+			y: 31.2d
+		}
+		{
+			dependencies: [
+				"6EA7F5BFFC58989B"
+			]
+			icon: {
+				count: 1
+				id: "legendarymonuments:lightstone"
+			}
+			id: "79B4D1F650A5E27D"
+			rewards: [
+				{
+					id: "55AD53E27CBE36FC"
+					type: "xp"
+					xp: 15
+				}
+			]
+			tasks: [
+				{
+					advancement: "legendarymonuments:blue_eyes_white_dragon"
+					criterion: ""
+					id: "5798AADC2CEFB7D9"
+					type: "advancement"
+				}
+			]
+			x: 3.2d
+			y: 32.4d
+		}
+		{
+			dependencies: [
+				"6EA7F5BFFC58989B"
+			]
+			icon: {
+				count: 1
+				id: "legendarymonuments:darkstone"
+			}
+			id: "678F4F74025108B6"
+			rewards: [
+				{
+					id: "09082412CCC71B46"
+					type: "xp"
+					xp: 15
+				}
+			]
+			tasks: [
+				{
+					advancement: "legendarymonuments:red_eyes_black_dragon"
+					criterion: ""
+					id: "7DF09D916D403F1C"
+					type: "advancement"
+				}
+			]
+			x: 3.2d
+			y: 33.6d
+		}
+		{
+			dependencies: [
+				"21D53A76E9FAEC60"
+			]
+			icon: {
+				count: 1
+				id: "legendarymonuments:lightstone_shard"
+			}
+			id: "6EA7F5BFFC58989B"
+			rewards: [
+				{
+					id: "367455A516975786"
+					type: "xp"
+					xp: 15
+				}
+			]
+			tasks: [
+				{
+					advancement: "legendarymonuments:traces_of_truth_and_ideals"
+					criterion: ""
+					id: "3CE6858D10F54921"
+					type: "advancement"
+				}
+			]
+			x: 1.6d
+			y: 32.4d
+		}
+		{
+			dependencies: [
+				"312E6D46AC3113E6"
+			]
+			icon: {
+				count: 1
+				id: "legendarymonuments:firescourge_shrine"
+			}
+			id: "6532B05DEB8E9757"
+			rewards: [
+				{
+					id: "5A0E270909235329"
+					type: "xp"
+					xp: 15
+				}
+			]
+			tasks: [
+				{
+					advancement: "legendarymonuments:the_beads_of_ruin"
+					criterion: ""
+					id: "02DCF3571DB85514"
+					type: "advancement"
+				}
+			]
+			x: 3.2d
+			y: 34.8d
+		}
+		{
+			dependencies: [
+				"312E6D46AC3113E6"
+			]
+			icon: {
+				count: 1
+				id: "legendarymonuments:icerend_shrine"
+			}
+			id: "0771168C6FBCC8F2"
+			rewards: [
+				{
+					id: "27DC9E19365A9CA1"
+					type: "xp"
+					xp: 15
+				}
+			]
+			tasks: [
+				{
+					advancement: "legendarymonuments:the_sword_of_ruin"
+					criterion: ""
+					id: "065282899AD1E17E"
+					type: "advancement"
+				}
+			]
+			x: 3.2d
+			y: 36.0d
+		}
+		{
+			dependencies: [
+				"312E6D46AC3113E6"
+			]
+			icon: {
+				count: 1
+				id: "legendarymonuments:grasswither_shrine"
+			}
+			id: "32F2A2C1A1DA6DD9"
+			rewards: [
+				{
+					id: "1651326D16E9C8AB"
+					type: "xp"
+					xp: 15
+				}
+			]
+			tasks: [
+				{
+					advancement: "legendarymonuments:the_tablet_of_ruin"
+					criterion: ""
+					id: "183E0AE9AE399426"
+					type: "advancement"
+				}
+			]
+			x: 3.2d
+			y: 37.199999999999996d
+		}
+		{
+			dependencies: [
+				"312E6D46AC3113E6"
+			]
+			icon: {
+				count: 1
+				id: "legendarymonuments:groundblight_shrine"
+			}
+			id: "57096189EFE4BF97"
+			rewards: [
+				{
+					id: "6C77E2A089706054"
+					type: "xp"
+					xp: 15
+				}
+			]
+			tasks: [
+				{
+					advancement: "legendarymonuments:the_vessel_of_ruin"
+					criterion: ""
+					id: "0D8FFA995E0D9373"
+					type: "advancement"
+				}
+			]
+			x: 3.2d
+			y: 38.4d
+		}
+		{
+			dependencies: [
+				"21D53A76E9FAEC60"
+			]
+			icon: {
+				count: 1
+				id: "legendarymonuments:groundblight_stake"
+			}
+			id: "312E6D46AC3113E6"
+			rewards: [
+				{
+					id: "61FE9C94CAA9C9D8"
+					type: "xp"
+					xp: 15
+				}
+			]
+			tasks: [
+				{
+					advancement: "legendarymonuments:unsealing_a_great_evil"
+					criterion: ""
+					id: "44DA1E9A932C35B3"
+					type: "advancement"
+				}
+			]
+			x: 1.6d
+			y: 36.6d
+		}
+		{
+			dependencies: [
+				"14982ABF2FEE075B"
+			]
+			icon: {
+				count: 1
+				id: "legendarymonuments:arc_phone"
+			}
+			id: "7FB8242D15580FBA"
+			rewards: [
+				{
+					id: "71D8E5D2D625AC51"
+					type: "xp"
+					xp: 60
+				}
+			]
+			shape: "octagon"
+			tasks: [
+				{
+					advancement: "legendarymonuments:all_the_bells_and_whistles"
+					criterion: ""
+					id: "52913FD250F57803"
+					type: "advancement"
+				}
+			]
+			x: 3.2d
+			y: 39.6d
+		}
+		{
+			dependencies: [
+				"21D53A76E9FAEC60"
+			]
+			icon: {
+				count: 1
+				id: "legendarymonuments:arc_phone"
+			}
+			id: "14982ABF2FEE075B"
+			rewards: [
+				{
+					id: "7D69703F1CAB4C5B"
+					type: "xp"
+					xp: 15
+				}
+			]
+			tasks: [
+				{
+					advancement: "legendarymonuments:upgrades_people_upgrades"
+					criterion: ""
+					id: "4762CDFD6D0EC0CA"
+					type: "advancement"
+				}
+			]
+			x: 1.6d
+			y: 39.6d
+		}
+		{
+			dependencies: [
+				"21D53A76E9FAEC60"
+			]
+			icon: {
+				count: 1
+				id: "legendarymonuments:aurora_essence_jar"
+			}
+			id: "7E2C451F914FA49E"
+			rewards: [
+				{
+					id: "00CC862BE1883290"
+					type: "xp"
+					xp: 15
+				}
+			]
+			tasks: [
+				{
+					advancement: "legendarymonuments:xerneas"
+					criterion: ""
+					id: "58D4389F73412116"
+					type: "advancement"
+				}
+			]
+			x: 1.6d
+			y: 40.8d
+		}
+		{
+			dependencies: [
+				"21D53A76E9FAEC60"
+			]
+			icon: {
+				count: 1
+				id: "legendarymonuments:soul_jar"
+			}
+			id: "3BF0A88B1F34F150"
+			rewards: [
+				{
+					id: "68268B2B4C644B6C"
+					type: "xp"
+					xp: 15
+				}
+			]
+			tasks: [
+				{
+					advancement: "legendarymonuments:yveltal"
+					criterion: ""
+					id: "229902F4F58787B5"
+					type: "advancement"
+				}
+			]
+			x: 1.6d
+			y: 42.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "legendarymonuments:arc_phone"
+			}
+			id: "21D53A76E9FAEC60"
+			rewards: [
+				{
+					id: "1F2057047D9343F3"
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "gear"
+			size: 1.4d
+			tasks: [
+				{
+					advancement: "legendarymonuments:root"
+					criterion: ""
+					id: "4EF5C3DE3173628E"
+					type: "advancement"
+				}
+			]
+			x: 0.0d
+			y: 21.0d
+		}
+	]
+}

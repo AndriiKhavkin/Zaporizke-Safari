@@ -1,0 +1,555 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "svyatyni"
+	group: ""
+	hide_quest_until_deps_complete: false
+	icon: {
+		count: 1
+		id: "minecraft:spyglass"
+	}
+	id: "30384A9C4D58F345"
+	order_index: 16
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"3FCCF98CE897988F"
+			]
+			icon: {
+				count: 1
+				id: "minecraft:charcoal"
+			}
+			id: "1971829EB260ADDA"
+			rewards: [
+				{
+					id: "2E9B9E488E47B3F1"
+					type: "xp"
+					xp: 15
+				}
+			]
+			tasks: [
+				{
+					advancement: "cobblemonextrastructures:burned_tower"
+					criterion: ""
+					id: "0C2FD8663D840DC5"
+					type: "advancement"
+				}
+			]
+			x: 3.2d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"25AB5E2422F0266E"
+			]
+			icon: {
+				count: 1
+				id: "minecraft:bell"
+			}
+			id: "3FCCF98CE897988F"
+			rewards: [
+				{
+					id: "45B47C0E40A54F6F"
+					type: "xp"
+					xp: 15
+				}
+			]
+			tasks: [
+				{
+					advancement: "cobblemonextrastructures:bell_tower"
+					criterion: ""
+					id: "5B808784DBD84B6A"
+					type: "advancement"
+				}
+			]
+			x: 1.6d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"25AB5E2422F0266E"
+			]
+			icon: {
+				count: 1
+				id: "cobblemon:watmel_berry"
+			}
+			id: "234C3568CF6BD124"
+			rewards: [
+				{
+					id: "1A734CF385718EC3"
+					type: "xp"
+					xp: 15
+				}
+			]
+			tasks: [
+				{
+					advancement: "cobblemonextrastructures:berry_house"
+					criterion: ""
+					id: "03B9B9B64976E058"
+					type: "advancement"
+				}
+			]
+			x: 1.6d
+			y: 1.2d
+		}
+		{
+			dependencies: [
+				"25AB5E2422F0266E"
+			]
+			icon: {
+				count: 1
+				id: "cobblemon:dragon_fang"
+			}
+			id: "5EC01B157CB8E1EB"
+			rewards: [
+				{
+					id: "1CE1A6D387CF1EE0"
+					type: "xp"
+					xp: 15
+				}
+			]
+			tasks: [
+				{
+					advancement: "cobblemonextrastructures:dragons_den"
+					criterion: ""
+					id: "6248B6B337006B8F"
+					type: "advancement"
+				}
+			]
+			x: 1.6d
+			y: 2.4d
+		}
+		{
+			dependencies: [
+				"25AB5E2422F0266E"
+			]
+			icon: {
+				count: 1
+				id: "cobblemon:poke_rod"
+			}
+			id: "6D6F163C720D227A"
+			rewards: [
+				{
+					id: "5B58B9159AC8F697"
+					type: "xp"
+					xp: 15
+				}
+			]
+			tasks: [
+				{
+					advancement: "cobblemonextrastructures:fishing_hut"
+					criterion: ""
+					id: "57C83BD6407134AA"
+					type: "advancement"
+				}
+			]
+			x: 1.6d
+			y: 3.5999999999999996d
+		}
+		{
+			dependencies: [
+				"6F13BC3DC62610E0"
+			]
+			icon: {
+				count: 1
+				id: "minecraft:snowball"
+			}
+			id: "52F0CDD9F11CB6C8"
+			rewards: [
+				{
+					id: "676C62C058698F08"
+					type: "xp"
+					xp: 15
+				}
+			]
+			tasks: [
+				{
+					advancement: "cobblemonextrastructures:snowpoint_temple"
+					criterion: ""
+					id: "0B619AD79209D91C"
+					type: "advancement"
+				}
+			]
+			x: 4.800000000000001d
+			y: 4.8d
+		}
+		{
+			dependencies: [
+				"7A5ACE253C5FEC5B"
+			]
+			icon: {
+				count: 1
+				id: "minecraft:iron_block"
+			}
+			id: "6F13BC3DC62610E0"
+			rewards: [
+				{
+					id: "75484E2320B867C8"
+					type: "xp"
+					xp: 15
+				}
+			]
+			tasks: [
+				{
+					advancement: "cobblemonextrastructures:ancient_tomb"
+					criterion: ""
+					id: "0EB26DA683E1ED59"
+					type: "advancement"
+				}
+			]
+			x: 3.2d
+			y: 4.8d
+		}
+		{
+			dependencies: [
+				"7A5ACE253C5FEC5B"
+			]
+			icon: {
+				count: 1
+				id: "minecraft:stone"
+			}
+			id: "0B13FF900053475B"
+			rewards: [
+				{
+					id: "35E8BAA6360086A7"
+					type: "xp"
+					xp: 15
+				}
+			]
+			tasks: [
+				{
+					advancement: "cobblemonextrastructures:desert_ruins"
+					criterion: ""
+					id: "62F90A9A4992EB5A"
+					type: "advancement"
+				}
+			]
+			x: 3.2d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"7A5ACE253C5FEC5B"
+			]
+			icon: {
+				count: 1
+				id: "minecraft:packed_ice"
+			}
+			id: "278BEAA40DEF371B"
+			rewards: [
+				{
+					id: "51AD95E1D612B95F"
+					type: "xp"
+					xp: 15
+				}
+			]
+			tasks: [
+				{
+					advancement: "cobblemonextrastructures:island_cave"
+					criterion: ""
+					id: "6990076C289ED01A"
+					type: "advancement"
+				}
+			]
+			x: 3.2d
+			y: 7.199999999999999d
+		}
+		{
+			dependencies: [
+				"25AB5E2422F0266E"
+			]
+			icon: {
+				count: 1
+				id: "minecraft:dripstone_block"
+			}
+			id: "7A5ACE253C5FEC5B"
+			rewards: [
+				{
+					id: "06B065732E067CB9"
+					type: "xp"
+					xp: 15
+				}
+			]
+			tasks: [
+				{
+					advancement: "cobblemonextrastructures:golems"
+					criterion: ""
+					id: "4025A03F50C92B3C"
+					type: "advancement"
+				}
+			]
+			x: 1.6d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"25AB5E2422F0266E"
+			]
+			icon: {
+				count: 1
+				id: "cobblemon:fast_ball"
+			}
+			id: "15F7A52E431E92FE"
+			rewards: [
+				{
+					id: "73D4E862B0DA986B"
+					type: "xp"
+					xp: 15
+				}
+			]
+			tasks: [
+				{
+					advancement: "cobblemonextrastructures:kurt_house"
+					criterion: ""
+					id: "2B05557924002F5B"
+					type: "advancement"
+				}
+			]
+			x: 1.6d
+			y: 8.4d
+		}
+		{
+			dependencies: [
+				"25AB5E2422F0266E"
+			]
+			icon: {
+				count: 1
+				id: "cobblemon:safety_goggles"
+			}
+			id: "5B872C57CDDD5F67"
+			rewards: [
+				{
+					id: "6721ABCFFC555D66"
+					type: "xp"
+					xp: 15
+				}
+			]
+			tasks: [
+				{
+					advancement: "cobblemonextrastructures:outskirt_stand"
+					criterion: ""
+					id: "08F703D6A25A455C"
+					type: "advancement"
+				}
+			]
+			x: 1.6d
+			y: 9.6d
+		}
+		{
+			dependencies: [
+				"25AB5E2422F0266E"
+			]
+			icon: {
+				count: 1
+				id: "cobblemon:full_restore"
+			}
+			id: "39D2F38D5D9267D4"
+			rewards: [
+				{
+					id: "74B2F870B120A8FB"
+					type: "xp"
+					xp: 15
+				}
+			]
+			tasks: [
+				{
+					advancement: "cobblemonextrastructures:pharmacy"
+					criterion: ""
+					id: "00FA49C1B47369D4"
+					type: "advancement"
+				}
+			]
+			x: 1.6d
+			y: 10.799999999999999d
+		}
+		{
+			dependencies: [
+				"25AB5E2422F0266E"
+			]
+			icon: {
+				count: 1
+				id: "cobblemon:fossilized_fish"
+			}
+			id: "06C4C6D7F4B6DCFB"
+			rewards: [
+				{
+					id: "6BDA7062AA2A5E99"
+					type: "xp"
+					xp: 15
+				}
+			]
+			tasks: [
+				{
+					advancement: "cobblemonextrastructures:sea_mauville"
+					criterion: ""
+					id: "5623C1E00583F40C"
+					type: "advancement"
+				}
+			]
+			x: 1.6d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"16E1F42E57103550"
+			]
+			icon: {
+				count: 1
+				id: "cobblemon:blue_plaque"
+			}
+			id: "721D5CF02BBE247C"
+			rewards: [
+				{
+					id: "474F9304211D0679"
+					type: "xp"
+					xp: 15
+				}
+			]
+			tasks: [
+				{
+					advancement: "cobblemonextrastructures:origin_cave"
+					criterion: ""
+					id: "774F9D53C4225DF2"
+					type: "advancement"
+				}
+			]
+			x: 3.2d
+			y: 13.2d
+		}
+		{
+			dependencies: [
+				"16E1F42E57103550"
+			]
+			icon: {
+				count: 1
+				id: "cobblemon:red_plaque"
+			}
+			id: "1C50017F4FE57366"
+			rewards: [
+				{
+					id: "712457AFCB979813"
+					type: "xp"
+					xp: 15
+				}
+			]
+			tasks: [
+				{
+					advancement: "cobblemonextrastructures:origin_tomb"
+					criterion: ""
+					id: "01B97C401422D3BE"
+					type: "advancement"
+				}
+			]
+			x: 3.2d
+			y: 14.399999999999999d
+		}
+		{
+			dependencies: [
+				"25AB5E2422F0266E"
+			]
+			icon: {
+				count: 1
+				id: "cobblemon:dragon_gem"
+			}
+			id: "16E1F42E57103550"
+			rewards: [
+				{
+					id: "2C875EA804B403E7"
+					type: "xp"
+					xp: 15
+				}
+			]
+			tasks: [
+				{
+					advancement: "cobblemonextrastructures:sky_pillar"
+					criterion: ""
+					id: "2CFFCE33478D926D"
+					type: "advancement"
+				}
+			]
+			x: 1.6d
+			y: 13.799999999999999d
+		}
+		{
+			dependencies: [
+				"25AB5E2422F0266E"
+			]
+			icon: {
+				count: 1
+				id: "cobblemonextrastructures:bellsprout_statue"
+			}
+			id: "39A45B3A698CCEA6"
+			rewards: [
+				{
+					id: "4B7B9DF07C432D95"
+					type: "xp"
+					xp: 15
+				}
+			]
+			tasks: [
+				{
+					advancement: "cobblemonextrastructures:sprout_tower"
+					criterion: ""
+					id: "29523FE3AA0C4F25"
+					type: "advancement"
+				}
+			]
+			x: 1.6d
+			y: 15.6d
+		}
+		{
+			dependencies: [
+				"25AB5E2422F0266E"
+			]
+			icon: {
+				count: 1
+				id: "minecraft:ochre_froglight"
+			}
+			id: "0E5130C77332F24A"
+			rewards: [
+				{
+					id: "53E8F2952A12D957"
+					type: "xp"
+					xp: 15
+				}
+			]
+			tasks: [
+				{
+					advancement: "cobblemonextrastructures:the_under"
+					criterion: ""
+					id: "486C538D6B3CAE78"
+					type: "advancement"
+				}
+			]
+			x: 1.6d
+			y: 16.8d
+		}
+		{
+			icon: {
+				count: 1
+				id: "minecraft:spyglass"
+			}
+			id: "25AB5E2422F0266E"
+			rewards: [
+				{
+					id: "0FCAD26FBDC13934"
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "gear"
+			size: 1.4d
+			tasks: [
+				{
+					advancement: "cobblemonextrastructures:cobblemonextrastructures"
+					criterion: ""
+					id: "5271046592CBECCD"
+					type: "advancement"
+				}
+			]
+			x: 0.0d
+			y: 8.4d
+		}
+	]
+}
