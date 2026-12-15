@@ -23,7 +23,7 @@ instance_cfg = f'''[General]
 ConfigVersion=1.2
 InstanceType=OneSix
 name={name}
-iconKey=default
+iconKey=zaporizke_safari_icon
 OverrideCommands=true
 PreLaunchCommand="$INST_JAVA" -jar packwiz-installer-bootstrap.jar {PACK_URL}
 OverrideMemory=true
@@ -46,4 +46,5 @@ with zipfile.ZipFile(out, 'w', zipfile.ZIP_DEFLATED) as z:
     z.writestr('instance.cfg', instance_cfg)
     z.writestr('mmc-pack.json', mmc_pack)
     z.writestr('minecraft/packwiz-installer-bootstrap.jar', jar)
+    z.write(os.path.join(ROOT, 'prism', 'zaporizke_safari_icon.png'), 'zaporizke_safari_icon.png')
 print(f'{out}: NeoForge {nf}, {len(jar) // 1024} КБ бутстрапа')
