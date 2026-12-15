@@ -85,8 +85,31 @@ file = "config/waystones-common.toml"
 hash = "32eaafa8b96b13d402ed2438386ff167b8db8a51fc2ada677a79751fdc8ab980"
 
 [[files]]
+file = "journeymap/config/6.0/journeymap.fullmap.config"
+hash = "5de394ede06b0fa111087be0f2d9f9a7562eb1dae279c7d6fee8d63b8a323770"
+preserve = true
+
+[[files]]
+file = "journeymap/config/6.0/journeymap.minimap.config"
+hash = "f8d53f88287b68e6249630ce9781d1c3c39d4d9ebd4f043db52901ee8420a8e3"
+preserve = true
+
+[[files]]
+file = "journeymap/config/6.0/journeymap.minimap2.config"
+hash = "245de0a514dae0026b655df68c52172482f2d0fc8af64fe02949867cfb96b557"
+preserve = true
+
+[[files]]
 file = "kubejs/assets/cobbledollars/lang/uk_ua.json"
 hash = "eea3e04056e5fdd72997dd6975a65ca9058567015de1815e6792f689462a09a1"
+
+[[files]]
+file = "kubejs/assets/cobbledollars/textures/gui/cobbledollars_background.png"
+hash = "1a4b2273eab036008214a5f368a33ced3954e34c633421064e534455ce9f420e"
+
+[[files]]
+file = "kubejs/assets/cobbledollars/textures/gui/shop/shop_base.png"
+hash = "a9bfbb9e3f22f4f6776e694888a819c0797fd1a9907302072840f828644492fd"
 
 [[files]]
 file = "kubejs/assets/rctmod/lang/uk_ua.json"
@@ -3358,6 +3381,11 @@ metafile = true
 file = "options.txt"
 hash = "afd13918a7cbe546ded8b752af6a9ed5b36129b2e923b54fc32a7718c4454fc2"
 preserve = true
+
+[[files]]
+file = "resourcepacks/maxis-journeymap-cobblemon-icons.pw.toml"
+hash = "ae5996892c0fa006cdaecd9876d05f178bf9cbcda9433dc2df945f402a4e5046"
+metafile = true
 
 [[files]]
 file = "shaderpacks/complementary-reimagined.pw.toml"
