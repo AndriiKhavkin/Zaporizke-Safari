@@ -9,6 +9,16 @@ ServerEvents.recipes(event => {
     t: 'cobblemon:black_apricorn', l: 'cobblemon:yellow_apricorn', r: 'cobblemon:yellow_apricorn', b: 'cobblemon:black_apricorn',
     c: 'createcobblemonintegrations:advanced_ball_bottom'
   })
+  // Паростки абрикорнів: абрикорн + кісткове борошно на верстаті, або млин Create (повільніше, але з бонусом).
+  // Дикі дерева теж дають паростки, коли збираєш з них плоди (ПКМ) — але рідко.
+  ;['red', 'yellow', 'green', 'blue', 'pink', 'black', 'white'].forEach(c => {
+    event.shapeless('cobblemon:' + c + '_apricorn_seed', ['cobblemon:' + c + '_apricorn', 'minecraft:bone_meal']).id('safari:parostok_' + c)
+    event.custom({
+      type: 'create:milling', processing_time: 100,
+      ingredients: [{ item: 'cobblemon:' + c + '_apricorn' }],
+      results: [{ id: 'cobblemon:' + c + '_apricorn_seed' }, { id: 'cobblemon:' + c + '_apricorn_seed', chance: 0.25 }]
+    }).id('safari:mlyn_parostok_' + c)
+  })
   // Лікувальна машина: замість Максимального відродження — андезитова механіка
   event.remove({ id: 'cobblemon:healing_machine' })
   event.shaped('cobblemon:healing_machine', ['CCC', 'AGA', 'ARA'], {
