@@ -90,11 +90,11 @@ hash = "e3ada90f79fba174e6e72045374cd27a2b62583cd6d1ef6ec00e4c2945285a5d"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "7300962778a6ea0d130c2b4777b02092f53623c8d1bfc6006de901cab0aac348"
+hash = "a7fd62d0cdf5ae2f0be7f3aabe52be9ab677bfd1747bd01b0c1887c0b0c354ef"
 
 [[files]]
 file = "config/ftbquests/quests/lang/uk_ua.snbt"
-hash = "7300962778a6ea0d130c2b4777b02092f53623c8d1bfc6006de901cab0aac348"
+hash = "a7fd62d0cdf5ae2f0be7f3aabe52be9ab677bfd1747bd01b0c1887c0b0c354ef"
 
 [[files]]
 file = "config/waystones-common.toml"
@@ -2949,7 +2949,7 @@ hash = "4c88d32976db27d4bc6996a0375af5c3b469f9c2503c6c762318c38c3fc66f5e"
 
 [[files]]
 file = "kubejs/server_scripts/fabryka.js"
-hash = "337e6a6ee253a3f4fe59afc9d6e37d3d3697970614140edf7cb459d1e3904de1"
+hash = "4019b07c30d22a781b03c23dc83d463ec37ac1a99c57a6e649fc341e00d7ab62"
 
 [[files]]
 file = "kubejs/server_scripts/medpunkt.js"
@@ -3220,11 +3220,6 @@ hash = "af5fd058cc9ab14c23a0b55db6376c6e571aad5705979cadc807e23857e6295c"
 metafile = true
 
 [[files]]
-file = "mods/inventory-profiles-next.pw.toml"
-hash = "eca6a2f4a90e5bc98fd8360971d9af3403545c9533e0b783ecb8f2ede84d0e42"
-metafile = true
-
-[[files]]
 file = "mods/iris.pw.toml"
 hash = "d44fa2b6862a6f055a31a71e3a90fc1c294c57e1f06212785541aa358b409dc6"
 metafile = true
@@ -3262,11 +3257,6 @@ metafile = true
 [[files]]
 file = "mods/legendary-monuments.pw.toml"
 hash = "e89483afe6187772e346fd1feb455de48171ef87de47781ddf267a8794fa7953"
-metafile = true
-
-[[files]]
-file = "mods/libipn.pw.toml"
-hash = "6e270c8991e0c681a90b5a900103f057899065b89b4f6947b150d6f382f08060"
 metafile = true
 
 [[files]]
