@@ -389,6 +389,7 @@ chapter('skarbnytsia', 'Скарбниця Коша', 'Січ трималася
 ])
 
 # 4в. Щоденник пригод — дзеркало ачівок модів (назви й описи бере з самих ачівок)
+from adv_hints import HINTS as ADV_HINTS
 ADVTREE = {}
 for l in open(f'{IDS}/advtree.tsv', encoding='utf-8'):
     c = l.rstrip('\n').split('\t')
@@ -413,7 +414,8 @@ def adv_chapter(fn, title, sub, icon, ns, intro):
         ic = v['icon'] if v['icon'] and v['icon'] != 'cobblemon:pokemon_model' and item_ok(v['icon']) else 'cobblemon:poke_ball'
         shape = {'challenge': 'octagon', 'goal': 'diamond'}.get(v['frame'])
         root = v['parent'] not in nodes
-        qs.append(Q('adv_' + k.replace(':', '_').replace('/', '_'), v['uk'], (intro if root else []),
+        hint = ADV_HINTS.get(k, [])
+        qs.append(Q('adv_' + k.replace(':', '_').replace('/', '_'), v['uk'], (intro + [''] + hint if root and hint else intro if root else hint),
                     [A(k)], [XP(15 if v['frame'] == 'task' else 60)], deps=(['adv_' + v['parent'].replace(':', '_').replace('/', '_')] if not root else []),
                     x=dx * 1.6, y=dy * 1.2, shape='gear' if root else shape, size=1.4 if root else None, optional=v['hidden'], icon=ic))
     chapter(fn, title, sub, icon, qs)
@@ -706,8 +708,9 @@ def reward_obj(r, key=None):
     if r[0] == 'cmd': return {'id': rid, 'type': 'command', 'command': r[1], 'elevate_perms': Raw('true'), 'silent': Raw('true'), 'auto': 'invisible'}
 
 
-ORDER = ['pershyi_den', 'step_i_plavni', 'shliakh_do_lihy', 'ivi', 'yaitsia_i_kistky', 'andezytova_doba', 'kreslennia', 'ukrzaliznytsia',
-         'pokebolna_fabryka', 'skarbnytsia', 'svii_dtek', 'pekelne_vidriadzhennia', 'mandry', 'kozatska_kukhnia', 'lehendy', 'panteon', 'svyatyni', 'lehendarni_pamiatky', 'shchodennyk', 'mega']
+ORDER = ['pershyi_den', 'shchodennyk', 'step_i_plavni', 'ivi', 'kozatska_kukhnia', 'yaitsia_i_kistky', 'andezytova_doba',
+         'shliakh_do_lihy', 'kreslennia', 'pokebolna_fabryka', 'skarbnytsia', 'ukrzaliznytsia', 'mandry', 'lehendy',
+         'svyatyni', 'svii_dtek', 'panteon', 'lehendarni_pamiatky', 'pekelne_vidriadzhennia', 'mega']
 chapters = {}
 for ch in CH:
     qs = []

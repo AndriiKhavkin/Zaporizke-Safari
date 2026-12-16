@@ -9,7 +9,7 @@
 		id: "create_new_age:lamp_post"
 	}
 	id: "4A5A995A81894D15"
-	order_index: 10
+	order_index: 15
 	quest_links: [ ]
 	quests: [
 		{
